@@ -1,0 +1,9 @@
+renders/
+node_modules/
+.hyperframes/artifacts/
+__pycache__/
+*.pyc
+assets/_raw/
+assets/audio/vo/_test*.wav
+*.mp4
+*.mov
