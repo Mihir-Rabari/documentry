@@ -7,3 +7,11 @@ assets/_raw/
 assets/audio/vo/_test*.wav
 *.mp4
 *.mov
+assets/images/
+assets/audio/vo/*.wav
+assets/audio/vo/transcript.json
+assets/audio/vo/_*
+assets/audio/stems/
+assets/audio/music/
+assets/audio/mix/*.wav
+*.wav
