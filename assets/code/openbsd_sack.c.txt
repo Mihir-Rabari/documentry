@@ -1,0 +1,18 @@
+/* Excerpt of sys/netinet/tcp_input.c, tcp_sack_option(), from OpenBSD master (BSD licence), lines 2478-2494, fetched 2026-11-26. Source: https://github.com/openbsd/src/blob/master/sys/netinet/tcp_input.c */
+		if (SEQ_LEQ(sack.end, tp->snd_una))
+			continue; /* old block */
+		if (SEQ_GT(th->th_ack, tp->snd_una)) {
+			if (SEQ_LT(sack.start, th->th_ack))
+				continue;
+		}
+		if (SEQ_GT(sack.end, tp->snd_max))
+			continue;
+		if (SEQ_LT(sack.start, tp->snd_una))
+			continue;
+		if (tp->snd_holes == NULL) { /* first hole */
+			tp->snd_holes = (struct sackhole *)
+			    pool_get(&sackhl_pool, PR_NOWAIT);
+			if (tp->snd_holes == NULL) {
+				/* ENOBUFS, so ignore SACKed block for now */
+				goto dropped;
+			}
