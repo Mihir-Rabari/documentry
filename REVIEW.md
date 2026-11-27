@@ -29,3 +29,14 @@ Reviewed 2026-11-26 against `script/SPEC.md` with `hyperframes snapshot` at the 
 
 ## Frame checks of the final render
 0.3 s code plate with 1998 and orange rule, not black. 33 s `$50` in orange. 40 s title left aligned at x=192. 52 s grid mid-light with one orange square. 98 s CVE bars with the orange June bar. 139 s clock with the ring filling. 210 s substation, no text yet (text lands at "nearly twenty"). 332 s box and the orange line crossing the wall. 400 s essay sentence, calm. 424 s pulled-back code with the patched note and no logo.
+
+## Review v1 follow-up (2026-11-26)
+
+- Clock line: VO now says "cannot reliably tell you what time a clock shows" (no 10:09 claim). Only that sentence was re-synthesized; beats 4 onward shifted by 0.04 s.
+- OpenAI quote: the OpenAI page could not be fetched, so the card is reported speech without quotation marks, paraphrasing Fortune.
+- Music: MusicGen replaced by an original numpy-synthesized bed (`scripts/make_music.py`), so the upload can be monetized. Not listened to; levels checked by `mix.py` QA (-15 LUFS, -1.5 dBTP).
+- 19% graphic: relabelled on screen as a relative gap against less-exposed peers, not 19 of 100 workers removed. The faded figures remain illustrative.
+- Credits: CREDITS.md and YOUTUBE.md now list only the 9 images used (generated from the compositions).
+- `flick_april` cue: the paper-flick trio was anchored on the first "April" (48 s). It now sits on the math-preprint "April" (257 s). The note at 48 s is timed to the spoken word.
+- Empty chart frame at 370 s now has a right-hand label. The non-concentric clock ring is not fixed (the photo's dial is off-centre; the ring is left as is).
+- Added `script/captions.srt` and `assets/thumbnail.png` (`scripts/make_extras.py`). Not fixed: nobody has listened to the audio; `delivery`/`--strict` render not run; the 9-photo count stands.

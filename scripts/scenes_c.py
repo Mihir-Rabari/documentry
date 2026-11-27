@@ -51,7 +51,7 @@ def build_ch4(t0, t1):
         people("p40", 192, 130)
         + '<div class="abs cap" style="left:960px;top:200px;width:760px;font-weight:500;font-size:44px;line-height:56px">Workers aged 22 to 25 in the most AI-exposed jobs</div>'
         '<div class="abs lg or" style="left:960px;top:400px;font-size:300px">-19%</div>'
-        '<div class="abs cap ink2" style="left:960px;top:700px;width:700px;font-size:30px;line-height:40px">against where employment would otherwise be. Faded figures illustrate the 19% gap.</div>',
+        '<div class="abs cap ink2" style="left:960px;top:700px;width:700px;font-size:30px;line-height:40px">A relative gap against less-exposed peers of the same age, not 19 of 100 workers removed. Faded figures are illustrative.</div>',
         f"tl.fromTo('#ch4-03 .p40:nth-child(-n+19)',{{opacity:1}},{{opacity:.15,duration:.2,stagger:.12}},{S.L(t19)});",
         name="ch4-03",
     )
@@ -60,7 +60,7 @@ def build_ch4(t0, t1):
         tc, td,
         people("p41", 192, 130, 48, 60).replace("left:192px", "left:192px")
         + people("p42", 1000, 130, 48, 60)
-        + '<div class="abs cap ink2" style="left:192px;top:760px;width:480px;font-size:30px;line-height:40px">Young, exposed: 19 of 100 faded</div>'
+        + '<div class="abs cap ink2" style="left:192px;top:760px;width:480px;font-size:30px;line-height:40px">Young, exposed: 19% relative gap (illustrative)</div>'
         '<div class="abs cap" style="left:1000px;top:760px;width:700px;font-size:30px;line-height:40px">Experienced workers: no comparable gap</div>'
         '<div id="c41-t" class="abs cap" style="left:192px;top:850px;font-size:44px;font-weight:500">Reduced hiring, not more separations</div>',
         f"tl.fromTo('#ch4-04 .p41:nth-child(-n+19)',{{opacity:.15}},{{opacity:.15,duration:.001}},0);"
@@ -283,8 +283,8 @@ def build_ch6(t0, t1):
     tb = W("its own later")
     S.shot(
         ta, tb,
-        '<div class="abs q" style="left:192px;top:250px;width:1400px;font-size:84px;line-height:104px"><span id="c55a">hyperfocused</span> <span id="c55b">on finding a solution</span> <span id="c55c">for ExploitGym</span></div>'
-        '<div class="abs cap ink2" style="left:192px;top:660px;font-size:32px">OpenAI on its two models, as reported by Fortune, Jul 21, 2026</div>',
+        '<div class="abs q" style="left:192px;top:250px;width:1400px;font-size:84px;line-height:104px"><span id="c55a">hyperfocused</span> <span id="c55b">on one narrow goal:</span> <span id="c55c">the ExploitGym answers</span></div>'
+        '<div class="abs cap ink2" style="left:192px;top:660px;font-size:32px">How OpenAI described its two models, paraphrased from Fortune, Jul 21, 2026</div>',
         f"on('#c55a',{S.L(W('hyperfocused'))});on('#c55b',{S.L(W('on a narrow') - .1)});on('#c55c',{S.L(W('goal') )});",
         name="ch6-02",
     )
@@ -341,6 +341,8 @@ def build_ch6(t0, t1):
         '<div class="abs cap" style="left:192px;top:130px;font-weight:500;width:1300px">Epoch AI and Ipsos: US adults reporting any cyber incident in the past 12 months</div>'
         '<div class="abs" style="left:300px;top:300px;width:300px;height:560px;border:3px dashed #0F1214"></div>'
         '<div class="abs" style="left:800px;top:300px;width:300px;height:560px;border:3px dashed #0F1214"></div>'
+        '<div class="abs lg" style="left:1250px;top:300px;font-size:120px;white-space:normal;line-height:110px;width:480px">SAME QUESTION, TWICE</div>'
+        '<div class="abs cap ink2" style="left:1250px;top:660px;width:460px;font-size:34px;line-height:44px">Two online waves, about 1,020 US adults each, three months apart</div>'
         '<div class="abs cap" style="left:300px;top:890px;width:300px;text-align:center">June</div>'
         '<div class="abs cap" style="left:800px;top:890px;width:300px;text-align:center">September</div>',
         f"grow('#ch6-06 .abs:nth-child(2)',{S.L(te + .2)},.5);grow('#ch6-06 .abs:nth-child(3)',{S.L(te + .5)},.5);",

@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Music bed: generated locally with MusicGen-small (facebook/musicgen-small, CC-BY-NC weights, see README),
-then arranged to the film's pacing curve and processed (reverb, high cut, fades) with ffmpeg.
+"""Music bed: composed and synthesized locally with numpy (original, no models, no samples, no license
+restrictions), then arranged to the film's pacing curve and processed (reverb, high cut, fades) with ffmpeg.
 
-  make_music.py gen        generate raw 20 s clips into assets/_raw/music/ (slow: about 60 s per clip on 8 CPU cores, resumable)
+  make_music.py gen        synthesize raw 20 s clips into assets/_raw/music/ (a few seconds, deterministic)
   make_music.py arrange    build assets/audio/music/music_bed.wav on the film timeline from vo_timing.json
 
 Music never sits under the cold open until the last sentence, goes fully out for valley 1, and holds a
-single sparse family for valley 2. The clips are prompts of mood (no named artists), seeds are fixed.
+single sparse family for valley 2. The previous MusicGen-small bed (CC BY-NC weights) was replaced because
+the film is meant for a monetized YouTube channel.
 """
 import json
 import sys
 import numpy as np
 import soundfile as sf
-from scipy.signal import resample_poly
+from scipy.signal import resample_poly, butter, sosfilt
 from common import ROOT, MIX_SR, run
 
 RAW = ROOT / "assets" / "_raw" / "music"
@@ -20,36 +21,90 @@ OUT = ROOT / "assets" / "audio" / "music"
 CLIP_S = 20
 HF = "/projects/sandbox/_ref/hf"
 
-# family -> (prompt, number of clips)
+# family -> (description, number of clips)
 FAMILIES = {
-    "piano": ("sparse felt piano, single low notes with long silences, dark, intimate, minimal, slow, reverb, no drums", 3),
-    "drone": ("dark ambient drone, evolving low pad, slow swell, minimal, cinematic documentary underscore, no drums", 3),
-    "pulse": ("minimal dark electronic pulse, steady soft low heartbeat kick, deep sub bass, restrained, hypnotic, no melody, 80 bpm", 4),
-    "strings": ("warm sustained cello and strings, subdued, contemplative, slow chords, documentary underscore, no drums", 3),
-    "tension": ("tense low strings and sub drone slowly building, dissonant, ominous, cinematic suspense, no drums", 3),
+    "piano": ("sparse low plucked notes with long silences", 3),
+    "drone": ("evolving low pad, slow swell", 3),
+    "pulse": ("soft low heartbeat kick at 80 bpm with sub bass", 4),
+    "strings": ("warm sustained chords, slow attack", 3),
+    "tension": ("low drone with a dissonant cluster, slow tremolo", 3),
 }
+SR_G = 32000
+HZ = lambda m: 440.0 * 2 ** ((m - 69) / 12)   # MIDI note to Hz
+
+
+def _lp(x, fc, order=2):
+    return sosfilt(butter(order, fc, btype="low", fs=SR_G, output="sos"), x)
+
+
+def _pad(t, notes, detune=0.004, fc=900, tremolo=0.0, rng=None):
+    """Sum of detuned saw-ish partials through a low-pass, with slow swell."""
+    x = np.zeros_like(t)
+    for m in notes:
+        for d in (-detune, 0, detune):
+            f = HZ(m) * (1 + d)
+            ph = rng.uniform(0, 2 * np.pi)
+            for h in (1, 2, 3, 4, 5):
+                x += np.sin(2 * np.pi * f * h * t + ph * h) / h ** 1.6
+    x = _lp(x, fc)
+    x *= 0.6 + 0.4 * np.sin(2 * np.pi * 0.08 * t + rng.uniform(0, 6))
+    if tremolo:
+        x *= 1 - tremolo + tremolo * np.sin(2 * np.pi * 5.5 * t) ** 2
+    return x
+
+
+def _pluck(n, f, rng):
+    t = np.arange(n) / SR_G
+    x = sum(np.sin(2 * np.pi * f * k * t + rng.uniform(0, 1)) * np.exp(-t * (1.1 + 0.9 * k)) / k for k in range(1, 6))
+    x *= np.minimum(1, t / 0.01)
+    return x
+
+
+def _synth(fam, i):
+    rng = np.random.default_rng(1000 + 17 * i + len(fam))
+    n = CLIP_S * SR_G
+    t = np.arange(n) / SR_G
+    # fixed key area: A minor, chord roots rotate with the clip index
+    roots = [45, 41, 43]            # A2, F2, G2
+    r = roots[i % 3]
+    if fam == "drone":
+        x = _pad(t, [r - 12, r, r + 7], 0.003, 500, 0, rng)
+    elif fam == "strings":
+        x = _pad(t, [r + 12, r + 15, r + 19, r + 24], 0.006, 1800, 0, rng)
+        x *= 0.7 + 0.3 * np.sin(2 * np.pi * 0.12 * t + i)
+    elif fam == "tension":
+        x = _pad(t, [r - 12, r, r + 1, r + 6], 0.005, 700, 0.35, rng) * (0.4 + 0.6 * t / CLIP_S)
+    elif fam == "pulse":
+        x = _pad(t, [r - 12], 0.002, 260, 0, rng) * 0.8
+        beat = 60.0 / 80
+        for b in np.arange(0.2, CLIP_S - 0.5, beat):
+            for off, g in ((0.0, 1.0), (0.28, 0.55)):
+                k0 = int((b + off) * SR_G)
+                m = min(int(0.4 * SR_G), n - k0)
+                tk = np.arange(m) / SR_G
+                f = 48 + 90 * np.exp(-tk * 28)
+                x[k0:k0 + m] += g * 1.6 * np.sin(2 * np.pi * np.cumsum(f) / SR_G) * np.exp(-tk * 9)
+    else:  # piano: a few low notes, long silences
+        x = np.zeros(n)
+        seq = [r, r + 7, r + 12, r + 3, r + 10]
+        times = np.cumsum(rng.uniform(2.6, 4.6, len(seq))) - 2.0
+        for tm_, m in zip(times, seq):
+            k0 = int(max(tm_, 0.3) * SR_G)
+            if k0 >= n - SR_G:
+                break
+            nt = _pluck(min(int(5 * SR_G), n - k0), HZ(m), rng)
+            x[k0:k0 + len(nt)] += nt
+        x = _lp(x, 2500)
+    x = x / (np.max(np.abs(x)) + 1e-9) * 0.5
+    return x.astype(np.float32)
 
 
 def gen():
-    import torch
-    import os
-    os.environ.setdefault("HF_HOME", HF)
-    from transformers import AutoProcessor, MusicgenForConditionalGeneration
-    torch.set_num_threads(8)
     RAW.mkdir(parents=True, exist_ok=True)
-    proc = AutoProcessor.from_pretrained("facebook/musicgen-small")
-    model = MusicgenForConditionalGeneration.from_pretrained("facebook/musicgen-small")
-    sr = model.config.audio_encoder.sampling_rate
-    for fam, (prompt, n) in FAMILIES.items():
+    for fam, (_, n) in FAMILIES.items():
         for i in range(n):
-            f = RAW / f"{fam}-{i}.wav"
-            if f.exists():
-                continue
-            torch.manual_seed(1000 + 17 * i + len(fam))
-            inp = proc(text=[prompt], padding=True, return_tensors="pt")
-            out = model.generate(**inp, max_new_tokens=CLIP_S * 50, do_sample=True, guidance_scale=3.0, top_k=250)
-            sf.write(f, out[0, 0].numpy(), sr)
-            print("clip", f.name, flush=True)
+            sf.write(RAW / f"{fam}-{i}.wav", _synth(fam, i), SR_G)
+            print("clip", f"{fam}-{i}.wav", flush=True)
 
 
 def load(fam, i):

@@ -1904,2316 +1904,2316 @@
  {
   "text": "one",
   "start": 139.425,
-  "end": 140.33,
+  "end": 140.44,
   "matched": true
  },
  {
   "text": "percent.",
-  "start": 140.41,
+  "start": 140.44,
   "end": 141.15,
   "matched": true
  },
  {
   "text": "A",
-  "start": 141.15,
-  "end": 141.24,
+  "start": 141.25,
+  "end": 141.3,
   "matched": true
  },
  {
   "text": "system",
-  "start": 141.24,
+  "start": 141.3,
   "end": 141.49,
   "matched": true
  },
  {
   "text": "that",
   "start": 141.9,
-  "end": 142.06,
+  "end": 142.12,
   "matched": true
  },
  {
   "text": "wins",
-  "start": 142.06,
-  "end": 142.39,
+  "start": 142.18,
+  "end": 142.52,
   "matched": true
  },
  {
   "text": "gold",
-  "start": 142.39,
-  "end": 142.72,
+  "start": 142.52,
+  "end": 142.87,
   "matched": true
  },
  {
   "text": "at",
-  "start": 142.72,
-  "end": 142.96,
-  "matched": true
- },
- {
-  "text": "the",
-  "start": 142.96,
+  "start": 142.87,
   "end": 142.98,
   "matched": true
  },
  {
+  "text": "the",
+  "start": 143.12,
+  "end": 143.16,
+  "matched": true
+ },
+ {
   "text": "International",
-  "start": 143.13,
-  "end": 143.66,
+  "start": 143.16,
+  "end": 143.8,
   "matched": true
  },
  {
   "text": "Mathematical",
-  "start": 143.66,
-  "end": 144.65,
+  "start": 143.8,
+  "end": 144.74,
   "matched": true
  },
  {
   "text": "Olympiad",
-  "start": 144.65,
-  "end": 145.44,
+  "start": 144.74,
+  "end": 145.49,
   "matched": true
  },
  {
   "text": "cannot",
-  "start": 145.48,
-  "end": 145.75,
+  "start": 145.49,
+  "end": 145.89,
   "matched": true
  },
  {
   "text": "reliably",
-  "start": 146.06,
-  "end": 146.62,
+  "start": 146.2,
+  "end": 146.59,
   "matched": true
  },
  {
   "text": "tell",
-  "start": 146.62,
-  "end": 146.95,
+  "start": 146.66,
+  "end": 146.91,
   "matched": true
  },
  {
   "text": "you",
-  "start": 146.95,
-  "end": 147.2,
+  "start": 146.91,
+  "end": 147.14,
   "matched": true
  },
  {
-  "text": "it",
-  "start": 147.2,
-  "end": 147.35,
+  "text": "what",
+  "start": 147.14,
+  "end": 147.43,
   "matched": true
  },
  {
-  "text": "is",
-  "start": 147.36,
-  "end": 147.52,
-  "matched": true
- },
- {
-  "text": "ten",
-  "start": 147.52,
-  "end": 148.02,
-  "matched": true
- },
- {
-  "text": "past",
-  "start": 148.02,
-  "end": 148.35,
-  "matched": true
- },
- {
-  "text": "two.",
-  "start": 148.35,
-  "end": 148.79,
-  "matched": true
- },
- {
-  "text": "Generative",
-  "start": 149.14,
-  "end": 149.36,
-  "matched": true
- },
- {
-  "text": "AI",
-  "start": 149.36,
-  "end": 149.41,
-  "matched": true
- },
- {
-  "text": "reached",
-  "start": 149.48,
-  "end": 149.76,
-  "matched": true
- },
- {
-  "text": "fifty-three",
-  "start": 149.76,
-  "end": 150.17,
-  "matched": true
- },
- {
-  "text": "percent",
-  "start": 150.58,
-  "end": 150.65,
-  "matched": true
- },
- {
-  "text": "of",
-  "start": 150.65,
-  "end": 150.79,
-  "matched": true
- },
- {
-  "text": "the",
-  "start": 150.79,
-  "end": 150.99,
-  "matched": true
- },
- {
-  "text": "population",
-  "start": 150.99,
-  "end": 151.68,
-  "matched": true
- },
- {
-  "text": "in",
-  "start": 151.68,
-  "end": 151.82,
-  "matched": true
- },
- {
-  "text": "three",
-  "start": 151.82,
-  "end": 151.86,
-  "matched": true
- },
- {
-  "text": "years,",
-  "start": 152.16,
-  "end": 152.63,
-  "matched": true
- },
- {
-  "text": "faster",
-  "start": 152.63,
-  "end": 152.95,
-  "matched": true
- },
- {
-  "text": "than",
-  "start": 153.04,
-  "end": 153.31,
-  "matched": true
- },
- {
-  "text": "the",
-  "start": 153.31,
-  "end": 153.49,
-  "matched": true
- },
- {
-  "text": "personal",
-  "start": 153.59,
-  "end": 154.06,
-  "matched": true
- },
- {
-  "text": "computer",
-  "start": 154.06,
-  "end": 154.55,
-  "matched": true
- },
- {
-  "text": "or",
-  "start": 154.65,
-  "end": 154.75,
-  "matched": true
- },
- {
-  "text": "the",
-  "start": 154.75,
-  "end": 154.89,
-  "matched": true
- },
- {
-  "text": "internet.",
-  "start": 155.3,
-  "end": 155.84,
-  "matched": true
- },
- {
-  "text": "Researchers",
-  "start": 155.84,
-  "end": 156.66,
-  "matched": true
- },
- {
-  "text": "call",
-  "start": 156.66,
-  "end": 156.86,
-  "matched": true
- },
- {
-  "text": "this",
-  "start": 156.86,
-  "end": 157.13,
-  "matched": true
- },
- {
-  "text": "the",
-  "start": 157.13,
-  "end": 157.33,
-  "matched": true
- },
- {
-  "text": "jagged",
-  "start": 157.33,
-  "end": 157.73,
-  "matched": true
- },
- {
-  "text": "frontier.",
-  "start": 157.73,
-  "end": 158.47,
-  "matched": true
- },
- {
-  "text": "Every",
-  "start": 158.47,
-  "end": 158.81,
-  "matched": true
- },
- {
-  "text": "claim",
-  "start": 158.81,
-  "end": 159.15,
-  "matched": true
- },
- {
-  "text": "about",
-  "start": 159.15,
-  "end": 159.47,
-  "matched": true
- },
- {
-  "text": "AI",
-  "start": 159.5,
-  "end": 159.57,
-  "matched": true
- },
- {
-  "text": "is",
-  "start": 159.67,
-  "end": 159.75,
-  "matched": true
- },
- {
-  "text": "true",
-  "start": 159.75,
-  "end": 160.02,
-  "matched": true
- },
- {
-  "text": "somewhere,",
-  "start": 160.02,
-  "end": 160.63,
-  "matched": true
- },
- {
-  "text": "and",
-  "start": 160.63,
-  "end": 160.92,
-  "matched": true
- },
- {
-  "text": "false",
-  "start": 160.92,
-  "end": 161.37,
-  "matched": true
- },
- {
-  "text": "nearby.",
-  "start": 161.74,
-  "end": 162.2,
-  "matched": true
- },
- {
-  "text": "Behind",
-  "start": 162.2,
-  "end": 162.78,
-  "matched": true
- },
- {
-  "text": "every",
-  "start": 162.78,
-  "end": 163.01,
-  "matched": true
- },
- {
-  "text": "run",
-  "start": 163.32,
-  "end": 163.56,
-  "matched": true
- },
- {
-  "text": "is",
-  "start": 163.56,
-  "end": 163.71,
+  "text": "time",
+  "start": 147.46,
+  "end": 147.76,
   "matched": true
  },
  {
   "text": "a",
-  "start": 163.78,
-  "end": 163.84,
+  "start": 147.76,
+  "end": 147.77,
+  "matched": true
+ },
+ {
+  "text": "clock",
+  "start": 147.85,
+  "end": 148.23,
+  "matched": true
+ },
+ {
+  "text": "shows.",
+  "start": 148.23,
+  "end": 148.93,
+  "matched": true
+ },
+ {
+  "text": "Generative",
+  "start": 149.21,
+  "end": 149.45,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 149.45,
+  "end": 149.55,
+  "matched": true
+ },
+ {
+  "text": "reached",
+  "start": 149.56,
+  "end": 150.02,
+  "matched": true
+ },
+ {
+  "text": "fifty-three",
+  "start": 150.38,
+  "end": 150.41,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 150.41,
+  "end": 150.87,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 150.87,
+  "end": 151.0,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 151.0,
+  "end": 151.19,
+  "matched": true
+ },
+ {
+  "text": "population",
+  "start": 151.19,
+  "end": 151.65,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 151.96,
+  "end": 151.97,
+  "matched": true
+ },
+ {
+  "text": "three",
+  "start": 151.97,
+  "end": 152.3,
+  "matched": true
+ },
+ {
+  "text": "years,",
+  "start": 152.3,
+  "end": 152.74,
+  "matched": true
+ },
+ {
+  "text": "faster",
+  "start": 152.84,
+  "end": 153.15,
+  "matched": true
+ },
+ {
+  "text": "than",
+  "start": 153.15,
+  "end": 153.41,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 153.41,
+  "end": 153.53,
+  "matched": true
+ },
+ {
+  "text": "personal",
+  "start": 153.61,
+  "end": 154.05,
+  "matched": true
+ },
+ {
+  "text": "computer",
+  "start": 154.17,
+  "end": 154.64,
+  "matched": true
+ },
+ {
+  "text": "or",
+  "start": 154.64,
+  "end": 154.69,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 154.84,
+  "end": 155.05,
+  "matched": true
+ },
+ {
+  "text": "internet.",
+  "start": 155.61,
+  "end": 155.82,
+  "matched": true
+ },
+ {
+  "text": "Researchers",
+  "start": 155.82,
+  "end": 156.59,
+  "matched": true
+ },
+ {
+  "text": "call",
+  "start": 156.59,
+  "end": 156.85,
+  "matched": true
+ },
+ {
+  "text": "this",
+  "start": 156.88,
+  "end": 156.94,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 157.24,
+  "end": 157.36,
+  "matched": true
+ },
+ {
+  "text": "jagged",
+  "start": 157.36,
+  "end": 157.78,
+  "matched": true
+ },
+ {
+  "text": "frontier.",
+  "start": 157.78,
+  "end": 158.55,
+  "matched": true
+ },
+ {
+  "text": "Every",
+  "start": 158.55,
+  "end": 158.9,
+  "matched": true
+ },
+ {
+  "text": "claim",
+  "start": 158.9,
+  "end": 159.25,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 159.25,
+  "end": 159.6,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 159.6,
+  "end": 159.74,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 159.74,
+  "end": 159.88,
+  "matched": true
+ },
+ {
+  "text": "true",
+  "start": 159.88,
+  "end": 159.97,
+  "matched": true
+ },
+ {
+  "text": "somewhere,",
+  "start": 160.38,
+  "end": 160.86,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 160.86,
+  "end": 161.17,
+  "matched": true
+ },
+ {
+  "text": "false",
+  "start": 161.17,
+  "end": 161.69,
+  "matched": true
+ },
+ {
+  "text": "nearby.",
+  "start": 161.69,
+  "end": 162.62,
+  "matched": true
+ },
+ {
+  "text": "Behind",
+  "start": 162.62,
+  "end": 162.95,
+  "matched": true
+ },
+ {
+  "text": "every",
+  "start": 163.26,
+  "end": 163.52,
+  "matched": true
+ },
+ {
+  "text": "run",
+  "start": 163.52,
+  "end": 163.76,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 163.76,
+  "end": 163.92,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 163.92,
+  "end": 164.0,
   "matched": true
  },
  {
   "text": "chip.",
-  "start": 163.84,
-  "end": 164.55,
+  "start": 164.0,
+  "end": 164.59,
   "matched": true
  },
  {
   "text": "Epoch",
-  "start": 164.55,
-  "end": 164.785,
+  "start": 164.59,
+  "end": 164.805,
   "matched": false
  },
  {
   "text": "AI",
-  "start": 164.785,
+  "start": 164.805,
   "end": 165.02,
   "matched": false
  },
  {
   "text": "counts",
   "start": 165.02,
-  "end": 165.41,
+  "end": 165.35,
   "matched": true
  },
  {
   "text": "the",
-  "start": 165.53,
-  "end": 165.68,
+  "start": 165.47,
+  "end": 165.65,
   "matched": true
  },
  {
   "text": "computing",
-  "start": 165.68,
-  "end": 166.05,
+  "start": 165.65,
+  "end": 165.99,
   "matched": true
  },
  {
   "text": "power",
-  "start": 166.46,
-  "end": 166.78,
+  "start": 166.4,
+  "end": 166.59,
   "matched": true
  },
  {
   "text": "of",
-  "start": 166.78,
-  "end": 166.94,
+  "start": 166.59,
+  "end": 166.72,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 166.94,
-  "end": 167.12,
+  "start": 166.72,
+  "end": 166.85,
   "matched": true
  },
  {
   "text": "chips",
-  "start": 167.12,
-  "end": 167.15,
+  "start": 166.85,
+  "end": 167.2,
   "matched": true
  },
  {
   "text": "sold",
-  "start": 167.15,
-  "end": 167.53,
+  "start": 167.2,
+  "end": 167.61,
   "matched": true
  },
  {
   "text": "each",
-  "start": 167.68,
-  "end": 168.08,
+  "start": 167.61,
+  "end": 168.03,
   "matched": true
  },
  {
   "text": "quarter,",
-  "start": 168.5,
-  "end": 168.77,
+  "start": 168.03,
+  "end": 168.73,
   "matched": true
  },
  {
   "text": "in",
-  "start": 168.77,
-  "end": 168.97,
+  "start": 168.73,
+  "end": 168.93,
   "matched": true
  },
  {
   "text": "units",
-  "start": 168.97,
-  "end": 169.45,
+  "start": 168.93,
+  "end": 169.29,
   "matched": true
  },
  {
   "text": "of",
-  "start": 169.5,
-  "end": 169.67,
+  "start": 169.6,
+  "end": 169.64,
   "matched": true
  },
  {
   "text": "one",
-  "start": 169.67,
-  "end": 169.78,
+  "start": 169.64,
+  "end": 169.94,
   "matched": true
  },
  {
   "text": "Nvidia",
-  "start": 170.08,
-  "end": 170.56,
+  "start": 169.94,
+  "end": 170.55,
   "matched": true
  },
  {
   "text": "H100.",
-  "start": 170.56,
-  "end": 171.88,
+  "start": 170.55,
+  "end": 171.92,
   "matched": true
  },
  {
   "text": "In",
-  "start": 171.88,
-  "end": 172.04,
+  "start": 171.92,
+  "end": 171.99,
   "matched": true
  },
  {
   "text": "early",
-  "start": 172.04,
-  "end": 172.44,
+  "start": 172.08,
+  "end": 172.33,
   "matched": true
  },
  {
   "text": "2024,",
-  "start": 172.44,
-  "end": 173.54,
+  "start": 172.74,
+  "end": 173.58,
   "matched": true
  },
  {
   "text": "about",
-  "start": 173.54,
-  "end": 173.94,
+  "start": 173.58,
+  "end": 173.98,
   "matched": true
  },
  {
   "text": "eight",
-  "start": 173.94,
-  "end": 173.965,
+  "start": 173.98,
+  "end": 174.005,
   "matched": false
  },
  {
   "text": "hundred",
-  "start": 173.965,
-  "end": 173.99,
+  "start": 174.005,
+  "end": 174.03,
   "matched": false
  },
  {
   "text": "thousand.",
-  "start": 173.965,
-  "end": 175.79,
+  "start": 174.005,
+  "end": 175.84,
   "matched": true
  },
  {
   "text": "In",
-  "start": 175.79,
-  "end": 175.8,
+  "start": 175.84,
+  "end": 175.95,
   "matched": true
  },
  {
   "text": "the",
-  "start": 175.87,
-  "end": 175.94,
+  "start": 175.95,
+  "end": 175.96,
   "matched": true
  },
  {
   "text": "second",
-  "start": 175.94,
-  "end": 176.24,
+  "start": 175.96,
+  "end": 176.28,
   "matched": true
  },
  {
   "text": "quarter",
-  "start": 176.24,
-  "end": 176.77,
+  "start": 176.28,
+  "end": 176.79,
   "matched": true
  },
  {
   "text": "of",
-  "start": 176.77,
-  "end": 177.06,
+  "start": 176.79,
+  "end": 176.93,
   "matched": true
  },
  {
   "text": "this",
-  "start": 177.06,
+  "start": 177.1,
   "end": 177.22,
   "matched": true
  },
  {
   "text": "year,",
   "start": 177.22,
-  "end": 177.67,
+  "end": 177.65,
   "matched": true
  },
  {
   "text": "six",
-  "start": 177.67,
-  "end": 177.695,
+  "start": 177.65,
+  "end": 177.675,
   "matched": false
  },
  {
   "text": "point",
-  "start": 177.695,
-  "end": 177.72,
+  "start": 177.675,
+  "end": 177.7,
   "matched": false
  },
  {
   "text": "three",
-  "start": 177.695,
-  "end": 178.33,
+  "start": 177.675,
+  "end": 178.29,
   "matched": true
  },
  {
   "text": "million.",
   "start": 178.33,
-  "end": 179.12,
+  "end": 179.04,
   "matched": true
  },
  {
   "text": "That",
-  "start": 179.12,
-  "end": 179.4,
+  "start": 179.04,
+  "end": 179.33,
   "matched": true
  },
  {
   "text": "doubles",
-  "start": 179.4,
-  "end": 179.87,
+  "start": 179.33,
+  "end": 179.84,
   "matched": true
  },
  {
   "text": "roughly",
-  "start": 179.9,
-  "end": 180.4,
+  "start": 179.84,
+  "end": 180.35,
   "matched": true
  },
  {
   "text": "every",
-  "start": 180.4,
-  "end": 180.73,
+  "start": 180.35,
+  "end": 180.72,
   "matched": true
  },
  {
   "text": "nine",
-  "start": 180.85,
-  "end": 181.03,
+  "start": 180.72,
+  "end": 181.01,
   "matched": true
  },
  {
   "text": "months.",
-  "start": 181.12,
-  "end": 181.72,
+  "start": 181.01,
+  "end": 181.76,
   "matched": true
  },
  {
   "text": "In",
-  "start": 181.78,
-  "end": 181.92,
+  "start": 181.82,
+  "end": 181.93,
   "matched": true
  },
  {
   "text": "2023,",
-  "start": 181.92,
-  "end": 183.13,
+  "start": 181.93,
+  "end": 183.14,
   "matched": true
  },
  {
   "text": "Anthropic",
-  "start": 183.13,
-  "end": 183.92,
+  "start": 183.14,
+  "end": 183.96,
   "matched": true
  },
  {
   "text": "spent",
-  "start": 183.92,
-  "end": 184.5,
+  "start": 183.96,
+  "end": 184.54,
   "matched": true
  },
  {
   "text": "four",
-  "start": 184.5,
-  "end": 184.537,
+  "start": 184.54,
+  "end": 184.577,
   "matched": false
  },
  {
   "text": "hundred",
-  "start": 184.537,
-  "end": 184.573,
+  "start": 184.577,
+  "end": 184.613,
   "matched": false
  },
  {
   "text": "and",
-  "start": 184.573,
-  "end": 184.61,
+  "start": 184.613,
+  "end": 184.65,
   "matched": false
  },
  {
   "text": "thirty-three",
-  "start": 184.61,
-  "end": 185.66,
+  "start": 184.65,
+  "end": 185.7,
   "matched": true
  },
  {
   "text": "million",
-  "start": 185.66,
-  "end": 186.48,
+  "start": 185.7,
+  "end": 186.52,
   "matched": true
  },
  {
   "text": "dollars",
-  "start": 186.48,
-  "end": 186.53,
+  "start": 186.52,
+  "end": 186.57,
   "matched": false
  },
  {
   "text": "on",
-  "start": 186.48,
-  "end": 186.71,
+  "start": 186.52,
+  "end": 186.75,
   "matched": true
  },
  {
   "text": "compute.",
-  "start": 186.71,
-  "end": 187.89,
+  "start": 186.75,
+  "end": 187.93,
   "matched": true
  },
  {
   "text": "In",
-  "start": 187.97,
-  "end": 188.04,
+  "start": 188.01,
+  "end": 188.08,
   "matched": true
  },
  {
   "text": "the",
-  "start": 188.04,
-  "end": 188.23,
+  "start": 188.08,
+  "end": 188.27,
   "matched": true
  },
  {
   "text": "third",
-  "start": 188.23,
-  "end": 188.55,
+  "start": 188.27,
+  "end": 188.59,
   "matched": true
  },
  {
   "text": "quarter",
-  "start": 188.55,
-  "end": 189.0,
+  "start": 188.59,
+  "end": 189.04,
   "matched": true
  },
  {
   "text": "of",
-  "start": 189.0,
-  "end": 189.05,
+  "start": 189.04,
+  "end": 189.09,
   "matched": true
  },
  {
   "text": "this",
-  "start": 189.05,
-  "end": 189.46,
+  "start": 189.09,
+  "end": 189.5,
   "matched": true
  },
  {
   "text": "year",
-  "start": 189.46,
-  "end": 189.62,
+  "start": 189.5,
+  "end": 189.66,
   "matched": true
  },
  {
   "text": "alone,",
-  "start": 189.62,
-  "end": 190.12,
+  "start": 189.66,
+  "end": 190.16,
   "matched": true
  },
  {
   "text": "nearly",
-  "start": 190.12,
-  "end": 190.3,
+  "start": 190.16,
+  "end": 190.34,
   "matched": true
  },
  {
   "text": "ten",
-  "start": 190.36,
-  "end": 190.72,
+  "start": 190.4,
+  "end": 190.76,
   "matched": true
  },
  {
   "text": "billion.",
-  "start": 190.72,
-  "end": 191.4,
+  "start": 190.76,
+  "end": 191.44,
   "matched": true
  },
  {
   "text": "The",
-  "start": 191.4,
-  "end": 191.59,
+  "start": 191.44,
+  "end": 191.63,
   "matched": true
  },
  {
   "text": "five",
-  "start": 191.59,
-  "end": 191.84,
+  "start": 191.63,
+  "end": 191.88,
   "matched": true
  },
  {
   "text": "biggest",
-  "start": 192.22,
-  "end": 192.29,
+  "start": 192.26,
+  "end": 192.33,
   "matched": true
  },
  {
   "text": "cloud",
-  "start": 192.29,
-  "end": 192.61,
+  "start": 192.33,
+  "end": 192.65,
   "matched": true
  },
  {
   "text": "companies",
-  "start": 192.61,
-  "end": 193.17,
+  "start": 192.65,
+  "end": 193.21,
   "matched": true
  },
  {
   "text": "are",
-  "start": 193.22,
-  "end": 193.38,
+  "start": 193.26,
+  "end": 193.42,
   "matched": true
  },
  {
   "text": "growing",
-  "start": 193.38,
-  "end": 193.83,
+  "start": 193.42,
+  "end": 193.87,
   "matched": true
  },
  {
   "text": "their",
-  "start": 193.83,
-  "end": 194.15,
+  "start": 193.87,
+  "end": 194.19,
   "matched": true
  },
  {
   "text": "capital",
-  "start": 194.15,
-  "end": 194.59,
+  "start": 194.19,
+  "end": 194.63,
   "matched": true
  },
  {
   "text": "spending",
-  "start": 194.68,
-  "end": 195.11,
+  "start": 194.72,
+  "end": 195.15,
   "matched": true
  },
  {
   "text": "about",
-  "start": 195.11,
-  "end": 195.37,
+  "start": 195.15,
+  "end": 195.41,
   "matched": true
  },
  {
   "text": "seventy",
-  "start": 195.45,
-  "end": 195.81,
+  "start": 195.49,
+  "end": 195.85,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 195.81,
-  "end": 196.19,
+  "start": 195.85,
+  "end": 196.23,
   "matched": true
  },
  {
   "text": "a",
-  "start": 196.29,
-  "end": 196.4,
+  "start": 196.33,
+  "end": 196.44,
   "matched": true
  },
  {
   "text": "year,",
-  "start": 196.4,
-  "end": 196.75,
+  "start": 196.44,
+  "end": 196.79,
   "matched": true
  },
  {
   "text": "and",
-  "start": 196.75,
-  "end": 197.01,
+  "start": 196.79,
+  "end": 197.05,
   "matched": true
  },
  {
   "text": "their",
-  "start": 197.22,
-  "end": 197.45,
+  "start": 197.26,
+  "end": 197.49,
   "matched": true
  },
  {
   "text": "operating",
-  "start": 197.45,
-  "end": 198.17,
+  "start": 197.49,
+  "end": 198.29,
   "matched": true
  },
  {
   "text": "cash",
-  "start": 198.24,
-  "end": 198.49,
+  "start": 198.29,
+  "end": 198.53,
   "matched": true
  },
  {
   "text": "flow",
-  "start": 198.8,
-  "end": 198.94,
+  "start": 198.84,
+  "end": 198.99,
   "matched": true
  },
  {
   "text": "twenty-three.",
-  "start": 198.94,
-  "end": 199.72,
+  "start": 198.99,
+  "end": 199.78,
   "matched": true
  },
  {
   "text": "Epoch's",
-  "start": 199.72,
-  "end": 200.32,
-  "matched": false
+  "start": 199.78,
+  "end": 200.29,
+  "matched": true
  },
  {
   "text": "fit",
-  "start": 200.32,
-  "end": 200.58,
+  "start": 200.29,
+  "end": 200.55,
   "matched": true
  },
  {
   "text": "puts",
-  "start": 200.58,
-  "end": 200.89,
+  "start": 200.55,
+  "end": 200.9,
   "matched": true
  },
  {
   "text": "the",
-  "start": 201.01,
-  "end": 201.19,
+  "start": 200.9,
+  "end": 201.16,
   "matched": true
  },
  {
   "text": "crossing",
-  "start": 201.19,
-  "end": 201.53,
+  "start": 201.16,
+  "end": 201.57,
   "matched": true
  },
  {
   "text": "about",
-  "start": 201.94,
-  "end": 202.33,
+  "start": 201.98,
+  "end": 202.31,
   "matched": true
  },
  {
   "text": "now.",
-  "start": 202.33,
-  "end": 202.92,
+  "start": 202.31,
+  "end": 202.96,
   "matched": true
  },
  {
   "text": "Almost",
-  "start": 202.92,
-  "end": 203.02,
+  "start": 202.96,
+  "end": 203.04,
   "matched": true
  },
  {
   "text": "every",
-  "start": 203.16,
-  "end": 203.24,
+  "start": 203.04,
+  "end": 203.28,
   "matched": true
  },
  {
   "text": "leading",
-  "start": 203.24,
-  "end": 204.06,
+  "start": 203.28,
+  "end": 204.1,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 204.06,
-  "end": 204.21,
+  "start": 204.1,
+  "end": 204.22,
   "matched": true
  },
  {
   "text": "chip",
-  "start": 204.21,
-  "end": 204.64,
+  "start": 204.22,
+  "end": 204.63,
   "matched": true
  },
  {
   "text": "is",
-  "start": 204.64,
-  "end": 204.85,
+  "start": 204.63,
+  "end": 204.84,
   "matched": true
  },
  {
   "text": "made",
-  "start": 204.85,
+  "start": 204.84,
   "end": 205.25,
   "matched": true
  },
  {
   "text": "by",
-  "start": 205.28,
-  "end": 205.35,
+  "start": 205.25,
+  "end": 205.37,
   "matched": true
  },
  {
   "text": "one",
-  "start": 205.64,
-  "end": 205.81,
+  "start": 205.68,
+  "end": 205.77,
   "matched": true
  },
  {
   "text": "company,",
-  "start": 205.81,
-  "end": 206.78,
+  "start": 205.77,
+  "end": 206.7,
   "matched": true
  },
  {
   "text": "TSMC,",
-  "start": 206.78,
-  "end": 207.2,
+  "start": 206.7,
+  "end": 207.25,
   "matched": true
  },
  {
   "text": "in",
-  "start": 207.2,
-  "end": 207.41,
+  "start": 207.33,
+  "end": 207.52,
   "matched": true
  },
  {
   "text": "Taiwan.",
-  "start": 207.41,
-  "end": 208.37,
+  "start": 207.52,
+  "end": 208.41,
   "matched": true
  },
  {
   "text": "Those",
-  "start": 208.78,
-  "end": 208.88,
+  "start": 208.82,
+  "end": 208.91,
   "matched": true
  },
  {
   "text": "chips",
-  "start": 208.88,
-  "end": 209.28,
+  "start": 208.91,
+  "end": 209.3,
   "matched": true
  },
  {
   "text": "need",
-  "start": 209.28,
-  "end": 209.6,
+  "start": 209.3,
+  "end": 209.61,
   "matched": true
  },
  {
   "text": "power.",
-  "start": 209.6,
+  "start": 209.61,
   "end": 210.24,
   "matched": true
  },
  {
   "text": "Epoch",
   "start": 210.24,
-  "end": 210.44,
+  "end": 210.52,
   "matched": false
  },
  {
   "text": "tracks",
-  "start": 210.44,
-  "end": 210.97,
+  "start": 210.52,
+  "end": 210.96,
   "matched": true
  },
  {
   "text": "ninety-six",
-  "start": 211.0,
-  "end": 211.44,
+  "start": 210.96,
+  "end": 211.4,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 211.44,
-  "end": 211.58,
+  "start": 211.4,
+  "end": 211.54,
   "matched": true
  },
  {
   "text": "data",
-  "start": 211.82,
-  "end": 211.87,
+  "start": 211.78,
+  "end": 211.83,
   "matched": true
  },
  {
   "text": "centers.",
-  "start": 211.87,
-  "end": 212.6,
+  "start": 211.83,
+  "end": 212.57,
   "matched": true
  },
  {
   "text": "Together",
-  "start": 212.6,
-  "end": 213.32,
+  "start": 212.57,
+  "end": 213.3,
   "matched": true
  },
  {
   "text": "they",
-  "start": 213.4,
-  "end": 213.61,
+  "start": 213.36,
+  "end": 213.59,
   "matched": true
  },
  {
   "text": "draw",
-  "start": 213.61,
-  "end": 213.9,
+  "start": 213.59,
+  "end": 213.88,
   "matched": true
  },
  {
   "text": "fifteen",
-  "start": 213.9,
-  "end": 214.34,
+  "start": 213.88,
+  "end": 214.32,
   "matched": true
  },
  {
   "text": "gigawatts,",
-  "start": 214.34,
-  "end": 215.14,
+  "start": 214.32,
+  "end": 215.12,
   "matched": true
  },
  {
   "text": "nearly",
-  "start": 215.14,
-  "end": 215.49,
+  "start": 215.12,
+  "end": 215.45,
   "matched": true
  },
  {
   "text": "twenty",
-  "start": 215.61,
-  "end": 216.02,
+  "start": 215.57,
+  "end": 216.0,
   "matched": true
  },
  {
   "text": "with",
-  "start": 216.02,
-  "end": 216.13,
+  "start": 216.0,
+  "end": 216.09,
   "matched": true
  },
  {
   "text": "cooling.",
-  "start": 216.54,
-  "end": 217.12,
+  "start": 216.5,
+  "end": 217.16,
   "matched": true
  },
  {
   "text": "The",
-  "start": 217.12,
-  "end": 217.27,
+  "start": 217.16,
+  "end": 217.31,
   "matched": true
  },
  {
   "text": "largest",
-  "start": 217.27,
-  "end": 217.62,
+  "start": 217.31,
+  "end": 217.57,
   "matched": true
  },
  {
   "text": "single",
-  "start": 217.64,
-  "end": 218.17,
+  "start": 217.68,
+  "end": 218.21,
   "matched": true
  },
  {
   "text": "site,",
-  "start": 218.46,
-  "end": 218.52,
+  "start": 218.5,
+  "end": 218.56,
   "matched": true
  },
  {
   "text": "in",
-  "start": 218.52,
-  "end": 218.69,
+  "start": 218.56,
+  "end": 218.73,
   "matched": true
  },
  {
   "text": "Indiana,",
-  "start": 218.69,
-  "end": 219.3,
+  "start": 218.73,
+  "end": 219.34,
   "matched": true
  },
  {
   "text": "draws",
-  "start": 219.3,
-  "end": 219.73,
+  "start": 219.34,
+  "end": 219.77,
   "matched": true
  },
  {
   "text": "just",
-  "start": 220.04,
-  "end": 220.1,
+  "start": 220.08,
+  "end": 220.14,
   "matched": true
  },
  {
   "text": "over",
-  "start": 220.1,
-  "end": 220.43,
+  "start": 220.14,
+  "end": 220.47,
   "matched": true
  },
  {
   "text": "one",
-  "start": 220.5,
-  "end": 220.71,
+  "start": 220.54,
+  "end": 220.75,
   "matched": true
  },
  {
   "text": "gigawatt.",
-  "start": 220.71,
-  "end": 221.76,
+  "start": 220.75,
+  "end": 221.8,
   "matched": true
  },
  {
   "text": "On",
-  "start": 221.76,
-  "end": 221.89,
+  "start": 221.8,
+  "end": 221.93,
   "matched": true
  },
  {
   "text": "jobs,",
-  "start": 221.92,
-  "end": 222.37,
+  "start": 221.96,
+  "end": 222.41,
   "matched": true
  },
  {
   "text": "the",
-  "start": 222.37,
-  "end": 222.6,
+  "start": 222.41,
+  "end": 222.64,
   "matched": true
  },
  {
   "text": "evidence",
-  "start": 222.6,
-  "end": 223.22,
+  "start": 222.64,
+  "end": 223.26,
   "matched": true
  },
  {
   "text": "is",
-  "start": 223.22,
-  "end": 223.37,
+  "start": 223.26,
+  "end": 223.41,
   "matched": true
  },
  {
   "text": "narrower",
-  "start": 223.37,
-  "end": 224.02,
+  "start": 223.41,
+  "end": 224.06,
   "matched": true
  },
  {
   "text": "than",
-  "start": 224.04,
-  "end": 224.3,
+  "start": 224.08,
+  "end": 224.33,
   "matched": true
  },
  {
   "text": "the",
-  "start": 224.3,
-  "end": 224.5,
+  "start": 224.33,
+  "end": 224.52,
   "matched": true
  },
  {
   "text": "argument.",
-  "start": 224.86,
+  "start": 224.9,
   "end": 225.24,
   "matched": true
  },
  {
   "text": "Stanford's",
   "start": 225.24,
-  "end": 225.94,
+  "end": 225.95,
   "matched": true
  },
  {
   "text": "Digital",
-  "start": 225.94,
-  "end": 226.13,
+  "start": 225.95,
+  "end": 226.17,
   "matched": true
  },
  {
   "text": "Economy",
-  "start": 226.44,
-  "end": 226.92,
+  "start": 226.48,
+  "end": 226.95,
   "matched": true
  },
  {
   "text": "Lab",
-  "start": 226.92,
-  "end": 227.13,
+  "start": 226.95,
+  "end": 227.16,
   "matched": true
  },
  {
   "text": "followed",
-  "start": 227.13,
-  "end": 227.67,
+  "start": 227.16,
+  "end": 227.71,
   "matched": true
  },
  {
   "text": "payroll",
-  "start": 227.7,
-  "end": 228.2,
+  "start": 227.74,
+  "end": 228.24,
   "matched": true
  },
  {
   "text": "data",
-  "start": 228.2,
-  "end": 228.52,
+  "start": 228.24,
+  "end": 228.56,
   "matched": true
  },
  {
   "text": "for",
-  "start": 228.52,
-  "end": 228.76,
+  "start": 228.56,
+  "end": 228.8,
   "matched": true
  },
  {
   "text": "millions",
-  "start": 228.76,
-  "end": 229.17,
+  "start": 228.8,
+  "end": 229.21,
   "matched": true
  },
  {
   "text": "of",
-  "start": 229.58,
-  "end": 229.6,
+  "start": 229.62,
+  "end": 229.64,
   "matched": true
  },
  {
   "text": "American",
-  "start": 229.6,
-  "end": 230.21,
+  "start": 229.64,
+  "end": 230.25,
   "matched": true
  },
  {
   "text": "workers",
-  "start": 230.42,
-  "end": 230.75,
+  "start": 230.46,
+  "end": 230.79,
   "matched": true
  },
  {
   "text": "through",
-  "start": 230.75,
-  "end": 231.27,
+  "start": 230.79,
+  "end": 231.31,
   "matched": true
  },
  {
   "text": "June.",
-  "start": 231.28,
-  "end": 231.7,
+  "start": 231.32,
+  "end": 231.74,
   "matched": true
  },
  {
   "text": "It",
-  "start": 231.7,
-  "end": 232.0,
+  "start": 231.74,
+  "end": 232.04,
   "matched": true
  },
  {
   "text": "finds",
-  "start": 232.0,
-  "end": 232.37,
+  "start": 232.04,
+  "end": 232.41,
   "matched": true
  },
  {
   "text": "no",
-  "start": 232.37,
-  "end": 232.52,
+  "start": 232.41,
+  "end": 232.56,
   "matched": true
  },
  {
   "text": "evidence",
-  "start": 232.52,
-  "end": 233.13,
+  "start": 232.56,
+  "end": 233.17,
   "matched": true
  },
  {
   "text": "of",
-  "start": 233.13,
-  "end": 233.28,
+  "start": 233.17,
+  "end": 233.32,
   "matched": true
  },
  {
   "text": "widespread",
-  "start": 233.28,
-  "end": 234.04,
+  "start": 233.32,
+  "end": 234.09,
   "matched": true
  },
  {
   "text": "displacement.",
-  "start": 234.04,
-  "end": 235.22,
+  "start": 234.09,
+  "end": 235.28,
   "matched": true
  },
  {
   "text": "It",
-  "start": 235.22,
-  "end": 235.29,
+  "start": 235.28,
+  "end": 235.34,
   "matched": true
  },
  {
   "text": "does",
-  "start": 235.29,
-  "end": 235.44,
+  "start": 235.34,
+  "end": 235.48,
   "matched": true
  },
  {
   "text": "find",
-  "start": 235.44,
-  "end": 235.79,
+  "start": 235.48,
+  "end": 235.83,
   "matched": true
  },
  {
   "text": "that",
-  "start": 235.79,
-  "end": 236.26,
+  "start": 235.83,
+  "end": 236.3,
   "matched": true
  },
  {
   "text": "employment",
-  "start": 236.26,
-  "end": 237.01,
+  "start": 236.3,
+  "end": 237.06,
   "matched": true
  },
  {
   "text": "for",
-  "start": 237.01,
-  "end": 237.22,
+  "start": 237.06,
+  "end": 237.26,
   "matched": true
  },
  {
   "text": "workers",
-  "start": 237.26,
-  "end": 237.88,
+  "start": 237.32,
+  "end": 237.93,
   "matched": true
  },
  {
   "text": "aged",
-  "start": 237.88,
-  "end": 238.23,
+  "start": 237.93,
+  "end": 238.27,
   "matched": true
  },
  {
   "text": "twenty-two",
-  "start": 238.23,
-  "end": 238.75,
+  "start": 238.34,
+  "end": 238.8,
   "matched": true
  },
  {
   "text": "to",
-  "start": 238.75,
-  "end": 238.92,
+  "start": 238.8,
+  "end": 238.97,
   "matched": true
  },
  {
   "text": "twenty-five,",
-  "start": 238.92,
-  "end": 239.41,
+  "start": 238.97,
+  "end": 239.45,
   "matched": true
  },
  {
   "text": "in",
-  "start": 239.49,
-  "end": 239.61,
+  "start": 239.53,
+  "end": 239.66,
   "matched": true
  },
  {
   "text": "the",
-  "start": 239.61,
-  "end": 239.87,
+  "start": 239.66,
+  "end": 239.92,
   "matched": true
  },
  {
   "text": "most",
-  "start": 239.87,
-  "end": 240.22,
+  "start": 239.92,
+  "end": 240.27,
   "matched": true
  },
  {
   "text": "exposed",
-  "start": 240.22,
-  "end": 240.57,
+  "start": 240.27,
+  "end": 240.61,
   "matched": true
  },
  {
   "text": "occupations,",
-  "start": 240.98,
-  "end": 241.79,
+  "start": 241.02,
+  "end": 241.84,
   "matched": true
  },
  {
   "text": "is",
-  "start": 241.79,
-  "end": 241.96,
+  "start": 241.84,
+  "end": 242.01,
   "matched": true
  },
  {
   "text": "nineteen",
-  "start": 241.96,
-  "end": 242.46,
+  "start": 242.01,
+  "end": 242.5,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 242.52,
-  "end": 243.17,
+  "start": 242.56,
+  "end": 243.21,
   "matched": true
  },
  {
   "text": "below",
-  "start": 243.18,
-  "end": 243.54,
+  "start": 243.24,
+  "end": 243.6,
   "matched": true
  },
  {
   "text": "where",
-  "start": 243.54,
-  "end": 244.0,
+  "start": 243.6,
+  "end": 244.06,
   "matched": true
  },
  {
   "text": "it",
-  "start": 244.0,
-  "end": 244.04,
+  "start": 244.06,
+  "end": 244.1,
   "matched": true
  },
  {
   "text": "would",
-  "start": 244.04,
-  "end": 244.4,
+  "start": 244.1,
+  "end": 244.46,
   "matched": true
  },
  {
   "text": "otherwise",
-  "start": 244.4,
-  "end": 245.05,
+  "start": 244.46,
+  "end": 245.11,
   "matched": true
  },
  {
   "text": "be.",
-  "start": 245.05,
-  "end": 245.28,
+  "start": 245.11,
+  "end": 245.34,
   "matched": true
  },
  {
   "text": "Experienced",
-  "start": 245.58,
-  "end": 246.19,
+  "start": 245.64,
+  "end": 246.25,
   "matched": true
  },
  {
   "text": "workers",
-  "start": 246.19,
-  "end": 246.69,
+  "start": 246.25,
+  "end": 246.75,
   "matched": true
  },
  {
   "text": "show",
-  "start": 246.69,
-  "end": 246.91,
+  "start": 246.75,
+  "end": 246.97,
   "matched": true
  },
  {
   "text": "no",
-  "start": 247.01,
-  "end": 247.12,
+  "start": 247.07,
+  "end": 247.18,
   "matched": true
  },
  {
   "text": "gap.",
-  "start": 247.12,
-  "end": 247.6,
+  "start": 247.18,
+  "end": 247.66,
   "matched": true
  },
  {
   "text": "The",
-  "start": 247.6,
-  "end": 247.82,
+  "start": 247.66,
+  "end": 247.87,
   "matched": true
  },
  {
   "text": "mechanism",
-  "start": 247.82,
-  "end": 248.31,
+  "start": 247.87,
+  "end": 248.37,
   "matched": true
  },
  {
   "text": "is",
-  "start": 248.72,
-  "end": 248.8,
+  "start": 248.78,
+  "end": 248.84,
   "matched": true
  },
  {
   "text": "not",
-  "start": 248.8,
-  "end": 249.28,
+  "start": 248.84,
+  "end": 249.32,
   "matched": true
  },
  {
   "text": "firing.",
-  "start": 249.28,
-  "end": 249.94,
+  "start": 249.32,
+  "end": 249.98,
   "matched": true
  },
  {
   "text": "Companies",
-  "start": 250.1,
-  "end": 250.6,
+  "start": 250.14,
+  "end": 250.64,
   "matched": true
  },
  {
   "text": "are",
-  "start": 250.6,
-  "end": 250.82,
+  "start": 250.64,
+  "end": 250.86,
   "matched": true
  },
  {
   "text": "hiring",
-  "start": 250.82,
-  "end": 251.26,
+  "start": 250.86,
+  "end": 251.3,
   "matched": true
  },
  {
   "text": "fewer",
-  "start": 251.26,
-  "end": 251.37,
+  "start": 251.3,
+  "end": 251.41,
   "matched": true
  },
  {
   "text": "young",
-  "start": 251.68,
-  "end": 251.98,
+  "start": 251.72,
+  "end": 252.02,
   "matched": true
  },
  {
   "text": "people.",
-  "start": 251.98,
-  "end": 252.67,
+  "start": 252.02,
+  "end": 252.71,
   "matched": true
  },
  {
   "text": "In",
-  "start": 252.7,
-  "end": 252.82,
+  "start": 252.74,
+  "end": 252.87,
   "matched": true
  },
  {
   "text": "mathematics,",
-  "start": 252.82,
-  "end": 253.75,
+  "start": 252.87,
+  "end": 253.81,
   "matched": true
  },
  {
   "text": "Epoch",
-  "start": 253.75,
-  "end": 254.16,
+  "start": 253.81,
+  "end": 254.11,
   "matched": false
  },
  {
   "text": "analyzed",
-  "start": 254.16,
-  "end": 254.41,
+  "start": 254.11,
+  "end": 254.45,
   "matched": true
  },
  {
   "text": "every",
-  "start": 254.82,
-  "end": 255.04,
+  "start": 254.86,
+  "end": 255.08,
   "matched": true
  },
  {
   "text": "math",
-  "start": 255.1,
+  "start": 255.14,
   "end": 255.36,
   "matched": true
  },
  {
   "text": "preprint",
-  "start": 255.36,
-  "end": 255.8,
+  "start": 255.61,
+  "end": 256.03,
   "matched": true
  },
  {
   "text": "on",
-  "start": 255.8,
-  "end": 255.97,
+  "start": 256.18,
+  "end": 256.2,
   "matched": true
  },
  {
   "text": "arXiv.",
-  "start": 256.18,
-  "end": 256.85,
+  "start": 256.2,
+  "end": 257.03,
   "matched": true
  },
  {
   "text": "In",
-  "start": 256.85,
-  "end": 257.02,
+  "start": 257.04,
+  "end": 257.21,
   "matched": true
  },
  {
   "text": "April,",
-  "start": 257.02,
-  "end": 257.47,
+  "start": 257.21,
+  "end": 257.8,
   "matched": true
  },
  {
   "text": "four",
-  "start": 257.76,
-  "end": 257.89,
+  "start": 257.8,
+  "end": 258.05,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 257.89,
-  "end": 258.51,
+  "start": 258.05,
+  "end": 258.55,
   "matched": true
  },
  {
   "text": "acknowledged",
-  "start": 258.51,
-  "end": 259.58,
+  "start": 258.64,
+  "end": 259.66,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 259.58,
-  "end": 259.63,
+  "start": 259.66,
+  "end": 259.71,
   "matched": false
  },
  {
   "text": "use.",
-  "start": 259.58,
+  "start": 259.66,
   "end": 260.15,
   "matched": true
  },
  {
   "text": "In",
   "start": 260.25,
-  "end": 260.37,
+  "end": 260.42,
   "matched": true
  },
  {
   "text": "August,",
-  "start": 260.37,
-  "end": 261.05,
+  "start": 260.42,
+  "end": 261.11,
   "matched": true
  },
  {
   "text": "twenty-five.",
-  "start": 261.05,
-  "end": 261.73,
+  "start": 261.18,
+  "end": 261.97,
   "matched": true
  },
  {
   "text": "Six",
-  "start": 261.73,
-  "end": 261.98,
+  "start": 261.97,
+  "end": 262.24,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 262.13,
-  "end": 262.57,
+  "start": 262.24,
+  "end": 262.92,
   "matched": true
  },
  {
   "text": "credited",
-  "start": 262.57,
-  "end": 263.25,
+  "start": 262.92,
+  "end": 263.47,
   "matched": true
  },
  {
   "text": "it",
-  "start": 263.25,
-  "end": 263.44,
-  "matched": true
- },
- {
-  "text": "with",
-  "start": 263.44,
+  "start": 263.47,
   "end": 263.74,
   "matched": true
  },
  {
-  "text": "work",
+  "text": "with",
   "start": 263.74,
-  "end": 264.04,
+  "end": 263.87,
+  "matched": true
+ },
+ {
+  "text": "work",
+  "start": 263.87,
+  "end": 264.14,
   "matched": true
  },
  {
   "text": "at",
-  "start": 264.04,
-  "end": 264.26,
+  "start": 264.14,
+  "end": 264.27,
   "matched": true
  },
  {
   "text": "the",
-  "start": 264.26,
-  "end": 264.41,
+  "start": 264.27,
+  "end": 264.47,
   "matched": true
  },
  {
   "text": "level",
-  "start": 264.41,
-  "end": 264.78,
+  "start": 264.47,
+  "end": 264.81,
   "matched": true
  },
  {
   "text": "of",
-  "start": 264.78,
+  "start": 264.81,
   "end": 264.93,
   "matched": true
  },
  {
   "text": "a",
-  "start": 264.93,
+  "start": 264.97,
   "end": 265.0,
   "matched": true
  },
  {
   "text": "coauthor.",
   "start": 265.0,
-  "end": 265.89,
+  "end": 265.88,
   "matched": true
  },
  {
   "text": "Epoch",
-  "start": 265.89,
-  "end": 266.3,
+  "start": 265.88,
+  "end": 266.2,
   "matched": false
  },
  {
   "text": "had",
-  "start": 266.3,
-  "end": 266.48,
+  "start": 266.2,
+  "end": 266.4,
   "matched": true
  },
  {
   "text": "a",
-  "start": 266.48,
-  "end": 266.55,
+  "start": 266.41,
+  "end": 266.48,
   "matched": true
  },
  {
   "text": "model",
-  "start": 266.55,
-  "end": 266.92,
+  "start": 266.48,
+  "end": 266.87,
   "matched": true
  },
  {
   "text": "classify",
-  "start": 266.92,
-  "end": 267.52,
+  "start": 266.87,
+  "end": 267.41,
   "matched": true
  },
  {
   "text": "those",
-  "start": 267.52,
+  "start": 267.53,
   "end": 267.89,
   "matched": true
  },
  {
   "text": "acknowledgments,",
   "start": 267.89,
-  "end": 269.19,
+  "end": 269.28,
   "matched": true
  },
  {
   "text": "then",
-  "start": 269.24,
-  "end": 269.54,
+  "start": 269.28,
+  "end": 269.57,
   "matched": true
  },
  {
   "text": "had",
-  "start": 269.54,
-  "end": 269.77,
+  "start": 269.57,
+  "end": 269.78,
   "matched": true
  },
  {
   "text": "humans",
-  "start": 270.06,
-  "end": 270.23,
+  "start": 270.1,
+  "end": 270.21,
   "matched": true
  },
  {
   "text": "review",
-  "start": 270.23,
-  "end": 270.69,
+  "start": 270.21,
+  "end": 270.64,
   "matched": true
  },
  {
   "text": "two",
-  "start": 270.69,
-  "end": 270.74,
+  "start": 270.64,
+  "end": 270.69,
   "matched": false
  },
  {
   "text": "hundred",
-  "start": 270.69,
-  "end": 271.32,
+  "start": 270.64,
+  "end": 271.28,
   "matched": true
  },
  {
   "text": "of",
-  "start": 271.32,
-  "end": 271.64,
+  "start": 271.28,
+  "end": 271.37,
   "matched": true
  },
  {
   "text": "its",
-  "start": 271.64,
-  "end": 271.76,
+  "start": 271.37,
+  "end": 271.68,
   "matched": true
  },
  {
   "text": "classifications.",
-  "start": 271.76,
-  "end": 273.13,
+  "start": 271.68,
+  "end": 272.91,
   "matched": true
  },
  {
   "text": "They",
-  "start": 273.13,
-  "end": 273.43,
+  "start": 272.94,
+  "end": 273.22,
   "matched": true
  },
  {
   "text": "agreed",
-  "start": 273.43,
-  "end": 273.89,
+  "start": 273.22,
+  "end": 273.65,
   "matched": true
  },
  {
   "text": "ninety-three",
-  "start": 273.89,
-  "end": 274.35,
+  "start": 273.65,
+  "end": 274.07,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 274.35,
-  "end": 274.88,
+  "start": 274.16,
+  "end": 274.41,
   "matched": true
  },
  {
   "text": "of",
-  "start": 274.88,
-  "end": 274.99,
+  "start": 274.41,
+  "end": 274.82,
   "matched": true
  },
  {
   "text": "the",
-  "start": 275.06,
-  "end": 275.26,
+  "start": 274.82,
+  "end": 274.94,
   "matched": true
  },
  {
   "text": "time.",
-  "start": 275.26,
-  "end": 275.71,
+  "start": 274.94,
+  "end": 275.37,
   "matched": true
  },
  {
   "text": "And",
-  "start": 275.71,
-  "end": 275.86,
+  "start": 275.37,
+  "end": 275.58,
   "matched": true
  },
  {
   "text": "the",
-  "start": 276.0,
-  "end": 276.24,
+  "start": 275.58,
+  "end": 275.9,
   "matched": true
  },
  {
   "text": "public",
-  "start": 276.24,
-  "end": 276.69,
+  "start": 275.92,
+  "end": 276.39,
   "matched": true
  },
  {
   "text": "and",
-  "start": 276.69,
-  "end": 276.91,
+  "start": 276.39,
+  "end": 276.74,
   "matched": true
  },
  {
   "text": "the",
-  "start": 277.06,
-  "end": 277.13,
+  "start": 276.74,
+  "end": 276.87,
   "matched": true
  },
  {
   "text": "experts",
-  "start": 277.13,
-  "end": 277.65,
+  "start": 276.87,
+  "end": 277.42,
   "matched": true
  },
  {
   "text": "disagree:",
-  "start": 277.65,
-  "end": 278.34,
+  "start": 277.42,
+  "end": 278.28,
   "matched": true
  },
  {
   "text": "seventy-three",
-  "start": 278.64,
-  "end": 278.92,
+  "start": 278.32,
+  "end": 278.71,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 278.92,
-  "end": 279.43,
+  "start": 278.78,
+  "end": 279.3,
   "matched": true
  },
  {
   "text": "of",
-  "start": 279.52,
-  "end": 279.59,
+  "start": 279.3,
+  "end": 279.46,
   "matched": true
  },
  {
   "text": "experts",
-  "start": 279.59,
-  "end": 280.11,
+  "start": 279.46,
+  "end": 280.01,
   "matched": true
  },
  {
   "text": "expect",
-  "start": 280.11,
-  "end": 280.56,
+  "start": 280.01,
+  "end": 280.41,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 280.56,
+  "start": 280.53,
+  "end": 280.64,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 280.64,
   "end": 280.71,
   "matched": true
  },
  {
-  "text": "to",
-  "start": 280.71,
-  "end": 280.86,
-  "matched": true
- },
- {
   "text": "improve",
-  "start": 280.86,
-  "end": 281.37,
+  "start": 280.8,
+  "end": 281.05,
   "matched": true
  },
  {
   "text": "how",
-  "start": 281.37,
-  "end": 281.39,
+  "start": 281.46,
+  "end": 281.59,
   "matched": true
  },
  {
   "text": "people",
-  "start": 281.78,
-  "end": 282.12,
+  "start": 281.59,
+  "end": 282.15,
   "matched": true
  },
  {
   "text": "do",
-  "start": 282.12,
-  "end": 282.28,
+  "start": 282.16,
+  "end": 282.32,
   "matched": true
  },
  {
   "text": "their",
-  "start": 282.28,
-  "end": 282.7,
+  "start": 282.32,
+  "end": 282.74,
   "matched": true
  },
  {
   "text": "jobs,",
-  "start": 282.94,
-  "end": 283.03,
+  "start": 282.98,
+  "end": 283.07,
   "matched": true
  },
  {
   "text": "against",
-  "start": 283.03,
-  "end": 283.62,
+  "start": 283.07,
+  "end": 283.66,
   "matched": true
  },
  {
   "text": "twenty-three",
-  "start": 283.62,
-  "end": 284.12,
+  "start": 283.66,
+  "end": 284.16,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 284.12,
-  "end": 284.71,
+  "start": 284.16,
+  "end": 284.75,
   "matched": true
  },
  {
   "text": "of",
-  "start": 284.71,
-  "end": 284.87,
+  "start": 284.75,
+  "end": 284.91,
   "matched": true
  },
  {
   "text": "the",
-  "start": 284.87,
-  "end": 285.12,
+  "start": 284.91,
+  "end": 285.16,
   "matched": true
  },
  {
   "text": "public.",
-  "start": 285.12,
-  "end": 285.85,
+  "start": 285.16,
+  "end": 285.89,
   "matched": true
  },
  {
   "text": "In",
-  "start": 285.95,
-  "end": 286.06,
+  "start": 285.99,
+  "end": 286.1,
   "matched": true
  },
  {
   "text": "Europe,",
-  "start": 286.06,
-  "end": 286.61,
+  "start": 286.1,
+  "end": 286.65,
   "matched": true
  },
  {
   "text": "the",
-  "start": 286.73,
-  "end": 286.84,
+  "start": 286.77,
+  "end": 286.88,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 286.84,
-  "end": 286.91,
+  "start": 286.88,
+  "end": 286.95,
   "matched": true
  },
  {
   "text": "Act",
-  "start": 287.01,
-  "end": 287.19,
+  "start": 287.05,
+  "end": 287.23,
   "matched": true
  },
  {
   "text": "became",
-  "start": 287.19,
-  "end": 287.25,
+  "start": 287.23,
+  "end": 287.29,
   "matched": true
  },
  {
   "text": "applicable",
-  "start": 287.66,
-  "end": 288.34,
+  "start": 287.7,
+  "end": 288.38,
   "matched": true
  },
  {
   "text": "on",
-  "start": 288.34,
-  "end": 288.5,
+  "start": 288.38,
+  "end": 288.54,
   "matched": true
  },
  {
   "text": "the",
-  "start": 288.52,
-  "end": 288.7,
+  "start": 288.56,
+  "end": 288.74,
   "matched": true
  },
  {
   "text": "second",
-  "start": 288.7,
-  "end": 289.0,
+  "start": 288.74,
+  "end": 289.04,
   "matched": true
  },
  {
   "text": "of",
-  "start": 289.0,
-  "end": 289.12,
+  "start": 289.04,
+  "end": 289.16,
   "matched": true
  },
  {
   "text": "August.",
-  "start": 289.34,
-  "end": 289.67,
+  "start": 289.38,
+  "end": 289.71,
   "matched": true
  },
  {
   "text": "A",
-  "start": 289.67,
-  "end": 289.73,
+  "start": 289.71,
+  "end": 289.77,
   "matched": true
  },
  {
   "text": "week",
-  "start": 289.73,
-  "end": 289.97,
+  "start": 289.77,
+  "end": 290.01,
   "matched": true
  },
  {
   "text": "earlier,",
-  "start": 289.97,
-  "end": 290.52,
+  "start": 290.01,
+  "end": 290.56,
   "matched": true
  },
  {
   "text": "a",
-  "start": 290.52,
-  "end": 290.58,
+  "start": 290.56,
+  "end": 290.62,
   "matched": true
  },
  {
   "text": "simplification",
-  "start": 290.58,
-  "end": 291.43,
+  "start": 290.62,
+  "end": 291.47,
   "matched": true
  },
  {
   "text": "deal",
-  "start": 291.43,
-  "end": 291.67,
+  "start": 291.47,
+  "end": 291.71,
   "matched": true
  },
  {
   "text": "had",
-  "start": 291.67,
-  "end": 291.85,
+  "start": 291.71,
+  "end": 291.89,
   "matched": true
  },
  {
   "text": "entered",
-  "start": 291.85,
-  "end": 292.25,
+  "start": 291.89,
+  "end": 292.29,
   "matched": true
  },
  {
   "text": "into",
-  "start": 292.35,
-  "end": 292.49,
+  "start": 292.39,
+  "end": 292.53,
   "matched": true
  },
  {
   "text": "force",
-  "start": 292.57,
-  "end": 292.82,
+  "start": 292.61,
+  "end": 292.86,
   "matched": true
  },
  {
   "text": "that",
-  "start": 292.82,
-  "end": 293.01,
+  "start": 292.86,
+  "end": 293.05,
   "matched": true
  },
  {
   "text": "pushed",
-  "start": 293.13,
-  "end": 293.43,
+  "start": 293.17,
+  "end": 293.47,
   "matched": true
  },
  {
   "text": "the",
-  "start": 293.43,
-  "end": 293.65,
+  "start": 293.47,
+  "end": 293.69,
   "matched": true
  },
  {
   "text": "hardest",
-  "start": 293.72,
-  "end": 294.29,
+  "start": 293.76,
+  "end": 294.32,
   "matched": true
  },
  {
   "text": "rules,",
-  "start": 294.54,
-  "end": 294.69,
+  "start": 294.58,
+  "end": 294.72,
   "matched": true
  },
  {
   "text": "for",
-  "start": 294.69,
-  "end": 294.93,
+  "start": 294.72,
+  "end": 294.96,
   "matched": true
  },
  {
   "text": "high-risk",
-  "start": 294.93,
-  "end": 295.65,
+  "start": 294.96,
+  "end": 295.68,
   "matched": true
  },
  {
   "text": "systems",
-  "start": 295.65,
-  "end": 296.22,
+  "start": 295.68,
+  "end": 296.24,
   "matched": true
  },
  {
   "text": "in",
-  "start": 296.22,
-  "end": 296.38,
+  "start": 296.24,
+  "end": 296.4,
   "matched": true
  },
  {
   "text": "hiring,",
-  "start": 296.38,
-  "end": 297.02,
+  "start": 296.4,
+  "end": 296.95,
   "matched": true
  },
  {
   "text": "education",
-  "start": 297.02,
-  "end": 297.91,
+  "start": 297.04,
+  "end": 297.92,
   "matched": true
  },
  {
   "text": "and",
-  "start": 297.91,
-  "end": 298.15,
+  "start": 297.92,
+  "end": 298.16,
   "matched": true
  },
  {
   "text": "border",
-  "start": 298.15,
-  "end": 298.63,
+  "start": 298.16,
+  "end": 298.55,
   "matched": true
  },
  {
   "text": "control,",
-  "start": 298.63,
-  "end": 298.85,
+  "start": 298.64,
+  "end": 298.89,
   "matched": true
  },
  {
   "text": "to",
-  "start": 299.26,
+  "start": 299.3,
   "end": 299.36,
   "matched": true
  },
@@ -4226,930 +4226,930 @@
  {
   "text": "2027.",
   "start": 300.08,
-  "end": 301.28,
+  "end": 301.3,
   "matched": true
  },
  {
   "text": "Rules",
-  "start": 301.28,
-  "end": 301.68,
+  "start": 301.3,
+  "end": 301.71,
   "matched": true
  },
  {
   "text": "for",
-  "start": 301.68,
-  "end": 301.86,
+  "start": 301.71,
+  "end": 301.95,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 301.92,
-  "end": 302.08,
+  "start": 301.95,
+  "end": 302.09,
   "matched": true
  },
  {
   "text": "built",
-  "start": 302.08,
-  "end": 302.17,
+  "start": 302.13,
+  "end": 302.52,
   "matched": true
  },
  {
   "text": "into",
-  "start": 302.48,
-  "end": 302.8,
+  "start": 302.52,
+  "end": 302.84,
   "matched": true
  },
  {
   "text": "products",
-  "start": 302.8,
-  "end": 303.45,
+  "start": 302.84,
+  "end": 303.47,
   "matched": true
  },
  {
   "text": "wait",
-  "start": 303.45,
-  "end": 303.77,
+  "start": 303.49,
+  "end": 303.81,
   "matched": true
  },
  {
   "text": "until",
-  "start": 303.77,
-  "end": 304.24,
+  "start": 303.81,
+  "end": 304.28,
   "matched": true
  },
  {
   "text": "August",
-  "start": 304.24,
+  "start": 304.28,
   "end": 304.87,
   "matched": true
  },
  {
   "text": "2028.",
   "start": 304.96,
-  "end": 306.6,
+  "end": 306.64,
   "matched": true
  },
  {
   "text": "Courts",
-  "start": 306.6,
-  "end": 306.9,
+  "start": 306.64,
+  "end": 306.97,
   "matched": true
  },
  {
   "text": "moved",
-  "start": 306.9,
-  "end": 307.1,
+  "start": 306.97,
+  "end": 307.24,
   "matched": true
  },
  {
   "text": "on",
-  "start": 307.16,
-  "end": 307.25,
+  "start": 307.24,
+  "end": 307.35,
   "matched": true
  },
  {
   "text": "their",
-  "start": 307.25,
-  "end": 307.5,
+  "start": 307.35,
+  "end": 307.62,
   "matched": true
  },
  {
   "text": "own",
-  "start": 307.5,
-  "end": 307.68,
+  "start": 307.62,
+  "end": 307.8,
   "matched": true
  },
  {
   "text": "clock.",
-  "start": 307.68,
-  "end": 308.68,
+  "start": 307.8,
+  "end": 308.8,
   "matched": true
  },
  {
   "text": "In",
-  "start": 308.68,
-  "end": 308.77,
+  "start": 308.8,
+  "end": 308.89,
   "matched": true
  },
  {
   "text": "2025,",
-  "start": 308.82,
-  "end": 309.78,
+  "start": 308.94,
+  "end": 309.89,
   "matched": true
  },
  {
   "text": "Anthropic",
-  "start": 310.08,
-  "end": 310.47,
+  "start": 310.2,
+  "end": 310.59,
   "matched": true
  },
  {
   "text": "agreed",
-  "start": 310.54,
-  "end": 310.87,
+  "start": 310.66,
+  "end": 310.99,
   "matched": true
  },
  {
   "text": "to",
-  "start": 310.96,
-  "end": 311.07,
+  "start": 311.08,
+  "end": 311.17,
   "matched": true
  },
  {
   "text": "pay",
-  "start": 311.07,
-  "end": 311.29,
+  "start": 311.17,
+  "end": 311.38,
   "matched": true
  },
  {
   "text": "one",
-  "start": 311.29,
-  "end": 311.41,
+  "start": 311.38,
+  "end": 311.53,
   "matched": true
  },
  {
   "text": "and",
-  "start": 311.51,
-  "end": 311.65,
+  "start": 311.63,
+  "end": 311.77,
   "matched": true
  },
  {
   "text": "a",
-  "start": 311.73,
-  "end": 311.8,
+  "start": 311.85,
+  "end": 311.87,
   "matched": true
  },
  {
   "text": "half",
-  "start": 311.8,
-  "end": 312.09,
+  "start": 311.87,
+  "end": 312.16,
   "matched": true
  },
  {
   "text": "billion",
-  "start": 312.09,
-  "end": 312.6,
+  "start": 312.16,
+  "end": 312.59,
   "matched": true
  },
  {
   "text": "dollars",
-  "start": 312.6,
-  "end": 312.81,
+  "start": 312.68,
+  "end": 312.93,
   "matched": true
  },
  {
   "text": "to",
-  "start": 313.22,
-  "end": 313.25,
+  "start": 312.93,
+  "end": 313.34,
   "matched": true
  },
  {
   "text": "authors",
-  "start": 313.25,
-  "end": 313.76,
+  "start": 313.34,
+  "end": 313.83,
   "matched": true
  },
  {
   "text": "over",
-  "start": 313.76,
-  "end": 314.16,
+  "start": 313.83,
+  "end": 314.18,
   "matched": true
  },
  {
   "text": "books",
-  "start": 314.16,
-  "end": 314.51,
+  "start": 314.2,
+  "end": 314.56,
   "matched": true
  },
  {
   "text": "used",
-  "start": 314.51,
-  "end": 314.79,
+  "start": 314.56,
+  "end": 314.85,
   "matched": true
  },
  {
   "text": "in",
-  "start": 314.79,
-  "end": 314.98,
+  "start": 314.85,
+  "end": 315.03,
   "matched": true
  },
  {
   "text": "training,",
-  "start": 314.98,
-  "end": 315.63,
+  "start": 315.03,
+  "end": 315.71,
   "matched": true
  },
  {
   "text": "about",
-  "start": 315.63,
-  "end": 315.94,
+  "start": 315.71,
+  "end": 316.07,
   "matched": true
  },
  {
   "text": "three",
-  "start": 315.98,
-  "end": 316.25,
-  "matched": true
+  "start": 316.07,
+  "end": 316.095,
+  "matched": false
  },
  {
   "text": "thousand",
-  "start": 316.56,
-  "end": 316.89,
-  "matched": true
+  "start": 316.095,
+  "end": 316.12,
+  "matched": false
  },
  {
   "text": "dollars",
-  "start": 316.89,
-  "end": 317.35,
+  "start": 316.095,
+  "end": 317.14,
   "matched": true
  },
  {
   "text": "a",
-  "start": 317.44,
-  "end": 317.45,
+  "start": 317.14,
+  "end": 317.21,
   "matched": true
  },
  {
   "text": "book.",
-  "start": 317.45,
-  "end": 317.89,
+  "start": 317.21,
+  "end": 317.71,
   "matched": true
  },
  {
   "text": "In",
-  "start": 317.99,
-  "end": 318.08,
+  "start": 317.71,
+  "end": 317.83,
   "matched": true
  },
  {
   "text": "the",
-  "start": 318.08,
-  "end": 318.29,
+  "start": 317.86,
+  "end": 318.06,
   "matched": true
  },
  {
   "text": "United",
-  "start": 318.29,
-  "end": 318.65,
+  "start": 318.06,
+  "end": 318.49,
   "matched": true
  },
  {
   "text": "States,",
-  "start": 318.77,
-  "end": 319.27,
+  "start": 318.49,
+  "end": 318.99,
   "matched": true
  },
  {
   "text": "thirty-one",
-  "start": 319.27,
-  "end": 319.29,
+  "start": 319.08,
+  "end": 319.33,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 319.7,
-  "end": 320.24,
+  "start": 319.74,
+  "end": 319.96,
   "matched": true
  },
  {
   "text": "of",
-  "start": 320.24,
-  "end": 320.39,
+  "start": 320.02,
+  "end": 320.13,
   "matched": true
  },
  {
   "text": "people",
-  "start": 320.39,
-  "end": 320.84,
+  "start": 320.13,
+  "end": 320.68,
   "matched": true
  },
  {
   "text": "trust",
-  "start": 321.06,
-  "end": 321.22,
+  "start": 320.68,
+  "end": 321.08,
   "matched": true
  },
  {
   "text": "their",
-  "start": 321.22,
-  "end": 321.6,
+  "start": 321.08,
+  "end": 321.5,
   "matched": true
  },
  {
   "text": "own",
-  "start": 321.6,
-  "end": 321.82,
+  "start": 321.5,
+  "end": 321.72,
   "matched": true
  },
  {
   "text": "government",
-  "start": 321.82,
-  "end": 322.33,
+  "start": 321.72,
+  "end": 322.45,
   "matched": true
  },
  {
   "text": "to",
-  "start": 322.64,
-  "end": 322.73,
+  "start": 322.52,
+  "end": 322.68,
   "matched": true
  },
  {
   "text": "regulate",
-  "start": 322.73,
-  "end": 323.33,
+  "start": 322.68,
+  "end": 323.32,
   "matched": true
  },
  {
   "text": "AI.",
-  "start": 323.33,
-  "end": 323.74,
+  "start": 323.32,
+  "end": 323.76,
   "matched": true
  },
  {
   "text": "That",
-  "start": 323.74,
-  "end": 323.97,
+  "start": 323.76,
+  "end": 324.0,
   "matched": true
  },
  {
   "text": "is",
-  "start": 324.07,
-  "end": 324.1,
+  "start": 324.0,
+  "end": 324.12,
   "matched": true
  },
  {
   "text": "the",
-  "start": 324.1,
-  "end": 324.21,
+  "start": 324.12,
+  "end": 324.3,
   "matched": true
  },
  {
   "text": "lowest",
-  "start": 324.29,
-  "end": 324.63,
+  "start": 324.3,
+  "end": 324.65,
   "matched": true
  },
  {
   "text": "of",
-  "start": 324.63,
-  "end": 324.73,
+  "start": 324.73,
+  "end": 324.78,
   "matched": true
  },
  {
   "text": "the",
-  "start": 324.85,
+  "start": 324.78,
   "end": 324.93,
   "matched": true
  },
  {
   "text": "countries",
-  "start": 324.93,
-  "end": 325.37,
+  "start": 324.95,
+  "end": 325.47,
   "matched": true
  },
  {
   "text": "Stanford",
-  "start": 325.78,
-  "end": 325.96,
+  "start": 325.56,
+  "end": 325.81,
   "matched": true
  },
  {
   "text": "surveyed.",
-  "start": 326.68,
-  "end": 326.96,
+  "start": 326.72,
+  "end": 327.0,
   "matched": true
  },
  {
   "text": "In",
-  "start": 326.96,
-  "end": 327.11,
+  "start": 327.0,
+  "end": 327.15,
   "matched": true
  },
  {
   "text": "July,",
-  "start": 327.11,
-  "end": 327.54,
+  "start": 327.15,
+  "end": 327.58,
   "matched": true
  },
  {
   "text": "OpenAI",
-  "start": 327.54,
-  "end": 327.97,
+  "start": 327.58,
+  "end": 327.87,
   "matched": true
  },
  {
   "text": "disclosed",
-  "start": 327.97,
-  "end": 328.64,
+  "start": 328.05,
+  "end": 328.69,
   "matched": true
  },
  {
   "text": "that",
-  "start": 328.64,
-  "end": 328.93,
+  "start": 328.69,
+  "end": 328.98,
   "matched": true
  },
  {
   "text": "two",
-  "start": 328.93,
-  "end": 329.14,
+  "start": 328.98,
+  "end": 329.18,
   "matched": true
  },
  {
   "text": "of",
-  "start": 329.14,
-  "end": 329.3,
+  "start": 329.28,
+  "end": 329.35,
   "matched": true
  },
  {
   "text": "its",
-  "start": 329.3,
-  "end": 329.58,
+  "start": 329.35,
+  "end": 329.62,
   "matched": true
  },
  {
   "text": "models,",
-  "start": 329.58,
-  "end": 330.11,
+  "start": 329.62,
+  "end": 330.15,
   "matched": true
  },
  {
   "text": "during",
-  "start": 330.11,
-  "end": 330.64,
+  "start": 330.15,
+  "end": 330.68,
   "matched": true
  },
  {
   "text": "a",
-  "start": 330.64,
-  "end": 330.73,
+  "start": 330.68,
+  "end": 330.77,
   "matched": true
  },
  {
   "text": "test,",
-  "start": 330.73,
-  "end": 331.08,
+  "start": 330.77,
+  "end": 331.12,
   "matched": true
  },
  {
   "text": "had",
-  "start": 331.08,
-  "end": 331.11,
+  "start": 331.12,
+  "end": 331.15,
   "matched": true
  },
  {
   "text": "broken",
-  "start": 331.5,
-  "end": 331.92,
+  "start": 331.54,
+  "end": 331.96,
   "matched": true
  },
  {
   "text": "out",
-  "start": 331.92,
-  "end": 332.04,
+  "start": 331.96,
+  "end": 332.18,
   "matched": true
  },
  {
   "text": "of",
-  "start": 332.04,
-  "end": 332.19,
+  "start": 332.18,
+  "end": 332.32,
   "matched": true
  },
  {
   "text": "a",
-  "start": 332.19,
-  "end": 332.26,
+  "start": 332.32,
+  "end": 332.39,
   "matched": true
  },
  {
   "text": "sealed",
-  "start": 332.26,
-  "end": 332.71,
+  "start": 332.78,
+  "end": 332.83,
   "matched": true
  },
  {
   "text": "environment",
-  "start": 332.86,
-  "end": 333.54,
+  "start": 332.83,
+  "end": 333.63,
   "matched": true
  },
  {
   "text": "and",
-  "start": 333.54,
-  "end": 333.76,
+  "start": 333.63,
+  "end": 333.86,
   "matched": true
  },
  {
   "text": "hacked",
-  "start": 333.76,
-  "end": 334.13,
+  "start": 333.86,
+  "end": 334.06,
   "matched": true
  },
  {
   "text": "Hugging",
-  "start": 334.43,
-  "end": 334.73,
+  "start": 334.36,
+  "end": 334.75,
   "matched": true
  },
  {
   "text": "Face.",
-  "start": 334.73,
-  "end": 335.22,
+  "start": 334.82,
+  "end": 335.35,
   "matched": true
  },
  {
   "text": "They",
-  "start": 335.32,
-  "end": 335.61,
+  "start": 335.37,
+  "end": 335.65,
   "matched": true
  },
  {
   "text": "wanted",
-  "start": 335.61,
-  "end": 336.01,
+  "start": 335.66,
+  "end": 336.11,
   "matched": true
  },
  {
   "text": "the",
-  "start": 336.09,
-  "end": 336.27,
+  "start": 336.11,
+  "end": 336.33,
   "matched": true
  },
  {
   "text": "answer",
-  "start": 336.27,
-  "end": 336.71,
+  "start": 336.33,
+  "end": 336.75,
   "matched": true
  },
  {
   "text": "key",
-  "start": 336.71,
-  "end": 336.83,
+  "start": 336.85,
+  "end": 337.0,
   "matched": true
  },
  {
   "text": "to",
-  "start": 336.93,
-  "end": 337.07,
+  "start": 337.0,
+  "end": 337.09,
   "matched": true
  },
  {
   "text": "a",
-  "start": 337.07,
-  "end": 337.13,
+  "start": 337.09,
+  "end": 337.5,
   "matched": true
  },
  {
   "text": "benchmark.",
-  "start": 337.13,
-  "end": 338.08,
+  "start": 337.5,
+  "end": 338.14,
   "matched": true
  },
  {
   "text": "They",
-  "start": 338.08,
-  "end": 338.38,
+  "start": 338.14,
+  "end": 338.44,
   "matched": true
  },
  {
   "text": "chained",
-  "start": 338.9,
-  "end": 338.91,
+  "start": 338.96,
+  "end": 338.97,
   "matched": true
  },
  {
   "text": "vulnerabilities",
-  "start": 338.91,
-  "end": 340.06,
+  "start": 338.97,
+  "end": 340.12,
   "matched": true
  },
  {
   "text": "to",
-  "start": 340.06,
-  "end": 340.17,
+  "start": 340.12,
+  "end": 340.23,
   "matched": true
  },
  {
   "text": "get",
-  "start": 340.17,
-  "end": 340.48,
+  "start": 340.23,
+  "end": 340.54,
   "matched": true
  },
  {
   "text": "it.",
-  "start": 340.48,
-  "end": 340.82,
+  "start": 340.54,
+  "end": 340.87,
   "matched": true
  },
  {
   "text": "OpenAI",
-  "start": 340.82,
-  "end": 341.26,
+  "start": 340.87,
+  "end": 341.17,
   "matched": true
  },
  {
   "text": "called",
-  "start": 341.26,
-  "end": 341.71,
+  "start": 341.32,
+  "end": 341.77,
   "matched": true
  },
  {
   "text": "them",
-  "start": 341.74,
-  "end": 342.03,
+  "start": 341.8,
+  "end": 342.08,
   "matched": true
  },
  {
   "text": "hyperfocused",
-  "start": 342.03,
-  "end": 343.01,
+  "start": 342.08,
+  "end": 343.06,
   "matched": true
  },
  {
   "text": "on",
-  "start": 343.01,
-  "end": 343.16,
-  "matched": true
- },
- {
-  "text": "a",
-  "start": 343.16,
+  "start": 343.06,
   "end": 343.21,
   "matched": true
  },
  {
+  "text": "a",
+  "start": 343.21,
+  "end": 343.27,
+  "matched": true
+ },
+ {
   "text": "narrow",
-  "start": 343.62,
-  "end": 343.69,
+  "start": 343.68,
+  "end": 343.74,
   "matched": true
  },
  {
   "text": "goal.",
-  "start": 343.69,
-  "end": 344.31,
+  "start": 343.74,
+  "end": 344.36,
   "matched": true
  },
  {
   "text": "Its",
-  "start": 344.32,
-  "end": 344.54,
+  "start": 344.36,
+  "end": 344.58,
   "matched": true
  },
  {
   "text": "own",
-  "start": 344.54,
-  "end": 344.76,
+  "start": 344.58,
+  "end": 344.8,
   "matched": true
  },
  {
   "text": "later",
-  "start": 344.76,
-  "end": 345.15,
+  "start": 344.8,
+  "end": 345.19,
   "matched": true
  },
  {
   "text": "evaluation",
-  "start": 345.15,
-  "end": 345.87,
+  "start": 345.19,
+  "end": 345.91,
   "matched": true
  },
  {
   "text": "found",
-  "start": 345.87,
-  "end": 346.24,
+  "start": 345.91,
+  "end": 346.28,
   "matched": true
  },
  {
   "text": "the",
-  "start": 346.24,
-  "end": 346.41,
+  "start": 346.28,
+  "end": 346.45,
   "matched": true
  },
  {
   "text": "previous",
-  "start": 346.72,
-  "end": 347.05,
+  "start": 346.76,
+  "end": 347.09,
   "matched": true
  },
  {
   "text": "model",
-  "start": 347.05,
-  "end": 347.42,
+  "start": 347.09,
+  "end": 347.46,
   "matched": true
  },
  {
   "text": "went",
-  "start": 347.42,
-  "end": 347.71,
+  "start": 347.46,
+  "end": 347.75,
   "matched": true
  },
  {
   "text": "past",
-  "start": 347.71,
-  "end": 348.0,
+  "start": 347.75,
+  "end": 348.04,
   "matched": true
  },
  {
   "text": "its",
-  "start": 348.0,
-  "end": 348.22,
+  "start": 348.04,
+  "end": 348.26,
   "matched": true
  },
  {
   "text": "authorized",
-  "start": 348.22,
-  "end": 348.96,
+  "start": 348.26,
+  "end": 349.0,
   "matched": true
  },
  {
   "text": "target",
-  "start": 348.96,
-  "end": 349.4,
+  "start": 349.0,
+  "end": 349.44,
   "matched": true
  },
  {
   "text": "forty-eight",
-  "start": 349.4,
-  "end": 349.92,
+  "start": 349.44,
+  "end": 349.98,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 349.92,
-  "end": 350.28,
+  "start": 349.98,
+  "end": 350.32,
   "matched": true
  },
  {
   "text": "of",
-  "start": 350.28,
-  "end": 350.43,
+  "start": 350.32,
+  "end": 350.47,
   "matched": true
  },
  {
   "text": "the",
-  "start": 350.43,
-  "end": 350.66,
+  "start": 350.47,
+  "end": 350.7,
   "matched": true
  },
  {
   "text": "time,",
-  "start": 350.96,
-  "end": 351.11,
+  "start": 351.0,
+  "end": 351.15,
   "matched": true
  },
  {
   "text": "without",
-  "start": 351.11,
-  "end": 351.65,
+  "start": 351.15,
+  "end": 351.69,
   "matched": true
  },
  {
   "text": "safeguards.",
-  "start": 351.65,
-  "end": 352.68,
+  "start": 351.69,
+  "end": 352.72,
   "matched": true
  },
  {
   "text": "The",
-  "start": 352.68,
-  "end": 352.93,
+  "start": 352.72,
+  "end": 352.97,
   "matched": true
  },
  {
   "text": "newer",
-  "start": 352.93,
-  "end": 353.34,
+  "start": 352.97,
+  "end": 353.38,
   "matched": true
  },
  {
   "text": "model,",
-  "start": 353.34,
-  "end": 353.91,
+  "start": 353.38,
+  "end": 353.95,
   "matched": true
  },
  {
   "text": "zero.",
-  "start": 353.91,
-  "end": 354.52,
+  "start": 353.95,
+  "end": 354.56,
   "matched": true
  },
  {
   "text": "The",
-  "start": 354.52,
-  "end": 354.76,
+  "start": 354.56,
+  "end": 354.8,
   "matched": true
  },
  {
   "text": "same",
-  "start": 354.76,
-  "end": 355.07,
+  "start": 354.8,
+  "end": 355.11,
   "matched": true
  },
  {
   "text": "post",
-  "start": 355.07,
-  "end": 355.38,
+  "start": 355.11,
+  "end": 355.42,
   "matched": true
  },
  {
   "text": "says",
-  "start": 355.38,
-  "end": 355.43,
+  "start": 355.42,
+  "end": 355.47,
   "matched": true
  },
  {
   "text": "that",
-  "start": 355.82,
-  "end": 355.9,
+  "start": 355.86,
+  "end": 355.92,
   "matched": true
  },
  {
   "text": "model",
-  "start": 355.9,
-  "end": 356.28,
+  "start": 355.92,
+  "end": 356.32,
   "matched": true
  },
  {
   "text": "meets",
-  "start": 356.28,
-  "end": 356.65,
+  "start": 356.32,
+  "end": 356.69,
   "matched": true
  },
  {
   "text": "the",
-  "start": 356.65,
-  "end": 356.87,
+  "start": 356.69,
+  "end": 356.91,
   "matched": true
  },
  {
   "text": "company's",
-  "start": 357.1,
-  "end": 357.53,
+  "start": 357.14,
+  "end": 357.57,
   "matched": true
  },
  {
   "text": "Critical",
-  "start": 357.53,
-  "end": 358.05,
+  "start": 357.57,
+  "end": 358.09,
   "matched": true
  },
  {
   "text": "threshold",
-  "start": 358.12,
-  "end": 358.79,
+  "start": 358.16,
+  "end": 358.83,
   "matched": true
  },
  {
   "text": "for",
-  "start": 358.79,
-  "end": 359.01,
+  "start": 358.83,
+  "end": 359.05,
   "matched": true
  },
  {
   "text": "cyber",
-  "start": 359.01,
-  "end": 359.38,
+  "start": 359.05,
+  "end": 359.42,
   "matched": true
  },
  {
   "text": "capability.",
-  "start": 359.38,
-  "end": 360.4,
+  "start": 359.42,
+  "end": 360.44,
   "matched": true
  },
  {
   "text": "Better",
-  "start": 360.4,
-  "end": 360.77,
+  "start": 360.44,
+  "end": 360.81,
   "matched": true
  },
  {
   "text": "behaved,",
-  "start": 360.89,
-  "end": 361.22,
+  "start": 360.93,
+  "end": 361.29,
   "matched": true
  },
  {
   "text": "and",
-  "start": 361.22,
-  "end": 361.4,
+  "start": 361.29,
+  "end": 361.45,
   "matched": true
  },
  {
   "text": "more",
-  "start": 361.4,
-  "end": 361.43,
+  "start": 361.45,
+  "end": 361.86,
   "matched": true
  },
  {
   "text": "dangerous.",
-  "start": 361.82,
-  "end": 362.66,
+  "start": 361.86,
+  "end": 362.7,
   "matched": true
  },
  {
   "text": "Stanford",
-  "start": 362.66,
+  "start": 362.7,
   "end": 363.54,
   "matched": true
  },
@@ -5180,847 +5180,847 @@
  {
   "text": "documented",
   "start": 365.12,
-  "end": 365.85,
+  "end": 365.86,
   "matched": true
  },
  {
   "text": "AI",
-  "start": 365.85,
-  "end": 366.04,
+  "start": 365.86,
+  "end": 366.05,
   "matched": true
  },
  {
   "text": "incidents",
-  "start": 366.04,
-  "end": 366.89,
+  "start": 366.05,
+  "end": 366.91,
   "matched": true
  },
  {
   "text": "last",
-  "start": 366.89,
+  "start": 366.91,
   "end": 367.21,
   "matched": true
  },
  {
   "text": "year,",
   "start": 367.33,
-  "end": 367.84,
+  "end": 367.85,
   "matched": true
  },
  {
   "text": "up",
-  "start": 367.84,
+  "start": 367.85,
   "end": 367.87,
   "matched": true
  },
  {
   "text": "from",
   "start": 368.26,
-  "end": 368.41,
+  "end": 368.43,
   "matched": true
  },
  {
   "text": "two",
-  "start": 368.41,
-  "end": 368.435,
+  "start": 368.43,
+  "end": 368.455,
   "matched": false
  },
  {
   "text": "hundred",
-  "start": 368.435,
-  "end": 368.46,
+  "start": 368.455,
+  "end": 368.48,
   "matched": false
  },
  {
   "text": "thirty-three.",
-  "start": 368.435,
-  "end": 369.6,
+  "start": 368.455,
+  "end": 369.64,
   "matched": true
  },
  {
   "text": "And",
-  "start": 369.6,
+  "start": 369.64,
   "end": 369.74,
   "matched": true
  },
  {
   "text": "yet,",
   "start": 369.8,
-  "end": 370.08,
+  "end": 370.06,
   "matched": true
  },
  {
   "text": "Epoch",
-  "start": 370.08,
-  "end": 370.38,
+  "start": 370.06,
+  "end": 370.33,
   "matched": true
  },
  {
   "text": "and",
-  "start": 370.38,
-  "end": 370.6,
+  "start": 370.33,
+  "end": 370.52,
   "matched": true
  },
  {
   "text": "Ipsos",
-  "start": 370.75,
-  "end": 370.9,
+  "start": 370.67,
+  "end": 370.82,
   "matched": true
  },
  {
   "text": "polled",
-  "start": 370.9,
-  "end": 371.42,
+  "start": 370.82,
+  "end": 371.34,
   "matched": true
  },
  {
   "text": "Americans",
-  "start": 371.42,
-  "end": 372.05,
+  "start": 371.34,
+  "end": 371.99,
   "matched": true
  },
  {
   "text": "in",
-  "start": 372.05,
-  "end": 372.2,
+  "start": 371.99,
+  "end": 372.14,
   "matched": true
  },
  {
   "text": "June",
-  "start": 372.2,
-  "end": 372.5,
+  "start": 372.14,
+  "end": 372.45,
   "matched": true
  },
  {
   "text": "and",
-  "start": 372.5,
-  "end": 372.69,
+  "start": 372.45,
+  "end": 372.61,
   "matched": true
  },
  {
   "text": "again",
-  "start": 373.0,
-  "end": 373.11,
+  "start": 372.92,
+  "end": 373.07,
   "matched": true
  },
  {
   "text": "in",
-  "start": 373.11,
-  "end": 373.26,
+  "start": 373.07,
+  "end": 373.22,
   "matched": true
  },
  {
   "text": "September.",
-  "start": 373.26,
-  "end": 374.18,
+  "start": 373.22,
+  "end": 374.15,
   "matched": true
  },
  {
   "text": "Share",
-  "start": 374.18,
-  "end": 374.56,
+  "start": 374.15,
+  "end": 374.49,
   "matched": true
  },
  {
   "text": "reporting",
-  "start": 374.56,
-  "end": 375.25,
+  "start": 374.57,
+  "end": 375.24,
   "matched": true
  },
  {
   "text": "a",
-  "start": 375.25,
-  "end": 375.32,
+  "start": 375.24,
+  "end": 375.31,
   "matched": true
  },
  {
   "text": "cyber",
-  "start": 375.32,
-  "end": 375.7,
+  "start": 375.31,
+  "end": 375.64,
   "matched": true
  },
  {
   "text": "incident",
-  "start": 375.7,
-  "end": 376.36,
+  "start": 376.06,
+  "end": 376.44,
   "matched": true
  },
  {
   "text": "in",
-  "start": 376.4,
-  "end": 376.59,
+  "start": 376.44,
+  "end": 376.63,
   "matched": true
  },
  {
   "text": "the",
-  "start": 376.59,
-  "end": 376.88,
+  "start": 376.63,
+  "end": 376.92,
   "matched": true
  },
  {
   "text": "past",
-  "start": 377.22,
-  "end": 377.26,
+  "start": 377.26,
+  "end": 377.3,
   "matched": true
  },
  {
   "text": "year:",
-  "start": 377.26,
-  "end": 377.83,
+  "start": 377.3,
+  "end": 377.87,
   "matched": true
  },
  {
   "text": "forty-six",
-  "start": 377.83,
-  "end": 378.4,
+  "start": 377.87,
+  "end": 378.44,
   "matched": true
  },
  {
   "text": "percent,",
-  "start": 378.4,
-  "end": 379.07,
+  "start": 378.44,
+  "end": 379.11,
   "matched": true
  },
  {
   "text": "then",
-  "start": 379.07,
-  "end": 379.45,
+  "start": 379.11,
+  "end": 379.49,
   "matched": true
  },
  {
   "text": "forty-five.",
-  "start": 379.45,
-  "end": 380.36,
+  "start": 379.49,
+  "end": 380.4,
   "matched": true
  },
  {
   "text": "No",
-  "start": 380.36,
-  "end": 380.53,
+  "start": 380.4,
+  "end": 380.57,
   "matched": true
  },
  {
   "text": "detectable",
-  "start": 380.53,
-  "end": 381.42,
+  "start": 380.57,
+  "end": 381.46,
   "matched": true
  },
  {
   "text": "change.",
-  "start": 381.42,
-  "end": 382.24,
+  "start": 381.46,
+  "end": 382.28,
   "matched": true
  },
  {
   "text": "Here",
-  "start": 382.24,
-  "end": 382.41,
+  "start": 382.28,
+  "end": 382.45,
   "matched": true
  },
  {
   "text": "is",
-  "start": 382.41,
-  "end": 382.49,
+  "start": 382.45,
+  "end": 382.53,
   "matched": true
  },
  {
   "text": "where",
-  "start": 382.49,
-  "end": 382.71,
+  "start": 382.53,
+  "end": 382.75,
   "matched": true
  },
  {
   "text": "the",
-  "start": 382.71,
-  "end": 382.86,
+  "start": 382.75,
+  "end": 382.9,
   "matched": true
  },
  {
   "text": "year",
-  "start": 382.86,
-  "end": 383.02,
+  "start": 382.9,
+  "end": 383.06,
   "matched": true
  },
  {
   "text": "left",
-  "start": 383.16,
-  "end": 383.42,
+  "start": 383.2,
+  "end": 383.46,
   "matched": true
  },
  {
   "text": "things.",
-  "start": 383.48,
-  "end": 384.51,
+  "start": 383.52,
+  "end": 384.55,
   "matched": true
  },
  {
   "text": "Finding",
-  "start": 384.6,
-  "end": 385.25,
+  "start": 384.64,
+  "end": 385.14,
   "matched": true
  },
  {
   "text": "got",
-  "start": 385.42,
-  "end": 385.53,
+  "start": 385.14,
+  "end": 385.46,
   "matched": true
  },
  {
   "text": "cheap.",
-  "start": 385.53,
-  "end": 386.27,
+  "start": 385.46,
+  "end": 385.92,
   "matched": true
  },
  {
   "text": "Anthropic",
-  "start": 386.27,
-  "end": 386.71,
+  "start": 385.92,
+  "end": 386.56,
   "matched": true
  },
  {
   "text": "put",
-  "start": 387.0,
-  "end": 387.01,
+  "start": 386.56,
+  "end": 386.73,
   "matched": true
  },
  {
   "text": "it",
-  "start": 387.01,
-  "end": 387.13,
+  "start": 386.73,
+  "end": 387.04,
   "matched": true
  },
  {
   "text": "plainly:",
-  "start": 387.13,
-  "end": 387.68,
+  "start": 387.04,
+  "end": 387.55,
   "matched": true
  },
  {
   "text": "progress",
-  "start": 387.68,
-  "end": 388.18,
+  "start": 387.55,
+  "end": 388.12,
   "matched": true
  },
  {
   "text": "used",
-  "start": 388.18,
-  "end": 388.33,
+  "start": 388.12,
+  "end": 388.37,
   "matched": true
  },
  {
   "text": "to",
-  "start": 388.43,
-  "end": 388.57,
+  "start": 388.47,
+  "end": 388.61,
   "matched": true
  },
  {
   "text": "be",
-  "start": 388.65,
-  "end": 388.68,
+  "start": 388.69,
+  "end": 388.72,
   "matched": true
  },
  {
   "text": "limited",
-  "start": 388.68,
-  "end": 389.09,
+  "start": 388.72,
+  "end": 389.13,
   "matched": true
  },
  {
   "text": "by",
-  "start": 389.21,
-  "end": 389.33,
+  "start": 389.25,
+  "end": 389.37,
   "matched": true
  },
  {
   "text": "how",
-  "start": 389.33,
-  "end": 389.55,
+  "start": 389.37,
+  "end": 389.59,
   "matched": true
  },
  {
   "text": "quickly",
-  "start": 389.55,
-  "end": 389.73,
+  "start": 389.59,
+  "end": 389.77,
   "matched": true
  },
  {
   "text": "vulnerabilities",
-  "start": 390.9,
-  "end": 391.13,
+  "start": 390.94,
+  "end": 391.17,
   "matched": true
  },
  {
   "text": "could",
-  "start": 391.13,
-  "end": 391.48,
+  "start": 391.17,
+  "end": 391.52,
   "matched": true
  },
  {
   "text": "be",
-  "start": 391.48,
-  "end": 391.62,
+  "start": 391.52,
+  "end": 391.66,
   "matched": true
  },
  {
   "text": "found.",
-  "start": 391.62,
-  "end": 392.17,
+  "start": 391.66,
+  "end": 392.21,
   "matched": true
  },
  {
   "text": "Now",
-  "start": 392.17,
-  "end": 392.19,
+  "start": 392.21,
+  "end": 392.23,
   "matched": true
  },
  {
   "text": "it",
-  "start": 392.48,
-  "end": 392.53,
+  "start": 392.52,
+  "end": 392.57,
   "matched": true
  },
  {
   "text": "is",
-  "start": 392.53,
-  "end": 392.67,
+  "start": 392.57,
+  "end": 392.71,
   "matched": true
  },
  {
   "text": "limited",
-  "start": 392.67,
-  "end": 393.16,
+  "start": 392.71,
+  "end": 393.2,
   "matched": true
  },
  {
   "text": "by",
-  "start": 393.16,
-  "end": 393.26,
+  "start": 393.2,
+  "end": 393.3,
   "matched": true
  },
  {
   "text": "how",
-  "start": 393.36,
-  "end": 393.51,
+  "start": 393.4,
+  "end": 393.55,
   "matched": true
  },
  {
   "text": "quickly",
-  "start": 393.51,
-  "end": 394.0,
+  "start": 393.55,
+  "end": 394.04,
   "matched": true
  },
  {
   "text": "they",
-  "start": 394.0,
-  "end": 394.28,
+  "start": 394.04,
+  "end": 394.32,
   "matched": true
  },
  {
   "text": "can",
-  "start": 394.28,
-  "end": 394.49,
+  "start": 394.32,
+  "end": 394.53,
   "matched": true
  },
  {
   "text": "be",
-  "start": 394.49,
-  "end": 394.57,
+  "start": 394.53,
+  "end": 394.61,
   "matched": true
  },
  {
   "text": "verified,",
-  "start": 394.69,
-  "end": 395.36,
+  "start": 394.73,
+  "end": 395.4,
   "matched": true
  },
  {
   "text": "disclosed",
-  "start": 395.36,
-  "end": 396.03,
+  "start": 395.4,
+  "end": 396.0,
   "matched": true
  },
  {
   "text": "and",
-  "start": 396.18,
-  "end": 396.21,
+  "start": 396.0,
+  "end": 396.23,
   "matched": true
  },
  {
   "text": "patched.",
-  "start": 396.21,
-  "end": 396.84,
+  "start": 396.23,
+  "end": 396.88,
   "matched": true
  },
  {
   "text": "On",
-  "start": 396.84,
-  "end": 396.99,
+  "start": 396.88,
+  "end": 397.03,
   "matched": true
  },
  {
   "text": "the",
-  "start": 396.99,
-  "end": 397.22,
+  "start": 397.03,
+  "end": 397.26,
   "matched": true
  },
  {
   "text": "eighteenth",
-  "start": 397.22,
-  "end": 397.83,
+  "start": 397.26,
+  "end": 397.87,
   "matched": true
  },
  {
   "text": "of",
-  "start": 397.83,
-  "end": 397.98,
+  "start": 397.87,
+  "end": 398.02,
   "matched": true
  },
  {
   "text": "November,",
-  "start": 397.98,
-  "end": 398.75,
+  "start": 398.02,
+  "end": 398.79,
   "matched": true
  },
  {
   "text": "OpenAI",
-  "start": 398.75,
-  "end": 399.21,
+  "start": 398.79,
+  "end": 399.09,
   "matched": true
  },
  {
   "text": "published",
-  "start": 399.21,
-  "end": 399.85,
+  "start": 399.25,
+  "end": 399.89,
   "matched": true
  },
  {
   "text": "an",
-  "start": 399.97,
-  "end": 400.04,
+  "start": 400.01,
+  "end": 400.08,
   "matched": true
  },
  {
   "text": "essay,",
-  "start": 400.04,
-  "end": 400.96,
+  "start": 400.08,
+  "end": 401.0,
   "matched": true
  },
  {
   "text": "the",
-  "start": 400.96,
-  "end": 401.11,
+  "start": 401.0,
+  "end": 401.15,
   "matched": true
  },
  {
   "text": "author's",
-  "start": 401.11,
-  "end": 401.52,
+  "start": 401.15,
+  "end": 401.58,
   "matched": true
  },
  {
   "text": "own",
-  "start": 401.52,
-  "end": 401.72,
+  "start": 401.58,
+  "end": 401.78,
   "matched": true
  },
  {
   "text": "views,",
-  "start": 401.72,
-  "end": 402.16,
+  "start": 401.78,
+  "end": 402.24,
   "matched": true
  },
  {
   "text": "about",
-  "start": 402.16,
-  "end": 402.355,
+  "start": 402.4,
+  "end": 402.57,
   "matched": true
  },
  {
   "text": "a",
-  "start": 402.355,
-  "end": 402.55,
+  "start": 402.57,
+  "end": 402.63,
   "matched": true
  },
  {
   "text": "company",
-  "start": 402.55,
-  "end": 402.99,
+  "start": 402.63,
+  "end": 403.1,
   "matched": true
  },
  {
   "text": "that",
-  "start": 402.99,
-  "end": 403.25,
+  "start": 403.1,
+  "end": 403.35,
   "matched": true
  },
  {
   "text": "does",
-  "start": 403.25,
-  "end": 403.5,
+  "start": 403.36,
+  "end": 403.59,
   "matched": true
  },
  {
   "text": "almost",
-  "start": 403.51,
-  "end": 403.81,
+  "start": 403.63,
+  "end": 404.02,
   "matched": true
  },
  {
   "text": "everything",
-  "start": 404.12,
-  "end": 404.51,
+  "start": 404.02,
+  "end": 404.69,
   "matched": true
  },
  {
   "text": "without",
-  "start": 404.58,
-  "end": 404.91,
+  "start": 404.69,
+  "end": 405.16,
   "matched": true
  },
  {
   "text": "human",
-  "start": 405.0,
-  "end": 405.32,
+  "start": 405.16,
+  "end": 405.49,
   "matched": true
  },
  {
   "text": "labor,",
-  "start": 405.32,
-  "end": 405.69,
+  "start": 405.49,
+  "end": 405.95,
   "matched": true
  },
  {
   "text": "where",
-  "start": 405.77,
-  "end": 406.08,
+  "start": 405.95,
+  "end": 406.28,
   "matched": true
  },
  {
   "text": "people",
-  "start": 406.08,
-  "end": 406.47,
+  "start": 406.28,
+  "end": 406.7,
   "matched": true
  },
  {
   "text": "take",
-  "start": 406.47,
-  "end": 406.73,
+  "start": 406.76,
+  "end": 407.07,
   "matched": true
  },
  {
   "text": "their",
-  "start": 406.73,
-  "end": 406.85,
+  "start": 407.07,
+  "end": 407.58,
   "matched": true
  },
  {
   "text": "hands",
-  "start": 407.12,
-  "end": 407.51,
+  "start": 407.58,
+  "end": 407.85,
   "matched": true
  },
  {
   "text": "off",
-  "start": 407.51,
-  "end": 407.75,
+  "start": 407.85,
+  "end": 408.08,
   "matched": true
  },
  {
   "text": "the",
-  "start": 407.94,
-  "end": 407.99,
+  "start": 408.08,
+  "end": 408.31,
   "matched": true
  },
  {
   "text": "wheel",
-  "start": 407.99,
-  "end": 408.38,
+  "start": 408.31,
+  "end": 408.7,
   "matched": true
  },
  {
   "text": "because",
-  "start": 408.38,
-  "end": 408.89,
+  "start": 408.7,
+  "end": 409.24,
   "matched": true
  },
  {
   "text": "they",
-  "start": 408.94,
-  "end": 409.21,
+  "start": 409.24,
+  "end": 409.55,
   "matched": true
  },
  {
   "text": "only",
-  "start": 409.52,
-  "end": 409.57,
+  "start": 409.55,
+  "end": 409.86,
   "matched": true
  },
  {
   "text": "slow",
-  "start": 409.57,
-  "end": 409.89,
+  "start": 409.86,
+  "end": 410.15,
   "matched": true
  },
  {
   "text": "it",
-  "start": 409.89,
-  "end": 410.05,
+  "start": 410.18,
+  "end": 410.32,
   "matched": true
  },
  {
   "text": "down.",
-  "start": 410.05,
-  "end": 410.64,
+  "start": 410.32,
+  "end": 410.92,
   "matched": true
  },
  {
   "text": "Nobody",
-  "start": 410.64,
-  "end": 411.08,
+  "start": 410.92,
+  "end": 411.25,
   "matched": true
  },
  {
   "text": "knows",
-  "start": 411.08,
-  "end": 411.45,
+  "start": 411.37,
+  "end": 411.66,
   "matched": true
  },
  {
   "text": "if",
-  "start": 411.45,
-  "end": 411.59,
+  "start": 411.66,
+  "end": 411.79,
   "matched": true
  },
  {
   "text": "that",
-  "start": 411.59,
-  "end": 411.88,
+  "start": 411.79,
+  "end": 411.89,
   "matched": true
  },
  {
   "text": "happens,",
-  "start": 411.88,
-  "end": 412.25,
+  "start": 412.3,
+  "end": 412.52,
   "matched": true
  },
  {
   "text": "and",
-  "start": 412.25,
-  "end": 412.64,
+  "start": 412.56,
+  "end": 412.83,
   "matched": true
  },
  {
   "text": "this",
-  "start": 412.64,
-  "end": 413.02,
+  "start": 412.83,
+  "end": 413.19,
   "matched": true
  },
  {
   "text": "film",
-  "start": 413.02,
-  "end": 413.46,
+  "start": 413.38,
+  "end": 413.55,
   "matched": true
  },
  {
   "text": "will",
-  "start": 413.46,
-  "end": 413.77,
+  "start": 413.55,
+  "end": 413.91,
   "matched": true
  },
  {
   "text": "not",
-  "start": 413.78,
-  "end": 414.06,
+  "start": 413.91,
+  "end": 414.18,
   "matched": true
  },
  {
   "text": "pretend",
-  "start": 414.06,
-  "end": 414.71,
+  "start": 414.18,
+  "end": 414.65,
   "matched": true
  },
  {
   "text": "to.",
-  "start": 414.71,
-  "end": 415.24,
+  "start": 414.96,
+  "end": 415.28,
   "matched": true
  },
  {
   "text": "The",
-  "start": 415.24,
-  "end": 415.43,
+  "start": 415.28,
+  "end": 415.54,
   "matched": true
  },
  {
   "text": "bug",
-  "start": 415.5,
-  "end": 415.76,
+  "start": 415.54,
+  "end": 415.74,
   "matched": true
  },
  {
   "text": "in",
-  "start": 415.76,
-  "end": 415.93,
+  "start": 415.84,
+  "end": 415.95,
   "matched": true
  },
  {
   "text": "OpenBSD",
-  "start": 415.93,
-  "end": 416.54,
+  "start": 415.97,
+  "end": 416.29,
   "matched": true
  },
  {
   "text": "is",
-  "start": 416.54,
-  "end": 416.71,
+  "start": 416.61,
+  "end": 416.75,
   "matched": true
  },
  {
   "text": "patched",
-  "start": 416.71,
-  "end": 417.33,
+  "start": 416.75,
+  "end": 417.35,
   "matched": true
  },
  {
   "text": "now.",
-  "start": 417.33,
-  "end": 417.77,
+  "start": 417.45,
+  "end": 417.7,
   "matched": true
  },
  {
   "text": "Someone",
-  "start": 418.18,
-  "end": 418.56,
+  "start": 418.1,
+  "end": 418.6,
   "matched": true
  },
  {
   "text": "had",
-  "start": 418.56,
-  "end": 418.84,
+  "start": 418.6,
+  "end": 418.88,
   "matched": true
  },
  {
   "text": "to",
-  "start": 418.84,
-  "end": 419.02,
+  "start": 418.88,
+  "end": 418.94,
   "matched": true
  },
  {
   "text": "read",
-  "start": 419.08,
-  "end": 419.52,
+  "start": 418.98,
+  "end": 419.35,
   "matched": true
  },
  {
   "text": "the",
-  "start": 419.52,
-  "end": 419.73,
+  "start": 419.35,
+  "end": 419.63,
   "matched": true
  },
  {
   "text": "report.",
-  "start": 419.73,
-  "end": 420.16,
+  "start": 419.8,
+  "end": 420.24,
   "matched": true
  }
 ]

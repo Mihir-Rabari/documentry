@@ -519,7 +519,7 @@ def build():
     T.put("sfx", chair_creak(), W("young") - 0.1, -22, .4, "chair_creak", "once, at 'young people'", "stick-slip friction oscillator, band-passed 300-1800 Hz")
     for i, nm in enumerate(("April,", "August,")):
         for j in range(3):
-            T.put("sfx", paper_flick(j + 3 * i), W(nm) + F + .08 * j, -14 - 2 * (j == 0), (-.3, .3)[i], f"flick_{nm.strip(',').lower()}" if j == 0 else None, "math preprint column rises", "paper flick model, ascending trio")
+            T.put("sfx", paper_flick(j + 3 * i), W(nm, after=250) + F + .08 * j, -14 - 2 * (j == 0), (-.3, .3)[i], f"flick_{nm.strip(',').lower()}" if j == 0 else None, "math preprint column rises", "paper flick model, ascending trio")
     for i, nm in enumerate(("classify", "acknowledgments,", "humans", "two hundred")):
         T.put("sfx", pencil_tick(i), W(nm) + F, -16, -.2 + .13 * i, f"pencil_tick_{i+1}" if i in (0, 3) else None, "row checked by a human", "pencil-tick model, different take each time")
     T.silence(W("public.", end=True) - 0.3, W("public.", end=True) - 0.0, ["music"], -12, "0.3 s dip before the cut")

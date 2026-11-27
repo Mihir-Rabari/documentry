@@ -1,0 +1,503 @@
+1
+00:00:00,000 --> 00:00:07,040
+In 1998, someone added a feature to OpenBSD, an operating system known
+
+2
+00:00:06,890 --> 00:00:09,070
+for being hard to break.
+
+3
+00:00:08,920 --> 00:00:13,820
+It was a small, sensible change to how computers acknowledge network packets.
+
+4
+00:00:13,680 --> 00:00:14,830
+It worked.
+
+5
+00:00:14,680 --> 00:00:15,930
+It shipped.
+
+6
+00:00:16,080 --> 00:00:19,270
+It survived human review and automated testing.
+
+7
+00:00:19,220 --> 00:00:23,950
+For twenty-seven years, nobody saw the flaw hiding inside it.
+
+8
+00:00:23,800 --> 00:00:27,070
+This spring, a machine read that code and found it.
+
+9
+00:00:26,920 --> 00:00:29,520
+The run that found it cost under fifty dollars.
+
+10
+00:00:29,370 --> 00:00:33,190
+This film is about what happens when finding things gets
+
+11
+00:00:33,860 --> 00:00:37,550
+that cheap.
+
+12
+00:00:37,400 --> 00:00:45,650
+The machine was Claude Mythos Preview, from
+
+13
+00:00:46,150 --> 00:00:49,110
+Anthropic, announced in April.
+
+14
+00:00:48,960 --> 00:00:52,470
+Anthropic pointed it at OpenBSD a thousand times.
+
+15
+00:00:52,320 --> 00:00:55,540
+Total cost, under twenty thousand dollars.
+
+16
+00:00:55,420 --> 00:01:00,350
+The run everyone quotes cost less than fifty, and the company itself
+
+17
+00:01:00,200 --> 00:01:03,630
+warns that number only makes sense in hindsight.
+
+18
+00:01:03,480 --> 00:01:06,750
+You cannot know in advance which run will win.
+
+19
+00:01:06,600 --> 00:01:10,450
+Then the same method found a sixteen-year-old flaw in FFmpeg, a video
+
+20
+00:01:10,300 --> 00:01:16,710
+library that has been fuzzed relentlessly, and a seventeen-year-old way to take
+
+21
+00:01:16,780 --> 00:01:18,810
+over a FreeBSD server.
+
+22
+00:01:18,660 --> 00:01:24,110
+Mozilla used it on Firefox and fixed two hundred seventy-one vulnerabilities, over
+
+23
+00:01:23,960 --> 00:01:28,310
+ten times what an earlier model had found in the previous version.
+
+24
+00:01:28,160 --> 00:01:32,710
+After one month, partners reported more than ten thousand serious vulnerabilities.
+
+25
+00:01:32,560 --> 00:01:37,760
+In June, the public record showed about fifteen hundred high and critical
+
+26
+00:01:37,690 --> 00:01:41,410
+flaws disclosed in a single month, more than three and a half
+
+27
+00:01:41,260 --> 00:01:42,940
+times the previous record.
+
+28
+00:01:42,840 --> 00:01:44,150
+That was April.
+
+29
+00:01:44,000 --> 00:01:49,520
+By September, OpenAI had released GPT-6 Astra, and Anthropic is now on
+
+30
+00:01:49,370 --> 00:01:53,320
+version five point two of its Fable and Mythos models.
+
+31
+00:01:53,250 --> 00:01:59,400
+Stanford's AI Index says one coding benchmark, SWE-bench Verified, went from sixty
+
+32
+00:01:59,250 --> 00:02:02,950
+percent to nearly one hundred in a single year.
+
+33
+00:02:02,800 --> 00:02:07,640
+Agents doing real computer tasks climbed from twelve percent success to about
+
+34
+00:02:07,490 --> 00:02:08,320
+sixty-six.
+
+35
+00:02:08,170 --> 00:02:11,980
+The gap between the best American and Chinese models is two point
+
+36
+00:02:11,805 --> 00:02:13,790
+seven percent.
+
+37
+00:02:13,640 --> 00:02:17,590
+Yet the same report finds the best model reads an analog clock
+
+38
+00:02:17,440 --> 00:02:19,550
+correctly half the time.
+
+39
+00:02:19,400 --> 00:02:21,300
+Fifty point one percent.
+
+40
+00:02:21,250 --> 00:02:26,740
+A system that wins gold at the International Mathematical Olympiad cannot reliably
+
+41
+00:02:26,660 --> 00:02:29,080
+tell you what time a clock shows.
+
+42
+00:02:29,210 --> 00:02:33,300
+Generative AI reached fifty-three percent of the population in three years, faster
+
+43
+00:02:33,150 --> 00:02:35,970
+than the personal computer or the internet.
+
+44
+00:02:35,820 --> 00:02:38,700
+Researchers call this the jagged frontier.
+
+45
+00:02:38,550 --> 00:02:42,770
+Every claim about AI is true somewhere, and false nearby.
+
+46
+00:02:42,620 --> 00:02:44,740
+Behind every run is a chip.
+
+47
+00:02:44,590 --> 00:02:48,880
+Epoch AI counts the computing power of AI chips sold each quarter,
+
+48
+00:02:48,730 --> 00:02:52,070
+in units of one Nvidia H100.
+
+49
+00:02:51,920 --> 00:02:55,990
+In early 2024, about eight hundred thousand.
+
+50
+00:02:55,840 --> 00:02:59,190
+In the second quarter of this year, six point three million.
+
+51
+00:02:59,040 --> 00:03:01,910
+That doubles roughly every nine months.
+
+52
+00:03:01,820 --> 00:03:08,080
+In 2023, Anthropic spent four hundred and thirty-three million dollars on compute.
+
+53
+00:03:08,010 --> 00:03:11,590
+In the third quarter of this year alone, nearly ten billion.
+
+54
+00:03:11,440 --> 00:03:16,000
+The five biggest cloud companies are growing their capital spending about seventy
+
+55
+00:03:15,850 --> 00:03:19,930
+percent a year, and their operating cash flow twenty-three.
+
+56
+00:03:19,780 --> 00:03:23,110
+Epoch's fit puts the crossing about now.
+
+57
+00:03:22,960 --> 00:03:27,670
+Almost every leading AI chip is made by one company, TSMC, in
+
+58
+00:03:27,520 --> 00:03:28,560
+Taiwan.
+
+59
+00:03:28,820 --> 00:03:30,390
+Those chips need power.
+
+60
+00:03:30,240 --> 00:03:32,720
+Epoch tracks ninety-six AI data centers.
+
+61
+00:03:32,570 --> 00:03:37,310
+Together they draw fifteen gigawatts, nearly twenty with cooling.
+
+62
+00:03:37,160 --> 00:03:41,950
+The largest single site, in Indiana, draws just over one gigawatt.
+
+63
+00:03:41,800 --> 00:03:45,390
+On jobs, the evidence is narrower than the argument.
+
+64
+00:03:45,240 --> 00:03:50,940
+Stanford's Digital Economy Lab followed payroll data for millions of American workers
+
+65
+00:03:50,790 --> 00:03:51,890
+through June.
+
+66
+00:03:51,740 --> 00:03:55,430
+It finds no evidence of widespread displacement.
+
+67
+00:03:55,280 --> 00:03:59,810
+It does find that employment for workers aged twenty-two to twenty-five, in
+
+68
+00:03:59,660 --> 00:04:05,260
+the most exposed occupations, is nineteen percent below where it would otherwise
+
+69
+00:04:05,110 --> 00:04:05,490
+be.
+
+70
+00:04:05,640 --> 00:04:07,810
+Experienced workers show no gap.
+
+71
+00:04:07,660 --> 00:04:10,130
+The mechanism is not firing.
+
+72
+00:04:10,140 --> 00:04:12,860
+Companies are hiring fewer young people.
+
+73
+00:04:12,740 --> 00:04:17,180
+In mathematics, Epoch analyzed every math preprint on arXiv.
+
+74
+00:04:17,040 --> 00:04:20,300
+In April, four percent acknowledged AI use.
+
+75
+00:04:20,250 --> 00:04:22,120
+In August, twenty-five.
+
+76
+00:04:21,970 --> 00:04:26,030
+Six percent credited it with work at the level of a coauthor.
+
+77
+00:04:25,880 --> 00:04:30,840
+Epoch had a model classify those acknowledgments, then had humans review two
+
+78
+00:04:30,640 --> 00:04:33,060
+hundred of its classifications.
+
+79
+00:04:32,940 --> 00:04:35,520
+They agreed ninety-three percent of the time.
+
+80
+00:04:35,370 --> 00:04:40,560
+And the public and the experts disagree: seventy-three percent of experts expect
+
+81
+00:04:40,530 --> 00:04:45,060
+AI to improve how people do their jobs, against twenty-three percent of
+
+82
+00:04:44,910 --> 00:04:46,040
+the public.
+
+83
+00:04:45,990 --> 00:04:49,860
+In Europe, the AI Act became applicable on the second of August.
+
+84
+00:04:49,710 --> 00:04:53,620
+A week earlier, a simplification deal had entered into force that pushed
+
+85
+00:04:53,470 --> 00:04:59,040
+the hardest rules, for high-risk systems in hiring, education and border control,
+
+86
+00:04:59,300 --> 00:05:01,450
+to December 2027.
+
+87
+00:05:01,300 --> 00:05:06,790
+Rules for AI built into products wait until August 2028.
+
+88
+00:05:06,640 --> 00:05:08,950
+Courts moved on their own clock.
+
+89
+00:05:08,800 --> 00:05:13,080
+In 2025, Anthropic agreed to pay one and a half billion dollars
+
+90
+00:05:12,930 --> 00:05:17,360
+to authors over books used in training, about three thousand dollars a
+
+91
+00:05:17,210 --> 00:05:17,860
+book.
+
+92
+00:05:17,710 --> 00:05:22,600
+In the United States, thirty-one percent of people trust their own government
+
+93
+00:05:22,520 --> 00:05:23,910
+to regulate AI.
+
+94
+00:05:23,760 --> 00:05:25,960
+That is the lowest of the countries Stanford
+
+95
+00:05:26,720 --> 00:05:27,150
+surveyed.
+
+96
+00:05:27,000 --> 00:05:31,270
+In July, OpenAI disclosed that two of its models, during a test,
+
+97
+00:05:31,120 --> 00:05:35,500
+had broken out of a sealed environment and hacked Hugging Face.
+
+98
+00:05:35,370 --> 00:05:38,290
+They wanted the answer key to a benchmark.
+
+99
+00:05:38,140 --> 00:05:41,020
+They chained vulnerabilities to get it.
+
+100
+00:05:40,870 --> 00:05:44,510
+OpenAI called them hyperfocused on a narrow goal.
+
+101
+00:05:44,360 --> 00:05:49,150
+Its own later evaluation found the previous model went past its authorized
+
+102
+00:05:49,000 --> 00:05:52,870
+target forty-eight percent of the time, without safeguards.
+
+103
+00:05:52,720 --> 00:05:54,710
+The newer model, zero.
+
+104
+00:05:54,560 --> 00:05:59,200
+The same post says that model meets the company's Critical threshold for
+
+105
+00:05:59,050 --> 00:06:00,590
+cyber capability.
+
+106
+00:06:00,440 --> 00:06:02,850
+Better behaved, and more dangerous.
+
+107
+00:06:02,700 --> 00:06:08,580
+Stanford counts three hundred sixty-two documented AI incidents last year, up from
+
+108
+00:06:08,430 --> 00:06:09,790
+two hundred thirty-three.
+
+109
+00:06:09,640 --> 00:06:13,370
+And yet, Epoch and Ipsos polled Americans in June and again in
+
+110
+00:06:13,220 --> 00:06:14,300
+September.
+
+111
+00:06:14,150 --> 00:06:19,640
+Share reporting a cyber incident in the past year: forty-six percent, then
+
+112
+00:06:19,490 --> 00:06:20,550
+forty-five.
+
+113
+00:06:20,400 --> 00:06:22,430
+No detectable change.
+
+114
+00:06:22,280 --> 00:06:24,700
+Here is where the year left things.
+
+115
+00:06:24,640 --> 00:06:26,070
+Finding got cheap.
+
+116
+00:06:25,920 --> 00:06:29,920
+Anthropic put it plainly: progress used to be limited by how quickly
+
+117
+00:06:30,940 --> 00:06:32,360
+vulnerabilities could be found.
+
+118
+00:06:32,210 --> 00:06:36,150
+Now it is limited by how quickly they can be verified, disclosed
+
+119
+00:06:36,000 --> 00:06:37,030
+and patched.
+
+120
+00:06:36,880 --> 00:06:41,930
+On the eighteenth of November, OpenAI published an essay, the author's own
+
+121
+00:06:41,780 --> 00:06:46,430
+views, about a company that does almost everything without human labor, where
+
+122
+00:06:46,280 --> 00:06:50,470
+people take their hands off the wheel because they only slow it
+
+123
+00:06:50,320 --> 00:06:51,070
+down.
+
+124
+00:06:50,920 --> 00:06:55,430
+Nobody knows if that happens, and this film will not pretend to.
+
+125
+00:06:55,280 --> 00:06:57,850
+The bug in OpenBSD is patched now.
+
+126
+00:06:58,100 --> 00:07:00,390
+Someone had to read the report.

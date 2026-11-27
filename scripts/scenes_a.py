@@ -177,7 +177,7 @@ def build_ch1(t0, t1):
         '<div class="abs" style="left:240px;top:290px;width:1440px;font-size:56px;line-height:76px;font-weight:500">'
         'The machine was <span id="c11-u" style="position:relative">Claude Mythos Preview<span id="c11-ul" style="position:absolute;left:0;right:0;bottom:-8px;height:8px;background:#FF4B1F"></span></span>, from Anthropic, announced in <span id="c11-ap">April</span>.</div>'
         '<div id="c11-note" class="abs cap" style="left:240px;top:500px;font-size:34px;color:#5C6368">Announced April 7, 2026, with Project Glasswing</div>',
-        f"grow('#c11-ul',{S.L(W('claude') + .2)},.4);on('#c11-note',{S.L(C('flick_april'))});"
+        f"grow('#c11-ul',{S.L(W('claude') + .2)},.4);on('#c11-note',{S.L(W('april', near=48))});"
         f"push('#ch1-01 .plate,#ch1-01 .abs',0,{f3(t12 - t0)},1,1.04,'50%','50%');",
         name="ch1-01",
     )

@@ -48,7 +48,7 @@ Bundled by name: Inter, Montserrat, Outfit, Nunito, Oswald, League Gothic, Archi
 
 # The $50 Bug: What AI Actually Changed in 2026
 
-A 7:05, 1920x1080, 30 fps documentary built with HyperFrames. Story: a 27 year old OpenBSD flaw was found by a model for under $50, and finding got cheap while checking did not. Everything is local: Kokoro voice, synthesized sound design, MusicGen music, real photographs from Wikimedia Commons, charts drawn from Epoch AI and Stanford numbers (`scripts/comp_data.py`). Facts are as of 26 Nov 2026.
+A 7:05, 1920x1080, 30 fps documentary built with HyperFrames. Story: a 27 year old OpenBSD flaw was found by a model for under $50, and finding got cheap while checking did not. Everything is local: Kokoro voice, synthesized sound design, synthesized original music (numpy, no models), real photographs from Wikimedia Commons, charts drawn from Epoch AI and Stanford numbers (`scripts/comp_data.py`). Facts are as of 26 Nov 2026.
 
 ## Setup (one line)
 
@@ -107,7 +107,7 @@ See `script/CHAPTERS.txt`. Title options, description, tags and credits: `script
 
 ## Tool and model choices
 
-HyperFrames for the render contract and seekable GSAP timelines. Kokoro-82M (bm_george, speed 1.16) because heavier open TTS runs far below real time on CPU. Sound is synthesized from physical models so no stock whooshes or dings exist. MusicGen-small for the bed (CPU, local). Picture is evidence plates on concrete, hard cuts on spoken words, camera moves only on photographs, one orange element per shot. The sound mix has one riser and one impact, at "broken out".
+HyperFrames for the render contract and seekable GSAP timelines. Kokoro-82M (bm_george, speed 1.16) because heavier open TTS runs far below real time on CPU. Sound is synthesized from physical models so no stock whooshes or dings exist. A numpy-synthesized original bed (replaced MusicGen-small, whose CC BY-NC weights block monetization). Picture is evidence plates on concrete, hard cuts on spoken words, camera moves only on photographs, one orange element per shot. The sound mix has one riser and one impact, at "broken out".
 
 ## Deviations from SPEC
 
@@ -119,8 +119,8 @@ HyperFrames for the render contract and seekable GSAP timelines. Kokoro-82M (bm_
 
 ## Not verified / limitations
 
-- Audio was judged by measurement (LUFS, true peak, spectrogram), never listened to. The voice, music and effects may sound worse than the numbers suggest, and MusicGen-small can sound thin.
-- MusicGen weights are CC BY-NC: fine for a non-commercial upload, replace the bed before monetizing.
+- Audio was judged by measurement (LUFS, true peak, spectrogram), never listened to. The voice, music and effects may sound worse than the numbers suggest, and the synthesized bed is simple pads, plucks and a soft pulse.
+- Music is original numpy synthesis (`scripts/make_music.py`), so the upload can be monetized. The earlier MusicGen-small bed was removed because its weights are CC BY-NC.
 - The highlighted OpenBSD line (`if (SEQ_LT(sack.start, tp->snd_una))`, line 2486 of current master) is my reading of the start-of-range check described by Anthropic, shown as it stands in patched master. I did not diff it against the errata. The FFmpeg and FreeBSD excerpts are plain context code, not the buggy lines.
 - Numbers company-reported (48% vs 0%, Critical threshold, $50 run) are marked as such on screen. The capex and cash flow lines use Epoch's slopes; their vertical positions are illustrative and labelled so.
 - Sources that can go stale before upload: Epoch hub numbers (updated 2026-11-23), the capex crossing fit, EU AI Act dates, the Stanford canaries revision. Re-check `script/SOURCES.md` items 1 to 12 on the upload day.
