@@ -16,4 +16,4 @@ python3 scripts/build_assets.py        # photos, voice, word timings, shots.json
 
 ## Status
 
-Story package, 45 photos with credits, voice, music, sfx and mix are done. Large media (wavs, images, mp4) are gitignored and rebuilt by the scripts.
+Story package, 43 photos with credits, voice, music, sfx and mix are done. Large media (wavs, images, mp4) are gitignored and rebuilt by the scripts.
