@@ -1,0 +1,1691 @@
+{
+ "film": 415.08,
+ "shots": [
+  {
+   "id": "S001",
+   "beat": 1,
+   "t0": 0.0,
+   "recipe": "zoom_crop",
+   "args": {
+    "img": "nasa-iss-night",
+    "kicker": "EVERY QUESTION",
+    "text": "A BUILDING ANSWERS"
+   },
+   "word": "Every",
+   "t1": 4.78,
+   "dur": 4.78
+  },
+  {
+   "id": "S002",
+   "beat": 1,
+   "t0": 4.78,
+   "recipe": "type",
+   "args": {
+    "text": "IT FEELS LIKE NOTHING",
+    "img": "nasa-earth-night"
+   },
+   "word": "It",
+   "t1": 6.58,
+   "dur": 1.8
+  },
+  {
+   "id": "S003",
+   "beat": 1,
+   "t0": 6.58,
+   "recipe": "photo_push",
+   "args": {
+    "img": "memphis",
+    "kicker": "MEMPHIS",
+    "text": "SUMMER 2024"
+   },
+   "word": "But",
+   "t1": 8.62,
+   "dur": 2.04
+  },
+  {
+   "id": "S004",
+   "beat": 1,
+   "t0": 8.62,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "construction",
+    "kicker": "A COMPANY IN MEMPHIS",
+    "text": "BUILT ONE"
+   },
+   "word": "a",
+   "t1": 10.7,
+   "dur": 2.08
+  },
+  {
+   "id": "S005",
+   "beat": 1,
+   "t0": 10.7,
+   "recipe": "big_num",
+   "args": {
+    "num": "122",
+    "unit": "DAYS",
+    "img": "construction",
+    "label": "COLOSSUS 1, BUILT IN"
+   },
+   "word": "in",
+   "t1": 13.58,
+   "dur": 2.88
+  },
+  {
+   "id": "S006",
+   "beat": 1,
+   "t0": 13.58,
+   "recipe": "type",
+   "args": {
+    "text": "UNDER FOUR MONTHS",
+    "img": "shipping-port"
+   },
+   "word": "That",
+   "t1": 15.48,
+   "dur": 1.9
+  },
+  {
+   "id": "S007",
+   "beat": 1,
+   "t0": 15.48,
+   "recipe": "big_num",
+   "args": {
+    "num": "150",
+    "unit": "MEGAWATTS",
+    "img": "substation",
+    "label": "AT FULL POWER"
+   },
+   "word": "At",
+   "t1": 19.01,
+   "dur": 3.53
+  },
+  {
+   "id": "S008",
+   "beat": 1,
+   "t0": 19.01,
+   "recipe": "grid",
+   "args": {
+    "num": "100000",
+    "unit": "HOMES",
+    "label": "ENOUGH POWER FOR"
+   },
+   "word": "enough",
+   "t1": 21.6,
+   "dur": 2.59
+  },
+  {
+   "id": "S009",
+   "beat": 1,
+   "t0": 21.6,
+   "recipe": "photo_split",
+   "args": {
+    "img": "gas-turbine,coal-plant,transformer",
+    "text": "59 GENERATORS"
+   },
+   "word": "Its",
+   "t1": 25.82,
+   "dur": 4.22
+  },
+  {
+   "id": "S010",
+   "beat": 1,
+   "t0": 25.82,
+   "recipe": "type",
+   "args": {
+    "text": "JANUARY 2026",
+    "kicker": "THE EPA RULES",
+    "img": "memphis"
+   },
+   "word": "In",
+   "t1": 28.24,
+   "dur": 2.42
+  },
+  {
+   "id": "S011",
+   "beat": 1,
+   "t0": 28.24,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "gas-turbine",
+    "kicker": "EVEN TEMPORARY TURBINES",
+    "text": "NEED AN AIR PERMIT"
+   },
+   "word": "that",
+   "t1": 31.38,
+   "dur": 3.14
+  },
+  {
+   "id": "S012",
+   "beat": 1,
+   "t0": 31.38,
+   "recipe": "wall",
+   "args": {
+    "text": "WATTS WAFERS WATER",
+    "img": "wafer"
+   },
+   "word": "This",
+   "t1": 34.58,
+   "dur": 3.2
+  },
+  {
+   "id": "S013",
+   "beat": 1,
+   "t0": 34.58,
+   "recipe": "type",
+   "args": {
+    "text": "NOT IN DOLLARS",
+    "img": "server-racks"
+   },
+   "word": "Not",
+   "t1": 36.17,
+   "dur": 1.59
+  },
+  {
+   "id": "S014",
+   "beat": 1,
+   "t0": 36.17,
+   "recipe": "wall",
+   "args": {
+    "text": "WATTS, WAFERS, WATER",
+    "img": "cleanroom"
+   },
+   "word": "In",
+   "t1": 38.633,
+   "dur": 2.463
+  },
+  {
+   "id": "S015",
+   "beat": 2,
+   "t0": 38.633,
+   "recipe": "title",
+   "args": {
+    "text": "THE HUNGRY MACHINE",
+    "kicker": "WHAT AI COSTS TO RUN",
+    "img": "server-racks"
+   },
+   "word": "This",
+   "t1": 41.662,
+   "dur": 3.029
+  },
+  {
+   "id": "S016",
+   "beat": 3,
+   "t0": 41.662,
+   "recipe": "chapter",
+   "args": {
+    "num": "01",
+    "title": "THE BUILDINGS",
+    "img": "datacenter-roof"
+   },
+   "word": "Epoch",
+   "t1": 45.96,
+   "dur": 4.298
+  },
+  {
+   "id": "S017",
+   "beat": 3,
+   "t0": 45.96,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "server-racks",
+    "kicker": "EPOCH AI",
+    "text": "SATELLITE IMAGES, PERMITS, FILINGS"
+   },
+   "word": "using",
+   "t1": 50.0,
+   "dur": 4.04
+  },
+  {
+   "id": "S018",
+   "beat": 3,
+   "t0": 50.0,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "99",
+    "unit": "SITES",
+    "label": "EPOCH AI DATABASE",
+    "img": "network-cables"
+   },
+   "word": "Right",
+   "t1": 52.89,
+   "dur": 2.89
+  },
+  {
+   "id": "S019",
+   "beat": 3,
+   "t0": 52.89,
+   "recipe": "rank",
+   "args": {
+    "data": "top10_mw",
+    "label": "POWER BY SITE, MW",
+    "total": "15.5 GW"
+   },
+   "word": "Add",
+   "t1": 56.92,
+   "dur": 4.03
+  },
+  {
+   "id": "S020",
+   "beat": 3,
+   "t0": 56.92,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "memphis",
+    "kicker": "COLOSSUS 2",
+    "text": "1,246 MW"
+   },
+   "word": "The",
+   "t1": 60.14,
+   "dur": 3.22
+  },
+  {
+   "id": "S021",
+   "beat": 3,
+   "t0": 60.14,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "1246",
+    "unit": "MEGAWATTS",
+    "label": "RATED POWER",
+    "img": "gas-turbine"
+   },
+   "word": "is",
+   "t1": 63.38,
+   "dur": 3.24
+  },
+  {
+   "id": "S022",
+   "beat": 3,
+   "t0": 63.38,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "farmland",
+    "kicker": "NEW CARLISLE, INDIANA",
+    "text": "7 BUILT, ABOUT 30 PLANNED"
+   },
+   "word": "Amazon's",
+   "t1": 68.84,
+   "dur": 5.46
+  },
+  {
+   "id": "S023",
+   "beat": 3,
+   "t0": 68.84,
+   "recipe": "big_num",
+   "args": {
+    "num": "2.2",
+    "unit": "GIGAWATTS",
+    "img": "farmland",
+    "label": "HEADED FOR"
+   },
+   "word": "headed",
+   "t1": 71.16,
+   "dur": 2.32
+  },
+  {
+   "id": "S024",
+   "beat": 3,
+   "t0": 71.16,
+   "recipe": "bars",
+   "args": {
+    "series": "country_gw",
+    "label": "POWER BY COUNTRY, GW",
+    "img": "texas-plains"
+   },
+   "word": "The",
+   "t1": 75.92,
+   "dur": 4.76
+  },
+  {
+   "id": "S025",
+   "beat": 3,
+   "t0": 75.92,
+   "recipe": "type",
+   "args": {
+    "text": "MALAYSIA 1.2",
+    "kicker": "CHINA UNDER 1",
+    "img": "hsinchu"
+   },
+   "word": "Malaysia",
+   "t1": 78.76,
+   "dur": 2.84
+  },
+  {
+   "id": "S026",
+   "beat": 3,
+   "t0": 78.76,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "construction",
+    "kicker": "EPOCH PRICES THE 99 SITES",
+    "text": "CAPITAL COST"
+   },
+   "word": "Epoch",
+   "t1": 81.18,
+   "dur": 2.42
+  },
+  {
+   "id": "S027",
+   "beat": 3,
+   "t0": 81.18,
+   "recipe": "big_num",
+   "args": {
+    "num": "585",
+    "unit": "BILLION DOLLARS",
+    "img": "construction",
+    "label": "CAPITAL COST, 99 SITES"
+   },
+   "word": "at",
+   "t1": 84.76,
+   "dur": 3.58
+  },
+  {
+   "id": "S028",
+   "beat": 3,
+   "t0": 84.76,
+   "recipe": "big_num",
+   "args": {
+    "num": "16.2",
+    "unit": "MILLION H100 EQUIVALENTS",
+    "img": "gpu-workstation",
+    "label": "COMPUTE INSIDE THEM"
+   },
+   "word": "Inside",
+   "t1": 88.74,
+   "dur": 3.98
+  },
+  {
+   "id": "S029",
+   "beat": 3,
+   "t0": 88.74,
+   "recipe": "photo_split",
+   "args": {
+    "img": "ai-accelerator,gpu-core",
+    "text": "COUNTED IN H100 EQUIVALENTS"
+   },
+   "word": "counted",
+   "t1": 92.0,
+   "dur": 3.26
+  },
+  {
+   "id": "S030",
+   "beat": 3,
+   "t0": 92.0,
+   "recipe": "line",
+   "args": {
+    "series": "chip_capacity",
+    "label": "AI CHIP CAPACITY ADDED, PER QUARTER"
+   },
+   "word": "New",
+   "t1": 97.08,
+   "dur": 5.08
+  },
+  {
+   "id": "S031",
+   "beat": 3,
+   "t0": 97.08,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "2.5",
+    "unit": "X PER YEAR",
+    "label": "GROWTH SINCE 2024",
+    "img": "circuit-board"
+   },
+   "word": "That",
+   "t1": 99.66,
+   "dur": 2.58
+  },
+  {
+   "id": "S032",
+   "beat": 3,
+   "t0": 99.66,
+   "recipe": "bars",
+   "args": {
+    "series": "anthropic_spend",
+    "label": "ANTHROPIC COMPUTE SPEND, $M",
+    "img": "ai-accelerator"
+   },
+   "word": "One",
+   "t1": 101.58,
+   "dur": 1.92
+  },
+  {
+   "id": "S033",
+   "beat": 3,
+   "t0": 101.58,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "9.9",
+    "unit": "BILLION DOLLARS",
+    "label": "ONE QUARTER, Q3 2026",
+    "img": "ai-accelerator"
+   },
+   "word": "nearly",
+   "t1": 105.58,
+   "dur": 4.0
+  },
+  {
+   "id": "S034",
+   "beat": 3,
+   "t0": 105.58,
+   "recipe": "big_num",
+   "args": {
+    "num": "433",
+    "unit": "MILLION DOLLARS",
+    "img": "server-racks",
+    "label": "ALL OF 2023"
+   },
+   "word": "up",
+   "t1": 110.516,
+   "dur": 4.936
+  },
+  {
+   "id": "S035",
+   "beat": 4,
+   "t0": 110.516,
+   "recipe": "chapter",
+   "args": {
+    "num": "02",
+    "title": "THE GRID",
+    "img": "pylons-sunset"
+   },
+   "word": "Now",
+   "t1": 113.2,
+   "dur": 2.684
+  },
+  {
+   "id": "S036",
+   "beat": 4,
+   "t0": 113.2,
+   "recipe": "grid",
+   "args": {
+    "num": "135",
+    "unit": "TERAWATT-HOURS A YEAR",
+    "label": "ALL 99 SITES, FLAT OUT"
+   },
+   "word": "Run",
+   "t1": 116.08,
+   "dur": 2.88
+  },
+  {
+   "id": "S037",
+   "beat": 4,
+   "t0": 116.08,
+   "recipe": "big_num",
+   "args": {
+    "num": "135",
+    "unit": "TERAWATT-HOURS",
+    "img": "substation",
+    "label": "A YEAR AT FULL POWER"
+   },
+   "word": "and",
+   "t1": 120.32,
+   "dur": 4.24
+  },
+  {
+   "id": "S038",
+   "beat": 4,
+   "t0": 120.32,
+   "recipe": "compare",
+   "args": {
+    "a": "135",
+    "b": "31800",
+    "label": "TWH, 99 AI SITES VS WORLD POWER 2025"
+   },
+   "word": "The",
+   "t1": 123.52,
+   "dur": 3.2
+  },
+  {
+   "id": "S039",
+   "beat": 4,
+   "t0": 123.52,
+   "recipe": "type",
+   "args": {
+    "text": "IN 2025",
+    "kicker": "EIA, NOV 27, 2026",
+    "img": "nasa-earth-night"
+   },
+   "word": "kilowatt-hours",
+   "t1": 126.4,
+   "dur": 2.88
+  },
+  {
+   "id": "S040",
+   "beat": 4,
+   "t0": 126.4,
+   "recipe": "big_num",
+   "args": {
+    "num": "0.4",
+    "unit": "PERCENT OF WORLD ELECTRICITY",
+    "img": "nasa-earth-night",
+    "label": "UNDER HALF A PERCENT"
+   },
+   "word": "That",
+   "t1": 128.69,
+   "dur": 2.29
+  },
+  {
+   "id": "S041",
+   "beat": 4,
+   "t0": 128.69,
+   "recipe": "type",
+   "args": {
+    "text": "SMALL IN THE WORLD",
+    "img": "nyc-night"
+   },
+   "word": "So",
+   "t1": 131.19,
+   "dur": 2.5
+  },
+  {
+   "id": "S042",
+   "beat": 4,
+   "t0": 131.19,
+   "recipe": "type",
+   "args": {
+    "text": "HUGE IN ONE PLACE",
+    "img": "home-night"
+   },
+   "word": "And",
+   "t1": 132.92,
+   "dur": 1.73
+  },
+  {
+   "id": "S043",
+   "beat": 4,
+   "t0": 132.92,
+   "recipe": "photo_push",
+   "args": {
+    "img": "substation",
+    "kicker": "INTERNATIONAL ENERGY AGENCY",
+    "text": "EVERY DATA CENTER ON EARTH"
+   },
+   "word": "The",
+   "t1": 135.56,
+   "dur": 2.64
+  },
+  {
+   "id": "S044",
+   "beat": 4,
+   "t0": 135.56,
+   "recipe": "big_num",
+   "args": {
+    "num": "415",
+    "unit": "TERAWATT-HOURS",
+    "img": "cooling-towers",
+    "label": "ALL DATA CENTERS, 2024"
+   },
+   "word": "four",
+   "t1": 137.94,
+   "dur": 2.38
+  },
+  {
+   "id": "S045",
+   "beat": 4,
+   "t0": 137.94,
+   "recipe": "type",
+   "args": {
+    "text": "EVERY DATA CENTER ON EARTH",
+    "kicker": "2024",
+    "img": "datacenter-roof"
+   },
+   "word": "for",
+   "t1": 141.64,
+   "dur": 3.7
+  },
+  {
+   "id": "S046",
+   "beat": 4,
+   "t0": 141.64,
+   "recipe": "big_num",
+   "args": {
+    "num": "60",
+    "unit": "PERCENT LOST",
+    "img": "gas-turbine",
+    "label": "US PRIMARY ENERGY LOST MAKING POWER, 2025"
+   },
+   "word": "And",
+   "t1": 145.72,
+   "dur": 4.08
+  },
+  {
+   "id": "S047",
+   "beat": 4,
+   "t0": 145.72,
+   "recipe": "diagram",
+   "args": {
+    "nodes": "FUEL,HEAT,POWER LINE,YOUR HOME",
+    "text": "NEARLY 60% LOST",
+    "img": "coal-plant"
+   },
+   "word": "Nearly",
+   "t1": 149.96,
+   "dur": 4.24
+  },
+  {
+   "id": "S048",
+   "beat": 4,
+   "t0": 149.96,
+   "recipe": "type",
+   "args": {
+    "text": "LOST BEFORE IT ARRIVES",
+    "img": "pylons-sunset"
+   },
+   "word": "is",
+   "t1": 151.92,
+   "dur": 1.96
+  },
+  {
+   "id": "S049",
+   "beat": 4,
+   "t0": 151.92,
+   "recipe": "photo_split",
+   "args": {
+    "img": "electric-meter,home-night",
+    "text": "THE UPGRADE BILL"
+   },
+   "word": "When",
+   "t1": 154.8,
+   "dur": 2.88
+  },
+  {
+   "id": "S050",
+   "beat": 4,
+   "t0": 154.8,
+   "recipe": "type",
+   "args": {
+    "text": "HOMES AND SMALL BUSINESSES",
+    "kicker": "TYPICALLY, THEY PAY",
+    "img": "electric-meter"
+   },
+   "word": "the",
+   "t1": 158.59,
+   "dur": 3.79
+  },
+  {
+   "id": "S051",
+   "beat": 4,
+   "t0": 158.59,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "gas-turbine",
+    "kicker": "COLOSSUS 1",
+    "text": "UP TO 35 TURBINES"
+   },
+   "word": "So",
+   "t1": 161.32,
+   "dur": 2.73
+  },
+  {
+   "id": "S052",
+   "beat": 4,
+   "t0": 161.32,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "35",
+    "unit": "PORTABLE TURBINES",
+    "label": "AT ONE POINT, COLOSSUS 1",
+    "img": "gas-turbine"
+   },
+   "word": "At",
+   "t1": 166.44,
+   "dur": 5.12
+  },
+  {
+   "id": "S053",
+   "beat": 4,
+   "t0": 166.44,
+   "recipe": "diagram",
+   "args": {
+    "nodes": "GAS,TURBINE,CHIPS,ANSWER",
+    "text": "NITROGEN OXIDES",
+    "img": "coal-plant"
+   },
+   "word": "Turbines",
+   "t1": 169.87,
+   "dur": 3.43
+  },
+  {
+   "id": "S054",
+   "beat": 4,
+   "t0": 169.87,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "memphis",
+    "kicker": "A FEW MILES AWAY",
+    "text": "AIR ALREADY OVERBURDENED"
+   },
+   "word": "and",
+   "t1": 174.627,
+   "dur": 4.757
+  },
+  {
+   "id": "S055",
+   "beat": 5,
+   "t0": 174.627,
+   "recipe": "chapter",
+   "args": {
+    "num": "03",
+    "title": "THE CHIPS",
+    "img": "tsmc-fab18"
+   },
+   "word": "Power",
+   "t1": 177.52,
+   "dur": 2.893
+  },
+  {
+   "id": "S056",
+   "beat": 5,
+   "t0": 177.52,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "tsmc-fab14",
+    "kicker": "TAINAN, TAIWAN",
+    "text": "WHERE THE CHIPS ARE MADE"
+   },
+   "word": "Every",
+   "t1": 180.42,
+   "dur": 2.9
+  },
+  {
+   "id": "S057",
+   "beat": 5,
+   "t0": 180.42,
+   "recipe": "zoom_crop",
+   "args": {
+    "img": "wafer",
+    "kicker": "SILICON WAFER",
+    "text": "ONE DISC, MANY CHIPS"
+   },
+   "word": "It",
+   "t1": 183.3,
+   "dur": 2.88
+  },
+  {
+   "id": "S058",
+   "beat": 5,
+   "t0": 183.3,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "cleanroom",
+    "text": "MANY STEPS, ALMOST NO DUST"
+   },
+   "word": "Then",
+   "t1": 186.72,
+   "dur": 3.42
+  },
+  {
+   "id": "S059",
+   "beat": 5,
+   "t0": 186.72,
+   "recipe": "photo_push",
+   "args": {
+    "img": "hsinchu",
+    "kicker": "TSMC, HSINCHU",
+    "text": "2024, REPORTED"
+   },
+   "word": "In",
+   "t1": 189.94,
+   "dur": 3.22
+  },
+  {
+   "id": "S060",
+   "beat": 5,
+   "t0": 189.94,
+   "recipe": "big_num",
+   "args": {
+    "num": "150000",
+    "unit": "TONS OF WATER A DAY",
+    "img": "hsinchu",
+    "label": "TSMC IN HSINCHU, 2024, REPORTED"
+   },
+   "word": "over",
+   "t1": 194.55,
+   "dur": 4.61
+  },
+  {
+   "id": "S061",
+   "beat": 5,
+   "t0": 194.55,
+   "recipe": "grid",
+   "args": {
+    "num": "10",
+    "unit": "PERCENT OF THE CITY'S SUPPLY",
+    "label": "ABOUT ONE TENTH"
+   },
+   "word": "About",
+   "t1": 198.36,
+   "dur": 3.81
+  },
+  {
+   "id": "S062",
+   "beat": 5,
+   "t0": 198.36,
+   "recipe": "photo_split",
+   "args": {
+    "img": "tsmc-trucks,shipping-port,gpu-core",
+    "text": "THEN IT SHIPS"
+   },
+   "word": "Then",
+   "t1": 202.9,
+   "dur": 4.54
+  },
+  {
+   "id": "S063",
+   "beat": 5,
+   "t0": 202.9,
+   "recipe": "bars",
+   "args": {
+    "series": "broadcom_tpu",
+    "label": "BROADCOM TPU, H100E, MILLIONS",
+    "img": "circuit-board"
+   },
+   "word": "Broadcom's",
+   "t1": 205.38,
+   "dur": 2.48
+  },
+  {
+   "id": "S064",
+   "beat": 5,
+   "t0": 205.38,
+   "recipe": "type",
+   "args": {
+    "text": "Q2 TO Q3 2026",
+    "kicker": "EPOCH AI, NOV 4",
+    "img": "circuit-board"
+   },
+   "word": "from",
+   "t1": 208.68,
+   "dur": 3.3
+  },
+  {
+   "id": "S065",
+   "beat": 5,
+   "t0": 208.68,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "2",
+    "unit": "MILLION H100 EQUIVALENTS",
+    "label": "BROADCOM TPU, Q3 2026",
+    "img": "ai-accelerator"
+   },
+   "word": "to",
+   "t1": 211.96,
+   "dur": 3.28
+  },
+  {
+   "id": "S066",
+   "beat": 5,
+   "t0": 211.96,
+   "recipe": "type",
+   "args": {
+    "text": "AGENT INFERENCE CAPACITY",
+    "kicker": "EPOCH AI, NOV 18",
+    "img": "gpu-core"
+   },
+   "word": "And",
+   "t1": 215.51,
+   "dur": 3.55
+  },
+  {
+   "id": "S067",
+   "beat": 5,
+   "t0": 215.51,
+   "recipe": "compare",
+   "args": {
+    "a": "2.6",
+    "b": "4.6",
+    "label": "GROWTH IN ONE YEAR, X",
+    "img": "gpu-core"
+   },
+   "word": "grew",
+   "t1": 218.08,
+   "dur": 2.57
+  },
+  {
+   "id": "S068",
+   "beat": 5,
+   "t0": 218.08,
+   "recipe": "type",
+   "args": {
+    "text": "2.6X FOR RAW COMPUTE",
+    "kicker": "WHILE",
+    "img": "die-alpha"
+   },
+   "word": "while",
+   "t1": 220.73,
+   "dur": 2.65
+  },
+  {
+   "id": "S069",
+   "beat": 6,
+   "t0": 220.73,
+   "recipe": "chapter",
+   "args": {
+    "num": "04",
+    "title": "THE MEMORY",
+    "img": "dram-module"
+   },
+   "word": "Then",
+   "t1": 223.81,
+   "dur": 3.08
+  },
+  {
+   "id": "S070",
+   "beat": 6,
+   "t0": 223.81,
+   "recipe": "zoom_crop",
+   "args": {
+    "img": "dram-module",
+    "kicker": "HIGH BANDWIDTH MEMORY",
+    "text": "AI CHIPS NEED IT"
+   },
+   "word": "AI",
+   "t1": 225.88,
+   "dur": 2.07
+  },
+  {
+   "id": "S071",
+   "beat": 6,
+   "t0": 225.88,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "wafer",
+    "kicker": "ONE BIT OF HBM",
+    "text": "MORE SILICON"
+   },
+   "word": "and",
+   "t1": 227.73,
+   "dur": 1.85
+  },
+  {
+   "id": "S072",
+   "beat": 6,
+   "t0": 227.73,
+   "recipe": "big_num",
+   "args": {
+    "num": "3",
+    "unit": "X THE WAFER PER BIT",
+    "img": "wafer",
+    "label": "HBM VS NEWEST LAPTOP MEMORY"
+   },
+   "word": "about",
+   "t1": 232.16,
+   "dur": 4.43
+  },
+  {
+   "id": "S073",
+   "beat": 6,
+   "t0": 232.16,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "cleanroom",
+    "kicker": "OPENAI STARGATE",
+    "text": "ONE DEAL"
+   },
+   "word": "OpenAI's",
+   "t1": 234.85,
+   "dur": 2.69
+  },
+  {
+   "id": "S074",
+   "beat": 6,
+   "t0": 234.85,
+   "recipe": "big_num",
+   "args": {
+    "num": "40",
+    "unit": "PERCENT OF WORLD DRAM",
+    "img": "cleanroom",
+    "label": "OPENAI STARGATE DEAL, UP TO"
+   },
+   "word": "up",
+   "t1": 238.8,
+   "dur": 3.95
+  },
+  {
+   "id": "S075",
+   "beat": 6,
+   "t0": 238.8,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "900000",
+    "unit": "WAFERS A MONTH",
+    "label": "STARGATE LETTERS OF INTENT",
+    "img": "tsmc-fab14"
+   },
+   "word": "Nine",
+   "t1": 242.12,
+   "dur": 3.32
+  },
+  {
+   "id": "S076",
+   "beat": 6,
+   "t0": 242.12,
+   "recipe": "line",
+   "args": {
+    "series": "dram_price",
+    "label": "DRAM PRICES, 2025",
+    "total": "+172%",
+    "img": "ram-pile"
+   },
+   "word": "DRAM",
+   "t1": 247.28,
+   "dur": 5.16
+  },
+  {
+   "id": "S077",
+   "beat": 6,
+   "t0": 247.28,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "electronics-shop",
+    "kicker": "AKIHABARA, TOKYO",
+    "text": "SHOPS LIMIT PURCHASES"
+   },
+   "word": "In",
+   "t1": 252.92,
+   "dur": 5.64
+  },
+  {
+   "id": "S078",
+   "beat": 6,
+   "t0": 252.92,
+   "recipe": "type",
+   "args": {
+    "text": "HP EARNINGS CALL",
+    "kicker": "Q1 2026",
+    "img": "ddr5-sodimm"
+   },
+   "word": "HP",
+   "t1": 254.81,
+   "dur": 1.89
+  },
+  {
+   "id": "S079",
+   "beat": 6,
+   "t0": 254.81,
+   "recipe": "big_num",
+   "args": {
+    "num": "35",
+    "unit": "PERCENT OF A PC'S PARTS COST",
+    "img": "ddr5-sodimm",
+    "label": "HP, MEMORY SHARE, UP FROM 15 TO 18"
+   },
+   "word": "to",
+   "t1": 259.3,
+   "dur": 4.49
+  },
+  {
+   "id": "S080",
+   "beat": 6,
+   "t0": 259.3,
+   "recipe": "ticker",
+   "args": {
+    "text": "GOOGLE, AMAZON, MICROSOFT, META",
+    "label": "OPEN-ENDED MEMORY ORDERS",
+    "img": "server-racks"
+   },
+   "word": "Google,",
+   "t1": 263.66,
+   "dur": 4.36
+  },
+  {
+   "id": "S081",
+   "beat": 6,
+   "t0": 263.66,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "datacenter-roof",
+    "kicker": "ORDERS",
+    "text": "AS MUCH AS THEY CAN GET"
+   },
+   "word": "accepting",
+   "t1": 266.72,
+   "dur": 3.06
+  },
+  {
+   "id": "S082",
+   "beat": 6,
+   "t0": 266.72,
+   "recipe": "type",
+   "args": {
+    "text": "WHATEVER THE COST",
+    "kicker": "ACCORDING TO REUTERS SOURCES",
+    "img": "server-racks"
+   },
+   "word": "whatever",
+   "t1": 270.4,
+   "dur": 3.68
+  },
+  {
+   "id": "S083",
+   "beat": 6,
+   "t0": 270.4,
+   "recipe": "type",
+   "args": {
+    "text": "GARTNER AND IDC",
+    "kicker": "FORECAST, 2026",
+    "img": "electronics-shop"
+   },
+   "word": "Gartner",
+   "t1": 272.2,
+   "dur": 1.8
+  },
+  {
+   "id": "S084",
+   "beat": 6,
+   "t0": 272.2,
+   "recipe": "bars",
+   "args": {
+    "series": "pc_forecast",
+    "label": "PC MARKET 2026, GARTNER AND IDC",
+    "img": "gpu-workstation"
+   },
+   "word": "the",
+   "t1": 276.6,
+   "dur": 4.4
+  },
+  {
+   "id": "S085",
+   "beat": 6,
+   "t0": 276.6,
+   "recipe": "type",
+   "args": {
+    "text": "$1,049",
+    "kicker": "VALVE STEAM MACHINE",
+    "img": "ddr5-sodimm"
+   },
+   "word": "Valve's",
+   "t1": 280.93,
+   "dur": 4.33
+  },
+  {
+   "id": "S086",
+   "beat": 6,
+   "t0": 280.93,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "circuit-board",
+    "kicker": "VALVE",
+    "text": "ORIGINAL PRICE NO LONGER VIABLE"
+   },
+   "word": "because",
+   "t1": 284.4,
+   "dur": 3.47
+  },
+  {
+   "id": "S087",
+   "beat": 6,
+   "t0": 284.4,
+   "recipe": "timeline",
+   "args": {
+    "text": "MICRON: THROUGH 2027",
+    "kicker": "SK HYNIX: 2030",
+    "img": "ram-pile"
+   },
+   "word": "Micron",
+   "t1": 288.8,
+   "dur": 4.4
+  },
+  {
+   "id": "S088",
+   "beat": 6,
+   "t0": 288.8,
+   "recipe": "type",
+   "args": {
+    "text": "SK HYNIX SAYS 2030",
+    "img": "circuit-board"
+   },
+   "word": "SK",
+   "t1": 291.583,
+   "dur": 2.783
+  },
+  {
+   "id": "S089",
+   "beat": 7,
+   "t0": 291.583,
+   "recipe": "chapter",
+   "args": {
+    "num": "05",
+    "title": "THE WATER",
+    "img": "lake-mead"
+   },
+   "word": "Cooling",
+   "t1": 294.88,
+   "dur": 3.297
+  },
+  {
+   "id": "S090",
+   "beat": 7,
+   "t0": 294.88,
+   "recipe": "photo_push",
+   "args": {
+    "img": "cooling-towers",
+    "kicker": "EVAPORATIVE COOLING",
+    "text": "HEAT LEAVES AS VAPOR"
+   },
+   "word": "Many",
+   "t1": 300.28,
+   "dur": 5.4
+  },
+  {
+   "id": "S091",
+   "beat": 7,
+   "t0": 300.28,
+   "recipe": "big_num",
+   "args": {
+    "num": "66",
+    "unit": "BILLION LITERS",
+    "img": "datacenter-roof",
+    "label": "US DATA CENTERS, DIRECT USE, 2023"
+   },
+   "word": "Berkeley",
+   "t1": 303.6,
+   "dur": 3.32
+  },
+  {
+   "id": "S092",
+   "beat": 7,
+   "t0": 303.6,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "66",
+    "unit": "BILLION LITERS",
+    "label": "USED DIRECTLY IN 2023",
+    "img": "water-tower"
+   },
+   "word": "used",
+   "t1": 308.02,
+   "dur": 4.42
+  },
+  {
+   "id": "S093",
+   "beat": 7,
+   "t0": 308.02,
+   "recipe": "big_num",
+   "args": {
+    "num": "800",
+    "unit": "BILLION LITERS",
+    "img": "substation",
+    "label": "INDIRECT, FROM GENERATING THE POWER"
+   },
+   "word": "And",
+   "t1": 312.84,
+   "dur": 4.82
+  },
+  {
+   "id": "S094",
+   "beat": 7,
+   "t0": 312.84,
+   "recipe": "bars",
+   "args": {
+    "series": "us_water_gal",
+    "label": "US DATA CENTER WATER, BILLION GALLONS A YEAR",
+    "img": "water-tower"
+   },
+   "word": "The",
+   "t1": 317.05,
+   "dur": 4.21
+  },
+  {
+   "id": "S095",
+   "beat": 7,
+   "t0": 317.05,
+   "recipe": "counter_hud",
+   "args": {
+    "num": "80",
+    "unit": "BILLION GALLONS BY 2028",
+    "label": "DOE FORECAST, NEARLY",
+    "img": "lake-mead"
+   },
+   "word": "headed",
+   "t1": 320.44,
+   "dur": 3.39
+  },
+  {
+   "id": "S096",
+   "beat": 7,
+   "t0": 320.44,
+   "recipe": "photo_mask",
+   "args": {
+    "img": "farmland",
+    "kicker": "NEW CARLISLE, INDIANA",
+    "text": "THE WELLS"
+   },
+   "word": "In",
+   "t1": 324.82,
+   "dur": 4.38
+  },
+  {
+   "id": "S097",
+   "beat": 7,
+   "t0": 324.82,
+   "recipe": "type",
+   "args": {
+    "text": "DRY WELLS?",
+    "kicker": "STATE OFFICIALS INVESTIGATED",
+    "img": "farmland"
+   },
+   "word": "and",
+   "t1": 329.45,
+   "dur": 4.63
+  },
+  {
+   "id": "S098",
+   "beat": 7,
+   "t0": 329.45,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "texas-plains",
+    "kicker": "NEVADA",
+    "text": "DESERT RESEARCH INSTITUTE"
+   },
+   "word": "Nevada",
+   "t1": 333.05,
+   "dur": 3.6
+  },
+  {
+   "id": "S099",
+   "beat": 7,
+   "t0": 333.05,
+   "recipe": "big_num",
+   "args": {
+    "num": "35",
+    "unit": "PERCENT OF NEVADA'S ENERGY",
+    "img": "solar-farm",
+    "label": "BY 2030, IF EVERY PROJECT IS BUILT"
+   },
+   "word": "thirty-five",
+   "t1": 337.14,
+   "dur": 4.09
+  },
+  {
+   "id": "S100",
+   "beat": 7,
+   "t0": 337.14,
+   "recipe": "type",
+   "args": {
+    "text": "IF EVERY PROJECT IS BUILT",
+    "img": "texas-plains"
+   },
+   "word": "if",
+   "t1": 340.08,
+   "dur": 2.94
+  },
+  {
+   "id": "S101",
+   "beat": 7,
+   "t0": 340.08,
+   "recipe": "type",
+   "args": {
+    "text": "THE COST DOES NOT VANISH",
+    "img": "lake-mead"
+   },
+   "word": "The",
+   "t1": 342.28,
+   "dur": 2.2
+  },
+  {
+   "id": "S102",
+   "beat": 7,
+   "t0": 342.28,
+   "recipe": "wall",
+   "args": {
+    "text": "A WELL. A METER. A LUNGFUL OF AIR.",
+    "img": "home-night"
+   },
+   "word": "It",
+   "t1": 345.795,
+   "dur": 3.515
+  },
+  {
+   "id": "S103",
+   "beat": 8,
+   "t0": 345.795,
+   "recipe": "chapter",
+   "args": {
+    "num": "06",
+    "title": "THE FIX?",
+    "img": "solar-farm"
+   },
+   "word": "So",
+   "t1": 348.2,
+   "dur": 2.405
+  },
+  {
+   "id": "S104",
+   "beat": 8,
+   "t0": 348.2,
+   "recipe": "zoom_crop",
+   "args": {
+    "img": "ai-accelerator",
+    "kicker": "GOOGLE, MARCH 24, 2026",
+    "text": "TURBOQUANT"
+   },
+   "word": "In",
+   "t1": 350.92,
+   "dur": 2.72
+  },
+  {
+   "id": "S105",
+   "beat": 8,
+   "t0": 350.92,
+   "recipe": "big_num",
+   "args": {
+    "num": "6",
+    "unit": "X LESS MEMORY",
+    "img": "dram-module",
+    "label": "IN TESTED LANGUAGE MODELS"
+   },
+   "word": "a",
+   "t1": 356.0,
+   "dur": 5.08
+  },
+  {
+   "id": "S106",
+   "beat": 8,
+   "t0": 356.0,
+   "recipe": "line",
+   "args": {
+    "series": "dram_price_after",
+    "label": "MEMORY STOCKS FELL, PRICES EASED",
+    "img": "ram-pile"
+   },
+   "word": "Memory",
+   "t1": 359.66,
+   "dur": 3.66
+  },
+  {
+   "id": "S107",
+   "beat": 8,
+   "t0": 359.66,
+   "recipe": "type",
+   "args": {
+    "text": "BUT STILL HIGH",
+    "img": "circuit-board"
+   },
+   "word": "though",
+   "t1": 361.32,
+   "dur": 1.66
+  },
+  {
+   "id": "S108",
+   "beat": 8,
+   "t0": 361.32,
+   "recipe": "big_num",
+   "args": {
+    "num": "9.3",
+    "unit": "BILLION DOLLARS",
+    "img": "construction",
+    "label": "MICRON NEW MEMORY FAB, JULY 2026"
+   },
+   "word": "In",
+   "t1": 366.84,
+   "dur": 5.52
+  },
+  {
+   "id": "S109",
+   "beat": 8,
+   "t0": 366.84,
+   "recipe": "photo_pan",
+   "args": {
+    "img": "tsmc-fab14",
+    "kicker": "FIRST OUTPUT",
+    "text": "Q3 2028"
+   },
+   "word": "It",
+   "t1": 371.6,
+   "dur": 4.76
+  },
+  {
+   "id": "S110",
+   "beat": 8,
+   "t0": 371.6,
+   "recipe": "photo_split",
+   "args": {
+    "img": "solar-farm,battery-storage,wind-farm",
+    "text": "SOLAR AND BATTERIES TOO"
+   },
+   "word": "Meanwhile,",
+   "t1": 375.3,
+   "dur": 3.7
+  },
+  {
+   "id": "S111",
+   "beat": 8,
+   "t0": 375.3,
+   "recipe": "type",
+   "args": {
+    "text": "SOLAR: LOWEST COST IN HISTORY",
+    "img": "solar-farm"
+   },
+   "word": "and",
+   "t1": 378.96,
+   "dur": 3.66
+  },
+  {
+   "id": "S112",
+   "beat": 8,
+   "t0": 378.96,
+   "recipe": "type",
+   "args": {
+    "text": "CHEAPER ANSWERS GET ASKED MORE",
+    "img": "gpu-workstation"
+   },
+   "word": "But",
+   "t1": 384.12,
+   "dur": 5.16
+  },
+  {
+   "id": "S113",
+   "beat": 8,
+   "t0": 384.12,
+   "recipe": "line",
+   "args": {
+    "series": "agent_spend",
+    "label": "OPENAI RESEARCHERS' CODING-AGENT USE",
+    "img": "gpu-workstation"
+   },
+   "word": "Epoch",
+   "t1": 388.91,
+   "dur": 4.79
+  },
+  {
+   "id": "S114",
+   "beat": 8,
+   "t0": 388.91,
+   "recipe": "big_num",
+   "args": {
+    "num": "2",
+    "unit": "X ABOUT EVERY MONTH",
+    "img": "server-racks",
+    "label": "DOUBLING ROUGHLY"
+   },
+   "word": "doubling",
+   "t1": 391.32,
+   "dur": 2.41
+  },
+  {
+   "id": "S115",
+   "beat": 8,
+   "t0": 391.32,
+   "recipe": "type",
+   "args": {
+    "text": "CHEAPER PER ANSWER. MORE ANSWERS.",
+    "img": "server-racks"
+   },
+   "word": "Cheaper",
+   "t1": 394.333,
+   "dur": 3.013
+  },
+  {
+   "id": "S116",
+   "beat": 9,
+   "t0": 394.333,
+   "recipe": "photo_push",
+   "args": {
+    "img": "nasa-iss-night",
+    "kicker": "THE BUILDING",
+    "text": "STILL ANSWERING"
+   },
+   "word": "So",
+   "t1": 399.64,
+   "dur": 5.307
+  },
+  {
+   "id": "S117",
+   "beat": 9,
+   "t0": 399.64,
+   "recipe": "wall",
+   "args": {
+    "text": "POWER. CHIPS. MEMORY. WATER.",
+    "img": "nasa-earth-night"
+   },
+   "word": "It",
+   "t1": 402.53,
+   "dur": 2.89
+  },
+  {
+   "id": "S118",
+   "beat": 9,
+   "t0": 402.53,
+   "recipe": "type",
+   "args": {
+    "text": "WHO PAYS?",
+    "img": "home-night"
+   },
+   "word": "The",
+   "t1": 407.14,
+   "dur": 4.61
+  },
+  {
+   "id": "S119",
+   "beat": 9,
+   "t0": 407.14,
+   "recipe": "end",
+   "args": {
+    "text": "THE HUNGRY MACHINE",
+    "kicker": "SOURCES IN THE DESCRIPTION",
+    "img": "memphis"
+   },
+   "word": "pays.",
+   "t1": 411.34,
+   "dur": 4.2
+  },
+  {
+   "id": "S120",
+   "beat": 9,
+   "t0": 411.34,
+   "recipe": "credits",
+   "args": {
+    "dt": "4.2",
+    "text": "PHOTO CREDITS AND SOURCES",
+    "img": "nasa-earth-night"
+   },
+   "word": "pays.",
+   "t1": 415.08,
+   "dur": 3.74
+  }
+ ]
+}

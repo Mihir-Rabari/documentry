@@ -1,0 +1,5666 @@
+[
+ {
+  "text": "Every",
+  "start": 0.52,
+  "end": 0.53,
+  "matched": true
+ },
+ {
+  "text": "time",
+  "start": 0.53,
+  "end": 0.95,
+  "matched": true
+ },
+ {
+  "text": "you",
+  "start": 0.95,
+  "end": 1.26,
+  "matched": true
+ },
+ {
+  "text": "ask",
+  "start": 1.27,
+  "end": 1.59,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 1.59,
+  "end": 1.61,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 1.61,
+  "end": 1.86,
+  "matched": false
+ },
+ {
+  "text": "a",
+  "start": 1.86,
+  "end": 2.11,
+  "matched": false
+ },
+ {
+  "text": "question,",
+  "start": 2.11,
+  "end": 3.14,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 3.2,
+  "end": 3.21,
+  "matched": true
+ },
+ {
+  "text": "building",
+  "start": 3.21,
+  "end": 3.76,
+  "matched": true
+ },
+ {
+  "text": "answers.",
+  "start": 3.84,
+  "end": 4.86,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 4.86,
+  "end": 5.03,
+  "matched": true
+ },
+ {
+  "text": "feels",
+  "start": 5.38,
+  "end": 5.47,
+  "matched": true
+ },
+ {
+  "text": "like",
+  "start": 5.47,
+  "end": 5.82,
+  "matched": true
+ },
+ {
+  "text": "nothing.",
+  "start": 5.82,
+  "end": 6.47,
+  "matched": true
+ },
+ {
+  "text": "But",
+  "start": 6.66,
+  "end": 6.83,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 6.83,
+  "end": 6.97,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 6.97,
+  "end": 7.15,
+  "matched": true
+ },
+ {
+  "text": "summer",
+  "start": 7.28,
+  "end": 7.61,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 7.61,
+  "end": 7.74,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 7.74,
+  "end": 8.06,
+  "matched": false
+ },
+ {
+  "text": "twenty-four,",
+  "start": 8.06,
+  "end": 8.68,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 8.7,
+  "end": 8.76,
+  "matched": true
+ },
+ {
+  "text": "company",
+  "start": 8.76,
+  "end": 9.29,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 9.29,
+  "end": 9.65,
+  "matched": true
+ },
+ {
+  "text": "Memphis",
+  "start": 9.65,
+  "end": 10.1,
+  "matched": true
+ },
+ {
+  "text": "built",
+  "start": 10.1,
+  "end": 10.52,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 10.52,
+  "end": 10.71,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 10.78,
+  "end": 10.96,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 10.96,
+  "end": 11.05,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 11.48,
+  "end": 11.72,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 11.72,
+  "end": 12.0,
+  "matched": true
+ },
+ {
+  "text": "twenty-two",
+  "start": 12.0,
+  "end": 12.94,
+  "matched": true
+ },
+ {
+  "text": "days.",
+  "start": 12.94,
+  "end": 13.66,
+  "matched": true
+ },
+ {
+  "text": "That",
+  "start": 13.66,
+  "end": 13.97,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 13.97,
+  "end": 14.18,
+  "matched": true
+ },
+ {
+  "text": "under",
+  "start": 14.18,
+  "end": 14.51,
+  "matched": true
+ },
+ {
+  "text": "four",
+  "start": 14.51,
+  "end": 14.82,
+  "matched": true
+ },
+ {
+  "text": "months.",
+  "start": 14.82,
+  "end": 15.56,
+  "matched": true
+ },
+ {
+  "text": "At",
+  "start": 15.56,
+  "end": 15.71,
+  "matched": true
+ },
+ {
+  "text": "full",
+  "start": 15.71,
+  "end": 16.08,
+  "matched": true
+ },
+ {
+  "text": "power",
+  "start": 16.08,
+  "end": 16.54,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 16.54,
+  "end": 16.69,
+  "matched": true
+ },
+ {
+  "text": "draws",
+  "start": 16.69,
+  "end": 17.07,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 17.07,
+  "end": 17.14,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 17.14,
+  "end": 17.67,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 17.67,
+  "end": 17.85,
+  "matched": true
+ },
+ {
+  "text": "fifty",
+  "start": 17.98,
+  "end": 18.27,
+  "matched": true
+ },
+ {
+  "text": "megawatts,",
+  "start": 18.27,
+  "end": 19.09,
+  "matched": true
+ },
+ {
+  "text": "enough",
+  "start": 19.09,
+  "end": 19.54,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 19.54,
+  "end": 19.76,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 19.76,
+  "end": 19.83,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 19.83,
+  "end": 20.36,
+  "matched": true
+ },
+ {
+  "text": "thousand",
+  "start": 20.36,
+  "end": 20.97,
+  "matched": true
+ },
+ {
+  "text": "homes.",
+  "start": 20.97,
+  "end": 21.68,
+  "matched": true
+ },
+ {
+  "text": "Its",
+  "start": 21.68,
+  "end": 21.94,
+  "matched": true
+ },
+ {
+  "text": "bigger",
+  "start": 22.2,
+  "end": 22.46,
+  "matched": true
+ },
+ {
+  "text": "sibling",
+  "start": 22.48,
+  "end": 23.07,
+  "matched": true
+ },
+ {
+  "text": "runs",
+  "start": 23.07,
+  "end": 23.29,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 23.48,
+  "end": 23.59,
+  "matched": true
+ },
+ {
+  "text": "fifty-nine",
+  "start": 23.59,
+  "end": 24.45,
+  "matched": true
+ },
+ {
+  "text": "gas",
+  "start": 24.45,
+  "end": 24.57,
+  "matched": true
+ },
+ {
+  "text": "generators.",
+  "start": 24.88,
+  "end": 25.9,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 25.9,
+  "end": 26.06,
+  "matched": true
+ },
+ {
+  "text": "January,",
+  "start": 26.42,
+  "end": 26.78,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 26.78,
+  "end": 27.02,
+  "matched": true
+ },
+ {
+  "text": "E",
+  "start": 27.02,
+  "end": 27.07,
+  "matched": false
+ },
+ {
+  "text": "P",
+  "start": 27.02,
+  "end": 27.51,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 27.51,
+  "end": 27.9,
+  "matched": false
+ },
+ {
+  "text": "ruled",
+  "start": 27.9,
+  "end": 28.19,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 28.32,
+  "end": 28.62,
+  "matched": true
+ },
+ {
+  "text": "even",
+  "start": 28.62,
+  "end": 28.79,
+  "matched": true
+ },
+ {
+  "text": "temporary",
+  "start": 29.1,
+  "end": 29.66,
+  "matched": true
+ },
+ {
+  "text": "ones",
+  "start": 29.66,
+  "end": 29.98,
+  "matched": true
+ },
+ {
+  "text": "need",
+  "start": 29.98,
+  "end": 30.3,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 30.3,
+  "end": 30.35,
+  "matched": true
+ },
+ {
+  "text": "air",
+  "start": 30.69,
+  "end": 30.7,
+  "matched": true
+ },
+ {
+  "text": "permit.",
+  "start": 30.7,
+  "end": 31.46,
+  "matched": true
+ },
+ {
+  "text": "This",
+  "start": 31.46,
+  "end": 31.78,
+  "matched": true
+ },
+ {
+  "text": "film",
+  "start": 31.98,
+  "end": 32.1,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 32.1,
+  "end": 32.23,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 32.26,
+  "end": 32.65,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 32.65,
+  "end": 32.89,
+  "matched": true
+ },
+ {
+  "text": "bill",
+  "start": 32.89,
+  "end": 33.07,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 33.26,
+  "end": 33.45,
+  "matched": true
+ },
+ {
+  "text": "intelligence.",
+  "start": 33.45,
+  "end": 34.58,
+  "matched": true
+ },
+ {
+  "text": "Not",
+  "start": 34.66,
+  "end": 34.93,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 34.93,
+  "end": 35.16,
+  "matched": true
+ },
+ {
+  "text": "dollars.",
+  "start": 35.16,
+  "end": 36.22,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 36.25,
+  "end": 36.39,
+  "matched": true
+ },
+ {
+  "text": "watts,",
+  "start": 36.48,
+  "end": 37.27,
+  "matched": true
+ },
+ {
+  "text": "wafers,",
+  "start": 37.27,
+  "end": 38.2,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 38.2,
+  "end": 38.55,
+  "matched": true
+ },
+ {
+  "text": "water.",
+  "start": 38.55,
+  "end": 39.6,
+  "matched": true
+ },
+ {
+  "text": "This",
+  "start": 39.6,
+  "end": 40.12,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 40.12,
+  "end": 40.36,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 40.36,
+  "end": 40.74,
+  "matched": true
+ },
+ {
+  "text": "Hungry",
+  "start": 40.74,
+  "end": 41.51,
+  "matched": true
+ },
+ {
+  "text": "Machine.",
+  "start": 41.51,
+  "end": 42.84,
+  "matched": true
+ },
+ {
+  "text": "Epoch",
+  "start": 42.84,
+  "end": 43.36,
+  "matched": false
+ },
+ {
+  "text": "AI",
+  "start": 43.36,
+  "end": 43.56,
+  "matched": true
+ },
+ {
+  "text": "tracks",
+  "start": 43.56,
+  "end": 44.04,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 44.04,
+  "end": 44.28,
+  "matched": true
+ },
+ {
+  "text": "biggest",
+  "start": 44.28,
+  "end": 44.84,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 44.84,
+  "end": 45.14,
+  "matched": true
+ },
+ {
+  "text": "data",
+  "start": 45.26,
+  "end": 45.48,
+  "matched": true
+ },
+ {
+  "text": "centers",
+  "start": 45.48,
+  "end": 45.72,
+  "matched": true
+ },
+ {
+  "text": "using",
+  "start": 46.04,
+  "end": 46.44,
+  "matched": true
+ },
+ {
+  "text": "satellite",
+  "start": 46.44,
+  "end": 47.15,
+  "matched": true
+ },
+ {
+  "text": "images,",
+  "start": 47.15,
+  "end": 47.77,
+  "matched": true
+ },
+ {
+  "text": "permits,",
+  "start": 47.86,
+  "end": 48.56,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 48.56,
+  "end": 48.6,
+  "matched": true
+ },
+ {
+  "text": "public",
+  "start": 48.6,
+  "end": 49.04,
+  "matched": true
+ },
+ {
+  "text": "filings.",
+  "start": 49.6,
+  "end": 50.08,
+  "matched": true
+ },
+ {
+  "text": "Right",
+  "start": 50.08,
+  "end": 50.6,
+  "matched": true
+ },
+ {
+  "text": "now",
+  "start": 50.6,
+  "end": 50.85,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 50.88,
+  "end": 51.04,
+  "matched": true
+ },
+ {
+  "text": "lists",
+  "start": 51.04,
+  "end": 51.44,
+  "matched": true
+ },
+ {
+  "text": "ninety-nine",
+  "start": 51.44,
+  "end": 52.32,
+  "matched": true
+ },
+ {
+  "text": "sites.",
+  "start": 52.32,
+  "end": 52.97,
+  "matched": true
+ },
+ {
+  "text": "Add",
+  "start": 52.97,
+  "end": 53.2,
+  "matched": false
+ },
+ {
+  "text": "up",
+  "start": 53.2,
+  "end": 53.33,
+  "matched": true
+ },
+ {
+  "text": "their",
+  "start": 53.52,
+  "end": 53.67,
+  "matched": true
+ },
+ {
+  "text": "power",
+  "start": 53.67,
+  "end": 54.14,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 54.14,
+  "end": 54.33,
+  "matched": true
+ },
+ {
+  "text": "you",
+  "start": 54.33,
+  "end": 54.54,
+  "matched": true
+ },
+ {
+  "text": "get",
+  "start": 54.54,
+  "end": 54.61,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 54.8,
+  "end": 55.08,
+  "matched": true
+ },
+ {
+  "text": "fifteen",
+  "start": 55.08,
+  "end": 55.56,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 55.56,
+  "end": 55.76,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 55.76,
+  "end": 55.82,
+  "matched": true
+ },
+ {
+  "text": "half",
+  "start": 55.82,
+  "end": 55.89,
+  "matched": true
+ },
+ {
+  "text": "gigawatts.",
+  "start": 56.2,
+  "end": 57.0,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 57.0,
+  "end": 57.23,
+  "matched": true
+ },
+ {
+  "text": "largest,",
+  "start": 57.52,
+  "end": 57.92,
+  "matched": true
+ },
+ {
+  "text": "Colossus",
+  "start": 57.92,
+  "end": 58.54,
+  "matched": true
+ },
+ {
+  "text": "2",
+  "start": 58.54,
+  "end": 58.8,
+  "matched": false
+ },
+ {
+  "text": "on",
+  "start": 58.8,
+  "end": 58.84,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 58.84,
+  "end": 59.07,
+  "matched": true
+ },
+ {
+  "text": "edge",
+  "start": 59.07,
+  "end": 59.29,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 59.42,
+  "end": 59.53,
+  "matched": true
+ },
+ {
+  "text": "Memphis,",
+  "start": 59.53,
+  "end": 60.22,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 60.22,
+  "end": 60.37,
+  "matched": true
+ },
+ {
+  "text": "rated",
+  "start": 60.37,
+  "end": 60.76,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 60.76,
+  "end": 60.91,
+  "matched": true
+ },
+ {
+  "text": "twelve",
+  "start": 60.91,
+  "end": 61.38,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 61.38,
+  "end": 61.92,
+  "matched": true
+ },
+ {
+  "text": "megawatts.",
+  "start": 62.02,
+  "end": 62.96,
+  "matched": true
+ },
+ {
+  "text": "Amazon's",
+  "start": 63.46,
+  "end": 63.62,
+  "matched": true
+ },
+ {
+  "text": "campus",
+  "start": 63.62,
+  "end": 64.12,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 64.12,
+  "end": 64.24,
+  "matched": true
+ },
+ {
+  "text": "Indiana",
+  "start": 64.28,
+  "end": 64.86,
+  "matched": true
+ },
+ {
+  "text": "has",
+  "start": 64.86,
+  "end": 65.11,
+  "matched": true
+ },
+ {
+  "text": "seven",
+  "start": 65.11,
+  "end": 65.52,
+  "matched": true
+ },
+ {
+  "text": "buildings",
+  "start": 65.52,
+  "end": 66.27,
+  "matched": true
+ },
+ {
+  "text": "finished",
+  "start": 66.27,
+  "end": 66.94,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 66.94,
+  "end": 67.19,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 67.19,
+  "end": 67.4,
+  "matched": true
+ },
+ {
+  "text": "thirty",
+  "start": 67.75,
+  "end": 68.1,
+  "matched": true
+ },
+ {
+  "text": "planned,",
+  "start": 68.1,
+  "end": 68.92,
+  "matched": true
+ },
+ {
+  "text": "headed",
+  "start": 68.92,
+  "end": 69.04,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 69.04,
+  "end": 69.29,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 69.29,
+  "end": 69.56,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 69.56,
+  "end": 69.96,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 69.96,
+  "end": 70.21,
+  "matched": true
+ },
+ {
+  "text": "gigawatts.",
+  "start": 70.21,
+  "end": 71.24,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 71.24,
+  "end": 71.48,
+  "matched": true
+ },
+ {
+  "text": "United",
+  "start": 71.76,
+  "end": 71.95,
+  "matched": true
+ },
+ {
+  "text": "States",
+  "start": 71.95,
+  "end": 72.42,
+  "matched": true
+ },
+ {
+  "text": "holds",
+  "start": 72.42,
+  "end": 72.82,
+  "matched": true
+ },
+ {
+  "text": "twelve",
+  "start": 72.82,
+  "end": 73.29,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 73.29,
+  "end": 73.69,
+  "matched": true
+ },
+ {
+  "text": "nine",
+  "start": 73.69,
+  "end": 74.01,
+  "matched": true
+ },
+ {
+  "text": "gigawatts",
+  "start": 74.01,
+  "end": 74.72,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 74.72,
+  "end": 74.88,
+  "matched": true
+ },
+ {
+  "text": "that.",
+  "start": 74.88,
+  "end": 75.48,
+  "matched": true
+ },
+ {
+  "text": "Malaysia",
+  "start": 76.0,
+  "end": 76.15,
+  "matched": true
+ },
+ {
+  "text": "has",
+  "start": 76.15,
+  "end": 76.4,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 76.4,
+  "end": 76.65,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 76.65,
+  "end": 77.07,
+  "matched": true
+ },
+ {
+  "text": "two,",
+  "start": 77.07,
+  "end": 77.47,
+  "matched": true
+ },
+ {
+  "text": "China",
+  "start": 77.48,
+  "end": 77.77,
+  "matched": true
+ },
+ {
+  "text": "under",
+  "start": 77.9,
+  "end": 78.32,
+  "matched": true
+ },
+ {
+  "text": "one.",
+  "start": 78.32,
+  "end": 78.84,
+  "matched": true
+ },
+ {
+  "text": "Epoch",
+  "start": 78.84,
+  "end": 79.36,
+  "matched": false
+ },
+ {
+  "text": "prices",
+  "start": 79.36,
+  "end": 79.67,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 79.68,
+  "end": 79.91,
+  "matched": true
+ },
+ {
+  "text": "ninety-nine",
+  "start": 79.91,
+  "end": 80.76,
+  "matched": true
+ },
+ {
+  "text": "sites",
+  "start": 80.76,
+  "end": 81.13,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 81.26,
+  "end": 81.3,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 81.3,
+  "end": 81.69,
+  "matched": true
+ },
+ {
+  "text": "five",
+  "start": 81.69,
+  "end": 81.73,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 82.04,
+  "end": 82.55,
+  "matched": true
+ },
+ {
+  "text": "eighty-five",
+  "start": 82.55,
+  "end": 83.28,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 83.63,
+  "end": 83.95,
+  "matched": true
+ },
+ {
+  "text": "dollars.",
+  "start": 83.95,
+  "end": 84.84,
+  "matched": true
+ },
+ {
+  "text": "Inside",
+  "start": 84.84,
+  "end": 85.36,
+  "matched": true
+ },
+ {
+  "text": "them",
+  "start": 85.36,
+  "end": 85.65,
+  "matched": true
+ },
+ {
+  "text": "sits",
+  "start": 85.65,
+  "end": 85.97,
+  "matched": true
+ },
+ {
+  "text": "sixteen",
+  "start": 85.97,
+  "end": 86.45,
+  "matched": true
+ },
+ {
+  "text": "million",
+  "start": 86.64,
+  "end": 87.11,
+  "matched": true
+ },
+ {
+  "text": "chips'",
+  "start": 87.11,
+  "end": 87.52,
+  "matched": true
+ },
+ {
+  "text": "worth",
+  "start": 87.52,
+  "end": 87.73,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 88.04,
+  "end": 88.09,
+  "matched": true
+ },
+ {
+  "text": "compute,",
+  "start": 88.09,
+  "end": 88.82,
+  "matched": true
+ },
+ {
+  "text": "counted",
+  "start": 88.82,
+  "end": 89.27,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 89.27,
+  "end": 89.63,
+  "matched": true
+ },
+ {
+  "text": "Nvidia",
+  "start": 89.63,
+  "end": 90.04,
+  "matched": true
+ },
+ {
+  "text": "H",
+  "start": 90.04,
+  "end": 90.065,
+  "matched": false
+ },
+ {
+  "text": "one",
+  "start": 90.065,
+  "end": 90.09,
+  "matched": false
+ },
+ {
+  "text": "hundred",
+  "start": 90.065,
+  "end": 90.85,
+  "matched": true
+ },
+ {
+  "text": "equivalents.",
+  "start": 90.85,
+  "end": 92.08,
+  "matched": true
+ },
+ {
+  "text": "New",
+  "start": 92.08,
+  "end": 92.32,
+  "matched": true
+ },
+ {
+  "text": "capacity",
+  "start": 92.6,
+  "end": 92.97,
+  "matched": true
+ },
+ {
+  "text": "added",
+  "start": 92.97,
+  "end": 93.36,
+  "matched": true
+ },
+ {
+  "text": "each",
+  "start": 93.4,
+  "end": 93.69,
+  "matched": true
+ },
+ {
+  "text": "quarter",
+  "start": 93.69,
+  "end": 94.26,
+  "matched": true
+ },
+ {
+  "text": "has",
+  "start": 94.26,
+  "end": 94.37,
+  "matched": true
+ },
+ {
+  "text": "doubled",
+  "start": 94.5,
+  "end": 94.97,
+  "matched": true
+ },
+ {
+  "text": "roughly",
+  "start": 95.28,
+  "end": 95.64,
+  "matched": true
+ },
+ {
+  "text": "every",
+  "start": 95.64,
+  "end": 96.04,
+  "matched": true
+ },
+ {
+  "text": "nine",
+  "start": 96.04,
+  "end": 96.36,
+  "matched": true
+ },
+ {
+  "text": "months.",
+  "start": 96.36,
+  "end": 97.16,
+  "matched": true
+ },
+ {
+  "text": "That",
+  "start": 97.16,
+  "end": 97.5,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 97.5,
+  "end": 97.68,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 97.68,
+  "end": 97.92,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 97.92,
+  "end": 98.17,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 98.17,
+  "end": 98.25,
+  "matched": true
+ },
+ {
+  "text": "half",
+  "start": 98.25,
+  "end": 98.59,
+  "matched": true
+ },
+ {
+  "text": "times",
+  "start": 98.59,
+  "end": 99.01,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 99.01,
+  "end": 99.09,
+  "matched": true
+ },
+ {
+  "text": "year.",
+  "start": 99.09,
+  "end": 99.73,
+  "matched": true
+ },
+ {
+  "text": "One",
+  "start": 99.74,
+  "end": 99.98,
+  "matched": true
+ },
+ {
+  "text": "lab,",
+  "start": 100.22,
+  "end": 100.38,
+  "matched": true
+ },
+ {
+  "text": "Anthropic,",
+  "start": 100.38,
+  "end": 101.26,
+  "matched": true
+ },
+ {
+  "text": "spent",
+  "start": 101.26,
+  "end": 101.66,
+  "matched": true
+ },
+ {
+  "text": "nearly",
+  "start": 101.66,
+  "end": 102.03,
+  "matched": true
+ },
+ {
+  "text": "ten",
+  "start": 102.16,
+  "end": 102.38,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 102.38,
+  "end": 102.62,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 102.94,
+  "end": 103.5,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 103.5,
+  "end": 103.66,
+  "matched": true
+ },
+ {
+  "text": "compute",
+  "start": 103.66,
+  "end": 104.17,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 104.17,
+  "end": 104.35,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 104.35,
+  "end": 104.53,
+  "matched": true
+ },
+ {
+  "text": "single",
+  "start": 104.53,
+  "end": 104.94,
+  "matched": true
+ },
+ {
+  "text": "quarter,",
+  "start": 104.94,
+  "end": 105.58,
+  "matched": true
+ },
+ {
+  "text": "up",
+  "start": 105.66,
+  "end": 105.88,
+  "matched": true
+ },
+ {
+  "text": "from",
+  "start": 105.88,
+  "end": 106.19,
+  "matched": true
+ },
+ {
+  "text": "four",
+  "start": 106.4,
+  "end": 106.5,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 106.5,
+  "end": 107.05,
+  "matched": true
+ },
+ {
+  "text": "thirty-three",
+  "start": 107.05,
+  "end": 107.98,
+  "matched": true
+ },
+ {
+  "text": "million",
+  "start": 107.98,
+  "end": 108.53,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 108.53,
+  "end": 108.76,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 109.08,
+  "end": 109.23,
+  "matched": true
+ },
+ {
+  "text": "all",
+  "start": 109.23,
+  "end": 109.46,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 109.46,
+  "end": 109.61,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 109.61,
+  "end": 110.08,
+  "matched": true
+ },
+ {
+  "text": "twenty-three.",
+  "start": 110.08,
+  "end": 111.32,
+  "matched": true
+ },
+ {
+  "text": "Now",
+  "start": 111.32,
+  "end": 111.6,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 111.84,
+  "end": 111.88,
+  "matched": true
+ },
+ {
+  "text": "honest",
+  "start": 111.88,
+  "end": 112.43,
+  "matched": true
+ },
+ {
+  "text": "number.",
+  "start": 112.43,
+  "end": 113.28,
+  "matched": true
+ },
+ {
+  "text": "Run",
+  "start": 113.28,
+  "end": 113.5,
+  "matched": true
+ },
+ {
+  "text": "all",
+  "start": 113.5,
+  "end": 113.8,
+  "matched": true
+ },
+ {
+  "text": "ninety-nine",
+  "start": 113.8,
+  "end": 114.54,
+  "matched": true
+ },
+ {
+  "text": "sites",
+  "start": 114.54,
+  "end": 114.89,
+  "matched": true
+ },
+ {
+  "text": "flat",
+  "start": 115.08,
+  "end": 115.21,
+  "matched": true
+ },
+ {
+  "text": "out",
+  "start": 115.21,
+  "end": 115.43,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 115.43,
+  "end": 115.57,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 115.7,
+  "end": 115.72,
+  "matched": true
+ },
+ {
+  "text": "year",
+  "start": 115.72,
+  "end": 116.16,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 116.16,
+  "end": 116.17,
+  "matched": true
+ },
+ {
+  "text": "you",
+  "start": 116.48,
+  "end": 116.61,
+  "matched": true
+ },
+ {
+  "text": "use",
+  "start": 116.61,
+  "end": 116.83,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 116.83,
+  "end": 117.2,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 117.2,
+  "end": 117.42,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 117.42,
+  "end": 117.72,
+  "matched": true
+ },
+ {
+  "text": "thirty-five",
+  "start": 118.07,
+  "end": 118.85,
+  "matched": true
+ },
+ {
+  "text": "terawatt-hours.",
+  "start": 118.9,
+  "end": 119.64,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 120.4,
+  "end": 120.6,
+  "matched": true
+ },
+ {
+  "text": "world",
+  "start": 120.92,
+  "end": 120.94,
+  "matched": true
+ },
+ {
+  "text": "generated",
+  "start": 120.94,
+  "end": 121.56,
+  "matched": true
+ },
+ {
+  "text": "thirty-one",
+  "start": 121.56,
+  "end": 122.23,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 122.23,
+  "end": 122.57,
+  "matched": true
+ },
+ {
+  "text": "eight",
+  "start": 122.57,
+  "end": 122.91,
+  "matched": true
+ },
+ {
+  "text": "trillion",
+  "start": 122.91,
+  "end": 123.29,
+  "matched": true
+ },
+ {
+  "text": "kilowatt-hours",
+  "start": 123.6,
+  "end": 123.99,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 124.33,
+  "end": 124.46,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 124.46,
+  "end": 124.83,
+  "matched": true
+ },
+ {
+  "text": "twenty-five.",
+  "start": 125.19,
+  "end": 126.48,
+  "matched": true
+ },
+ {
+  "text": "That",
+  "start": 126.48,
+  "end": 126.85,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 127.0,
+  "end": 127.03,
+  "matched": true
+ },
+ {
+  "text": "under",
+  "start": 127.03,
+  "end": 127.49,
+  "matched": true
+ },
+ {
+  "text": "half",
+  "start": 127.49,
+  "end": 127.86,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 127.86,
+  "end": 127.95,
+  "matched": true
+ },
+ {
+  "text": "percent.",
+  "start": 127.95,
+  "end": 128.77,
+  "matched": true
+ },
+ {
+  "text": "So",
+  "start": 128.77,
+  "end": 128.96,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 128.96,
+  "end": 129.32,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 129.32,
+  "end": 129.37,
+  "matched": true
+ },
+ {
+  "text": "small",
+  "start": 129.68,
+  "end": 129.96,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 129.96,
+  "end": 130.14,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 130.14,
+  "end": 130.41,
+  "matched": true
+ },
+ {
+  "text": "world.",
+  "start": 130.41,
+  "end": 130.93,
+  "matched": true
+ },
+ {
+  "text": "And",
+  "start": 131.27,
+  "end": 131.32,
+  "matched": true
+ },
+ {
+  "text": "huge",
+  "start": 131.32,
+  "end": 131.69,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 131.69,
+  "end": 131.87,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 131.87,
+  "end": 132.14,
+  "matched": true
+ },
+ {
+  "text": "place.",
+  "start": 132.14,
+  "end": 132.7,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 133.0,
+  "end": 133.22,
+  "matched": true
+ },
+ {
+  "text": "International",
+  "start": 133.52,
+  "end": 134.21,
+  "matched": true
+ },
+ {
+  "text": "Energy",
+  "start": 134.21,
+  "end": 134.61,
+  "matched": true
+ },
+ {
+  "text": "Agency",
+  "start": 134.8,
+  "end": 135.11,
+  "matched": true
+ },
+ {
+  "text": "counted",
+  "start": 135.11,
+  "end": 135.64,
+  "matched": true
+ },
+ {
+  "text": "four",
+  "start": 135.64,
+  "end": 135.89,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 136.2,
+  "end": 136.47,
+  "matched": true
+ },
+ {
+  "text": "fifteen",
+  "start": 136.47,
+  "end": 137.0,
+  "matched": true
+ },
+ {
+  "text": "terawatt-hours",
+  "start": 137.0,
+  "end": 137.45,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 138.02,
+  "end": 138.19,
+  "matched": true
+ },
+ {
+  "text": "every",
+  "start": 138.19,
+  "end": 138.56,
+  "matched": true
+ },
+ {
+  "text": "data",
+  "start": 138.57,
+  "end": 138.96,
+  "matched": true
+ },
+ {
+  "text": "center",
+  "start": 138.96,
+  "end": 139.48,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 139.48,
+  "end": 139.61,
+  "matched": true
+ },
+ {
+  "text": "Earth",
+  "start": 139.61,
+  "end": 140.02,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 140.02,
+  "end": 140.18,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 140.18,
+  "end": 140.57,
+  "matched": true
+ },
+ {
+  "text": "twenty-four.",
+  "start": 140.76,
+  "end": 141.72,
+  "matched": true
+ },
+ {
+  "text": "And",
+  "start": 141.72,
+  "end": 141.85,
+  "matched": true
+ },
+ {
+  "text": "burning",
+  "start": 142.16,
+  "end": 142.53,
+  "matched": true
+ },
+ {
+  "text": "fuel",
+  "start": 142.53,
+  "end": 142.85,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 142.85,
+  "end": 143.01,
+  "matched": true
+ },
+ {
+  "text": "make",
+  "start": 143.01,
+  "end": 143.33,
+  "matched": true
+ },
+ {
+  "text": "power",
+  "start": 143.33,
+  "end": 143.4,
+  "matched": true
+ },
+ {
+  "text": "wastes",
+  "start": 143.75,
+  "end": 144.23,
+  "matched": true
+ },
+ {
+  "text": "most",
+  "start": 144.23,
+  "end": 144.53,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 144.59,
+  "end": 144.8,
+  "matched": true
+ },
+ {
+  "text": "it.",
+  "start": 145.2,
+  "end": 145.8,
+  "matched": true
+ },
+ {
+  "text": "Nearly",
+  "start": 145.8,
+  "end": 146.32,
+  "matched": true
+ },
+ {
+  "text": "sixty",
+  "start": 146.32,
+  "end": 146.68,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 146.68,
+  "end": 147.24,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 147.24,
+  "end": 147.4,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 147.4,
+  "end": 147.64,
+  "matched": true
+ },
+ {
+  "text": "energy",
+  "start": 147.64,
+  "end": 148.09,
+  "matched": true
+ },
+ {
+  "text": "going",
+  "start": 148.22,
+  "end": 148.52,
+  "matched": true
+ },
+ {
+  "text": "into",
+  "start": 148.52,
+  "end": 148.69,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 149.0,
+  "end": 149.08,
+  "matched": true
+ },
+ {
+  "text": "American",
+  "start": 149.08,
+  "end": 149.72,
+  "matched": true
+ },
+ {
+  "text": "grid",
+  "start": 149.72,
+  "end": 150.04,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 150.04,
+  "end": 150.2,
+  "matched": true
+ },
+ {
+  "text": "lost",
+  "start": 150.2,
+  "end": 150.25,
+  "matched": true
+ },
+ {
+  "text": "before",
+  "start": 150.59,
+  "end": 151.0,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 151.0,
+  "end": 151.16,
+  "matched": true
+ },
+ {
+  "text": "arrives.",
+  "start": 151.16,
+  "end": 152.0,
+  "matched": true
+ },
+ {
+  "text": "When",
+  "start": 152.0,
+  "end": 152.28,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 152.28,
+  "end": 152.35,
+  "matched": true
+ },
+ {
+  "text": "utility",
+  "start": 152.52,
+  "end": 152.85,
+  "matched": true
+ },
+ {
+  "text": "upgrades",
+  "start": 152.85,
+  "end": 153.42,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 153.42,
+  "end": 153.61,
+  "matched": true
+ },
+ {
+  "text": "grid",
+  "start": 153.8,
+  "end": 153.91,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 153.91,
+  "end": 154.12,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 154.12,
+  "end": 154.29,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 154.42,
+  "end": 154.47,
+  "matched": true
+ },
+ {
+  "text": "them,",
+  "start": 154.47,
+  "end": 154.88,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 154.88,
+  "end": 154.89,
+  "matched": true
+ },
+ {
+  "text": "cost",
+  "start": 155.2,
+  "end": 155.38,
+  "matched": true
+ },
+ {
+  "text": "typically",
+  "start": 155.38,
+  "end": 156.02,
+  "matched": true
+ },
+ {
+  "text": "falls",
+  "start": 156.02,
+  "end": 156.38,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 156.38,
+  "end": 156.45,
+  "matched": true
+ },
+ {
+  "text": "homes",
+  "start": 156.79,
+  "end": 156.88,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 156.88,
+  "end": 157.2,
+  "matched": true
+ },
+ {
+  "text": "small",
+  "start": 157.2,
+  "end": 157.72,
+  "matched": true
+ },
+ {
+  "text": "businesses.",
+  "start": 157.72,
+  "end": 158.67,
+  "matched": true
+ },
+ {
+  "text": "So",
+  "start": 158.67,
+  "end": 158.81,
+  "matched": true
+ },
+ {
+  "text": "builders",
+  "start": 159.0,
+  "end": 159.5,
+  "matched": true
+ },
+ {
+  "text": "bring",
+  "start": 159.62,
+  "end": 159.96,
+  "matched": true
+ },
+ {
+  "text": "their",
+  "start": 159.96,
+  "end": 160.08,
+  "matched": true
+ },
+ {
+  "text": "own",
+  "start": 160.4,
+  "end": 160.65,
+  "matched": true
+ },
+ {
+  "text": "power.",
+  "start": 160.65,
+  "end": 161.4,
+  "matched": true
+ },
+ {
+  "text": "At",
+  "start": 161.4,
+  "end": 161.58,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 161.58,
+  "end": 161.92,
+  "matched": true
+ },
+ {
+  "text": "point,",
+  "start": 161.92,
+  "end": 162.48,
+  "matched": true
+ },
+ {
+  "text": "thirty-five",
+  "start": 162.48,
+  "end": 163.47,
+  "matched": true
+ },
+ {
+  "text": "portable",
+  "start": 163.47,
+  "end": 164.2,
+  "matched": true
+ },
+ {
+  "text": "turbines",
+  "start": 164.2,
+  "end": 164.93,
+  "matched": true
+ },
+ {
+  "text": "ran",
+  "start": 164.93,
+  "end": 165.16,
+  "matched": true
+ },
+ {
+  "text": "Colossus",
+  "start": 165.24,
+  "end": 165.83,
+  "matched": true
+ },
+ {
+  "text": "1.",
+  "start": 165.83,
+  "end": 166.52,
+  "matched": false
+ },
+ {
+  "text": "Turbines",
+  "start": 166.52,
+  "end": 167.08,
+  "matched": true
+ },
+ {
+  "text": "release",
+  "start": 167.08,
+  "end": 167.57,
+  "matched": true
+ },
+ {
+  "text": "nitrogen",
+  "start": 167.57,
+  "end": 168.13,
+  "matched": true
+ },
+ {
+  "text": "oxides,",
+  "start": 168.13,
+  "end": 168.69,
+  "matched": true
+ },
+ {
+  "text": "which",
+  "start": 168.69,
+  "end": 169.04,
+  "matched": true
+ },
+ {
+  "text": "cause",
+  "start": 169.04,
+  "end": 169.39,
+  "matched": true
+ },
+ {
+  "text": "asthma,",
+  "start": 169.39,
+  "end": 169.95,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 169.95,
+  "end": 170.16,
+  "matched": true
+ },
+ {
+  "text": "neighbors",
+  "start": 170.16,
+  "end": 170.8,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 170.8,
+  "end": 170.87,
+  "matched": true
+ },
+ {
+  "text": "few",
+  "start": 170.87,
+  "end": 170.97,
+  "matched": true
+ },
+ {
+  "text": "miles",
+  "start": 171.31,
+  "end": 171.43,
+  "matched": true
+ },
+ {
+  "text": "away",
+  "start": 171.54,
+  "end": 171.71,
+  "matched": true
+ },
+ {
+  "text": "say",
+  "start": 171.71,
+  "end": 172.0,
+  "matched": true
+ },
+ {
+  "text": "their",
+  "start": 172.0,
+  "end": 172.52,
+  "matched": true
+ },
+ {
+  "text": "air",
+  "start": 172.52,
+  "end": 172.78,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 172.8,
+  "end": 173.07,
+  "matched": true
+ },
+ {
+  "text": "already",
+  "start": 173.07,
+  "end": 173.61,
+  "matched": true
+ },
+ {
+  "text": "carrying",
+  "start": 173.8,
+  "end": 174.55,
+  "matched": true
+ },
+ {
+  "text": "too",
+  "start": 174.55,
+  "end": 174.84,
+  "matched": true
+ },
+ {
+  "text": "much.",
+  "start": 174.84,
+  "end": 175.56,
+  "matched": true
+ },
+ {
+  "text": "Power",
+  "start": 175.56,
+  "end": 176.08,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 176.08,
+  "end": 176.2,
+  "matched": true
+ },
+ {
+  "text": "only",
+  "start": 176.2,
+  "end": 176.57,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 176.57,
+  "end": 176.84,
+  "matched": true
+ },
+ {
+  "text": "start.",
+  "start": 176.84,
+  "end": 177.6,
+  "matched": true
+ },
+ {
+  "text": "Every",
+  "start": 177.6,
+  "end": 178.12,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 178.12,
+  "end": 178.25,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 178.25,
+  "end": 178.4,
+  "matched": true
+ },
+ {
+  "text": "those",
+  "start": 178.41,
+  "end": 178.82,
+  "matched": true
+ },
+ {
+  "text": "chips",
+  "start": 178.82,
+  "end": 179.21,
+  "matched": true
+ },
+ {
+  "text": "begins",
+  "start": 179.4,
+  "end": 179.72,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 179.72,
+  "end": 179.88,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 179.88,
+  "end": 179.9,
+  "matched": true
+ },
+ {
+  "text": "fab.",
+  "start": 180.02,
+  "end": 180.48,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 180.5,
+  "end": 180.68,
+  "matched": true
+ },
+ {
+  "text": "starts",
+  "start": 181.02,
+  "end": 181.22,
+  "matched": true
+ },
+ {
+  "text": "as",
+  "start": 181.22,
+  "end": 181.4,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 181.4,
+  "end": 181.49,
+  "matched": true
+ },
+ {
+  "text": "single",
+  "start": 181.49,
+  "end": 182.03,
+  "matched": true
+ },
+ {
+  "text": "disc",
+  "start": 182.03,
+  "end": 182.39,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 182.39,
+  "end": 182.57,
+  "matched": true
+ },
+ {
+  "text": "silicon.",
+  "start": 182.57,
+  "end": 183.38,
+  "matched": true
+ },
+ {
+  "text": "Then",
+  "start": 183.38,
+  "end": 183.74,
+  "matched": true
+ },
+ {
+  "text": "many",
+  "start": 183.74,
+  "end": 184.1,
+  "matched": true
+ },
+ {
+  "text": "steps,",
+  "start": 184.1,
+  "end": 184.53,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 184.54,
+  "end": 184.73,
+  "matched": true
+ },
+ {
+  "text": "air",
+  "start": 184.73,
+  "end": 184.94,
+  "matched": true
+ },
+ {
+  "text": "with",
+  "start": 185.29,
+  "end": 185.36,
+  "matched": true
+ },
+ {
+  "text": "almost",
+  "start": 185.36,
+  "end": 185.9,
+  "matched": true
+ },
+ {
+  "text": "no",
+  "start": 185.9,
+  "end": 186.07,
+  "matched": true
+ },
+ {
+  "text": "dust.",
+  "start": 186.13,
+  "end": 186.71,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 186.8,
+  "end": 186.96,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 187.32,
+  "end": 187.46,
+  "matched": true
+ },
+ {
+  "text": "twenty-four,",
+  "start": 187.46,
+  "end": 188.41,
+  "matched": true
+ },
+ {
+  "text": "TSMC",
+  "start": 188.6,
+  "end": 188.85,
+  "matched": true
+ },
+ {
+  "text": "reportedly",
+  "start": 188.85,
+  "end": 189.68,
+  "matched": true
+ },
+ {
+  "text": "used",
+  "start": 189.68,
+  "end": 190.02,
+  "matched": true
+ },
+ {
+  "text": "over",
+  "start": 190.02,
+  "end": 190.35,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 190.35,
+  "end": 190.43,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 190.43,
+  "end": 191.01,
+  "matched": true
+ },
+ {
+  "text": "fifty",
+  "start": 191.01,
+  "end": 191.24,
+  "matched": true
+ },
+ {
+  "text": "thousand",
+  "start": 191.59,
+  "end": 192.1,
+  "matched": true
+ },
+ {
+  "text": "tons",
+  "start": 192.1,
+  "end": 192.37,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 192.43,
+  "end": 192.59,
+  "matched": true
+ },
+ {
+  "text": "water",
+  "start": 192.59,
+  "end": 193.0,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 193.12,
+  "end": 193.18,
+  "matched": true
+ },
+ {
+  "text": "day",
+  "start": 193.18,
+  "end": 193.38,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 193.38,
+  "end": 193.64,
+  "matched": true
+ },
+ {
+  "text": "Hsinchu.",
+  "start": 193.8,
+  "end": 194.63,
+  "matched": true
+ },
+ {
+  "text": "About",
+  "start": 194.63,
+  "end": 195.15,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 195.15,
+  "end": 195.25,
+  "matched": true
+ },
+ {
+  "text": "tenth",
+  "start": 195.25,
+  "end": 195.77,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 195.77,
+  "end": 195.98,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 195.98,
+  "end": 196.01,
+  "matched": true
+ },
+ {
+  "text": "whole",
+  "start": 196.32,
+  "end": 196.81,
+  "matched": true
+ },
+ {
+  "text": "city's",
+  "start": 196.81,
+  "end": 197.44,
+  "matched": true
+ },
+ {
+  "text": "supply.",
+  "start": 197.44,
+  "end": 198.44,
+  "matched": true
+ },
+ {
+  "text": "Then",
+  "start": 198.44,
+  "end": 198.74,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 198.96,
+  "end": 198.97,
+  "matched": true
+ },
+ {
+  "text": "chips",
+  "start": 198.97,
+  "end": 199.35,
+  "matched": true
+ },
+ {
+  "text": "ship,",
+  "start": 199.35,
+  "end": 199.65,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 199.65,
+  "end": 199.8,
+  "matched": true
+ },
+ {
+  "text": "truck",
+  "start": 199.8,
+  "end": 200.05,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 200.24,
+  "end": 200.41,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 200.41,
+  "end": 200.56,
+  "matched": true
+ },
+ {
+  "text": "container,",
+  "start": 200.56,
+  "end": 201.25,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 201.25,
+  "end": 201.33,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 201.33,
+  "end": 201.64,
+  "matched": true
+ },
+ {
+  "text": "buildings.",
+  "start": 201.64,
+  "end": 202.6,
+  "matched": true
+ },
+ {
+  "text": "Broadcom's",
+  "start": 202.98,
+  "end": 203.35,
+  "matched": true
+ },
+ {
+  "text": "TPU",
+  "start": 203.35,
+  "end": 203.57,
+  "matched": true
+ },
+ {
+  "text": "shipments",
+  "start": 203.57,
+  "end": 204.21,
+  "matched": true
+ },
+ {
+  "text": "doubled",
+  "start": 204.4,
+  "end": 204.78,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 204.78,
+  "end": 204.89,
+  "matched": true
+ },
+ {
+  "text": "compute",
+  "start": 205.02,
+  "end": 205.46,
+  "matched": true
+ },
+ {
+  "text": "from",
+  "start": 205.46,
+  "end": 205.49,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 205.8,
+  "end": 205.98,
+  "matched": true
+ },
+ {
+  "text": "second",
+  "start": 205.98,
+  "end": 206.36,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 206.44,
+  "end": 206.58,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 206.58,
+  "end": 206.8,
+  "matched": true
+ },
+ {
+  "text": "third",
+  "start": 206.8,
+  "end": 207.04,
+  "matched": true
+ },
+ {
+  "text": "quarter",
+  "start": 207.39,
+  "end": 207.71,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 207.71,
+  "end": 207.86,
+  "matched": true
+ },
+ {
+  "text": "this",
+  "start": 207.86,
+  "end": 208.24,
+  "matched": true
+ },
+ {
+  "text": "year,",
+  "start": 208.24,
+  "end": 208.61,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 208.76,
+  "end": 208.79,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 208.79,
+  "end": 209.06,
+  "matched": true
+ },
+ {
+  "text": "million",
+  "start": 209.06,
+  "end": 209.7,
+  "matched": true
+ },
+ {
+  "text": "H",
+  "start": 209.7,
+  "end": 209.725,
+  "matched": false
+ },
+ {
+  "text": "one",
+  "start": 209.725,
+  "end": 209.75,
+  "matched": false
+ },
+ {
+  "text": "hundred",
+  "start": 209.725,
+  "end": 210.71,
+  "matched": true
+ },
+ {
+  "text": "equivalents.",
+  "start": 210.71,
+  "end": 212.0,
+  "matched": true
+ },
+ {
+  "text": "And",
+  "start": 212.04,
+  "end": 212.21,
+  "matched": true
+ },
+ {
+  "text": "Epoch",
+  "start": 212.21,
+  "end": 212.63,
+  "matched": true
+ },
+ {
+  "text": "found",
+  "start": 212.63,
+  "end": 213.05,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 213.05,
+  "end": 213.39,
+  "matched": true
+ },
+ {
+  "text": "inference",
+  "start": 213.39,
+  "end": 214.15,
+  "matched": true
+ },
+ {
+  "text": "capacity",
+  "start": 214.15,
+  "end": 214.83,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 214.83,
+  "end": 214.93,
+  "matched": true
+ },
+ {
+  "text": "agents",
+  "start": 215.24,
+  "end": 215.59,
+  "matched": true
+ },
+ {
+  "text": "grew",
+  "start": 215.59,
+  "end": 215.93,
+  "matched": true
+ },
+ {
+  "text": "four",
+  "start": 215.93,
+  "end": 216.27,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 216.27,
+  "end": 216.48,
+  "matched": true
+ },
+ {
+  "text": "six",
+  "start": 216.83,
+  "end": 216.94,
+  "matched": true
+ },
+ {
+  "text": "times",
+  "start": 216.94,
+  "end": 217.36,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 217.36,
+  "end": 217.53,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 217.53,
+  "end": 217.6,
+  "matched": true
+ },
+ {
+  "text": "year,",
+  "start": 217.61,
+  "end": 218.16,
+  "matched": true
+ },
+ {
+  "text": "while",
+  "start": 218.16,
+  "end": 218.68,
+  "matched": true
+ },
+ {
+  "text": "raw",
+  "start": 218.68,
+  "end": 218.99,
+  "matched": true
+ },
+ {
+  "text": "compute",
+  "start": 218.99,
+  "end": 219.71,
+  "matched": true
+ },
+ {
+  "text": "grew",
+  "start": 219.71,
+  "end": 220.12,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 220.12,
+  "end": 220.43,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 220.43,
+  "end": 220.95,
+  "matched": true
+ },
+ {
+  "text": "six.",
+  "start": 220.95,
+  "end": 221.6,
+  "matched": true
+ },
+ {
+  "text": "Then",
+  "start": 221.6,
+  "end": 221.88,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 221.88,
+  "end": 222.12,
+  "matched": true
+ },
+ {
+  "text": "shortage",
+  "start": 222.12,
+  "end": 222.66,
+  "matched": true
+ },
+ {
+  "text": "reached",
+  "start": 222.66,
+  "end": 223.16,
+  "matched": true
+ },
+ {
+  "text": "your",
+  "start": 223.16,
+  "end": 223.44,
+  "matched": true
+ },
+ {
+  "text": "desk.",
+  "start": 223.44,
+  "end": 223.89,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 223.89,
+  "end": 223.96,
+  "matched": false
+ },
+ {
+  "text": "chips",
+  "start": 223.96,
+  "end": 224.41,
+  "matched": true
+ },
+ {
+  "text": "need",
+  "start": 224.48,
+  "end": 224.72,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 224.72,
+  "end": 224.78,
+  "matched": true
+ },
+ {
+  "text": "special",
+  "start": 224.8,
+  "end": 225.34,
+  "matched": true
+ },
+ {
+  "text": "memory,",
+  "start": 225.34,
+  "end": 225.95,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 225.96,
+  "end": 226.19,
+  "matched": true
+ },
+ {
+  "text": "making",
+  "start": 226.19,
+  "end": 226.66,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 226.66,
+  "end": 226.85,
+  "matched": true
+ },
+ {
+  "text": "bit",
+  "start": 226.85,
+  "end": 227.16,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 227.16,
+  "end": 227.27,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 227.27,
+  "end": 227.42,
+  "matched": true
+ },
+ {
+  "text": "takes",
+  "start": 227.42,
+  "end": 227.81,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 227.81,
+  "end": 228.2,
+  "matched": true
+ },
+ {
+  "text": "three",
+  "start": 228.2,
+  "end": 228.4,
+  "matched": true
+ },
+ {
+  "text": "times",
+  "start": 228.75,
+  "end": 228.98,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 228.98,
+  "end": 229.32,
+  "matched": true
+ },
+ {
+  "text": "wafer",
+  "start": 229.32,
+  "end": 230.15,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 230.16,
+  "end": 230.32,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 230.32,
+  "end": 230.68,
+  "matched": true
+ },
+ {
+  "text": "newest",
+  "start": 230.68,
+  "end": 231.03,
+  "matched": true
+ },
+ {
+  "text": "laptop",
+  "start": 231.03,
+  "end": 231.49,
+  "matched": true
+ },
+ {
+  "text": "memory.",
+  "start": 231.49,
+  "end": 232.24,
+  "matched": true
+ },
+ {
+  "text": "OpenAI's",
+  "start": 232.24,
+  "end": 232.58,
+  "matched": true
+ },
+ {
+  "text": "Stargate",
+  "start": 232.74,
+  "end": 233.41,
+  "matched": true
+ },
+ {
+  "text": "deal",
+  "start": 233.41,
+  "end": 233.75,
+  "matched": true
+ },
+ {
+  "text": "alone",
+  "start": 233.75,
+  "end": 234.17,
+  "matched": true
+ },
+ {
+  "text": "could",
+  "start": 234.17,
+  "end": 234.53,
+  "matched": true
+ },
+ {
+  "text": "take",
+  "start": 234.66,
+  "end": 234.93,
+  "matched": true
+ },
+ {
+  "text": "up",
+  "start": 234.93,
+  "end": 235.1,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 235.1,
+  "end": 235.13,
+  "matched": true
+ },
+ {
+  "text": "forty",
+  "start": 235.44,
+  "end": 235.69,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 235.69,
+  "end": 236.27,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 236.27,
+  "end": 236.45,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 236.45,
+  "end": 236.68,
+  "matched": true
+ },
+ {
+  "text": "world's",
+  "start": 237.03,
+  "end": 237.29,
+  "matched": true
+ },
+ {
+  "text": "DRAM",
+  "start": 237.29,
+  "end": 237.63,
+  "matched": true
+ },
+ {
+  "text": "output.",
+  "start": 237.63,
+  "end": 238.88,
+  "matched": true
+ },
+ {
+  "text": "Nine",
+  "start": 238.88,
+  "end": 239.22,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 239.4,
+  "end": 239.83,
+  "matched": true
+ },
+ {
+  "text": "thousand",
+  "start": 239.83,
+  "end": 240.49,
+  "matched": true
+ },
+ {
+  "text": "wafers,",
+  "start": 240.6,
+  "end": 241.03,
+  "matched": true
+ },
+ {
+  "text": "every",
+  "start": 241.03,
+  "end": 241.45,
+  "matched": true
+ },
+ {
+  "text": "month.",
+  "start": 241.45,
+  "end": 242.2,
+  "matched": true
+ },
+ {
+  "text": "DRAM",
+  "start": 242.2,
+  "end": 242.52,
+  "matched": true
+ },
+ {
+  "text": "prices",
+  "start": 242.72,
+  "end": 243.0,
+  "matched": true
+ },
+ {
+  "text": "rose",
+  "start": 243.0,
+  "end": 243.32,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 243.32,
+  "end": 243.56,
+  "matched": false
+ },
+ {
+  "text": "hundred",
+  "start": 243.56,
+  "end": 244.12,
+  "matched": true
+ },
+ {
+  "text": "seventy-two",
+  "start": 244.12,
+  "end": 245.0,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 245.0,
+  "end": 245.56,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 245.56,
+  "end": 245.72,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 245.72,
+  "end": 246.2,
+  "matched": true
+ },
+ {
+  "text": "twenty-five.",
+  "start": 246.2,
+  "end": 247.36,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 247.36,
+  "end": 247.52,
+  "matched": true
+ },
+ {
+  "text": "Tokyo,",
+  "start": 247.88,
+  "end": 248.08,
+  "matched": true
+ },
+ {
+  "text": "shops",
+  "start": 248.08,
+  "end": 248.56,
+  "matched": true
+ },
+ {
+  "text": "started",
+  "start": 248.56,
+  "end": 248.97,
+  "matched": true
+ },
+ {
+  "text": "limiting",
+  "start": 249.16,
+  "end": 249.65,
+  "matched": true
+ },
+ {
+  "text": "how",
+  "start": 249.78,
+  "end": 250.0,
+  "matched": true
+ },
+ {
+  "text": "many",
+  "start": 250.0,
+  "end": 250.25,
+  "matched": true
+ },
+ {
+  "text": "memory",
+  "start": 250.56,
+  "end": 250.8,
+  "matched": true
+ },
+ {
+  "text": "modules",
+  "start": 250.8,
+  "end": 251.36,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 251.36,
+  "end": 251.6,
+  "matched": true
+ },
+ {
+  "text": "person",
+  "start": 251.6,
+  "end": 251.8,
+  "matched": true
+ },
+ {
+  "text": "could",
+  "start": 252.15,
+  "end": 252.48,
+  "matched": true
+ },
+ {
+  "text": "buy.",
+  "start": 252.48,
+  "end": 253.0,
+  "matched": true
+ },
+ {
+  "text": "HP",
+  "start": 253.0,
+  "end": 253.19,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 253.52,
+  "end": 253.57,
+  "matched": true
+ },
+ {
+  "text": "memory",
+  "start": 253.57,
+  "end": 254.14,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 254.14,
+  "end": 254.42,
+  "matched": true
+ },
+ {
+  "text": "grown",
+  "start": 254.42,
+  "end": 254.89,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 254.89,
+  "end": 255.08,
+  "matched": true
+ },
+ {
+  "text": "thirty-five",
+  "start": 255.08,
+  "end": 255.89,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 256.2,
+  "end": 256.76,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 256.84,
+  "end": 256.97,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 256.97,
+  "end": 257.24,
+  "matched": true
+ },
+ {
+  "text": "parts",
+  "start": 257.24,
+  "end": 257.44,
+  "matched": true
+ },
+ {
+  "text": "cost",
+  "start": 257.79,
+  "end": 258.1,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 258.1,
+  "end": 258.29,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 258.29,
+  "end": 258.36,
+  "matched": true
+ },
+ {
+  "text": "PC.",
+  "start": 258.38,
+  "end": 258.85,
+  "matched": true
+ },
+ {
+  "text": "Google,",
+  "start": 259.38,
+  "end": 259.53,
+  "matched": true
+ },
+ {
+  "text": "Amazon,",
+  "start": 259.53,
+  "end": 260.14,
+  "matched": true
+ },
+ {
+  "text": "Microsoft,",
+  "start": 260.14,
+  "end": 260.99,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 260.99,
+  "end": 261.22,
+  "matched": true
+ },
+ {
+  "text": "Meta",
+  "start": 261.22,
+  "end": 261.68,
+  "matched": false
+ },
+ {
+  "text": "all",
+  "start": 261.68,
+  "end": 261.81,
+  "matched": true
+ },
+ {
+  "text": "placed",
+  "start": 262.12,
+  "end": 262.37,
+  "matched": true
+ },
+ {
+  "text": "open-ended",
+  "start": 262.37,
+  "end": 263.13,
+  "matched": true
+ },
+ {
+  "text": "orders,",
+  "start": 263.13,
+  "end": 263.74,
+  "matched": true
+ },
+ {
+  "text": "accepting",
+  "start": 263.74,
+  "end": 264.44,
+  "matched": true
+ },
+ {
+  "text": "as",
+  "start": 264.44,
+  "end": 264.59,
+  "matched": true
+ },
+ {
+  "text": "much",
+  "start": 264.59,
+  "end": 265.0,
+  "matched": true
+ },
+ {
+  "text": "memory",
+  "start": 265.0,
+  "end": 265.52,
+  "matched": true
+ },
+ {
+  "text": "as",
+  "start": 265.52,
+  "end": 265.65,
+  "matched": true
+ },
+ {
+  "text": "they",
+  "start": 265.65,
+  "end": 265.97,
+  "matched": true
+ },
+ {
+  "text": "could",
+  "start": 265.97,
+  "end": 266.37,
+  "matched": true
+ },
+ {
+  "text": "get,",
+  "start": 266.37,
+  "end": 266.61,
+  "matched": true
+ },
+ {
+  "text": "whatever",
+  "start": 266.8,
+  "end": 267.29,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 267.42,
+  "end": 267.66,
+  "matched": true
+ },
+ {
+  "text": "cost,",
+  "start": 267.66,
+  "end": 268.14,
+  "matched": true
+ },
+ {
+  "text": "according",
+  "start": 268.2,
+  "end": 268.87,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 268.87,
+  "end": 269.03,
+  "matched": true
+ },
+ {
+  "text": "Reuters",
+  "start": 269.03,
+  "end": 269.44,
+  "matched": true
+ },
+ {
+  "text": "sources.",
+  "start": 269.79,
+  "end": 270.48,
+  "matched": true
+ },
+ {
+  "text": "Gartner",
+  "start": 270.48,
+  "end": 271.11,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 271.11,
+  "end": 271.38,
+  "matched": true
+ },
+ {
+  "text": "IDC",
+  "start": 271.38,
+  "end": 271.65,
+  "matched": true
+ },
+ {
+  "text": "expect",
+  "start": 271.65,
+  "end": 272.09,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 272.28,
+  "end": 272.47,
+  "matched": true
+ },
+ {
+  "text": "PC",
+  "start": 272.47,
+  "end": 272.65,
+  "matched": true
+ },
+ {
+  "text": "market",
+  "start": 272.65,
+  "end": 273.2,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 273.2,
+  "end": 273.37,
+  "matched": true
+ },
+ {
+  "text": "shrink",
+  "start": 273.68,
+  "end": 273.93,
+  "matched": true
+ },
+ {
+  "text": "ten",
+  "start": 273.93,
+  "end": 274.2,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 274.2,
+  "end": 274.38,
+  "matched": true
+ },
+ {
+  "text": "eleven",
+  "start": 274.38,
+  "end": 274.91,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 275.27,
+  "end": 275.57,
+  "matched": true
+ },
+ {
+  "text": "this",
+  "start": 275.57,
+  "end": 275.94,
+  "matched": true
+ },
+ {
+  "text": "year.",
+  "start": 275.94,
+  "end": 276.68,
+  "matched": true
+ },
+ {
+  "text": "Valve's",
+  "start": 276.68,
+  "end": 277.19,
+  "matched": true
+ },
+ {
+  "text": "Steam",
+  "start": 277.2,
+  "end": 277.56,
+  "matched": true
+ },
+ {
+  "text": "Machine",
+  "start": 277.56,
+  "end": 278.08,
+  "matched": true
+ },
+ {
+  "text": "launched",
+  "start": 278.08,
+  "end": 278.67,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 278.67,
+  "end": 278.81,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 278.81,
+  "end": 278.97,
+  "matched": true
+ },
+ {
+  "text": "thousand",
+  "start": 279.05,
+  "end": 279.56,
+  "matched": true
+ },
+ {
+  "text": "forty-nine",
+  "start": 279.88,
+  "end": 280.35,
+  "matched": true
+ },
+ {
+  "text": "dollars,",
+  "start": 280.35,
+  "end": 281.01,
+  "matched": true
+ },
+ {
+  "text": "because",
+  "start": 281.01,
+  "end": 281.53,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 281.53,
+  "end": 281.75,
+  "matched": true
+ },
+ {
+  "text": "original",
+  "start": 281.75,
+  "end": 282.34,
+  "matched": true
+ },
+ {
+  "text": "price",
+  "start": 282.34,
+  "end": 282.8,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 282.8,
+  "end": 283.05,
+  "matched": true
+ },
+ {
+  "text": "no",
+  "start": 283.05,
+  "end": 283.32,
+  "matched": true
+ },
+ {
+  "text": "longer",
+  "start": 283.32,
+  "end": 283.71,
+  "matched": true
+ },
+ {
+  "text": "viable.",
+  "start": 283.71,
+  "end": 284.41,
+  "matched": true
+ },
+ {
+  "text": "Micron",
+  "start": 284.48,
+  "end": 284.92,
+  "matched": true
+ },
+ {
+  "text": "expects",
+  "start": 285.0,
+  "end": 285.45,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 285.45,
+  "end": 285.67,
+  "matched": true
+ },
+ {
+  "text": "shortage",
+  "start": 285.67,
+  "end": 286.09,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 286.28,
+  "end": 286.42,
+  "matched": true
+ },
+ {
+  "text": "last",
+  "start": 286.42,
+  "end": 286.72,
+  "matched": true
+ },
+ {
+  "text": "through",
+  "start": 286.72,
+  "end": 287.25,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 287.25,
+  "end": 287.7,
+  "matched": true
+ },
+ {
+  "text": "twenty-seven.",
+  "start": 287.7,
+  "end": 288.88,
+  "matched": true
+ },
+ {
+  "text": "SK",
+  "start": 288.88,
+  "end": 289.17,
+  "matched": true
+ },
+ {
+  "text": "Hynix",
+  "start": 289.74,
+  "end": 290.16,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 290.16,
+  "end": 290.73,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 290.73,
+  "end": 290.78,
+  "matched": false
+ },
+ {
+  "text": "thirty.",
+  "start": 290.73,
+  "end": 292.64,
+  "matched": true
+ },
+ {
+  "text": "Cooling",
+  "start": 292.68,
+  "end": 293.22,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 293.22,
+  "end": 293.37,
+  "matched": true
+ },
+ {
+  "text": "where",
+  "start": 293.37,
+  "end": 293.76,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 293.76,
+  "end": 293.96,
+  "matched": true
+ },
+ {
+  "text": "water",
+  "start": 293.99,
+  "end": 294.29,
+  "matched": true
+ },
+ {
+  "text": "goes.",
+  "start": 294.48,
+  "end": 294.96,
+  "matched": true
+ },
+ {
+  "text": "Many",
+  "start": 294.96,
+  "end": 295.28,
+  "matched": true
+ },
+ {
+  "text": "data",
+  "start": 295.48,
+  "end": 295.6,
+  "matched": true
+ },
+ {
+  "text": "centers",
+  "start": 295.6,
+  "end": 296.15,
+  "matched": true
+ },
+ {
+  "text": "cool",
+  "start": 296.15,
+  "end": 296.47,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 296.47,
+  "end": 296.57,
+  "matched": true
+ },
+ {
+  "text": "evaporating",
+  "start": 296.76,
+  "end": 297.49,
+  "matched": true
+ },
+ {
+  "text": "it,",
+  "start": 297.49,
+  "end": 297.8,
+  "matched": true
+ },
+ {
+  "text": "so",
+  "start": 297.8,
+  "end": 297.85,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 298.16,
+  "end": 298.2,
+  "matched": true
+ },
+ {
+  "text": "heat",
+  "start": 298.2,
+  "end": 298.52,
+  "matched": true
+ },
+ {
+  "text": "leaves",
+  "start": 298.52,
+  "end": 298.99,
+  "matched": true
+ },
+ {
+  "text": "as",
+  "start": 298.99,
+  "end": 299.15,
+  "matched": true
+ },
+ {
+  "text": "vapor.",
+  "start": 299.15,
+  "end": 299.84,
+  "matched": true
+ },
+ {
+  "text": "Berkeley",
+  "start": 300.36,
+  "end": 300.55,
+  "matched": true
+ },
+ {
+  "text": "Lab",
+  "start": 300.55,
+  "end": 300.81,
+  "matched": true
+ },
+ {
+  "text": "estimated",
+  "start": 300.81,
+  "end": 301.45,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 301.64,
+  "end": 301.95,
+  "matched": true
+ },
+ {
+  "text": "American",
+  "start": 301.95,
+  "end": 302.66,
+  "matched": true
+ },
+ {
+  "text": "data",
+  "start": 302.66,
+  "end": 302.72,
+  "matched": true
+ },
+ {
+  "text": "centers",
+  "start": 303.04,
+  "end": 303.6,
+  "matched": true
+ },
+ {
+  "text": "used",
+  "start": 303.68,
+  "end": 303.98,
+  "matched": true
+ },
+ {
+  "text": "sixty-six",
+  "start": 303.98,
+  "end": 304.76,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 304.86,
+  "end": 305.38,
+  "matched": true
+ },
+ {
+  "text": "liters",
+  "start": 305.38,
+  "end": 305.9,
+  "matched": true
+ },
+ {
+  "text": "directly",
+  "start": 305.9,
+  "end": 306.68,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 306.68,
+  "end": 306.81,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 306.81,
+  "end": 307.2,
+  "matched": true
+ },
+ {
+  "text": "twenty-three.",
+  "start": 307.2,
+  "end": 308.1,
+  "matched": true
+ },
+ {
+  "text": "And",
+  "start": 308.1,
+  "end": 308.29,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 308.29,
+  "end": 308.61,
+  "matched": true
+ },
+ {
+  "text": "eight",
+  "start": 308.61,
+  "end": 308.93,
+  "matched": true
+ },
+ {
+  "text": "hundred",
+  "start": 308.93,
+  "end": 309.38,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 309.38,
+  "end": 309.57,
+  "matched": true
+ },
+ {
+  "text": "more,",
+  "start": 309.88,
+  "end": 310.09,
+  "matched": true
+ },
+ {
+  "text": "hidden",
+  "start": 310.09,
+  "end": 310.44,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 310.52,
+  "end": 310.61,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 310.61,
+  "end": 310.79,
+  "matched": true
+ },
+ {
+  "text": "power",
+  "start": 310.79,
+  "end": 311.11,
+  "matched": true
+ },
+ {
+  "text": "plants",
+  "start": 311.11,
+  "end": 311.51,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 311.51,
+  "end": 311.84,
+  "matched": true
+ },
+ {
+  "text": "feed",
+  "start": 311.84,
+  "end": 312.36,
+  "matched": true
+ },
+ {
+  "text": "them.",
+  "start": 312.36,
+  "end": 312.92,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 312.92,
+  "end": 313.14,
+  "matched": true
+ },
+ {
+  "text": "Department",
+  "start": 313.44,
+  "end": 313.87,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 313.87,
+  "end": 314.01,
+  "matched": true
+ },
+ {
+  "text": "Energy",
+  "start": 314.01,
+  "end": 314.45,
+  "matched": true
+ },
+ {
+  "text": "put",
+  "start": 314.45,
+  "end": 314.53,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 314.72,
+  "end": 314.81,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 314.81,
+  "end": 314.95,
+  "matched": true
+ },
+ {
+  "text": "seventeen",
+  "start": 314.95,
+  "end": 315.61,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 315.61,
+  "end": 315.8,
+  "matched": true
+ },
+ {
+  "text": "gallons",
+  "start": 316.12,
+  "end": 316.63,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 316.63,
+  "end": 316.68,
+  "matched": true
+ },
+ {
+  "text": "year,",
+  "start": 316.76,
+  "end": 317.13,
+  "matched": true
+ },
+ {
+  "text": "headed",
+  "start": 317.13,
+  "end": 317.36,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 317.71,
+  "end": 317.79,
+  "matched": true
+ },
+ {
+  "text": "nearly",
+  "start": 317.79,
+  "end": 318.28,
+  "matched": true
+ },
+ {
+  "text": "eighty",
+  "start": 318.28,
+  "end": 318.8,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 318.8,
+  "end": 318.89,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 318.89,
+  "end": 319.35,
+  "matched": true
+ },
+ {
+  "text": "twenty-eight.",
+  "start": 319.35,
+  "end": 320.52,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 320.52,
+  "end": 320.67,
+  "matched": true
+ },
+ {
+  "text": "Indiana,",
+  "start": 321.04,
+  "end": 321.34,
+  "matched": true
+ },
+ {
+  "text": "Amazon",
+  "start": 321.36,
+  "end": 321.8,
+  "matched": true
+ },
+ {
+  "text": "pumped",
+  "start": 321.84,
+  "end": 322.13,
+  "matched": true
+ },
+ {
+  "text": "out",
+  "start": 322.32,
+  "end": 322.51,
+  "matched": true
+ },
+ {
+  "text": "groundwater",
+  "start": 322.51,
+  "end": 323.36,
+  "matched": true
+ },
+ {
+  "text": "during",
+  "start": 323.36,
+  "end": 323.82,
+  "matched": true
+ },
+ {
+  "text": "construction,",
+  "start": 323.82,
+  "end": 324.9,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 324.9,
+  "end": 324.97,
+  "matched": true
+ },
+ {
+  "text": "state",
+  "start": 325.31,
+  "end": 325.52,
+  "matched": true
+ },
+ {
+  "text": "officials",
+  "start": 325.54,
+  "end": 326.22,
+  "matched": true
+ },
+ {
+  "text": "investigated",
+  "start": 326.22,
+  "end": 327.24,
+  "matched": true
+ },
+ {
+  "text": "whether",
+  "start": 327.24,
+  "end": 327.76,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 327.76,
+  "end": 327.84,
+  "matched": true
+ },
+ {
+  "text": "dried",
+  "start": 327.84,
+  "end": 328.18,
+  "matched": true
+ },
+ {
+  "text": "up",
+  "start": 328.18,
+  "end": 328.31,
+  "matched": true
+ },
+ {
+  "text": "neighbors'",
+  "start": 328.31,
+  "end": 328.98,
+  "matched": true
+ },
+ {
+  "text": "wells.",
+  "start": 329.04,
+  "end": 329.53,
+  "matched": true
+ },
+ {
+  "text": "Nevada",
+  "start": 329.53,
+  "end": 330.08,
+  "matched": true
+ },
+ {
+  "text": "researchers",
+  "start": 330.08,
+  "end": 330.75,
+  "matched": true
+ },
+ {
+  "text": "calculated",
+  "start": 330.75,
+  "end": 331.45,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 331.45,
+  "end": 331.73,
+  "matched": true
+ },
+ {
+  "text": "data",
+  "start": 331.73,
+  "end": 332.01,
+  "matched": true
+ },
+ {
+  "text": "centers",
+  "start": 332.01,
+  "end": 332.44,
+  "matched": true
+ },
+ {
+  "text": "could",
+  "start": 332.76,
+  "end": 332.85,
+  "matched": true
+ },
+ {
+  "text": "take",
+  "start": 332.85,
+  "end": 333.13,
+  "matched": true
+ },
+ {
+  "text": "thirty-five",
+  "start": 333.13,
+  "end": 333.9,
+  "matched": true
+ },
+ {
+  "text": "percent",
+  "start": 333.9,
+  "end": 334.39,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 334.39,
+  "end": 334.49,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 334.58,
+  "end": 334.74,
+  "matched": true
+ },
+ {
+  "text": "state's",
+  "start": 334.74,
+  "end": 335.24,
+  "matched": true
+ },
+ {
+  "text": "energy",
+  "start": 335.24,
+  "end": 335.76,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 335.76,
+  "end": 335.93,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 335.93,
+  "end": 335.98,
+  "matched": false
+ },
+ {
+  "text": "thirty,",
+  "start": 335.93,
+  "end": 337.22,
+  "matched": true
+ },
+ {
+  "text": "if",
+  "start": 337.22,
+  "end": 337.39,
+  "matched": true
+ },
+ {
+  "text": "every",
+  "start": 337.39,
+  "end": 337.81,
+  "matched": true
+ },
+ {
+  "text": "planned",
+  "start": 337.81,
+  "end": 338.12,
+  "matched": true
+ },
+ {
+  "text": "project",
+  "start": 338.44,
+  "end": 339.0,
+  "matched": true
+ },
+ {
+  "text": "gets",
+  "start": 339.08,
+  "end": 339.39,
+  "matched": true
+ },
+ {
+  "text": "built.",
+  "start": 339.39,
+  "end": 340.16,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 340.16,
+  "end": 340.44,
+  "matched": true
+ },
+ {
+  "text": "cost",
+  "start": 340.68,
+  "end": 340.82,
+  "matched": true
+ },
+ {
+  "text": "does",
+  "start": 340.82,
+  "end": 341.2,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 341.2,
+  "end": 341.44,
+  "matched": true
+ },
+ {
+  "text": "vanish.",
+  "start": 341.48,
+  "end": 342.36,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 342.36,
+  "end": 342.57,
+  "matched": true
+ },
+ {
+  "text": "moves",
+  "start": 342.88,
+  "end": 343.1,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 343.1,
+  "end": 343.31,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 343.31,
+  "end": 343.41,
+  "matched": true
+ },
+ {
+  "text": "well,",
+  "start": 343.41,
+  "end": 343.97,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 343.97,
+  "end": 344.16,
+  "matched": true
+ },
+ {
+  "text": "meter,",
+  "start": 344.16,
+  "end": 344.88,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 344.88,
+  "end": 344.93,
+  "matched": true
+ },
+ {
+  "text": "lungful",
+  "start": 344.99,
+  "end": 345.72,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 345.72,
+  "end": 345.93,
+  "matched": true
+ },
+ {
+  "text": "air.",
+  "start": 345.93,
+  "end": 346.64,
+  "matched": true
+ },
+ {
+  "text": "So",
+  "start": 346.64,
+  "end": 346.81,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 346.81,
+  "end": 346.98,
+  "matched": true
+ },
+ {
+  "text": "there",
+  "start": 347.16,
+  "end": 347.41,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 347.41,
+  "end": 347.48,
+  "matched": true
+ },
+ {
+  "text": "way",
+  "start": 347.49,
+  "end": 347.74,
+  "matched": true
+ },
+ {
+  "text": "out?",
+  "start": 347.74,
+  "end": 348.25,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 348.28,
+  "end": 348.43,
+  "matched": true
+ },
+ {
+  "text": "March,",
+  "start": 348.8,
+  "end": 348.96,
+  "matched": true
+ },
+ {
+  "text": "Google",
+  "start": 348.96,
+  "end": 349.41,
+  "matched": true
+ },
+ {
+  "text": "announced",
+  "start": 349.41,
+  "end": 350.09,
+  "matched": true
+ },
+ {
+  "text": "TurboQuant,",
+  "start": 350.09,
+  "end": 351.0,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 351.0,
+  "end": 351.07,
+  "matched": true
+ },
+ {
+  "text": "method",
+  "start": 351.07,
+  "end": 351.52,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 351.52,
+  "end": 351.82,
+  "matched": true
+ },
+ {
+  "text": "cut",
+  "start": 351.82,
+  "end": 352.04,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 352.04,
+  "end": 352.26,
+  "matched": true
+ },
+ {
+  "text": "memory",
+  "start": 352.26,
+  "end": 352.71,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 352.71,
+  "end": 352.73,
+  "matched": true
+ },
+ {
+  "text": "language",
+  "start": 353.07,
+  "end": 353.39,
+  "matched": true
+ },
+ {
+  "text": "model",
+  "start": 353.39,
+  "end": 353.77,
+  "matched": true
+ },
+ {
+  "text": "needs",
+  "start": 353.77,
+  "end": 354.24,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 354.24,
+  "end": 354.52,
+  "matched": true
+ },
+ {
+  "text": "six",
+  "start": 354.76,
+  "end": 354.94,
+  "matched": true
+ },
+ {
+  "text": "times.",
+  "start": 354.94,
+  "end": 356.08,
+  "matched": true
+ },
+ {
+  "text": "Memory",
+  "start": 356.08,
+  "end": 356.6,
+  "matched": true
+ },
+ {
+  "text": "stocks",
+  "start": 356.6,
+  "end": 356.9,
+  "matched": true
+ },
+ {
+  "text": "fell,",
+  "start": 356.9,
+  "end": 357.3,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 357.3,
+  "end": 357.5,
+  "matched": true
+ },
+ {
+  "text": "prices",
+  "start": 357.5,
+  "end": 357.91,
+  "matched": true
+ },
+ {
+  "text": "eased",
+  "start": 357.91,
+  "end": 358.25,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 358.25,
+  "end": 358.38,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 358.38,
+  "end": 358.58,
+  "matched": true
+ },
+ {
+  "text": "following",
+  "start": 358.58,
+  "end": 358.96,
+  "matched": true
+ },
+ {
+  "text": "months,",
+  "start": 359.28,
+  "end": 359.74,
+  "matched": true
+ },
+ {
+  "text": "though",
+  "start": 359.74,
+  "end": 360.14,
+  "matched": true
+ },
+ {
+  "text": "they",
+  "start": 360.14,
+  "end": 360.42,
+  "matched": true
+ },
+ {
+  "text": "stayed",
+  "start": 360.42,
+  "end": 360.52,
+  "matched": true
+ },
+ {
+  "text": "high.",
+  "start": 360.87,
+  "end": 361.4,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 361.4,
+  "end": 361.56,
+  "matched": true
+ },
+ {
+  "text": "July,",
+  "start": 361.88,
+  "end": 362.04,
+  "matched": true
+ },
+ {
+  "text": "Micron",
+  "start": 362.04,
+  "end": 362.52,
+  "matched": true
+ },
+ {
+  "text": "broke",
+  "start": 362.52,
+  "end": 362.93,
+  "matched": true
+ },
+ {
+  "text": "ground",
+  "start": 362.93,
+  "end": 363.42,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 363.42,
+  "end": 363.58,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 363.58,
+  "end": 363.66,
+  "matched": true
+ },
+ {
+  "text": "nine",
+  "start": 363.66,
+  "end": 363.97,
+  "matched": true
+ },
+ {
+  "text": "point",
+  "start": 363.97,
+  "end": 364.29,
+  "matched": true
+ },
+ {
+  "text": "three",
+  "start": 364.6,
+  "end": 364.8,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 364.8,
+  "end": 365.37,
+  "matched": true
+ },
+ {
+  "text": "dollar",
+  "start": 365.37,
+  "end": 365.83,
+  "matched": true
+ },
+ {
+  "text": "memory",
+  "start": 366.19,
+  "end": 366.35,
+  "matched": true
+ },
+ {
+  "text": "fab.",
+  "start": 366.42,
+  "end": 366.92,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 366.92,
+  "end": 367.05,
+  "matched": true
+ },
+ {
+  "text": "will",
+  "start": 367.05,
+  "end": 367.44,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 367.44,
+  "end": 367.52,
+  "matched": true
+ },
+ {
+  "text": "make",
+  "start": 367.52,
+  "end": 367.79,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 367.79,
+  "end": 367.86,
+  "matched": true
+ },
+ {
+  "text": "chip",
+  "start": 367.86,
+  "end": 368.13,
+  "matched": true
+ },
+ {
+  "text": "until",
+  "start": 368.13,
+  "end": 368.47,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 368.47,
+  "end": 368.53,
+  "matched": true
+ },
+ {
+  "text": "third",
+  "start": 368.72,
+  "end": 369.01,
+  "matched": true
+ },
+ {
+  "text": "quarter",
+  "start": 369.01,
+  "end": 369.49,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 369.49,
+  "end": 369.62,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 369.62,
+  "end": 369.81,
+  "matched": true
+ },
+ {
+  "text": "twenty-eight.",
+  "start": 370.12,
+  "end": 371.16,
+  "matched": true
+ },
+ {
+  "text": "Meanwhile,",
+  "start": 371.68,
+  "end": 371.96,
+  "matched": true
+ },
+ {
+  "text": "solar",
+  "start": 371.97,
+  "end": 372.34,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 372.34,
+  "end": 372.56,
+  "matched": true
+ },
+ {
+  "text": "batteries",
+  "start": 372.56,
+  "end": 373.23,
+  "matched": true
+ },
+ {
+  "text": "are",
+  "start": 373.23,
+  "end": 373.45,
+  "matched": true
+ },
+ {
+  "text": "going",
+  "start": 373.45,
+  "end": 373.82,
+  "matched": true
+ },
+ {
+  "text": "up",
+  "start": 373.82,
+  "end": 373.97,
+  "matched": true
+ },
+ {
+  "text": "beside",
+  "start": 373.97,
+  "end": 374.42,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 374.42,
+  "end": 374.64,
+  "matched": true
+ },
+ {
+  "text": "turbines,",
+  "start": 374.64,
+  "end": 375.38,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 375.38,
+  "end": 375.6,
+  "matched": true
+ },
+ {
+  "text": "solar",
+  "start": 375.6,
+  "end": 375.97,
+  "matched": true
+ },
+ {
+  "text": "power",
+  "start": 375.97,
+  "end": 376.34,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 376.34,
+  "end": 376.49,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 376.49,
+  "end": 376.72,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 376.72,
+  "end": 376.99,
+  "matched": true
+ },
+ {
+  "text": "lowest",
+  "start": 377.24,
+  "end": 377.54,
+  "matched": true
+ },
+ {
+  "text": "cost",
+  "start": 377.54,
+  "end": 377.91,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 377.91,
+  "end": 378.09,
+  "matched": true
+ },
+ {
+  "text": "history.",
+  "start": 378.09,
+  "end": 379.01,
+  "matched": true
+ },
+ {
+  "text": "But",
+  "start": 379.04,
+  "end": 379.26,
+  "matched": true
+ },
+ {
+  "text": "efficiency",
+  "start": 379.56,
+  "end": 380.0,
+  "matched": true
+ },
+ {
+  "text": "makes",
+  "start": 380.0,
+  "end": 380.32,
+  "matched": true
+ },
+ {
+  "text": "each",
+  "start": 380.36,
+  "end": 380.65,
+  "matched": true
+ },
+ {
+  "text": "answer",
+  "start": 380.84,
+  "end": 381.1,
+  "matched": true
+ },
+ {
+  "text": "cheaper,",
+  "start": 381.1,
+  "end": 381.76,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 381.76,
+  "end": 381.93,
+  "matched": true
+ },
+ {
+  "text": "cheaper",
+  "start": 382.24,
+  "end": 382.5,
+  "matched": true
+ },
+ {
+  "text": "answers",
+  "start": 382.5,
+  "end": 383.02,
+  "matched": true
+ },
+ {
+  "text": "get",
+  "start": 383.02,
+  "end": 383.24,
+  "matched": true
+ },
+ {
+  "text": "asked",
+  "start": 383.24,
+  "end": 383.48,
+  "matched": true
+ },
+ {
+  "text": "more.",
+  "start": 383.83,
+  "end": 384.2,
+  "matched": true
+ },
+ {
+  "text": "Epoch",
+  "start": 384.2,
+  "end": 384.61,
+  "matched": true
+ },
+ {
+  "text": "found",
+  "start": 384.72,
+  "end": 385.03,
+  "matched": true
+ },
+ {
+  "text": "coding-agent",
+  "start": 385.04,
+  "end": 385.48,
+  "matched": true
+ },
+ {
+  "text": "usage",
+  "start": 386.0,
+  "end": 386.37,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 386.37,
+  "end": 386.49,
+  "matched": true
+ },
+ {
+  "text": "OpenAI's",
+  "start": 386.62,
+  "end": 387.02,
+  "matched": true
+ },
+ {
+  "text": "own",
+  "start": 387.59,
+  "end": 387.84,
+  "matched": true
+ },
+ {
+  "text": "researchers",
+  "start": 387.84,
+  "end": 388.63,
+  "matched": true
+ },
+ {
+  "text": "doubling",
+  "start": 388.99,
+  "end": 389.43,
+  "matched": true
+ },
+ {
+  "text": "roughly",
+  "start": 389.43,
+  "end": 390.04,
+  "matched": true
+ },
+ {
+  "text": "every",
+  "start": 390.12,
+  "end": 390.4,
+  "matched": true
+ },
+ {
+  "text": "month.",
+  "start": 390.92,
+  "end": 391.4,
+  "matched": true
+ },
+ {
+  "text": "Cheaper",
+  "start": 391.4,
+  "end": 392.23,
+  "matched": true
+ },
+ {
+  "text": "per",
+  "start": 392.24,
+  "end": 392.59,
+  "matched": true
+ },
+ {
+  "text": "answer.",
+  "start": 392.59,
+  "end": 393.54,
+  "matched": true
+ },
+ {
+  "text": "More",
+  "start": 393.54,
+  "end": 393.97,
+  "matched": true
+ },
+ {
+  "text": "answers.",
+  "start": 394.03,
+  "end": 395.16,
+  "matched": true
+ },
+ {
+  "text": "So",
+  "start": 395.24,
+  "end": 395.4,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 395.4,
+  "end": 395.76,
+  "matched": true
+ },
+ {
+  "text": "next",
+  "start": 395.76,
+  "end": 395.98,
+  "matched": true
+ },
+ {
+  "text": "time",
+  "start": 395.98,
+  "end": 396.31,
+  "matched": true
+ },
+ {
+  "text": "you",
+  "start": 396.31,
+  "end": 396.52,
+  "matched": true
+ },
+ {
+  "text": "ask",
+  "start": 396.56,
+  "end": 396.81,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 396.81,
+  "end": 396.85,
+  "matched": true
+ },
+ {
+  "text": "AI",
+  "start": 397.04,
+  "end": 397.13,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 397.13,
+  "end": 397.21,
+  "matched": true
+ },
+ {
+  "text": "question,",
+  "start": 397.21,
+  "end": 398.04,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 398.04,
+  "end": 398.12,
+  "matched": true
+ },
+ {
+  "text": "building",
+  "start": 398.12,
+  "end": 398.79,
+  "matched": true
+ },
+ {
+  "text": "answers.",
+  "start": 398.79,
+  "end": 399.68,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 399.72,
+  "end": 399.87,
+  "matched": true
+ },
+ {
+  "text": "eats",
+  "start": 399.87,
+  "end": 400.24,
+  "matched": true
+ },
+ {
+  "text": "power,",
+  "start": 400.24,
+  "end": 400.71,
+  "matched": true
+ },
+ {
+  "text": "chips,",
+  "start": 400.71,
+  "end": 401.24,
+  "matched": true
+ },
+ {
+  "text": "memory,",
+  "start": 401.24,
+  "end": 401.85,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 401.85,
+  "end": 402.01,
+  "matched": true
+ },
+ {
+  "text": "water.",
+  "start": 402.14,
+  "end": 402.61,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 402.61,
+  "end": 403.28,
+  "matched": true
+ },
+ {
+  "text": "only",
+  "start": 403.28,
+  "end": 403.86,
+  "matched": true
+ },
+ {
+  "text": "question",
+  "start": 403.86,
+  "end": 405.05,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 405.18,
+  "end": 405.43,
+  "matched": true
+ },
+ {
+  "text": "who",
+  "start": 405.43,
+  "end": 405.65,
+  "matched": true
+ },
+ {
+  "text": "pays.",
+  "start": 405.96,
+  "end": 407.04,
+  "matched": true
+ }
+]
