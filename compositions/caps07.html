@@ -1,0 +1,393 @@
+<template>
+<style>
+#root{position:absolute;inset:0;background:#0B0F14;overflow:hidden;font-family:'Inter',sans-serif;color:#F4F1EA}
+#root *{box-sizing:border-box}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0B0F14}
+.abs{position:absolute}
+.lg{font-family:'League Gothic',sans-serif;font-weight:400;letter-spacing:.005em;line-height:.9;white-space:nowrap}
+.mono{font-family:'IBM Plex Mono',monospace;white-space:nowrap}
+.bgf{position:absolute;inset:0;background:linear-gradient(135deg,#0B0F14 0,#0f1b27 55%,#0B0F14 100%)}
+.blob{position:absolute;left:260px;top:-60px;width:1400px;height:1200px;border-radius:50%}
+.b2{left:700px;top:200px}
+.phw{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.ph{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.scrim{position:absolute;inset:0}
+.grid{position:absolute;left:-200px;top:-200px;width:2400px;height:1500px;background-image:linear-gradient(rgba(25,211,243,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(25,211,243,.09) 2px,transparent 2px);background-size:96px 96px}
+.pt{position:absolute;border-radius:50%;opacity:0}
+.scan{position:absolute;left:0;top:0;width:1920px;height:6px;background:linear-gradient(90deg,transparent,#19D3F3,transparent);opacity:.5}
+.kick{position:absolute;left:110px;top:76px;display:flex;align-items:center;gap:18px;font-family:'IBM Plex Mono',monospace;font-size:30px;font-weight:600;letter-spacing:.14em;color:#FF5A1F;white-space:nowrap}
+.kbar{display:block;width:70px;height:8px;background:#FF5A1F;transform-origin:0 50%}
+.kc{display:inline-block}
+.tcw{position:absolute;right:90px;top:80px;font-size:26px;color:#F4F1EA;opacity:.85;letter-spacing:.06em}
+.tcl{color:#19D3F3}
+.srcl{position:absolute;left:110px;top:1032px;font-size:21px;color:#F4F1EA;opacity:.85}
+.tx{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+.tb{height:1080px}
+.th{width:960px;height:1080px}
+.flash{position:absolute;inset:0;background:#fff;opacity:0}
+.hbl{position:absolute}
+.hl{display:block;overflow:visible}
+.hw{display:inline-block;transform-origin:50% 60%;margin-right:.14em;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.pla{position:absolute}
+.dial{position:absolute}
+.dial svg{position:absolute;left:0;top:0}
+.eqw{position:absolute;width:484px;height:100px}
+.eq{position:absolute;bottom:0;width:14px;height:100px;transform-origin:50% 100%}
+.burst{position:absolute;width:0;height:0}
+.ring{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border:6px solid #FF5A1F;border-radius:50%}
+.rays{position:absolute;left:0;top:0}
+.ray{position:absolute;left:-3px;top:-340px;width:6px;height:340px;background:linear-gradient(#FF5A1F,transparent);transform-origin:50% 100%}
+.cp{position:absolute;left:0;top:884px;width:1920px;height:116px;display:flex;justify-content:center;align-items:center;opacity:0}
+.cpi{background:rgba(11,15,20,.74);padding:14px 38px 16px;border-radius:18px;font-family:'Inter',sans-serif;font-weight:700;font-size:56px;line-height:68px;white-space:nowrap;color:#F4F1EA;box-shadow:0 8px 40px rgba(0,0,0,.45)}
+.cw{display:inline-block;transform-origin:50% 70%;margin:0 .2em}
+.caps #root,#root.capsroot{background:transparent}
+#prog{position:absolute;left:0;top:0;width:1920px;height:6px;background:#FF5A1F;transform-origin:0 50%}
+.chip{position:absolute;padding:14px 22px;background:rgba(11,15,20,.8);border:2px solid #19D3F3;font-family:'IBM Plex Mono',monospace;font-size:26px;color:#F4F1EA;white-space:nowrap}
+.brk{position:absolute;width:70px;height:70px;border:0 solid #FF5A1F}
+#root{background:transparent}</style>
+<div id="root" data-composition-id="caps07" data-width="1920" data-height="1080" data-start="0" data-duration="54.212">
+<div id="caps" class="clip" data-start="0" data-duration="54.212" data-track-index="1" style="position:absolute;left:0;top:0;width:1920px;height:1080px"><div class="cp" id="cp0"><div class="cpi"><span class="cw" id="cw0_0">Cooling</span><span class="cw" id="cw0_1">is</span><span class="cw" id="cw0_2">where</span><span class="cw" id="cw0_3">the</span></div></div><div class="cp" id="cp1"><div class="cpi"><span class="cw" id="cw1_0">water</span><span class="cw" id="cw1_1">goes.</span></div></div><div class="cp" id="cp2"><div class="cpi"><span class="cw" id="cw2_0">Many</span><span class="cw" id="cw2_1">data</span><span class="cw" id="cw2_2">centers</span><span class="cw" id="cw2_3">cool</span></div></div><div class="cp" id="cp3"><div class="cpi"><span class="cw" id="cw3_0">by</span><span class="cw" id="cw3_1">evaporating</span><span class="cw" id="cw3_2">it,</span></div></div><div class="cp" id="cp4"><div class="cpi"><span class="cw" id="cw4_0">so</span><span class="cw" id="cw4_1">the</span><span class="cw" id="cw4_2">heat</span><span class="cw" id="cw4_3">leaves</span></div></div><div class="cp" id="cp5"><div class="cpi"><span class="cw" id="cw5_0">as</span><span class="cw" id="cw5_1">vapor.</span></div></div><div class="cp" id="cp6"><div class="cpi"><span class="cw" id="cw6_0">Berkeley</span><span class="cw" id="cw6_1">Lab</span><span class="cw" id="cw6_2">estimated</span><span class="cw" id="cw6_3">that</span></div></div><div class="cp" id="cp7"><div class="cpi"><span class="cw" id="cw7_0">American</span><span class="cw" id="cw7_1">data</span><span class="cw" id="cw7_2">centers</span><span class="cw" id="cw7_3">used</span></div></div><div class="cp" id="cp8"><div class="cpi"><span class="cw" id="cw8_0">sixty-six</span><span class="cw" id="cw8_1">billion</span><span class="cw" id="cw8_2">liters</span></div></div><div class="cp" id="cp9"><div class="cpi"><span class="cw" id="cw9_0">directly</span><span class="cw" id="cw9_1">in</span><span class="cw" id="cw9_2">twenty</span></div></div><div class="cp" id="cp10"><div class="cpi"><span class="cw" id="cw10_0">twenty-three.</span><span class="cw" id="cw10_1">And</span><span class="cw" id="cw10_2">about</span></div></div><div class="cp" id="cp11"><div class="cpi"><span class="cw" id="cw11_0">eight</span><span class="cw" id="cw11_1">hundred</span><span class="cw" id="cw11_2">billion</span><span class="cw" id="cw11_3">more,</span></div></div><div class="cp" id="cp12"><div class="cpi"><span class="cw" id="cw12_0">hidden</span><span class="cw" id="cw12_1">in</span><span class="cw" id="cw12_2">the</span><span class="cw" id="cw12_3">power</span></div></div><div class="cp" id="cp13"><div class="cpi"><span class="cw" id="cw13_0">plants</span><span class="cw" id="cw13_1">that</span><span class="cw" id="cw13_2">feed</span><span class="cw" id="cw13_3">them.</span></div></div><div class="cp" id="cp14"><div class="cpi"><span class="cw" id="cw14_0">The</span><span class="cw" id="cw14_1">Department</span><span class="cw" id="cw14_2">of</span><span class="cw" id="cw14_3">Energy</span></div></div><div class="cp" id="cp15"><div class="cpi"><span class="cw" id="cw15_0">put</span><span class="cw" id="cw15_1">it</span><span class="cw" id="cw15_2">at</span><span class="cw" id="cw15_3">seventeen</span></div></div><div class="cp" id="cp16"><div class="cpi"><span class="cw" id="cw16_0">billion</span><span class="cw" id="cw16_1">gallons</span><span class="cw" id="cw16_2">a</span><span class="cw" id="cw16_3">year,</span></div></div><div class="cp" id="cp17"><div class="cpi"><span class="cw" id="cw17_0">headed</span><span class="cw" id="cw17_1">for</span><span class="cw" id="cw17_2">nearly</span><span class="cw" id="cw17_3">eighty</span></div></div><div class="cp" id="cp18"><div class="cpi"><span class="cw" id="cw18_0">by</span><span class="cw" id="cw18_1">twenty</span><span class="cw" id="cw18_2">twenty-eight.</span></div></div><div class="cp" id="cp19"><div class="cpi"><span class="cw" id="cw19_0">In</span><span class="cw" id="cw19_1">Indiana,</span><span class="cw" id="cw19_2">Amazon</span><span class="cw" id="cw19_3">pumped</span></div></div><div class="cp" id="cp20"><div class="cpi"><span class="cw" id="cw20_0">out</span><span class="cw" id="cw20_1">groundwater</span><span class="cw" id="cw20_2">during</span></div></div><div class="cp" id="cp21"><div class="cpi"><span class="cw" id="cw21_0">construction,</span><span class="cw" id="cw21_1">and</span><span class="cw" id="cw21_2">state</span></div></div><div class="cp" id="cp22"><div class="cpi"><span class="cw" id="cw22_0">officials</span><span class="cw" id="cw22_1">investigated</span></div></div><div class="cp" id="cp23"><div class="cpi"><span class="cw" id="cw23_0">whether</span><span class="cw" id="cw23_1">it</span><span class="cw" id="cw23_2">dried</span><span class="cw" id="cw23_3">up</span></div></div><div class="cp" id="cp24"><div class="cpi"><span class="cw" id="cw24_0">neighbors'</span><span class="cw" id="cw24_1">wells.</span></div></div><div class="cp" id="cp25"><div class="cpi"><span class="cw" id="cw25_0">Nevada</span><span class="cw" id="cw25_1">researchers</span></div></div><div class="cp" id="cp26"><div class="cpi"><span class="cw" id="cw26_0">calculated</span><span class="cw" id="cw26_1">that</span><span class="cw" id="cw26_2">data</span></div></div><div class="cp" id="cp27"><div class="cpi"><span class="cw" id="cw27_0">centers</span><span class="cw" id="cw27_1">could</span><span class="cw" id="cw27_2">take</span></div></div><div class="cp" id="cp28"><div class="cpi"><span class="cw" id="cw28_0">thirty-five</span><span class="cw" id="cw28_1">percent</span><span class="cw" id="cw28_2">of</span><span class="cw" id="cw28_3">the</span></div></div><div class="cp" id="cp29"><div class="cpi"><span class="cw" id="cw29_0">state's</span><span class="cw" id="cw29_1">energy</span><span class="cw" id="cw29_2">by</span><span class="cw" id="cw29_3">twenty</span></div></div><div class="cp" id="cp30"><div class="cpi"><span class="cw" id="cw30_0">thirty,</span><span class="cw" id="cw30_1">if</span><span class="cw" id="cw30_2">every</span><span class="cw" id="cw30_3">planned</span></div></div><div class="cp" id="cp31"><div class="cpi"><span class="cw" id="cw31_0">project</span><span class="cw" id="cw31_1">gets</span><span class="cw" id="cw31_2">built.</span></div></div><div class="cp" id="cp32"><div class="cpi"><span class="cw" id="cw32_0">The</span><span class="cw" id="cw32_1">cost</span><span class="cw" id="cw32_2">does</span><span class="cw" id="cw32_3">not</span></div></div><div class="cp" id="cp33"><div class="cpi"><span class="cw" id="cw33_0">vanish.</span><span class="cw" id="cw33_1">It</span><span class="cw" id="cw33_2">moves</span><span class="cw" id="cw33_3">to</span></div></div><div class="cp" id="cp34"><div class="cpi"><span class="cw" id="cw34_0">a</span><span class="cw" id="cw34_1">well,</span><span class="cw" id="cw34_2">a</span><span class="cw" id="cw34_3">meter,</span></div></div><div class="cp" id="cp35"><div class="cpi"><span class="cw" id="cw35_0">a</span><span class="cw" id="cw35_1">lungful</span><span class="cw" id="cw35_2">of</span></div></div></div>
+<div id="prog" class="clip" data-start="0" data-duration="54.212" data-track-index="2"></div>
+</div>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const P=s=>{const o={};(s||'').split(';').forEach(p=>{if(!p)return;const i=p.indexOf(':');const k=p.slice(0,i).trim();const v=p.slice(i+1).trim();o[k]=/^-?\d*\.?\d+$/.test(v)?parseFloat(v):v;});return o;};
+const seen=new WeakMap();
+const T=sel=>typeof sel==='string'?gsap.utils.toArray(sel):sel;
+function ft(sel,t,d,a,b,ease,ex){const f=P(a),o=P(b),e=P(ex);const els=T(sel);els.forEach(el=>{let m=seen.get(el);if(!m){m=new Set();seen.set(el,m);}const nf={};Object.keys(f).forEach(k=>{if(!m.has(k)){m.add(k);nf[k]=f[k];}});if(Object.keys(nf).length)tl.set(el,nf,0);});
+  return tl.fromTo(els,f,Object.assign({duration:d,ease:ease||'power3.out',immediateRender:false},o,e),t);}
+function rep(sel,t,d,a,b,per,ease){const n=Math.max(1,Math.ceil(d/per));for(let k=0;k<n;k++){const dd=Math.min(per,d-k*per);if(dd<=0.02)break;ft(sel,t+k*per,dd,a,b,ease||'none');}}
+function wd(sel,times,a,b,d,ease){T(sel).forEach((el,i)=>ft([el],times[Math.min(i,times.length-1)],d,a,b,ease));}
+function eq(sel,t,d,seed){let s=seed;const r=()=>{s=(s*9301+49297)%233280;return s/233280;};T(sel).forEach((el,i)=>{let x=t;let h=.3+r()*.7;while(x<t+d-.05){const nh=.15+r()*.85;const dd=.28+r()*.3;ft([el],x,dd,'scaleY:'+h.toFixed(2),'scaleY:'+nh.toFixed(2),'sine.inOut');h=nh;x+=dd;}});}
+function grid(sel,t,tot){const els=T(sel);const n=els.length;els.forEach((el,i)=>{const u=i/n;const dl=tot*(1-Math.pow(1-u,2));ft([el],t+dl,.14,'opacity:0;scale:1.5','opacity:.95;scale:1','power2.out');});}
+function trace(sel,hsel,pts,L,t,d,ease){const ps=T(sel);const h=T(hsel)[0];const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
+  ps.forEach(p=>{p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});h.setAttribute('cx',pts[0][0]);h.setAttribute('cy',pts[0][1]);const o={u:0};
+  tl.fromTo(o,{u:0},{u:1,duration:d,ease:ease,immediateRender:false,onUpdate(){const s=o.u*L;ps.forEach(p=>{p.style.strokeDashoffset=L-s;});let i=1;while(i<cum.length-1&&cum[i]<s)i++;const f=(s-cum[i-1])/Math.max(1e-6,cum[i]-cum[i-1]);h.setAttribute('cx',pts[i-1][0]+(pts[i][0]-pts[i-1][0])*f);h.setAttribute('cy',pts[i-1][1]+(pts[i][1]-pts[i-1][1])*f);}},t);}
+const fm={i:v=>String(Math.round(v)),c:v=>Math.round(v).toLocaleString('en-US'),d1:v=>v.toFixed(1),d2:v=>v.toFixed(2),
+  tc:v=>{const m=Math.floor(v/60),s=v-m*60;return String(m).padStart(2,'0')+':'+(s<10?'0':'')+s.toFixed(2);}};
+function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
+  tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
+/* captions */
+ft('#cp0',1.057,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp0',2.287,.08,'opacity:1','opacity:0','none');
+ft('#cw0_0',1.097,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw0_0',1.637,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw0_1',1.637,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw0_1',1.787,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw0_2',1.787,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw0_2',2.177,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw0_3',2.177,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw0_3',2.377,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp1',2.367,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp1',3.257,.08,'opacity:1','opacity:0','none');
+ft('#cw1_0',2.407,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw1_0',2.897,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw1_1',2.897,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw1_1',3.377,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp2',3.337,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp2',4.767,.08,'opacity:1','opacity:0','none');
+ft('#cw2_0',3.377,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw2_0',3.897,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw2_1',3.897,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw2_1',4.017,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw2_2',4.017,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw2_2',4.567,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw2_3',4.567,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw2_3',4.887,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp3',4.847,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp3',6.097,.08,'opacity:1','opacity:0','none');
+ft('#cw3_0',4.887,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw3_0',5.177,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw3_1',5.177,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw3_1',5.907,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw3_2',5.907,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw3_2',6.217,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp4',6.177,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp4',7.287,.08,'opacity:1','opacity:0','none');
+ft('#cw4_0',6.217,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw4_0',6.577,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw4_1',6.577,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw4_1',6.677,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw4_2',6.617,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw4_2',6.937,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw4_3',6.937,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw4_3',7.407,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp5',7.367,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp5',8.657,.08,'opacity:1','opacity:0','none');
+ft('#cw5_0',7.407,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw5_0',7.567,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw5_1',7.567,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw5_1',8.257,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp6',8.737,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp6',10.247,.08,'opacity:1','opacity:0','none');
+ft('#cw6_0',8.777,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw6_0',8.967,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw6_1',8.967,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw6_1',9.227,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw6_2',9.227,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw6_2',10.057,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw6_3',10.057,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw6_3',10.367,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp7',10.327,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp7',12.277,.08,'opacity:1','opacity:0','none');
+ft('#cw7_0',10.367,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw7_0',11.077,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw7_1',11.077,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw7_1',11.457,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw7_2',11.457,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw7_2',12.097,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw7_3',12.097,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw7_3',12.397,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp8',12.357,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp8',14.197,.08,'opacity:1','opacity:0','none');
+ft('#cw8_0',12.397,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw8_0',13.277,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw8_1',13.277,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw8_1',13.797,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw8_2',13.797,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw8_2',14.317,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp9',14.277,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp9',15.497,.08,'opacity:1','opacity:0','none');
+ft('#cw9_0',14.317,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw9_0',15.097,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw9_1',15.097,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw9_1',15.227,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw9_2',15.227,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw9_2',15.617,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp10',15.577,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp10',16.907,.08,'opacity:1','opacity:0','none');
+ft('#cw10_0',15.617,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw10_0',16.517,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw10_1',16.517,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw10_1',16.707,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw10_2',16.707,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw10_2',17.027,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp11',16.987,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp11',18.387,.08,'opacity:1','opacity:0','none');
+ft('#cw11_0',17.027,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw11_0',17.347,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw11_1',17.347,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw11_1',17.797,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw11_2',17.797,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw11_2',18.297,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw11_3',18.297,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw11_3',18.507,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp12',18.467,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp12',19.407,.08,'opacity:1','opacity:0','none');
+ft('#cw12_0',18.507,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw12_0',18.937,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw12_1',18.937,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw12_1',19.037,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw12_2',19.027,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw12_2',19.207,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw12_3',19.207,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw12_3',19.527,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp13',19.487,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp13',21.217,.08,'opacity:1','opacity:0','none');
+ft('#cw13_0',19.527,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw13_0',19.927,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw13_1',19.927,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw13_1',20.257,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw13_2',20.257,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw13_2',20.777,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw13_3',20.777,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw13_3',21.337,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp14',21.297,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp14',22.747,.08,'opacity:1','opacity:0','none');
+ft('#cw14_0',21.337,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw14_0',21.857,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw14_1',21.857,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw14_1',22.287,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw14_2',22.287,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw14_2',22.427,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw14_3',22.427,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw14_3',22.867,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp15',22.827,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp15',23.907,.08,'opacity:1','opacity:0','none');
+ft('#cw15_0',22.867,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw15_0',23.137,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw15_1',23.137,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw15_1',23.237,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw15_2',23.227,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw15_2',23.367,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw15_3',23.367,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw15_3',24.027,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp16',23.987,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp16',25.427,.08,'opacity:1','opacity:0','none');
+ft('#cw16_0',24.027,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw16_0',24.537,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw16_1',24.537,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw16_1',25.047,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw16_2',25.047,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw16_2',25.177,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw16_3',25.177,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw16_3',25.547,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp17',25.507,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp17',27.097,.08,'opacity:1','opacity:0','none');
+ft('#cw17_0',25.547,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw17_0',26.127,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw17_1',26.127,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw17_1',26.227,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw17_2',26.207,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw17_2',26.697,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw17_3',26.697,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw17_3',27.217,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp18',27.177,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp18',28.817,.08,'opacity:1','opacity:0','none');
+ft('#cw18_0',27.217,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw18_0',27.317,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw18_1',27.307,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw18_1',27.767,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw18_2',27.767,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw18_2',28.937,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp19',28.897,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp19',30.617,.08,'opacity:1','opacity:0','none');
+ft('#cw19_0',28.937,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw19_0',29.457,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw19_1',29.457,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw19_1',29.777,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw19_2',29.777,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw19_2',30.257,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw19_3',30.257,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw19_3',30.547,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp20',30.697,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp20',32.117,.08,'opacity:1','opacity:0','none');
+ft('#cw20_0',30.737,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw20_0',30.927,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw20_1',30.927,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw20_1',31.777,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw20_2',31.777,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw20_2',32.237,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp21',32.197,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp21',33.837,.08,'opacity:1','opacity:0','none');
+ft('#cw21_0',32.237,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw21_0',33.317,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw21_1',33.317,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw21_1',33.727,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw21_2',33.727,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw21_2',33.937,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp22',33.917,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp22',35.537,.08,'opacity:1','opacity:0','none');
+ft('#cw22_0',33.957,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw22_0',34.637,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw22_1',34.637,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw22_1',35.657,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp23',35.617,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp23',36.607,.08,'opacity:1','opacity:0','none');
+ft('#cw23_0',35.657,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw23_0',36.177,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw23_1',36.177,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw23_1',36.277,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw23_2',36.257,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw23_2',36.597,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw23_3',36.597,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw23_3',36.797,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp24',36.687,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp24',37.827,.08,'opacity:1','opacity:0','none');
+ft('#cw24_0',36.727,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw24_0',37.457,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw24_1',37.457,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw24_1',37.947,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp25',37.907,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp25',39.047,.08,'opacity:1','opacity:0','none');
+ft('#cw25_0',37.947,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw25_0',38.497,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw25_1',38.497,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw25_1',39.167,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp26',39.127,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp26',40.307,.08,'opacity:1','opacity:0','none');
+ft('#cw26_0',39.167,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw26_0',39.867,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw26_1',39.867,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw26_1',40.147,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw26_2',40.147,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw26_2',40.427,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp27',40.387,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp27',41.427,.08,'opacity:1','opacity:0','none');
+ft('#cw27_0',40.427,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw27_0',41.177,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw27_1',41.177,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw27_1',41.277,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw27_2',41.267,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw27_2',41.547,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp28',41.507,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp28',43.037,.08,'opacity:1','opacity:0','none');
+ft('#cw28_0',41.547,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw28_0',42.317,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw28_1',42.317,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw28_1',42.807,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw28_2',42.807,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw28_2',42.997,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw28_3',42.997,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw28_3',43.197,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp29',43.117,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp29',44.227,.08,'opacity:1','opacity:0','none');
+ft('#cw29_0',43.157,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw29_0',43.657,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw29_1',43.657,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw29_1',44.177,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw29_2',44.177,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw29_2',44.347,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw29_3',44.347,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw29_3',44.547,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp30',44.307,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp30',46.737,.08,'opacity:1','opacity:0','none');
+ft('#cw30_0',44.347,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw30_0',45.637,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw30_1',45.637,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw30_1',45.807,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw30_2',45.807,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw30_2',46.227,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw30_3',46.227,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw30_3',46.537,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp31',46.817,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp31',48.457,.08,'opacity:1','opacity:0','none');
+ft('#cw31_0',46.857,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw31_0',47.497,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw31_1',47.497,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw31_1',47.807,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw31_2',47.807,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw31_2',48.577,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp32',48.537,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp32',49.777,.08,'opacity:1','opacity:0','none');
+ft('#cw32_0',48.577,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw32_0',49.097,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw32_1',49.097,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw32_1',49.237,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw32_2',49.237,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw32_2',49.617,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw32_3',49.617,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw32_3',49.857,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp33',49.857,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp33',51.607,.08,'opacity:1','opacity:0','none');
+ft('#cw33_0',49.897,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw33_0',50.777,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw33_1',50.777,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw33_1',51.297,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw33_2',51.297,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw33_2',51.517,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw33_3',51.517,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw33_3',51.727,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp34',51.687,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp34',53.177,.08,'opacity:1','opacity:0','none');
+ft('#cw34_0',51.727,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw34_0',51.827,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw34_1',51.827,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw34_1',52.387,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw34_2',52.387,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw34_2',52.577,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw34_3',52.577,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw34_3',53.297,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cp35',53.257,.12,'opacity:0;scale:.86;y:16','opacity:1;scale:1;y:0','back.out(2.2)');
+ft('#cp35',54.132,.08,'opacity:1','opacity:0','none');
+ft('#cw35_0',53.297,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw35_0',53.407,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw35_1',53.407,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw35_1',54.137,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#cw35_2',54.137,.001,'color:rgba(244,241,234,.55);scale:1','color:#FF5A1F;scale:1.1','none');
+ft('#cw35_2',54.347,.1,'color:#FF5A1F;scale:1.1','color:#F4F1EA;scale:1','power2.out');
+ft('#prog',0,54.212,'scaleX:0','scaleX:1','none');
+window.__timelines["caps07"]=tl;
+</script>
+</template>

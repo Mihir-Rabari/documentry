@@ -15,3 +15,4 @@ assets/audio/stems/
 assets/audio/music/
 assets/audio/mix/*.wav
 *.wav
+.hyperframes/

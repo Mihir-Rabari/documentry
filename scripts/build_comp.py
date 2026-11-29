@@ -1,52 +1,62 @@
 #!/usr/bin/env python3
-"""Generate index.html and compositions/*.html from the narration timing. Run: python3 scripts/build_comp.py"""
+"""Generate index.html and compositions/beat-*.html from script/shots.json + words.json.
+Run: python3 scripts/build_comp.py   (then scripts/apply_treatment.sh for the photo grade)"""
 import sys
-sys.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
 from comp_lib import *
-import scenes_a, scenes_b, scenes_c
+from recipes import RECIPES
 
-B = {int(k): v for k, v in TIMING["beats"].items()}
-title_t = round(B[1]["end"] + 0.8, 3)
-bounds = dict(cold=(0.0, title_t), title=(title_t, B[3]["start"]), ch1=(B[3]["start"], B[4]["start"]), ch2=(B[4]["start"], B[5]["start"]),
-              ch3=(B[5]["start"], B[6]["start"]), v1=(B[6]["start"], B[7]["start"]), ch4=(B[7]["start"], B[8]["start"]),
-              ch5=(B[8]["start"], B[9]["start"]), ch6=(B[9]["start"], B[10]["start"]), v2=(B[10]["start"], FILM))
-scenes = [
-    scenes_a.build_cold(bounds["cold"][1]),
-    scenes_a.build_title(*bounds["title"]),
-    scenes_a.build_ch1(*bounds["ch1"]),
-    scenes_b.build_ch2(*bounds["ch2"]),
-    scenes_b.build_ch3(*bounds["ch3"]),
-    scenes_b.build_valley1(*bounds["v1"]),
-    scenes_c.build_ch4(*bounds["ch4"]),
-    scenes_c.build_ch5(*bounds["ch5"]),
-    scenes_c.build_ch6(*bounds["ch6"]),
-    scenes_c.build_v2(*bounds["v2"]),
-]
+beats = {}
+for s in SHOTS:
+    beats.setdefault(s["beat"], []).append(s)
+keys = sorted(beats)
+MAXN = 5  # shots per composition: keeps heavy-overlay elements per file low (hyperframes lint)
+scenes, caps = [], []
+for n, b in enumerate(keys):
+    bt0 = beats[b][0]["t0"]
+    bt1 = beats[keys[n + 1]][0]["t0"] if n + 1 < len(keys) else FILM
+    shots = beats[b]
+    nchunk = -(-len(shots) // MAXN)
+    per = -(-len(shots) // nchunk)
+    for c in range(nchunk):
+        grp = shots[c * per:(c + 1) * per]
+        t0 = grp[0]["t0"]
+        t1 = shots[(c + 1) * per]["t0"] if (c + 1) * per < len(shots) else bt1
+        S = Scene("b%02d%s" % (b, "abcdefgh"[c]), t0, t1)
+        for k, spec in enumerate(grp):
+            nxt = grp[k + 1]["t0"] if k + 1 < len(grp) else t1
+            sh = S.shot(spec, nxt)
+            RECIPES[spec["recipe"]](sh)
+            S.seal(sh)
+        scenes.append(S)
+    C = Scene("caps%02d" % b, bt0, bt1)
+    C.captions()
+    caps.append(C)
+
 (ROOT / "compositions").mkdir(exist_ok=True)
+for old in (ROOT / "compositions").glob("*.html"):
+    old.unlink()
 hosts = ""
-for k, S in enumerate(scenes):
+for S, tr in [(x, 1) for x in scenes] + [(x, 5) for x in caps]:
     (ROOT / "compositions" / ("%s.html" % S.sid)).write_text(S.render())
-    hosts += (
-        f'    <div id="{S.sid}" data-composition-id="{S.sid}" data-composition-src="compositions/{S.sid}.html" data-start="{f3(S.t0)}" '
-        f'data-duration="{f3(S.t1 - S.t0)}" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>\n'
-    )
+    hosts += ('    <div id="%s" data-composition-id="%s" data-composition-src="compositions/%s.html" data-start="%s" data-duration="%s" '
+              'data-track-index="%d" data-width="1920" data-height="1080"></div>\n' % (S.sid, S.sid, S.sid, f3(S.t0), f3(S.t1 - S.t0), tr))
 html = f'''<!doctype html>
 <html lang="en" data-resolution="landscape">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
-    <title>The $50 Bug: What AI Actually Changed in 2026</title>
+    <title>The Hungry Machine: What AI Costs to Run</title>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
-      html, body {{ margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #D5D9DB; }}
+      html, body {{ margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0B0F14; }}
     </style>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{f3(FILM)}" data-width="1920" data-height="1080">
-{hosts}      <audio id="a-voice" src="assets/audio/mix/vo.wav" data-start="0" data-duration="{f3(FILM)}" data-track-index="2" data-volume="1"></audio>
-      <audio id="a-music" src="assets/audio/mix/music.wav" data-start="0" data-duration="{f3(FILM)}" data-track-index="3" data-volume="1"></audio>
-      <audio id="a-sfx" src="assets/audio/mix/sfx.wav" data-start="0" data-duration="{f3(FILM)}" data-track-index="4" data-volume="1"></audio>
+{hosts}      <audio id="a-master" src="assets/audio/mix/master.wav" data-start="0" data-duration="{f3(FILM)}" data-track-index="2" data-volume="1"></audio>
     </div>
     <script>
       window.__timelines = window.__timelines || {{}};
@@ -56,4 +66,4 @@ html = f'''<!doctype html>
 </html>
 '''
 (ROOT / "index.html").write_text(html)
-print("scenes:", [(S.sid, round(S.t0, 2), round(S.t1, 2), S.n) for S in scenes])
+print("scenes:", [(S.sid, round(S.t0, 2), round(S.t1, 2), S.n) for S in scenes], "caption comps:", len(caps))
