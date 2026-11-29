@@ -1,0 +1,195 @@
+<template>
+<style>
+#root{position:absolute;inset:0;background:#D5D9DB;overflow:hidden;font-family:'Roboto',sans-serif;color:#0F1214}
+#root *{box-sizing:border-box}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.abs{position:absolute}
+.lg{font-family:'League Gothic',sans-serif;font-weight:400;letter-spacing:-0.01em;line-height:.86;white-space:nowrap}
+.or{color:#DA3A0A}
+.ink2{color:#5C6368}
+.plate{position:absolute;background:#F2F3F3;box-shadow:10px 14px 28px rgba(0,0,0,.28)}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:34px;line-height:49px;white-space:pre;color:#0F1214}
+.src{position:absolute;left:96px;top:988px;font-size:24px;line-height:30px;color:#5C6368;white-space:nowrap}
+.src.on-dark{color:#F2F3F3;background:#0F1214;padding:2px 12px;left:96px}
+.chap{position:absolute;left:192px;top:905px;font-size:36px;font-weight:500;letter-spacing:.01em;color:#0F1214;white-space:nowrap}
+.cap{position:absolute;font-size:36px;line-height:46px;color:#0F1214}
+.q{font-weight:500;font-size:76px;line-height:92px;color:#0F1214}
+.sq{position:absolute;background:#0F1214}
+.ph{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.hide{opacity:0}
+</style>
+<div id="root" data-composition-id="v2" data-width="1920" data-height="1080" data-start="0" data-duration="43.165">
+<div id="v2-01" class="clip shot " data-start="0" data-duration="3.835" data-track-index="0"><div id="v2-01-d" class="abs" style="left:0;top:0;width:1920px;height:1080px"><div class="plate" style="left:192px;top:200px;width:1536px;height:230px"></div><div class="abs mono" style="left:192px;top:150px;font-size:26px;line-height:40px;background:#0F1214;color:#F2F3F3;padding:0 16px">tcp_input.c</div><div class="abs mono" style="left:232px;top:240px;font-size:62px;line-height:80px"><span style="color:#5C6368">+ </span>if (SEQ_LT(sack.start, tp->snd_una))</div><div class="abs" style="left:272px;top:332px;width:1380px;height:6px;background:#0F1214"></div><div id="v61-c" class="abs lg or" style="left:192px;top:500px;font-size:400px">cheap.</div><div id="v61-k" class="chap">7&nbsp;&nbsp;The Check</div></div></div>
+<div id="v2-02" class="clip shot " data-start="3.835" data-duration="10.96" data-track-index="0"><div id="v2-02-d" class="abs" style="left:0;top:0;width:1920px;height:1080px"><div class="abs lg" style="left:192px;top:300px;font-size:300px;color:#5C6368">FOUND</div><div id="v62-s" class="abs" style="left:180px;top:430px;width:640px;height:14px;background:#0F1214"></div><div id="v62-a" class="abs lg or" style="left:900px;top:130px;font-size:250px;line-height:230px">VERIFIED,</div><div id="v62-b" class="abs lg or" style="left:900px;top:360px;font-size:250px;line-height:230px">DISCLOSED,</div><div id="v62-c" class="abs lg or" style="left:900px;top:590px;font-size:250px;line-height:230px">PATCHED</div><div class="src">Source: Anthropic, Project Glasswing update, May 22, 2026</div></div></div>
+<div id="v2-03" class="clip shot " data-start="14.795" data-duration="14.04" data-track-index="0"><div id="v2-03-d" class="abs" style="left:0;top:0;width:1920px;height:1080px"><div class="plate" style="left:192px;top:180px;width:1536px;height:640px"></div><div class="abs q" style="left:250px;top:240px;width:1420px;font-size:66px;line-height:92px;font-weight:400">A company that does almost everything without human labor, where managers <span style="position:relative;font-weight:500">take their hands off the wheel<span id="v63-u" class="abs" style="left:0;right:0;bottom:-6px;height:6px;background:#0F1214"></span></span>, because human involvement only slows the business down.</div><div class="abs cap ink2" style="left:250px;top:700px;font-size:30px">OpenAI, Nov 18, 2026. The essay is the author's own views.</div><div class="src">Source: openai.com, "The Silent Consensus"</div></div></div>
+<div id="v2-04" class="clip shot " data-start="28.835" data-duration="4.36" data-track-index="0"><div id="v2-04-d" class="abs" style="left:0;top:0;width:1920px;height:1080px"><div class="plate" style="left:192px;top:200px;width:1536px;height:230px"></div><div class="abs mono" style="left:232px;top:240px;font-size:62px;line-height:80px"><span style="color:#5C6368">+ </span>if (SEQ_LT(sack.start, tp->snd_una))</div><div class="abs" style="left:272px;top:332px;width:1380px;height:6px;background:#FF4B1F"></div></div></div>
+<div id="v2-05" class="clip shot " data-start="33.195" data-duration="9.97" data-track-index="0"><div id="v2-05-d" class="abs" style="left:0;top:0;width:1920px;height:1080px"><div id="v65-all" class="abs" style="left:0;top:0;width:1920px;height:1080px"><div class="plate" style="left:-1200px;top:-900px;width:4300px;height:2900px"></div><div class="abs mono" data-layout-allow-overlap style="left:-1100px;top:-800px;font-size:40px;line-height:46px;opacity:.28;white-space:pre">        if (sack.start == firstsack.start &amp;&amp; sack.end == firstsack.end){
+            /<i></i>*
+             * identical block; delete it here since we will
+             * move it to the front of the list.
+             */
+            tp-&gt;sackblks[i].start = tp-&gt;sackblks[i].end = 0;
+            lastpos = i;    /<i></i>* last posn with a zero entry */
+            continue;
+        }
+        if (SEQ_LEQ(sack.start, firstsack.start))
+            firstsack.start = sack.start; /<i></i>* merge blocks */
+        if (SEQ_GEQ(sack.end, firstsack.end))
+            firstsack.end = sack.end;     /<i></i>* merge blocks */
+        tp-&gt;sackblks[i].start = tp-&gt;sackblks[i].end = 0;
+        lastpos = i;    /<i></i>* last posn with a zero entry */
+    }
+    if (lastpos != -1) {    /<i></i>* at least one merge */
+        for (i = 0, j = 1; i &lt; tp-&gt;rcv_numsacks; i++) {
+            sack = tp-&gt;sackblks[i];
+            if (sack.start == 0 &amp;&amp; sack.end == 0)
+                continue;
+            temp[j++] = sack;
+        }
+        tp-&gt;rcv_numsacks = j; /<i></i>* including first blk (added later) */
+        for (i = 1; i &lt; tp-&gt;rcv_numsacks; i++) /<i></i>* now copy back */
+            tp-&gt;sackblks[i] = temp[i];
+    } else {        /<i></i>* no merges -- shift sacks by 1 */
+        if (tp-&gt;rcv_numsacks &lt; MAX_SACK_BLKS)
+            tp-&gt;rcv_numsacks++;
+        for (i = tp-&gt;rcv_numsacks-1; i &gt; 0; i--)
+            tp-&gt;sackblks[i] = tp-&gt;sackblks[i-1];
+    }
+    tp-&gt;sackblks[0] = firstsack;
+    return;
+}
+
+/<i></i>*
+ * Process the TCP SACK option.  tp-&gt;snd_holes is an ordered list
+ * of holes (oldest to newest, in terms of the sequence space).
+ */
+void
+tcp_sack_option(struct tcpcb *tp, struct tcphdr *th, u_char *cp, int optlen)
+{
+    int tmp_olen;
+    u_char *tmp_cp;
+    struct sackhole *cur, *p, *temp;
+
+    if (!tp-&gt;sack_enable)
+        return;
+    /<i></i>* SACK without ACK doesn't make sense. */
+    if ((th-&gt;th_flags &amp; TH_ACK) == 0)
+        return;
+    /<i></i>* Make sure the ACK on this segment is in [snd_una, snd_max]. */
+    if (SEQ_LT(th-&gt;th_ack, tp-&gt;snd_una) ||
+        SEQ_GT(th-&gt;th_ack, tp-&gt;snd_max))
+        return;
+    /<i></i>* Note: TCPOLEN_SACK must be 2*sizeof(tcp_seq) */
+    if (optlen &lt;= 2 || (optlen - 2) % TCPOLEN_SACK != 0)
+        return;
+    /<i></i>* Note: TCPOLEN_SACK must be 2*sizeof(tcp_seq) */
+    tmp_cp = cp + 2;
+    tmp_olen = optlen - 2;
+    tcpstat_inc(tcps_sack_rcv_opts);
+    if (tp-&gt;snd_numholes &lt; 0)
+        tp-&gt;snd_numholes = 0;
+    if (tp-&gt;t_maxseg == 0)
+        panic("tcp_sack_option"); /<i></i>* Should never happen */
+    while (tmp_olen &gt; 0) {
+        struct sackblk sack;
+
+        memcpy(&amp;sack.start, tmp_cp, sizeof(tcp_seq));
+        sack.start = ntohl(sack.start);
+        memcpy(&amp;sack.end, tmp_cp + sizeof(tcp_seq), sizeof(tcp_seq));
+        sack.end = ntohl(sack.end);
+        tmp_olen -= TCPOLEN_SACK;
+        tmp_cp += TCPOLEN_SACK;
+        if (SEQ_LEQ(sack.end, sack.start))
+            continue; /<i></i>* bad SACK fields */
+        if (SEQ_LEQ(sack.end, tp-&gt;snd_una))
+            continue; /<i></i>* old block */
+        if (SEQ_GT(th-&gt;th_ack, tp-&gt;snd_una)) {
+            if (SEQ_LT(sack.start, th-&gt;th_ack))
+                continue;
+        }
+        if (SEQ_GT(sack.end, tp-&gt;snd_max))
+            continue;
+        if (SEQ_LT(sack.start, tp-&gt;snd_una))
+            continue;
+        if (tp-&gt;snd_holes == NULL) { /<i></i>* first hole */
+            tp-&gt;snd_holes = (struct sackhole *)
+                pool_get(&amp;sackhl_pool, PR_NOWAIT);
+            if (tp-&gt;snd_holes == NULL) {
+                /<i></i>* ENOBUFS, so ignore SACKed block for now */
+                goto dropped;
+            }
+            cur = tp-&gt;snd_holes;
+            cur-&gt;start = th-&gt;th_ack;
+            cur-&gt;end = sack.start;
+            cur-&gt;rxmit = cur-&gt;start;
+            cur-&gt;next = NULL;
+            tp-&gt;snd_numholes = 1;
+            tp-&gt;rcv_lastsack = sack.end;
+            /<i></i>*
+             * dups is at least one.  If more data has been
+             * SACKed, it can be greater than one.
+             */
+            cur-&gt;dups = min(tcprexmtthresh,
+                ((sack.end - cur-&gt;end)/tp-&gt;t_maxseg));
+            if (cur-&gt;dups &lt; 1)
+                cur-&gt;dups = 1;
+            continue; /<i></i>* with next sack block */
+        }
+        /<i></i>* Go thru list of holes:  p = previous,  cur = current */
+        p = cur = tp-&gt;snd_holes;
+        while (cur) {
+            if (SEQ_LEQ(sack.end, cur-&gt;start))
+                /<i></i>* SACKs data before the current hole */
+                break; /<i></i>* no use going through more holes */
+            if (SEQ_GEQ(sack.start, cur-&gt;end)) {
+                /<i></i>* SACKs data beyond the current hole */
+                cur-&gt;dups++;
+                if (((sack.end - cur-&gt;end)/tp-&gt;t_maxseg) &gt;=
+                    tcprexmtthresh)
+                    cur-&gt;dups = tcprexmtthresh;
+                p = cur;
+                cur = cur-&gt;next;
+                continue;
+            }
+            if (SEQ_LEQ(sack.start, cur-&gt;start)) {
+                /<i></i>* Data acks at least the beginning of hole */
+                if (SEQ_GEQ(sack.end, cur-&gt;end)) {
+                    /<i></i>* Acks entire hole, so delete hole */
+                    if (p != cur) {
+                        p-&gt;next = cur-&gt;next;
+                        pool_put(&amp;sackhl_pool, cur);
+                        cur = p-&gt;next;
+                    } else {
+                        cur = cur-&gt;next;
+                        pool_put(&amp;sackhl_pool, p);
+                        p = cur;
+                        tp-&gt;snd_holes = p;
+</div><div class="plate" style="left:150px;top:420px;width:1620px;height:190px;box-shadow:none"></div><div class="abs mono" style="left:200px;top:440px;font-size:66px;line-height:90px"><span style="color:#5C6368">+ </span>if (SEQ_LT(sack.start, tp->snd_una))</div><div class="abs" style="left:240px;top:540px;width:1420px;height:6px;background:#FF4B1F"></div><div id="v65-p" class="abs mono" style="left:200px;top:570px;font-size:44px;color:#5C6368">// patched</div></div><div class="src on-dark">Source list in description</div></div></div>
+</div>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const on=(s,t)=>tl.fromTo(s,{opacity:0},{opacity:1,duration:.001,ease:"none"},t);
+const off=(s,t)=>tl.fromTo(s,{opacity:1},{opacity:0,duration:.001,ease:"none"},t);
+const pop=(s,t,d)=>tl.fromTo(s,{opacity:0,y:24},{opacity:1,y:0,duration:d||.45,ease:"power3.out"},t);
+const wipe=(s,t,d)=>tl.fromTo(s,{opacity:1,clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:d||.45,ease:"power3.out"},t);
+const grow=(s,t,d,o)=>tl.fromTo(s,{opacity:1,scaleX:0,transformOrigin:o||"0% 50%"},{scaleX:1,duration:d||.4,ease:"power3.out"},t);
+const rise=(s,t,d)=>tl.fromTo(s,{opacity:1,scaleY:0,transformOrigin:"50% 100%"},{scaleY:1,duration:d||.9,ease:"power3.out"},t);
+const stamp=(s,t)=>tl.fromTo(s,{opacity:0,scale:1.12},{opacity:1,scale:1,duration:.18,ease:"expo.out"},t);
+const push=(s,t,d,a,b,ox,oy)=>tl.fromTo(s,{scale:a,transformOrigin:(ox||"50%")+" "+(oy||"50%")},{scale:b,duration:d,ease:"power2.out"},t);
+const count=(sel,a,b,t,d,fmt,ease)=>{const o={v:a};const el=document.querySelector(sel);tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||"power2.inOut",onUpdate(){el.textContent=fmt(o.v)}},t);};
+const fmtI=v=>String(Math.round(v));
+const fmtC=v=>Math.round(v).toLocaleString("en-US");
+/* v2-01 */
+on('#v61-c',3.055);off('#v61-k',1.2);pop('#v61-k',0,.3);tl.fromTo('#v2-01-d',{scale:1,transformOrigin:'50% 50%'},{scale:1.012,duration:3.835,ease:'none'},0);
+/* v2-02 */
+grow('#v62-s',6.835,.4);on('#v62-a',12.645);on('#v62-b',13.315);on('#v62-c',13.965);tl.fromTo('#v2-02-d',{scale:1,transformOrigin:'50% 50%'},{scale:1.012,duration:10.96,ease:'none'},3.835);
+/* v2-03 */
+grow('#v63-u',24.675,.5);tl.fromTo('#v2-03-d',{scale:1,transformOrigin:'50% 50%'},{scale:1.012,duration:14.04,ease:'none'},14.795);
+/* v2-04 */
+tl.fromTo('#v2-04-d',{scale:1,transformOrigin:'50% 50%'},{scale:1.012,duration:4.36,ease:'none'},28.835);
+/* v2-05 */
+tl.fromTo('#v65-all',{scale:1,transformOrigin:'50% 50%'},{scale:.55,duration:4.5,ease:'power2.inOut'},33.495);on('#v65-p',14.145);tl.fromTo('#v2-05-d',{scale:1,transformOrigin:'50% 50%'},{scale:1.012,duration:9.97,ease:'none'},33.195);
+window.__timelines["v2"]=tl;
+</script>
+</template>

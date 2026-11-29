@@ -1,0 +1,17 @@
+{
+  "bm_george": {
+    "duration_s": 64.5,
+    "words_per_s": 2.34,
+    "mismatch": 0.127
+  },
+  "am_michael": {
+    "duration_s": 62.4,
+    "words_per_s": 2.42,
+    "mismatch": 0.16
+  },
+  "af_heart": {
+    "duration_s": 57.0,
+    "words_per_s": 2.65,
+    "mismatch": 0.12
+  }
+}

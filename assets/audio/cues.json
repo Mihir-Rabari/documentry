@@ -1,0 +1,662 @@
+{
+ "cues": [
+  {
+   "cue": "room_office_open",
+   "stem": "room",
+   "t": 0,
+   "dur": 35.26,
+   "gain_db": -34,
+   "why": "cold open, frame 0 to title cut",
+   "made": "pink noise through 420 Hz low-pass plus 60 Hz mains harmonics (synthetic room tone)"
+  },
+  {
+   "cue": "keyboard_bottom_out",
+   "stem": "sfx",
+   "t": 2.57,
+   "dur": 0.15,
+   "gain_db": -12,
+   "why": "'added': the line is typed in",
+   "made": "modal plastic case + top-out click"
+  },
+  {
+   "cue": "wood_block_01",
+   "stem": "sfx",
+   "t": 10.33,
+   "dur": 0.18,
+   "gain_db": -17,
+   "why": "packet block 1 lands",
+   "made": "modal wood block, 3 rotating takes (blocks 2-9 not listed)"
+  },
+  {
+   "cue": "wood_block_10",
+   "stem": "sfx",
+   "t": 11.41,
+   "dur": 0.18,
+   "gain_db": -17,
+   "why": "packet block 10 lands",
+   "made": "modal wood block, 3 rotating takes (blocks 2-9 not listed)"
+  },
+  {
+   "cue": "stamp_worked",
+   "stem": "sfx",
+   "t": 14.43,
+   "dur": 0.75,
+   "gain_db": -9,
+   "why": "'worked.' fills the frame",
+   "made": "modal rubber body + paper slap, take 1"
+  },
+  {
+   "cue": "stamp_shipped",
+   "stem": "sfx",
+   "t": 14.93,
+   "dur": 0.75,
+   "gain_db": -9,
+   "why": "'shipped.' fills the frame",
+   "made": "same model, take 2 (lower, longer)"
+  },
+  {
+   "cue": "drone_counter",
+   "stem": "room",
+   "t": 18.93,
+   "dur": 4.2,
+   "gain_db": -24,
+   "why": "counter 1998 to 2026 runs; cuts to silence at the hold",
+   "made": "harmonic stack on 55 Hz with detuned partials, tape saturation, convolution room"
+  },
+  {
+   "cue": "key_tick_pulse",
+   "stem": "sfx",
+   "t": 24.08,
+   "dur": 0.15,
+   "gain_db": -14,
+   "why": "orange rule pulses once",
+   "made": "plastic key model, take 2"
+  },
+  {
+   "cue": "stamp_thud_50",
+   "stem": "sfx",
+   "t": 28.64,
+   "dur": 1.2,
+   "gain_db": -8,
+   "why": "'$50' is stamped across the line",
+   "made": "pitch-dropping sine body with saturated low noise"
+  },
+  {
+   "cue": "stamp_50_slap",
+   "stem": "sfx",
+   "t": 28.64,
+   "dur": 0.75,
+   "gain_db": -13,
+   "why": "layer of the same stamp",
+   "made": "rubber stamp model, take 3"
+  },
+  {
+   "cue": "title_hit",
+   "stem": "sfx",
+   "t": 34.6,
+   "dur": 3.5,
+   "gain_db": -6,
+   "why": "hard cut to the title plate",
+   "made": "stamp thud + rubber stamp, 2.2 s convolution hall"
+  },
+  {
+   "cue": "heartbeat_motif",
+   "stem": "pulse",
+   "t": 39.56,
+   "dur": 136.65,
+   "gain_db": -22,
+   "why": "title to chapter 3",
+   "made": "lub-dub from two damped sub partials (52/104 Hz, 46/92 Hz) with tape saturation; tempo 54 to 62 bpm"
+  },
+  {
+   "cue": "chapter_card_1",
+   "stem": "sfx",
+   "t": 43.95,
+   "dur": 0.7,
+   "gain_db": -15,
+   "why": "chapter card '1 The Line' slides in",
+   "made": "granular band-passed noise bursts under a half-sine envelope"
+  },
+  {
+   "cue": "relay_rain",
+   "stem": "sfx",
+   "t": 49.47,
+   "dur": 3.0,
+   "gain_db": -24,
+   "why": "1,000 squares light one by one",
+   "made": "150 relay-style ticks (damped resonance + noise click, random pitch 1.8-3.7 kHz), density thinning"
+  },
+  {
+   "cue": "orange_square_click",
+   "stem": "sfx",
+   "t": 52.67,
+   "dur": 0.1,
+   "gain_db": -9,
+   "why": "one square turns orange",
+   "made": "damped modal click"
+  },
+  {
+   "cue": "index_card_slap_1",
+   "stem": "sfx",
+   "t": 63.48,
+   "dur": 0.12,
+   "gain_db": -10,
+   "why": "orange square relocates (hard replace)",
+   "made": "noise burst + card-stock body, 3 takes"
+  },
+  {
+   "cue": "index_card_slap_2",
+   "stem": "sfx",
+   "t": 64.68,
+   "dur": 0.12,
+   "gain_db": -10,
+   "why": "orange square relocates (hard replace)",
+   "made": "noise burst + card-stock body, 3 takes"
+  },
+  {
+   "cue": "index_card_slap_3",
+   "stem": "sfx",
+   "t": 65.88,
+   "dur": 0.12,
+   "gain_db": -10,
+   "why": "orange square relocates (hard replace)",
+   "made": "noise burst + card-stock body, 3 takes"
+  },
+  {
+   "cue": "typewriter_carriage",
+   "stem": "sfx",
+   "t": 67.66,
+   "dur": 0.9,
+   "gain_db": -12,
+   "why": "case file 2 slides in (FFmpeg)",
+   "made": "ratcheting damped ticks decelerating into a modal stop"
+  },
+  {
+   "cue": "key_root",
+   "stem": "sfx",
+   "t": 78.41,
+   "dur": 0.15,
+   "gain_db": -11,
+   "why": "'root' typed at the prompt",
+   "made": "plastic key model, take 3"
+  },
+  {
+   "cue": "dot_fill_ticks",
+   "stem": "sfx",
+   "t": 78.86,
+   "dur": 3.6,
+   "gain_db": -20,
+   "why": "271 dots fill the column",
+   "made": "pencil-tick model resampled up one octave in semitone steps (72 ticks)"
+  },
+  {
+   "cue": "pencil_tick_4",
+   "stem": "sfx",
+   "t": 81.69,
+   "dur": 0.05,
+   "gain_db": -16,
+   "why": "row checked by a human",
+   "made": "pencil-tick model, different take each time"
+  },
+  {
+   "cue": "pixel_wall_rush",
+   "stem": "sfx",
+   "t": 88.36,
+   "dur": 1.2,
+   "gain_db": -22,
+   "why": "10,000 pixels fill row by row",
+   "made": "90 high relay ticks, density building"
+  },
+  {
+   "cue": "paper_turn_calendar",
+   "stem": "sfx",
+   "t": 102.79,
+   "dur": 0.09,
+   "gain_db": -14,
+   "why": "calendar page April to November",
+   "made": "band-passed noise flick with 70 Hz flutter"
+  },
+  {
+   "cue": "tap_astra",
+   "stem": "sfx",
+   "t": 107.02,
+   "dur": 0.18,
+   "gain_db": -16,
+   "why": "GPT-6 Astra tick stamps on",
+   "made": "wood block model, low pitch"
+  },
+  {
+   "cue": "tap_mythos",
+   "stem": "sfx",
+   "t": 111.89,
+   "dur": 0.18,
+   "gain_db": -16,
+   "why": "Fable and Mythos tick stamps on",
+   "made": "wood block model, higher pitch"
+  },
+  {
+   "cue": "paper_rustle_riser_swe",
+   "stem": "sfx",
+   "t": 117.93,
+   "dur": 1.6,
+   "gain_db": -17,
+   "why": "SWE-bench bar rises",
+   "made": "granular paper rustle, density and level ramping up, stops dead at the bar top (no tone)"
+  },
+  {
+   "cue": "osworld_cell_ticks",
+   "stem": "sfx",
+   "t": 124.76,
+   "dur": 2.0,
+   "gain_db": -22,
+   "why": "12 then 66 cells tick on",
+   "made": "pencil-tick model, two bursts of 12 and 66, rotating takes"
+  },
+  {
+   "cue": "clock_tick_50_1",
+   "stem": "sfx",
+   "t": 139.43,
+   "dur": 0.75,
+   "gain_db": -10,
+   "why": "the ring fills to 50.1%",
+   "made": "modal clock-case resonances + click, convolution room"
+  },
+  {
+   "cue": "wall_clunk",
+   "stem": "sfx",
+   "t": 145.52,
+   "dur": 1.3,
+   "gain_db": -10,
+   "why": "split wall slides off the clock",
+   "made": "steel plate modal model with 5 inharmonic partials"
+  },
+  {
+   "cue": "counter_ticks_53",
+   "stem": "sfx",
+   "t": 149.36,
+   "dur": 1.77,
+   "gain_db": -21,
+   "why": "53% counter runs and slows",
+   "made": "pencil ticks, intervals growing cubically so the counter slows to a stop"
+  },
+  {
+   "cue": "room_fab_air_handler",
+   "stem": "room",
+   "t": 161.91,
+   "dur": 48.91,
+   "gain_db": -33,
+   "why": "chapter 3, chip fab",
+   "made": "pink noise low-passed 700 Hz + 103 Hz fan tone"
+  },
+  {
+   "cue": "heartbeat_motif",
+   "stem": "pulse",
+   "t": 176.21,
+   "dur": 31.86,
+   "gain_db": -22,
+   "why": "chapter 3 quickens by 8 BPM",
+   "made": "lub-dub from two damped sub partials (52/104 Hz, 46/92 Hz) with tape saturation; tempo 70 to 78 bpm"
+  },
+  {
+   "cue": "sub_swell_wipe",
+   "stem": "sfx",
+   "t": 183.16,
+   "dur": 0.9,
+   "gain_db": -14,
+   "why": "capex wipe",
+   "made": "reversed sub thud (felt swell, no riser)"
+  },
+  {
+   "cue": "sub_swell_crossing",
+   "stem": "sfx",
+   "t": 199.65,
+   "dur": 1.1,
+   "gain_db": -12,
+   "why": "capex and cash flow lines cross",
+   "made": "reversed sub thud, 1.1 s"
+  },
+  {
+   "cue": "hum_wind_valley1",
+   "stem": "room",
+   "t": 208.17,
+   "dur": 14.36,
+   "gain_db": -30,
+   "why": "valley 1, substation at dusk: the quietest 14 s",
+   "made": "60 Hz mains harmonics (detuned, slow beat) + band-passed pink noise gusts"
+  },
+  {
+   "cue": "relay_clunk_distant",
+   "stem": "sfx",
+   "t": 220.11,
+   "dur": 1.64,
+   "gain_db": -22,
+   "why": "distant relay at the substation",
+   "made": "steel plate model pitched down 4 semitones, heavy low-pass and hall"
+  },
+  {
+   "cue": "heartbeat_motif",
+   "stem": "pulse",
+   "t": 222.73,
+   "dur": 103.98,
+   "gain_db": -22,
+   "why": "chapters 4 and 5, level",
+   "made": "lub-dub from two damped sub partials (52/104 Hz, 46/92 Hz) with tape saturation; tempo 56 to 58 bpm"
+  },
+  {
+   "cue": "paper_stack_set_down",
+   "stem": "sfx",
+   "t": 242.04,
+   "dur": 0.3,
+   "gain_db": -10,
+   "why": "19 figures disappear",
+   "made": "thump modal + granular paper flutter"
+  },
+  {
+   "cue": "chair_creak",
+   "stem": "sfx",
+   "t": 251.62,
+   "dur": 0.9,
+   "gain_db": -22,
+   "why": "once, at 'young people'",
+   "made": "stick-slip friction oscillator, band-passed 300-1800 Hz"
+  },
+  {
+   "cue": "flick_april",
+   "stem": "sfx",
+   "t": 257.24,
+   "dur": 0.09,
+   "gain_db": -16,
+   "why": "math preprint column rises",
+   "made": "paper flick model, ascending trio"
+  },
+  {
+   "cue": "flick_august",
+   "stem": "sfx",
+   "t": 260.45,
+   "dur": 0.09,
+   "gain_db": -16,
+   "why": "math preprint column rises",
+   "made": "paper flick model, ascending trio"
+  },
+  {
+   "cue": "pencil_tick_1",
+   "stem": "sfx",
+   "t": 266.9,
+   "dur": 0.05,
+   "gain_db": -16,
+   "why": "row checked by a human",
+   "made": "pencil-tick model, different take each time"
+  },
+  {
+   "cue": "calendar_rustle",
+   "stem": "sfx",
+   "t": 285.89,
+   "dur": 0.5,
+   "gain_db": -17,
+   "why": "wall calendar appears",
+   "made": "granular paper slide, take 2"
+  },
+  {
+   "cue": "page_tear_1",
+   "stem": "sfx",
+   "t": 288.77,
+   "dur": 0.9,
+   "gain_db": -10,
+   "why": "calendar month page tears away",
+   "made": "granular paper cloud with torn-edge 19-29 Hz flutter, 3 takes"
+  },
+  {
+   "cue": "page_tear_2",
+   "stem": "sfx",
+   "t": 299.39,
+   "dur": 0.9,
+   "gain_db": -10,
+   "why": "calendar month page tears away",
+   "made": "granular paper cloud with torn-edge 19-29 Hz flutter, 3 takes"
+  },
+  {
+   "cue": "page_tear_3",
+   "stem": "sfx",
+   "t": 303.84,
+   "dur": 0.9,
+   "gain_db": -10,
+   "why": "calendar month page tears away",
+   "made": "granular paper cloud with torn-edge 19-29 Hz flutter, 3 takes"
+  },
+  {
+   "cue": "shelf_knock",
+   "stem": "sfx",
+   "t": 306.54,
+   "dur": 0.8,
+   "gain_db": -13,
+   "why": "courts cut-in",
+   "made": "modal wood (4 partials) with room"
+  },
+  {
+   "cue": "stamp_3000",
+   "stem": "sfx",
+   "t": 316.1,
+   "dur": 0.75,
+   "gain_db": -10,
+   "why": "'~$3,000' stamped on one spine",
+   "made": "rubber stamp model, take 4 (differs from cold open)"
+  },
+  {
+   "cue": "RISER_scrape",
+   "stem": "sfx",
+   "t": 328.08,
+   "dur": 4.0,
+   "gain_db": -9,
+   "why": "ONLY RISER: a test environment boxed in on a grid",
+   "made": "stick-slip friction into a steel-plate resonator bank, accelerating"
+  },
+  {
+   "cue": "IMPACT_wall_cut",
+   "stem": "sfx",
+   "t": 332.11,
+   "dur": 4.0,
+   "gain_db": -3,
+   "why": "ONLY IMPACT: the line cuts the wall (1 frame after picture)",
+   "made": "steel plate modal model, 8 inharmonic partials, 2.5 s convolution hall"
+  },
+  {
+   "cue": "heartbeat_motif",
+   "stem": "pulse",
+   "t": 340.96,
+   "dur": 38.88,
+   "gain_db": -22,
+   "why": "chapter 6, irregular and climbing",
+   "made": "lub-dub from two damped sub partials (52/104 Hz, 46/92 Hz) with tape saturation; tempo 64 to 92 bpm"
+  },
+  {
+   "cue": "sub_thud_48",
+   "stem": "sfx",
+   "t": 349.47,
+   "dur": 1.4,
+   "gain_db": -6,
+   "why": "48% bar lands",
+   "made": "pitch-dropping sine body with saturated noise"
+  },
+  {
+   "cue": "incident_ticking",
+   "stem": "sfx",
+   "t": 362.7,
+   "dur": 6.0,
+   "gain_db": -24,
+   "why": "362 incidents tick, thinning out",
+   "made": "260 relay ticks with density thinning toward silence"
+  },
+  {
+   "cue": "room_office_return",
+   "stem": "room",
+   "t": 381.78,
+   "dur": 44.16,
+   "gain_db": -33,
+   "why": "beat 1 room tone returns; to the end, clean cut",
+   "made": "same room tone model and seed as the cold open"
+  },
+  {
+   "cue": "heartbeat_motif",
+   "stem": "pulse",
+   "t": 384.08,
+   "dur": -249.54,
+   "gain_db": -22,
+   "why": "valley 2: slows to nothing at 'report'",
+   "made": "lub-dub from two damped sub partials (52/104 Hz, 46/92 Hz) with tape saturation; tempo 56 to 40 bpm"
+  },
+  {
+   "cue": "held_low_note",
+   "stem": "sfx",
+   "t": 407.38,
+   "dur": 7.5,
+   "gain_db": -17,
+   "why": "hands off the wheel; held under the last line",
+   "made": "Karplus-Strong string D2 + D1 through a 3 s hall"
+  }
+ ],
+ "duck": [
+  {
+   "t0": 15.83,
+   "t1": 16.63,
+   "targets": [
+    "room"
+   ],
+   "gain_db": -14,
+   "why": "0.8 s hold after 'shipped.'"
+  },
+  {
+   "t0": 89.56,
+   "t1": 89.86,
+   "targets": [
+    "music",
+    "room",
+    "pulse"
+   ],
+   "gain_db": -40,
+   "why": "0.3 s of nothing when the wall completes"
+  },
+  {
+   "t0": 131.43,
+   "t1": 131.78,
+   "targets": [
+    "music",
+    "room",
+    "pulse"
+   ],
+   "gain_db": -60,
+   "why": "0.3 s silence before 'two point seven'"
+  },
+  {
+   "t0": 137.18,
+   "t1": 140.64,
+   "targets": [
+    "music",
+    "pulse"
+   ],
+   "gain_db": -60,
+   "why": "bed drops out on 'clock'"
+  },
+  {
+   "t0": 161.71,
+   "t1": 162.19,
+   "targets": [
+    "music",
+    "room",
+    "pulse"
+   ],
+   "gain_db": -60,
+   "why": "0.5 s silence before chapter 3"
+  },
+  {
+   "t0": 202.91,
+   "t1": 202.91,
+   "targets": [
+    "music",
+    "pulse",
+    "room"
+   ],
+   "gain_db": -60,
+   "why": "0.4 s silence after the crossing"
+  },
+  {
+   "t0": 207.47,
+   "t1": 210.52,
+   "targets": [
+    "music",
+    "pulse",
+    "room"
+   ],
+   "gain_db": -6,
+   "why": "everything drops 6 dB at once on 'Taiwan'"
+  },
+  {
+   "t0": 208.17,
+   "t1": 221.53,
+   "targets": [
+    "music",
+    "pulse"
+   ],
+   "gain_db": -80,
+   "why": "music out entirely"
+  },
+  {
+   "t0": 93.8,
+   "t1": 94.1,
+   "targets": [
+    "music"
+   ],
+   "gain_db": -12,
+   "why": "0.3 s dip before the cut"
+  },
+  {
+   "t0": 318.98,
+   "t1": 320.68,
+   "targets": [
+    "music"
+   ],
+   "gain_db": -8,
+   "why": "bed dips for the 31% number"
+  },
+  {
+   "t0": 332.13,
+   "t1": 335.32,
+   "targets": [
+    "music",
+    "pulse",
+    "room"
+   ],
+   "gain_db": -60,
+   "why": "engineered silence after the impact"
+  },
+  {
+   "t0": 353.9,
+   "t1": 354.35,
+   "targets": [
+    "music",
+    "pulse",
+    "room",
+    "sfx"
+   ],
+   "gain_db": -60,
+   "why": "0.4 s total silence on 'zero'"
+  },
+  {
+   "t0": 396.28,
+   "t1": 397.88,
+   "targets": [
+    "music"
+   ],
+   "gain_db": -60,
+   "why": "music out, 1.0 s silence after 'patched'"
+  },
+  {
+   "t0": 415.08,
+   "t1": 415.23,
+   "targets": [
+    "music"
+   ],
+   "gain_db": -60,
+   "why": "1.2 s silence after the line"
+  }
+ ]
+}

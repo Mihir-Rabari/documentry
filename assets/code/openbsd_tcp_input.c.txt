@@ -1,0 +1,91 @@
+/* Excerpt of master/sys/netinet/tcp_input.c from OpenBSD (BSD), lines 152-241 as fetched 2026-11-26. Source: https://github.com/openbsd/src/blob/master/sys/netinet/tcp_input.c */
+	if (TCP_TIMER_ISARMED(tp, TCPT_DELACK) || \
+	    (atomic_load_int(&tcp_ack_on_push) && (tiflags) & TH_PUSH) || \
+	    (ifp && (ifp->if_flags & IFF_LOOPBACK))) \
+		tp->t_flags |= TF_ACKNOW; \
+	else \
+		TCP_TIMER_ARM(tp, TCPT_DELACK, tcp_delack_msecs); \
+	if_put(ifp); \
+} while (0)
+
+int	 tcp_input_solocked(struct mbuf **, int *, int, int, struct socket **);
+int	 tcp_mss_adv(struct rtentry *, int);
+int	 tcp_flush_queue(struct tcpcb *);
+void	 tcp_sack_partialack(struct tcpcb *, struct tcphdr *);
+void	 tcp_newreno_partialack(struct tcpcb *, struct tcphdr *);
+
+void	 syn_cache_put(struct syn_cache *);
+void	 syn_cache_rm(struct syn_cache *);
+int	 syn_cache_respond(struct syn_cache *, struct mbuf *, uint64_t, int);
+void	 syn_cache_timer(void *);
+void	 syn_cache_insert(struct syn_cache *, struct tcpcb *);
+void	 syn_cache_reset(struct sockaddr *, struct sockaddr *,
+		struct tcphdr *, u_int);
+int	 syn_cache_add(struct sockaddr *, struct sockaddr *, struct tcphdr *,
+		unsigned int, struct socket *, struct mbuf *, u_char *, int,
+		struct tcp_opt_info *, tcp_seq *, uint64_t, int);
+struct socket *syn_cache_get(struct sockaddr *, struct sockaddr *,
+		struct tcphdr *, unsigned int, unsigned int, struct socket *,
+		struct mbuf *, uint64_t, int);
+struct syn_cache *syn_cache_lookup(const struct sockaddr *,
+		const struct sockaddr *, struct syn_cache_head **, u_int);
+
+/*
+ * Insert segment ti into reassembly queue of tcp with
+ * control block tp.  Return TH_FIN if reassembly now includes
+ * a segment with FIN, or -1 if the input segment was discarded due
+ * to memory pressure.  The macro form does the common case inline
+ * (segment is the next to be received on an established connection,
+ * and the queue is empty), avoiding linkage into and removal
+ * from the queue and repetition of various conversions.
+ * Set DELACK for segments received in order, but ack immediately
+ * when segments are out of order (so fast retransmit can work).
+ */
+
+int
+tcp_reass(struct tcpcb *tp, struct tcphdr *th, struct mbuf *m, int *tlen)
+{
+	struct socket *so = tp->t_inpcb->inp_socket;
+	struct tcpqent *p, *q, *nq, *tiqe;
+	u_int qlimit;
+
+	/* Room for a full window of segments of at least 1 KB. */
+	qlimit = max(TCP_REASS_MAXQLEN, READ_ONCE(so->so_rcv.sb_hiwat) / 1024);
+
+	/* Bound the linear search through a per-connection queue. */
+	if (tp->t_segqlen >= qlimit && th->th_seq != tp->rcv_nxt) {
+		tcpstat_inc(tcps_rcvreassfull);
+		m_freem(m);
+		return (-1);
+	}
+
+	/*
+	 * Allocate a new queue entry, before we throw away any data.
+	 * If we can't, just drop the packet.  XXX
+	 */
+	tiqe = pool_get(&tcpqe_pool, PR_NOWAIT);
+	if (tiqe == NULL) {
+		/* Any SACK report for data we are about to discard is stale. */
+		if (tp->sack_enable && tp->rcv_numsacks)
+			tcp_clean_sackreport(tp);
+		tiqe = TAILQ_LAST(&tp->t_segq, tcpqehead);
+		if (tiqe != NULL && th->th_seq == tp->rcv_nxt) {
+			/* Reuse last entry since new segment fills a hole */
+			m_freem(tiqe->tcpqe_m);
+			TAILQ_REMOVE(&tp->t_segq, tiqe, tcpqe_q);
+			tp->t_segqlen--;
+		}
+		if (tiqe == NULL || th->th_seq != tp->rcv_nxt) {
+			/* Flush segment queue for this connection */
+			tcp_freeq(tp);
+			tcpstat_inc(tcps_rcvmemdrop);
+			m_freem(m);
+			return (-1);
+		}
+	}
+
+	/*
+	 * Find a segment which begins after this one does.
+	 */
+	for (p = NULL, q = TAILQ_FIRST(&tp->t_segq); q != NULL;
+	    p = q, q = TAILQ_NEXT(q, tcpqe_q))
