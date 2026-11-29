@@ -1,0 +1,655 @@
+1
+00:00:00,520 --> 00:00:02,110
+Every time you ask an AI a
+
+2
+00:00:02,110 --> 00:00:04,860
+question, a building answers.
+
+3
+00:00:04,860 --> 00:00:06,470
+It feels like nothing.
+
+4
+00:00:06,660 --> 00:00:08,680
+But in the summer of twenty twenty-four,
+
+5
+00:00:08,700 --> 00:00:10,960
+a company in Memphis built one in
+
+6
+00:00:10,960 --> 00:00:13,660
+a hundred and twenty-two days.
+
+7
+00:00:13,660 --> 00:00:15,560
+That is under four months.
+
+8
+00:00:15,560 --> 00:00:17,670
+At full power it draws a hundred
+
+9
+00:00:17,670 --> 00:00:19,090
+and fifty megawatts,
+
+10
+00:00:19,090 --> 00:00:21,680
+enough for a hundred thousand homes.
+
+11
+00:00:21,680 --> 00:00:24,750
+Its bigger sibling runs on fifty-nine gas
+
+12
+00:00:24,880 --> 00:00:26,780
+generators. In January,
+
+13
+00:00:26,780 --> 00:00:28,920
+the E P A ruled that even
+
+14
+00:00:29,100 --> 00:00:31,460
+temporary ones need an air permit.
+
+15
+00:00:31,460 --> 00:00:33,450
+This film is about the bill for
+
+16
+00:00:33,450 --> 00:00:36,220
+intelligence. Not in dollars.
+
+17
+00:00:36,250 --> 00:00:38,200
+In watts, wafers,
+
+18
+00:00:38,200 --> 00:00:42,840
+and water. This is the Hungry Machine.
+
+19
+00:00:42,840 --> 00:00:45,480
+Epoch AI tracks the biggest AI data
+
+20
+00:00:45,480 --> 00:00:47,770
+centers using satellite images,
+
+21
+00:00:47,860 --> 00:00:50,080
+permits, and public filings.
+
+22
+00:00:50,080 --> 00:00:52,970
+Right now it lists ninety-nine sites.
+
+23
+00:00:52,970 --> 00:00:54,800
+Add up their power and you get
+
+24
+00:00:54,800 --> 00:00:57,000
+about fifteen and a half gigawatts.
+
+25
+00:00:57,000 --> 00:00:59,370
+The largest, Colossus 2 on the edge
+
+26
+00:00:59,420 --> 00:01:01,920
+of Memphis, is rated at twelve hundred
+
+27
+00:01:02,020 --> 00:01:05,520
+megawatts. Amazon's campus in Indiana has seven
+
+28
+00:01:05,520 --> 00:01:08,920
+buildings finished and about thirty planned,
+
+29
+00:01:08,920 --> 00:01:11,240
+headed for two point two gigawatts.
+
+30
+00:01:11,240 --> 00:01:14,010
+The United States holds twelve point nine
+
+31
+00:01:14,010 --> 00:01:15,480
+gigawatts of that.
+
+32
+00:01:16,000 --> 00:01:17,470
+Malaysia has one point two,
+
+33
+00:01:17,480 --> 00:01:18,840
+China under one.
+
+34
+00:01:18,840 --> 00:01:21,690
+Epoch prices the ninety-nine sites at about
+
+35
+00:01:21,690 --> 00:01:24,840
+five hundred eighty-five billion dollars.
+
+36
+00:01:24,840 --> 00:01:27,820
+Inside them sits sixteen million chips' worth
+
+37
+00:01:28,040 --> 00:01:30,065
+of compute, counted in Nvidia H one
+
+38
+00:01:30,065 --> 00:01:34,260
+hundred equivalents. New capacity added each quarter
+
+39
+00:01:34,260 --> 00:01:37,160
+has doubled roughly every nine months.
+
+40
+00:01:37,160 --> 00:01:39,010
+That is two and a half times
+
+41
+00:01:39,010 --> 00:01:40,380
+a year. One lab,
+
+42
+00:01:40,380 --> 00:01:43,660
+Anthropic, spent nearly ten billion dollars on
+
+43
+00:01:43,660 --> 00:01:45,580
+compute in a single quarter,
+
+44
+00:01:45,660 --> 00:01:48,830
+up from four hundred thirty-three million dollars
+
+45
+00:01:49,080 --> 00:01:51,320
+in all of twenty twenty-three.
+
+46
+00:01:51,320 --> 00:01:53,280
+Now the honest number.
+
+47
+00:01:53,280 --> 00:01:55,700
+Run all ninety-nine sites flat out for
+
+48
+00:01:55,700 --> 00:01:57,420
+a year and you use about one
+
+49
+00:01:57,420 --> 00:01:59,640
+hundred thirty-five terawatt-hours.
+
+50
+00:02:00,400 --> 00:02:03,290
+The world generated thirty-one point eight trillion
+
+51
+00:02:03,600 --> 00:02:06,480
+kilowatt-hours in twenty twenty-five.
+
+52
+00:02:06,480 --> 00:02:08,770
+That is under half a percent.
+
+53
+00:02:08,770 --> 00:02:10,930
+So AI is small in the world.
+
+54
+00:02:11,270 --> 00:02:12,700
+And huge in one place.
+
+55
+00:02:13,000 --> 00:02:16,470
+The International Energy Agency counted four hundred
+
+56
+00:02:16,470 --> 00:02:19,610
+fifteen terawatt-hours for every data center on
+
+57
+00:02:19,610 --> 00:02:21,720
+Earth in twenty twenty-four.
+
+58
+00:02:21,720 --> 00:02:24,230
+And burning fuel to make power wastes
+
+59
+00:02:24,230 --> 00:02:25,800
+most of it.
+
+60
+00:02:25,800 --> 00:02:28,520
+Nearly sixty percent of the energy going
+
+61
+00:02:28,520 --> 00:02:31,000
+into the American grid is lost before
+
+62
+00:02:31,000 --> 00:02:33,720
+it arrives. When a utility upgrades the
+
+63
+00:02:33,800 --> 00:02:34,880
+grid for one of them,
+
+64
+00:02:34,880 --> 00:02:37,200
+the cost typically falls on homes and
+
+65
+00:02:37,200 --> 00:02:40,650
+small businesses. So builders bring their own
+
+66
+00:02:40,650 --> 00:02:42,480
+power. At one point,
+
+67
+00:02:42,480 --> 00:02:46,520
+thirty-five portable turbines ran Colossus 1.
+
+68
+00:02:46,520 --> 00:02:48,690
+Turbines release nitrogen oxides,
+
+69
+00:02:48,690 --> 00:02:49,950
+which cause asthma,
+
+70
+00:02:49,950 --> 00:02:52,000
+and neighbors a few miles away say
+
+71
+00:02:52,000 --> 00:02:55,560
+their air was already carrying too much.
+
+72
+00:02:55,560 --> 00:02:57,600
+Power is only the start.
+
+73
+00:02:57,600 --> 00:02:59,880
+Every one of those chips begins in
+
+74
+00:02:59,880 --> 00:03:02,030
+a fab. It starts as a single
+
+75
+00:03:02,030 --> 00:03:03,380
+disc of silicon.
+
+76
+00:03:03,380 --> 00:03:04,530
+Then many steps,
+
+77
+00:03:04,540 --> 00:03:06,710
+in air with almost no dust.
+
+78
+00:03:06,800 --> 00:03:08,410
+In twenty twenty-four,
+
+79
+00:03:08,600 --> 00:03:11,310
+TSMC reportedly used over a hundred fifty
+
+80
+00:03:11,590 --> 00:03:13,680
+thousand tons of water a day in
+
+81
+00:03:13,800 --> 00:03:16,810
+Hsinchu. About a tenth of the whole
+
+82
+00:03:16,810 --> 00:03:19,650
+city's supply. Then the chips ship,
+
+83
+00:03:19,650 --> 00:03:21,250
+by truck and by container,
+
+84
+00:03:21,250 --> 00:03:22,600
+to the buildings.
+
+85
+00:03:22,980 --> 00:03:25,760
+Broadcom's TPU shipments doubled in compute from
+
+86
+00:03:25,800 --> 00:03:27,860
+the second to the third quarter of
+
+87
+00:03:27,860 --> 00:03:29,725
+this year, to two million H one
+
+88
+00:03:29,725 --> 00:03:34,150
+hundred equivalents. And Epoch found that inference
+
+89
+00:03:34,150 --> 00:03:36,940
+capacity for agents grew four point six
+
+90
+00:03:36,940 --> 00:03:38,160
+times in a year,
+
+91
+00:03:38,160 --> 00:03:41,600
+while raw compute grew two point six.
+
+92
+00:03:41,600 --> 00:03:43,890
+Then the shortage reached your desk.
+
+93
+00:03:43,890 --> 00:03:45,950
+AI chips need a special memory,
+
+94
+00:03:45,960 --> 00:03:47,810
+and making one bit of it takes
+
+95
+00:03:47,810 --> 00:03:50,680
+about three times the wafer of the
+
+96
+00:03:50,680 --> 00:03:52,240
+newest laptop memory.
+
+97
+00:03:52,240 --> 00:03:55,100
+OpenAI's Stargate deal alone could take up
+
+98
+00:03:55,100 --> 00:03:57,630
+to forty percent of the world's DRAM
+
+99
+00:03:57,630 --> 00:04:01,030
+output. Nine hundred thousand wafers,
+
+100
+00:04:01,030 --> 00:04:04,120
+every month. DRAM prices rose a hundred
+
+101
+00:04:04,120 --> 00:04:07,360
+seventy-two percent in twenty twenty-five.
+
+102
+00:04:07,360 --> 00:04:10,300
+In Tokyo, shops started limiting how many
+
+103
+00:04:10,560 --> 00:04:13,000
+memory modules one person could buy.
+
+104
+00:04:13,000 --> 00:04:15,890
+HP said memory had grown to thirty-five
+
+105
+00:04:16,200 --> 00:04:18,380
+percent of the parts cost of a
+
+106
+00:04:18,380 --> 00:04:20,140
+PC. Google, Amazon,
+
+107
+00:04:20,140 --> 00:04:23,740
+Microsoft, and Meta all placed open-ended orders,
+
+108
+00:04:23,740 --> 00:04:26,370
+accepting as much memory as they could
+
+109
+00:04:26,370 --> 00:04:28,140
+get, whatever the cost,
+
+110
+00:04:28,200 --> 00:04:30,480
+according to Reuters sources.
+
+111
+00:04:30,480 --> 00:04:33,200
+Gartner and IDC expect the PC market
+
+112
+00:04:33,200 --> 00:04:35,940
+to shrink ten to eleven percent this
+
+113
+00:04:35,940 --> 00:04:39,050
+year. Valve's Steam Machine launched at one
+
+114
+00:04:39,050 --> 00:04:41,010
+thousand forty-nine dollars,
+
+115
+00:04:41,010 --> 00:04:43,710
+because its original price was no longer
+
+116
+00:04:43,710 --> 00:04:46,720
+viable. Micron expects the shortage to last
+
+117
+00:04:46,720 --> 00:04:48,880
+through twenty twenty-seven.
+
+118
+00:04:48,880 --> 00:04:52,640
+SK Hynix says twenty thirty.
+
+119
+00:04:52,680 --> 00:04:54,960
+Cooling is where the water goes.
+
+120
+00:04:54,960 --> 00:04:57,800
+Many data centers cool by evaporating it,
+
+121
+00:04:57,800 --> 00:04:59,840
+so the heat leaves as vapor.
+
+122
+00:05:00,360 --> 00:05:03,600
+Berkeley Lab estimated that American data centers
+
+123
+00:05:03,680 --> 00:05:07,200
+used sixty-six billion liters directly in twenty
+
+124
+00:05:07,200 --> 00:05:10,090
+twenty-three. And about eight hundred billion more,
+
+125
+00:05:10,090 --> 00:05:12,360
+hidden in the power plants that feed
+
+126
+00:05:12,360 --> 00:05:14,810
+them. The Department of Energy put it
+
+127
+00:05:14,810 --> 00:05:17,130
+at seventeen billion gallons a year,
+
+128
+00:05:17,130 --> 00:05:20,520
+headed for nearly eighty by twenty twenty-eight.
+
+129
+00:05:20,520 --> 00:05:23,820
+In Indiana, Amazon pumped out groundwater during
+
+130
+00:05:23,820 --> 00:05:27,840
+construction, and state officials investigated whether it
+
+131
+00:05:27,840 --> 00:05:29,530
+dried up neighbors' wells.
+
+132
+00:05:29,530 --> 00:05:32,850
+Nevada researchers calculated that data centers could
+
+133
+00:05:32,850 --> 00:05:35,760
+take thirty-five percent of the state's energy
+
+134
+00:05:35,760 --> 00:05:37,220
+by twenty thirty,
+
+135
+00:05:37,220 --> 00:05:40,160
+if every planned project gets built.
+
+136
+00:05:40,160 --> 00:05:42,360
+The cost does not vanish.
+
+137
+00:05:42,360 --> 00:05:43,970
+It moves to a well,
+
+138
+00:05:43,970 --> 00:05:46,640
+a meter, a lungful of air.
+
+139
+00:05:46,640 --> 00:05:48,250
+So is there a way out?
+
+140
+00:05:48,280 --> 00:05:51,000
+In March, Google announced TurboQuant,
+
+141
+00:05:51,000 --> 00:05:53,010
+a method that cut the memory a
+
+142
+00:05:53,070 --> 00:05:56,080
+language model needs by six times.
+
+143
+00:05:56,080 --> 00:05:57,300
+Memory stocks fell,
+
+144
+00:05:57,300 --> 00:05:59,740
+and prices eased in the following months,
+
+145
+00:05:59,740 --> 00:06:01,400
+though they stayed high.
+
+146
+00:06:01,400 --> 00:06:03,660
+In July, Micron broke ground on a
+
+147
+00:06:03,660 --> 00:06:06,920
+nine point three billion dollar memory fab.
+
+148
+00:06:06,920 --> 00:06:08,470
+It will not make a chip until
+
+149
+00:06:08,470 --> 00:06:11,160
+the third quarter of twenty twenty-eight.
+
+150
+00:06:11,680 --> 00:06:13,970
+Meanwhile, solar and batteries are going up
+
+151
+00:06:13,970 --> 00:06:15,380
+beside the turbines,
+
+152
+00:06:15,380 --> 00:06:17,540
+and solar power is at its lowest
+
+153
+00:06:17,540 --> 00:06:19,010
+cost in history.
+
+154
+00:06:19,040 --> 00:06:21,760
+But efficiency makes each answer cheaper,
+
+155
+00:06:21,760 --> 00:06:24,200
+and cheaper answers get asked more.
+
+156
+00:06:24,200 --> 00:06:27,840
+Epoch found coding-agent usage by OpenAI's own
+
+157
+00:06:27,840 --> 00:06:31,400
+researchers doubling roughly every month.
+
+158
+00:06:31,400 --> 00:06:33,540
+Cheaper per answer.
+
+159
+00:06:33,540 --> 00:06:36,560
+More answers. So the next time you
+
+160
+00:06:36,560 --> 00:06:38,040
+ask an AI a question,
+
+161
+00:06:38,040 --> 00:06:39,680
+a building answers.
+
+162
+00:06:39,720 --> 00:06:40,710
+It eats power,
+
+163
+00:06:40,710 --> 00:06:42,610
+chips, memory, and water.
+
+164
+00:06:42,610 --> 00:06:47,040
+The only question is who pays.
