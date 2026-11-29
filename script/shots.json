@@ -1377,7 +1377,7 @@
    "t0": 329.45,
    "recipe": "photo_pan",
    "args": {
-    "img": "texas-plains",
+    "img": "hoover-dam",
     "kicker": "NEVADA",
     "text": "DESERT RESEARCH INSTITUTE"
    },
@@ -1407,7 +1407,7 @@
    "recipe": "type",
    "args": {
     "text": "IF EVERY PROJECT IS BUILT",
-    "img": "texas-plains"
+    "img": "hoover-dam"
    },
    "word": "if",
    "t1": 340.08,

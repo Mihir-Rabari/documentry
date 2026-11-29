@@ -1,0 +1,75 @@
+{
+  "bed_gaps_over_0p5s_below_minus50dbfs": [],
+  "bed_min_rms_db": -42.6,
+  "integrated_lufs": -15.0,
+  "true_peak_dbfs": -1.5,
+  "lra": 1.2,
+  "clipped_samples": 0,
+  "duration_s": 415.08,
+  "long_silences_start_s": [],
+  "per_beat": [
+    {
+      "beat": 1,
+      "voice_db": -17.7,
+      "music_db": -28.8,
+      "sfx_db": -29.4,
+      "voice_minus_music_db": 11.1
+    },
+    {
+      "beat": 2,
+      "voice_db": -17.0,
+      "music_db": -28.0,
+      "sfx_db": -14.9,
+      "voice_minus_music_db": 11.0
+    },
+    {
+      "beat": 3,
+      "voice_db": -17.8,
+      "music_db": -29.0,
+      "sfx_db": -28.9,
+      "voice_minus_music_db": 11.2
+    },
+    {
+      "beat": 4,
+      "voice_db": -17.7,
+      "music_db": -28.8,
+      "sfx_db": -29.3,
+      "voice_minus_music_db": 11.1
+    },
+    {
+      "beat": 5,
+      "voice_db": -17.7,
+      "music_db": -28.6,
+      "sfx_db": -30.5,
+      "voice_minus_music_db": 10.9
+    },
+    {
+      "beat": 6,
+      "voice_db": -17.8,
+      "music_db": -28.8,
+      "sfx_db": -31.1,
+      "voice_minus_music_db": 11.1
+    },
+    {
+      "beat": 7,
+      "voice_db": -17.8,
+      "music_db": -28.7,
+      "sfx_db": -29.4,
+      "voice_minus_music_db": 11.0
+    },
+    {
+      "beat": 8,
+      "voice_db": -17.7,
+      "music_db": -28.8,
+      "sfx_db": -30.8,
+      "voice_minus_music_db": 11.1
+    },
+    {
+      "beat": 9,
+      "voice_db": -17.5,
+      "music_db": -28.4,
+      "sfx_db": -31.1,
+      "voice_minus_music_db": 10.9
+    }
+  ]
+}

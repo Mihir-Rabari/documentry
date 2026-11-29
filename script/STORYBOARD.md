@@ -102,9 +102,9 @@ Every shot is a named motion recipe (see `SPEC.md` section 4). No shot is a held
 | S095 | 317.05 to 320.44 | 3.4 | 7 | counter_hud | 80 BILLION GALLONS BY 2028 / DOE FORECAST, NEARLY | lake-mead | headed |
 | S096 | 320.44 to 324.82 | 4.4 | 7 | photo_mask | NEW CARLISLE, INDIANA / THE WELLS | farmland | In |
 | S097 | 324.82 to 329.45 | 4.6 | 7 | type | STATE OFFICIALS INVESTIGATED / DRY WELLS? | farmland | and |
-| S098 | 329.45 to 333.05 | 3.6 | 7 | photo_pan | NEVADA / DESERT RESEARCH INSTITUTE | texas-plains | Nevada |
+| S098 | 329.45 to 333.05 | 3.6 | 7 | photo_pan | NEVADA / DESERT RESEARCH INSTITUTE | hoover-dam | Nevada |
 | S099 | 333.05 to 337.14 | 4.1 | 7 | big_num | 35 PERCENT OF NEVADA'S ENERGY / BY 2030, IF EVERY PROJECT IS BUILT | solar-farm | thirty-five |
-| S100 | 337.14 to 340.08 | 2.9 | 7 | type | IF EVERY PROJECT IS BUILT | texas-plains | if |
+| S100 | 337.14 to 340.08 | 2.9 | 7 | type | IF EVERY PROJECT IS BUILT | hoover-dam | if |
 | S101 | 340.08 to 342.28 | 2.2 | 7 | type | THE COST DOES NOT VANISH | lake-mead | The |
 | S102 | 342.28 to 345.80 | 3.5 | 7 | wall | A WELL. A METER. A LUNGFUL OF AIR. | home-night | It |
 | S103 | 345.80 to 348.20 | 2.4 | 8 | chapter | 06  / THE FIX? | solar-farm | So |

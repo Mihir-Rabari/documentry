@@ -88,16 +88,14 @@ def main():
     music = load(AUD / "music" / "music_bed.wav")
     room = load(AUD / "stems" / "room.wav")
     sfx = load(AUD / "stems" / "sfx.wav")
-    pulse = load(AUD / "stems" / "pulse.wav")
 
     vad = env_follow(voice)
     # music: base level then -9 dB under voice; sits roughly 0.14 of the voice level while it speaks
     music_g = 10 ** (1.5 / 20) * (1 - vad * (1 - 10 ** (-10.5 / 20)))
     music *= (music_g * duck_curve(n, duck, "music"))[:, None]
     room *= duck_curve(n, duck, "room")[:, None]
-    pulse *= duck_curve(n, duck, "pulse")[:, None]
     sfx *= duck_curve(n, duck, "sfx")[:, None]
-    sfx_all = sfx * 1.0 + room * 1.0 + pulse * 1.0
+    sfx_all = sfx * 1.5 + room * 1.0
     vo = mono_to_st(voice)
     pre = vo + music + sfx_all
     sf.write(MIXD / "_pre.wav", pre.astype(np.float32), SR, subtype="PCM_24")
@@ -148,7 +146,14 @@ def qa(voice, music, sfx, vo):
         run_ = run_ + 1 if q else 0
         if run_ == 21:
             longs.append(round((i - 20) * 0.1, 1))
-    rep = dict(integrated_lufs=I, true_peak_dbfs=tp, lra=lra, clipped_samples=clip,
+    bed = (music + sfx).mean(axis=1)
+    bl = 20 * np.log10(np.sqrt(np.mean(bed[: len(bed) // w * w].reshape(-1, w) ** 2, axis=1)) + 1e-9)
+    bq, bgaps, br = bl < -50, [], 0
+    for i, q in enumerate(bq):
+        br = br + 1 if q else 0
+        if br == 5:
+            bgaps.append(round((i - 4) * 0.1, 1))
+    rep = dict(bed_gaps_over_0p5s_below_minus50dbfs=bgaps, bed_min_rms_db=round(float(bl.min()), 1), integrated_lufs=I, true_peak_dbfs=tp, lra=lra, clipped_samples=clip,
                duration_s=round(len(master) / SR, 2), long_silences_start_s=longs, per_beat=rows)
     (MIXD / "qa.json").write_text(json.dumps(rep, indent=2))
     print(json.dumps({k: v for k, v in rep.items() if k != "per_beat"}, indent=2))
