@@ -9,13 +9,14 @@ REF = Path(os.environ.get("AIDOC_REF", "/projects/sandbox/_ref"))
 MODELS = REF / "models"
 SR = 24000          # Kokoro native rate
 MIX_SR = 48000      # film audio rate
-FILM_S = 420.0
+FILM_S = 445.0      # about 435 s of narration and silence plus the 10 s end card (see scripts/wordcount.py)
 
-# Beat windows on the 420 s film (from script/SCRIPT.md headers).
+# Estimated beat windows on the film (from script/SCRIPT.md at 2.33 words/s plus designed pauses).
+# make_vo.py measures the real windows and writes them to assets/audio/vo/vo_timing.json.
 BEAT_WINDOWS = {
-    1: (0.0, 36.0), 2: (36.0, 44.0), 3: (44.0, 102.0), 4: (102.0, 161.0),
-    5: (161.0, 206.0), 6: (206.0, 221.0), 7: (221.0, 281.0), 8: (281.0, 322.0),
-    9: (322.0, 376.0), 10: (376.0, 420.0),
+    1: (0.0, 19.0), 2: (19.0, 27.0), 3: (27.0, 77.0),
+    4: (77.0, 161.0), 5: (162.0, 226.0), 6: (227.0, 296.0),
+    7: (297.0, 352.0), 8: (353.0, 401.0), 9: (401.0, 437.0),
 }
 
 

@@ -35,7 +35,9 @@ def parse_markers(path=None):
         first_idx[beat] = wi
         for tok in re.split(r"(\[[^\]]*\])", line[4:]):
             if tok.startswith("[S "):
-                parts = tok[3:-1].split("|")
+                # A pipe starts a new argument only when followed by "key:" (lowercase key), so list values
+                # such as rows, events and nodes can contain pipes themselves.
+                parts = re.split(r"\|(?=[a-z][a-z_0-9]*:)", tok[3:-1])
                 args = {}
                 for p in parts[1:]:
                     k, _, v = p.partition(":")
