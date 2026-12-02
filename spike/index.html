@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Fern style spike: wireframe globe</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/vendor/three.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0E0E0F; }
+      #g { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+      #vig { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0,0,0,.65) 100%); }
+      #t { position: absolute; left: 140px; top: 900px; font-family: 'EB Garamond', Georgia, serif; font-size: 44px; letter-spacing: .04em; color: #E9E4D8; opacity: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="5" data-width="1920" data-height="1080">
+      <canvas id="g" class="clip" data-start="0" data-duration="5" data-track-index="0" width="1920" height="1080"></canvas>
+      <div id="vig" class="clip" data-start="0" data-duration="5" data-track-index="1"></div>
+      <div id="t" class="clip" data-start="0" data-duration="5" data-track-index="2">Seven hundred thousand million dollars in motion</div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      const cv = document.getElementById("g");
+      const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, preserveDrawingBuffer: true });
+      R.setSize(1920, 1080, false);
+      R.setClearColor(0x0e0e0f, 1);
+      const sc = new THREE.Scene();
+      const cam = new THREE.PerspectiveCamera(32, 1920 / 1080, 0.1, 100);
+      const globe = new THREE.Group();
+      sc.add(globe);
+      const sph = new THREE.SphereGeometry(1, 36, 24);
+      globe.add(new THREE.LineSegments(new THREE.WireframeGeometry(sph), new THREE.LineBasicMaterial({ color: 0xe9e4d8, transparent: true, opacity: 0.22 })));
+      // arcs: deterministic great-circle-ish curves between fixed lat/lon pairs
+      const ll = (la, lo, r) => { const a = la * Math.PI / 180, b = lo * Math.PI / 180; return new THREE.Vector3(r * Math.cos(a) * Math.sin(b), r * Math.sin(a), r * Math.cos(a) * Math.cos(b)); };
+      const pairs = [[1, 103, 40, -74], [25, 55, 51, 0], [35, 139, 37, -122], [-23, -46, 51, 0], [22, 114, 1, 103]];
+      const arcs = pairs.map(p => {
+        const a = ll(p[0], p[1], 1), b = ll(p[2], p[3], 1), m = a.clone().add(b).multiplyScalar(0.5).normalize().multiplyScalar(1.5);
+        const pts = new THREE.QuadraticBezierCurve3(a, m, b).getPoints(64);
+        const g = new THREE.BufferGeometry().setFromPoints(pts);
+        g.setDrawRange(0, 0);
+        const l = new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0xd8a24a }));
+        globe.add(l);
+        return l;
+      });
+      const S = { rot: 0.2, dist: 4.2, arc: 0 };
+      function draw() {
+        globe.rotation.y = S.rot;
+        globe.rotation.x = 0.35;
+        cam.position.set(0, 0, S.dist);
+        arcs.forEach((l, i) => { const u = Math.min(1, Math.max(0, S.arc * 1.6 - i * 0.12)); l.geometry.setDrawRange(0, Math.round(u * 65)); });
+        R.render(sc, cam);
+      }
+      tl.fromTo(S, { rot: 0.2, dist: 4.2, arc: 0 }, { rot: 1.4, dist: 3.1, arc: 1, duration: 5, ease: "sine.inOut", immediateRender: false, onUpdate: draw }, 0);
+      tl.fromTo("#t", { opacity: 0 }, { opacity: 1, duration: 1.2, ease: "power1.out", immediateRender: false }, 1.5);
+      draw();
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
