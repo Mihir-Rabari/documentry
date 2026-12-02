@@ -1,0 +1,81 @@
+<template>
+<style>
+#root{position:absolute;inset:0;background:#0E0E0F;overflow:hidden;font-family:'Inter',sans-serif;color:#E9E4D8}
+#root *{box-sizing:border-box}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0E0E0F}
+.abs{position:absolute}
+.serif{font-family:'EB Garamond',serif;font-weight:400;letter-spacing:.01em;line-height:1.15}
+.sans{font-family:'Inter',sans-serif;font-weight:400;letter-spacing:.14em;text-transform:uppercase;line-height:1.4}
+.mono{font-family:'IBM Plex Mono',monospace;white-space:nowrap}
+.bgf{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#161617 0,#0E0E0F 70%)}
+.phw{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.ph{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(.8)}
+.scrim{position:absolute;inset:0}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 48%,rgba(0,0,0,.62) 100%);pointer-events:none}
+.grain{position:absolute;left:-100px;top:-100px;width:2120px;height:1280px;opacity:.07;pointer-events:none;background-image:repeating-radial-gradient(circle at 17% 23%,#fff 0,#fff 1px,transparent 1px,transparent 5px),repeating-radial-gradient(circle at 71% 61%,#fff 0,#fff 1px,transparent 1px,transparent 7px)}
+.srcl{position:absolute;left:96px;top:1030px;font-family:'Inter',sans-serif;font-size:16px;letter-spacing:.08em;color:#8A867C;white-space:nowrap}
+.tx{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+.cp{position:absolute;left:260px;top:960px;width:1400px;text-align:center;font-family:'Inter',sans-serif;font-size:30px;line-height:40px;color:#E9E4D8;opacity:0;text-shadow:0 2px 14px rgba(0,0,0,.9)}
+</style>
+<div id="root" data-composition-id="b01a" data-width="1920" data-height="1080" data-start="0" data-duration="17.386">
+<div id="S001" class="clip shot" data-start="0" data-duration="4.25" data-track-index="0"><div class="bgf"></div><div data-layout-allow-occlusion class="vig"></div><div data-layout-allow-occlusion class="grain"></div><div class="abs sans ti1" style="left:240px;top:420px;width:1500px;font-size:28px;color:#8A867C">BINANCE, 29 OCTOBER 2026</div><div class="abs serif ti2" style="left:240px;top:490px;width:1440px;font-size:96px;color:#E9E4D8">$6.3 BILLION</div><div class="abs ru3" style="left:240px;top:474px;width:120px;height:2px;background:#D8A24A;transform-origin:0 50%"></div><div data-layout-allow-occlusion class="tx" style="background:#0E0E0F"></div></div>
+<div id="S002" class="clip shot" data-start="4.25" data-duration="13.136" data-track-index="0"><div class="bgf"></div><div data-layout-allow-occlusion class="vig"></div><div data-layout-allow-occlusion class="grain"></div><div class="abs ru1" style="left:160px;top:540px;width:1600px;height:2px;background:#8A867C;transform-origin:0 50%"></div><div class="abs ev ev0" style="left:330px;top:400px;width:440px;margin-left:-220px;text-align:center"><div class="sans" style="font-size:28px;letter-spacing:.1em;color:#D8A24A">20:05 UTC</div><div class="serif" style="font-size:36px;margin-top:8px">First transfers</div></div><i class="abs tk tk0" style="left:330px;top:528px;width:2px;height:24px;background:#D8A24A"></i><div class="abs ev ev1" style="left:1590px;top:590px;width:440px;margin-left:-220px;text-align:center"><div class="sans" style="font-size:28px;letter-spacing:.1em;color:#D8A24A">20:25 UTC</div><div class="serif" style="font-size:36px;margin-top:8px">Most funds gone</div></div><i class="abs tk tk1" style="left:1590px;top:528px;width:2px;height:24px;background:#D8A24A"></i><div data-layout-allow-occlusion class="tx" style="background:#0E0E0F"></div></div>
+</div>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const P=s=>{const o={};(s||'').split(';').forEach(p=>{if(!p)return;const i=p.indexOf(':');const k=p.slice(0,i).trim();const v=p.slice(i+1).trim();o[k]=/^-?\d*\.?\d+$/.test(v)?parseFloat(v):v;});return o;};
+const seen=new WeakMap();
+const T=sel=>typeof sel==='string'?gsap.utils.toArray(sel):sel;
+function ft(sel,t,d,a,b,ease,ex){const f=P(a),o=P(b),e=P(ex);const els=T(sel);els.forEach(el=>{let m=seen.get(el);if(!m){m=new Set();seen.set(el,m);}const nf={};Object.keys(f).forEach(k=>{if(!m.has(k)){m.add(k);nf[k]=f[k];}});if(Object.keys(nf).length)tl.set(el,nf,0);});
+  return tl.fromTo(els,f,Object.assign({duration:d,ease:ease||'power3.out',immediateRender:false},o,e),t);}
+function rep(sel,t,d,a,b,per,ease){const n=Math.max(1,Math.ceil(d/per));for(let k=0;k<n;k++){const dd=Math.min(per,d-k*per);if(dd<=0.02)break;ft(sel,t+k*per,dd,a,b,ease||'none');}}
+function wd(sel,times,a,b,d,ease){T(sel).forEach((el,i)=>ft([el],times[Math.min(i,times.length-1)],d,a,b,ease));}
+function eq(sel,t,d,seed){let s=seed;const r=()=>{s=(s*9301+49297)%233280;return s/233280;};T(sel).forEach((el,i)=>{let x=t;let h=.3+r()*.7;while(x<t+d-.05){const nh=.15+r()*.85;const dd=.28+r()*.3;ft([el],x,dd,'scaleY:'+h.toFixed(2),'scaleY:'+nh.toFixed(2),'sine.inOut');h=nh;x+=dd;}});}
+function grid(sel,t,tot){const els=T(sel);const n=els.length;els.forEach((el,i)=>{const u=i/n;const dl=tot*(1-Math.pow(1-u,2));ft([el],t+dl,.14,'opacity:0;scale:1.5','opacity:.95;scale:1','power2.out');});}
+function trace(sel,hsel,pts,L,t,d,ease){const ps=T(sel);const h=T(hsel)[0];const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
+  ps.forEach(p=>{p.style.strokeDasharray=L;p.style.strokeDashoffset=L;});h.setAttribute('cx',pts[0][0]);h.setAttribute('cy',pts[0][1]);const o={u:0};
+  tl.fromTo(o,{u:0},{u:1,duration:d,ease:ease,immediateRender:false,onUpdate(){const s=o.u*L;ps.forEach(p=>{p.style.strokeDashoffset=L-s;});let i=1;while(i<cum.length-1&&cum[i]<s)i++;const f=(s-cum[i-1])/Math.max(1e-6,cum[i]-cum[i-1]);h.setAttribute('cx',pts[i-1][0]+(pts[i][0]-pts[i-1][0])*f);h.setAttribute('cy',pts[i-1][1]+(pts[i][1]-pts[i-1][1])*f);}},t);}
+const fm={i:v=>String(Math.round(v)),c:v=>Math.round(v).toLocaleString('en-US'),d1:v=>v.toFixed(1),d2:v=>v.toFixed(2),
+  tc:v=>{const m=Math.floor(v/60),s=v-m*60;return String(m).padStart(2,'0')+':'+(s<10?'0':'')+s.toFixed(2);}};
+function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
+  tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
+
+function _gl(sel){const cv=T(sel)[0];const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});R.setSize(1920,1080,false);R.setClearColor(0x0e0e0f,1);return R;}
+const _ll=(la,lo,r)=>{const a=la*Math.PI/180,b=lo*Math.PI/180;return new THREE.Vector3(r*Math.cos(a)*Math.sin(b),r*Math.sin(a),r*Math.cos(a)*Math.cos(b));};
+// Seekable globe: all state is a function of the proxy value S, which a GSAP tween drives. No clocks, no random.
+function globe(sel,t,d,arcs,phase){if(typeof THREE==='undefined')return;const R=_gl(sel),sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,1920/1080,.1,100),g=new THREE.Group();sc.add(g);
+  const m=new THREE.LineBasicMaterial({color:0xe9e4d8,transparent:true,opacity:.2});
+  for(let la=-75;la<=75;la+=15){const p=[];for(let lo=0;lo<=360;lo+=6)p.push(_ll(la,lo,1));g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(p),m));}
+  for(let lo=0;lo<360;lo+=15){const p=[];for(let la=-90;la<=90;la+=6)p.push(_ll(la,lo,1));g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(p),m));}
+  const ls=arcs.map(a=>{const p=_ll(a[0],a[1],1),q=_ll(a[2],a[3],1),mid=p.clone().add(q).multiplyScalar(.5).normalize().multiplyScalar(1.45);const geo=new THREE.BufferGeometry().setFromPoints(new THREE.QuadraticBezierCurve3(p,mid,q).getPoints(64));geo.setDrawRange(0,0);const l=new THREE.Line(geo,new THREE.LineBasicMaterial({color:0xd8a24a}));g.add(l);return l;});
+  const S={rot:phase,dist:6.2,arc:0};
+  const draw=()=>{g.rotation.y=S.rot;g.rotation.x=.3;cam.position.set(0,0,S.dist);ls.forEach((l,i)=>{const u=Math.min(1,Math.max(0,S.arc*1.5-i*.15));l.geometry.setDrawRange(0,Math.round(u*65));});R.render(sc,cam);};
+  tl.fromTo(S,{rot:phase,dist:6.2,arc:0},{rot:phase+.9,dist:5.0,arc:1,duration:d,ease:'sine.inOut',immediateRender:false,onUpdate:draw},t);draw();}
+// Seekable corridor: receding rectangular frames, camera dollies along -z.
+function corridor(sel,t,d){if(typeof THREE==='undefined')return;const R=_gl(sel),sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(50,1920/1080,.1,200);
+  sc.fog=new THREE.Fog(0x0e0e0f,4,40);const m=new THREE.LineBasicMaterial({color:0xe9e4d8,transparent:true,opacity:.35});
+  for(let i=0;i<40;i++){const z=-i*2,p=[[-2,-1.2],[2,-1.2],[2,1.2],[-2,1.2],[-2,-1.2]].map(a=>new THREE.Vector3(a[0],a[1],z));sc.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(p),m));}
+  const S={z:2};const draw=()=>{cam.position.set(Math.sin(S.z*.05)*.2,0,S.z);R.render(sc,cam);};
+  tl.fromTo(S,{z:2},{z:-14,duration:d,ease:'sine.inOut',immediateRender:false,onUpdate:draw},t);draw();}
+/* S001 */
+ft('#S001 .grain',0,4.25,'x:0;y:0','x:-60;y:-40','none','');
+ft('#S001 .ti1',0.5,1.6,'opacity:0;y:14','opacity:1;y:0','sine.out','');
+ft('#S001 .ti2',0.7,1.2,'opacity:0;y:14','opacity:1;y:0','sine.out','');
+ft('#S001 .ru3',0.4,1.2,'scaleX:0','scaleX:1','power2.inOut','');
+ft('#S001 .ti2',0,4.25,'x:0','x:-24','sine.inOut','');
+ft('#S001 .ti1',0,4.25,'x:0','x:-24','sine.inOut','');
+ft('#S001 .tx',0,0.8,'opacity:1','opacity:0','sine.inOut','');
+/* S002 */
+ft('#S002 .grain',4.25,13.136,'x:0;y:0','x:-60;y:-40','none','');
+ft('#S002 .ru1',4.55,2,'scaleX:0','scaleX:1','power2.inOut','');
+ft('#S002 .ev0',5.45,1.6,'opacity:0;y:10','opacity:1;y:0','sine.out','');
+ft('#S002 .tk0',5.45,1,'opacity:0','opacity:1','sine.out','');
+ft('#S002 .ev1',10.27,1.6,'opacity:0;y:10','opacity:1;y:0','sine.out','');
+ft('#S002 .tk1',10.27,1,'opacity:0','opacity:1','sine.out','');
+ft('#S002 .ev',4.25,13.136,'x:0','x:-18','sine.inOut','');
+ft('#S002 .tk',4.25,13.136,'x:0','x:-18','sine.inOut','');
+ft('#S002 .tx',4.25,0.8,'opacity:1','opacity:0','sine.inOut','');
+window.__timelines["b01a"]=tl;
+</script>
+</template>

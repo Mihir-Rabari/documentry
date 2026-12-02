@@ -24,17 +24,12 @@ OUT = ROOT / "assets" / "audio" / "vo"
 
 # Pronunciation fixes, applied to the TTS input only (script text is never changed).
 PRON = [
-    (r"\bOpenBSD\b", "Open B S D"), (r"\bFreeBSD\b", "Free B S D"),
-    (r"\bFFmpeg\b", "F F m peg"), (r"\bGPT-6\b", "G P T six"),
-    (r"\bTSMC\b", "T S M C"), (r"\bSWE-bench\b", "S W E bench"),
-    (r"\bH100\b", "H one hundred"), (r"\barXiv\b", "archive"),
-    (r"\bNvidia\b", "En vidia"), (r"\bAI\b", "A I"), (r"\bOpenAI\b", "Open A I"),
-    (r"\bIpsos\b", "Ip sose"), (r"\bMythos\b", "Mythoss"), (r"\bFable\b", "Fayble"),
-    (r"\bAstra\b", "Astra"), (r"\bMozilla\b", "Mo zilla"), (r"\bEpoch\b", "Epock"),
-    (r"\bSACK\b", "sack"),
-    (r"\bDRAM\b", "D ram"), (r"\bHynix\b", "High nix"), (r"\bTPU\b", "T P U"), (r"\bEPA\b", "E P A"),
-    (r"\bHBM\b", "H B M"), (r"\bxAI\b", "X A I"), (r"\bColossus\b", "Colossus"), (r"\bTurboQuant\b", "Turbo Quant"),
-    (r"\bIDC\b", "I D C"), (r"\bMicron\b", "My cron"), (r"\bHP\b", "H P"), (r"\bQ3\b", "third quarter"),
+    (r"\bBinance's\b", "Bye nanss's"), (r"\bBinance\b", "Bye nanss"),
+    (r"\bTraderTraitor\b", "Trader Traitor"), (r"\bTRM\b", "T R M"),
+    (r"\bElliptic\b", "Ee liptic"), (r"\bChainalysis\b", "Chain analysis"),
+    (r"\bXRP\b", "X R P"), (r"\bUSDC\b", "U S D C"), (r"\bSAFU\b", "safe you"),
+    (r"\bEIP\b", "E I P"), (r"\bAI\b", "A I"), (r"\bFBI\b", "F B I"),
+    (r"\bTron\b", "Tron"), (r"\bSolana\b", "So lana"),
 ]
 
 
@@ -107,8 +102,8 @@ def synth_beat(k, vo, voice, speed, gap_scale=1.0):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--voice", default="bm_george")
-    ap.add_argument("--speed", type=float, default=1.0)
-    ap.add_argument("--gap-scale", type=float, default=0.8, help="scale all pauses (default 0.75)")
+    ap.add_argument("--speed", type=float, default=0.97)
+    ap.add_argument("--gap-scale", type=float, default=1.0, help="scale all pauses (default 0.75)")
     ap.add_argument("--no-transcribe", action="store_true")
     a = ap.parse_args()
     from kokoro_onnx import Kokoro

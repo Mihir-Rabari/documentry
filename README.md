@@ -7,7 +7,8 @@ export PATH=/projects/sandbox/_ref/bin:$PATH HF_HOME=/projects/sandbox/_ref/hf M
 /projects/sandbox/_ref/venv/bin/python scripts/build_assets.py   # images, voice, shots, music, sfx, mix
 python3 scripts/build_comp.py                                    # index.html + compositions/
 npx -y hyperframes@0.9.100 lint && npx -y hyperframes@0.9.100 check
-bash scripts/render_segments.sh 0 13                             # 30 s segments, then concat and mux
+npx -y hyperframes@0.9.100 render --crf 22 --workers 4 -o renders/remy-binance-heist.mp4   # about 11 min, one call
+ffmpeg -i renders/remy-binance-heist.mp4 -c:v libx264 -preset fast -crf 27 -pix_fmt yuv420p -c:a aac -b:a 256k -movflags +faststart renders/final.mp4   # grain makes the raw render ~900 MB
 ```
 
-`spike/` holds the Three.js globe test and its contact sheet. Status: scaffold done, script and assets pending.
+`spike/` holds the Three.js globe test and its contact sheet. Status: audio, visuals and render done (438 s, 1920x1080, 30 fps, -15 LUFS). No third-party images are used. Fact-check pass is FEAT-004.

@@ -1,0 +1,5420 @@
+[
+ {
+  "text": "About",
+  "start": 0.0,
+  "end": 0.017,
+  "matched": false
+ },
+ {
+  "text": "six",
+  "start": 0.0,
+  "end": 0.025,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 0.0,
+  "end": 0.05,
+  "matched": false
+ },
+ {
+  "text": "three",
+  "start": 0.0,
+  "end": 1.56,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 2.02,
+  "end": 2.77,
+  "matched": true
+ },
+ {
+  "text": "dollars.",
+  "start": 2.77,
+  "end": 4.33,
+  "matched": true
+ },
+ {
+  "text": "According",
+  "start": 4.33,
+  "end": 5.63,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 5.63,
+  "end": 5.83,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 5.83,
+  "end": 6.24,
+  "matched": true
+ },
+ {
+  "text": "analytics",
+  "start": 6.24,
+  "end": 6.58,
+  "matched": true
+ },
+ {
+  "text": "firm",
+  "start": 6.58,
+  "end": 6.73,
+  "matched": true
+ },
+ {
+  "text": "TRM",
+  "start": 6.73,
+  "end": 6.78,
+  "matched": false
+ },
+ {
+  "text": "Labs,",
+  "start": 6.73,
+  "end": 7.0,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 7.0,
+  "end": 9.0,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 9.0,
+  "end": 9.12,
+  "matched": true
+ },
+ {
+  "text": "how",
+  "start": 9.12,
+  "end": 9.3,
+  "matched": true
+ },
+ {
+  "text": "much",
+  "start": 9.3,
+  "end": 9.54,
+  "matched": true
+ },
+ {
+  "text": "left",
+  "start": 9.58,
+  "end": 9.86,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 10.05,
+  "end": 10.27,
+  "matched": true
+ },
+ {
+  "text": "wallets",
+  "start": 10.27,
+  "end": 10.64,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 10.92,
+  "end": 11.13,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 11.13,
+  "end": 11.44,
+  "matched": true
+ },
+ {
+  "text": "world's",
+  "start": 11.44,
+  "end": 12.17,
+  "matched": true
+ },
+ {
+  "text": "largest",
+  "start": 12.17,
+  "end": 12.94,
+  "matched": true
+ },
+ {
+  "text": "crypto",
+  "start": 12.94,
+  "end": 13.53,
+  "matched": true
+ },
+ {
+  "text": "exchange.",
+  "start": 13.53,
+  "end": 14.72,
+  "matched": true
+ },
+ {
+  "text": "Most",
+  "start": 14.72,
+  "end": 15.14,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 15.14,
+  "end": 15.26,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 15.26,
+  "end": 15.57,
+  "matched": true
+ },
+ {
+  "text": "went",
+  "start": 15.57,
+  "end": 16.0,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 16.0,
+  "end": 16.21,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 16.55,
+  "end": 16.75,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 16.75,
+  "end": 17.4,
+  "matched": true
+ },
+ {
+  "text": "minutes.",
+  "start": 17.4,
+  "end": 18.52,
+  "matched": true
+ },
+ {
+  "text": "This",
+  "start": 18.52,
+  "end": 18.63,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 18.7,
+  "end": 18.76,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 18.76,
+  "end": 18.9,
+  "matched": true
+ },
+ {
+  "text": "story",
+  "start": 18.9,
+  "end": 19.41,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 19.41,
+  "end": 19.61,
+  "matched": true
+ },
+ {
+  "text": "those",
+  "start": 19.61,
+  "end": 20.12,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 20.12,
+  "end": 20.73,
+  "matched": true
+ },
+ {
+  "text": "minutes,",
+  "start": 20.92,
+  "end": 21.44,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 21.44,
+  "end": 21.74,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 21.74,
+  "end": 22.04,
+  "matched": true
+ },
+ {
+  "text": "months",
+  "start": 22.04,
+  "end": 22.65,
+  "matched": true
+ },
+ {
+  "text": "before",
+  "start": 22.65,
+  "end": 23.22,
+  "matched": true
+ },
+ {
+  "text": "them.",
+  "start": 23.67,
+  "end": 24.04,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 24.04,
+  "end": 24.29,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 24.53,
+  "end": 24.66,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 24.66,
+  "end": 24.78,
+  "matched": true
+ },
+ {
+  "text": "Thursday.",
+  "start": 24.78,
+  "end": 26.13,
+  "matched": true
+ },
+ {
+  "text": "TRM",
+  "start": 26.13,
+  "end": 26.18,
+  "matched": false
+ },
+ {
+  "text": "Labs",
+  "start": 26.16,
+  "end": 27.02,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 27.02,
+  "end": 27.32,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 27.81,
+  "end": 28.06,
+  "matched": true
+ },
+ {
+  "text": "shortly",
+  "start": 28.06,
+  "end": 28.66,
+  "matched": true
+ },
+ {
+  "text": "after",
+  "start": 28.66,
+  "end": 29.09,
+  "matched": true
+ },
+ {
+  "text": "eight",
+  "start": 29.09,
+  "end": 29.34,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 29.34,
+  "end": 29.51,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 29.51,
+  "end": 29.76,
+  "matched": true
+ },
+ {
+  "text": "evening,",
+  "start": 30.08,
+  "end": 30.53,
+  "matched": true
+ },
+ {
+  "text": "Universal",
+  "start": 30.53,
+  "end": 31.3,
+  "matched": true
+ },
+ {
+  "text": "time,",
+  "start": 31.3,
+  "end": 31.81,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 31.81,
+  "end": 32.39,
+  "matched": true
+ },
+ {
+  "text": "wallets",
+  "start": 32.39,
+  "end": 32.41,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 33.0,
+  "end": 33.17,
+  "matched": true
+ },
+ {
+  "text": "ten",
+  "start": 33.17,
+  "end": 33.69,
+  "matched": true
+ },
+ {
+  "text": "blockchains",
+  "start": 33.69,
+  "end": 34.72,
+  "matched": true
+ },
+ {
+  "text": "began",
+  "start": 34.72,
+  "end": 35.0,
+  "matched": true
+ },
+ {
+  "text": "sending",
+  "start": 35.0,
+  "end": 35.66,
+  "matched": true
+ },
+ {
+  "text": "funds",
+  "start": 35.66,
+  "end": 36.13,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 36.13,
+  "end": 36.32,
+  "matched": true
+ },
+ {
+  "text": "addresses",
+  "start": 37.02,
+  "end": 37.17,
+  "matched": true
+ },
+ {
+  "text": "controlled",
+  "start": 37.17,
+  "end": 38.11,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 38.11,
+  "end": 38.3,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 38.3,
+  "end": 38.58,
+  "matched": true
+ },
+ {
+  "text": "attacker.",
+  "start": 38.58,
+  "end": 39.35,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 39.64,
+  "end": 39.85,
+  "matched": true
+ },
+ {
+  "text": "first",
+  "start": 39.85,
+  "end": 40.21,
+  "matched": true
+ },
+ {
+  "text": "transfers",
+  "start": 40.63,
+  "end": 40.86,
+  "matched": true
+ },
+ {
+  "text": "were",
+  "start": 40.86,
+  "end": 41.15,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 41.15,
+  "end": 41.32,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 41.32,
+  "end": 41.44,
+  "matched": true
+ },
+ {
+  "text": "XRP",
+  "start": 41.44,
+  "end": 41.77,
+  "matched": true
+ },
+ {
+  "text": "Ledger.",
+  "start": 41.77,
+  "end": 42.77,
+  "matched": true
+ },
+ {
+  "text": "Then",
+  "start": 42.77,
+  "end": 43.22,
+  "matched": true
+ },
+ {
+  "text": "came",
+  "start": 43.46,
+  "end": 43.67,
+  "matched": true
+ },
+ {
+  "text": "Solana,",
+  "start": 43.67,
+  "end": 44.55,
+  "matched": true
+ },
+ {
+  "text": "Bitcoin,",
+  "start": 44.55,
+  "end": 45.56,
+  "matched": true
+ },
+ {
+  "text": "Tron",
+  "start": 45.56,
+  "end": 46.22,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 46.22,
+  "end": 46.55,
+  "matched": true
+ },
+ {
+  "text": "Ethereum.",
+  "start": 47.07,
+  "end": 47.88,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 47.88,
+  "end": 48.08,
+  "matched": true
+ },
+ {
+  "text": "Ethereum,",
+  "start": 48.08,
+  "end": 49.06,
+  "matched": true
+ },
+ {
+  "text": "TRM",
+  "start": 49.06,
+  "end": 49.35,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 49.35,
+  "end": 49.75,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 49.75,
+  "end": 49.87,
+  "matched": true
+ },
+ {
+  "text": "attacker",
+  "start": 50.35,
+  "end": 50.88,
+  "matched": true
+ },
+ {
+  "text": "used",
+  "start": 50.88,
+  "end": 51.25,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 51.25,
+  "end": 51.34,
+  "matched": true
+ },
+ {
+  "text": "feature",
+  "start": 51.34,
+  "end": 52.0,
+  "matched": true
+ },
+ {
+  "text": "called",
+  "start": 52.0,
+  "end": 52.56,
+  "matched": true
+ },
+ {
+  "text": "E",
+  "start": 52.56,
+  "end": 52.617,
+  "matched": false
+ },
+ {
+  "text": "I",
+  "start": 52.617,
+  "end": 52.673,
+  "matched": false
+ },
+ {
+  "text": "P",
+  "start": 52.673,
+  "end": 52.73,
+  "matched": false
+ },
+ {
+  "text": "seven",
+  "start": 52.73,
+  "end": 52.787,
+  "matched": false
+ },
+ {
+  "text": "seven",
+  "start": 52.787,
+  "end": 52.843,
+  "matched": false
+ },
+ {
+  "text": "oh",
+  "start": 52.843,
+  "end": 52.9,
+  "matched": false
+ },
+ {
+  "text": "two,",
+  "start": 52.9,
+  "end": 53.84,
+  "matched": true
+ },
+ {
+  "text": "with",
+  "start": 53.98,
+  "end": 54.32,
+  "matched": true
+ },
+ {
+  "text": "fifty",
+  "start": 54.32,
+  "end": 54.88,
+  "matched": true
+ },
+ {
+  "text": "authorizations",
+  "start": 54.88,
+  "end": 56.19,
+  "matched": true
+ },
+ {
+  "text": "prepared",
+  "start": 56.51,
+  "end": 56.94,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 56.94,
+  "end": 57.12,
+  "matched": true
+ },
+ {
+  "text": "advance,",
+  "start": 57.12,
+  "end": 57.78,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 57.78,
+  "end": 57.96,
+  "matched": true
+ },
+ {
+  "text": "make",
+  "start": 57.96,
+  "end": 58.3,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 58.35,
+  "end": 58.59,
+  "matched": true
+ },
+ {
+  "text": "hot",
+  "start": 58.59,
+  "end": 59.08,
+  "matched": false
+ },
+ {
+  "text": "wallet",
+  "start": 59.08,
+  "end": 59.31,
+  "matched": true
+ },
+ {
+  "text": "obey",
+  "start": 59.76,
+  "end": 60.08,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 60.08,
+  "end": 60.32,
+  "matched": true
+ },
+ {
+  "text": "attacker's",
+  "start": 60.32,
+  "end": 61.1,
+  "matched": true
+ },
+ {
+  "text": "code.",
+  "start": 61.1,
+  "end": 61.68,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 61.68,
+  "end": 61.78,
+  "matched": true
+ },
+ {
+  "text": "hot",
+  "start": 61.78,
+  "end": 62.28,
+  "matched": false
+ },
+ {
+  "text": "wallet",
+  "start": 62.28,
+  "end": 62.88,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 62.88,
+  "end": 63.08,
+  "matched": true
+ },
+ {
+  "text": "simply",
+  "start": 63.08,
+  "end": 63.68,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 63.68,
+  "end": 63.78,
+  "matched": true
+ },
+ {
+  "text": "wallet",
+  "start": 63.78,
+  "end": 64.09,
+  "matched": true
+ },
+ {
+  "text": "kept",
+  "start": 64.38,
+  "end": 64.78,
+  "matched": true
+ },
+ {
+  "text": "online",
+  "start": 65.38,
+  "end": 65.44,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 65.44,
+  "end": 65.61,
+  "matched": true
+ },
+ {
+  "text": "process",
+  "start": 65.61,
+  "end": 66.24,
+  "matched": true
+ },
+ {
+  "text": "withdrawals.",
+  "start": 66.24,
+  "end": 68.04,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 68.04,
+  "end": 68.54,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 68.54,
+  "end": 68.79,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 68.83,
+  "end": 68.89,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 68.98,
+  "end": 69.18,
+  "matched": true
+ },
+ {
+  "text": "investigating",
+  "start": 69.18,
+  "end": 70.12,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 70.12,
+  "end": 70.19,
+  "matched": true
+ },
+ {
+  "text": "potential",
+  "start": 70.19,
+  "end": 70.57,
+  "matched": true
+ },
+ {
+  "text": "security",
+  "start": 70.88,
+  "end": 71.56,
+  "matched": true
+ },
+ {
+  "text": "issue,",
+  "start": 71.87,
+  "end": 72.15,
+  "matched": true
+ },
+ {
+  "text": "then",
+  "start": 72.15,
+  "end": 72.49,
+  "matched": true
+ },
+ {
+  "text": "suspended",
+  "start": 72.49,
+  "end": 73.28,
+  "matched": true
+ },
+ {
+  "text": "withdrawals",
+  "start": 73.28,
+  "end": 74.38,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 74.38,
+  "end": 74.58,
+  "matched": true
+ },
+ {
+  "text": "multiple",
+  "start": 75.3,
+  "end": 75.38,
+  "matched": true
+ },
+ {
+  "text": "networks.",
+  "start": 75.38,
+  "end": 76.48,
+  "matched": true
+ },
+ {
+  "text": "Binance's",
+  "start": 76.48,
+  "end": 77.38,
+  "matched": true
+ },
+ {
+  "text": "own",
+  "start": 77.38,
+  "end": 77.61,
+  "matched": true
+ },
+ {
+  "text": "report,",
+  "start": 78.28,
+  "end": 78.48,
+  "matched": true
+ },
+ {
+  "text": "published",
+  "start": 78.91,
+  "end": 79.37,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 79.39,
+  "end": 79.53,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 79.58,
+  "end": 80.38,
+  "matched": true
+ },
+ {
+  "text": "third,",
+  "start": 80.38,
+  "end": 80.92,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 80.92,
+  "end": 81.08,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 81.08,
+  "end": 81.37,
+  "matched": true
+ },
+ {
+  "text": "attack",
+  "start": 81.37,
+  "end": 81.95,
+  "matched": true
+ },
+ {
+  "text": "began",
+  "start": 81.95,
+  "end": 82.43,
+  "matched": true
+ },
+ {
+  "text": "months",
+  "start": 82.43,
+  "end": 83.1,
+  "matched": true
+ },
+ {
+  "text": "earlier.",
+  "start": 83.1,
+  "end": 84.0,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 84.0,
+  "end": 84.03,
+  "matched": true
+ },
+ {
+  "text": "June,",
+  "start": 84.18,
+  "end": 84.64,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 84.64,
+  "end": 84.8,
+  "matched": true
+ },
+ {
+  "text": "says,",
+  "start": 84.8,
+  "end": 85.28,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 85.28,
+  "end": 85.41,
+  "matched": true
+ },
+ {
+  "text": "engineer",
+  "start": 85.41,
+  "end": 85.44,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 86.08,
+  "end": 86.24,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 86.24,
+  "end": 86.48,
+  "matched": true
+ },
+ {
+  "text": "wallet",
+  "start": 86.71,
+  "end": 87.0,
+  "matched": true
+ },
+ {
+  "text": "team",
+  "start": 87.0,
+  "end": 87.29,
+  "matched": true
+ },
+ {
+  "text": "searched",
+  "start": 87.29,
+  "end": 87.86,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 87.88,
+  "end": 88.13,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 88.13,
+  "end": 88.29,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 88.29,
+  "end": 88.315,
+  "matched": false
+ },
+ {
+  "text": "I",
+  "start": 88.315,
+  "end": 88.34,
+  "matched": false
+ },
+ {
+  "text": "coding",
+  "start": 88.315,
+  "end": 88.95,
+  "matched": true
+ },
+ {
+  "text": "tool",
+  "start": 88.95,
+  "end": 89.28,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 89.28,
+  "end": 89.53,
+  "matched": true
+ },
+ {
+  "text": "installed",
+  "start": 89.9,
+  "end": 90.28,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 90.28,
+  "end": 90.36,
+  "matched": true
+ },
+ {
+  "text": "tampered",
+  "start": 90.36,
+  "end": 91.03,
+  "matched": true
+ },
+ {
+  "text": "version",
+  "start": 91.03,
+  "end": 91.61,
+  "matched": true
+ },
+ {
+  "text": "from",
+  "start": 91.61,
+  "end": 91.94,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 91.94,
+  "end": 92.09,
+  "matched": true
+ },
+ {
+  "text": "online",
+  "start": 92.09,
+  "end": 92.23,
+  "matched": true
+ },
+ {
+  "text": "ad.",
+  "start": 92.6,
+  "end": 93.01,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 93.01,
+  "end": 93.58,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 93.62,
+  "end": 93.92,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 93.92,
+  "end": 94.2,
+  "matched": true
+ },
+ {
+  "text": "caught",
+  "start": 94.2,
+  "end": 94.72,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 94.72,
+  "end": 95.06,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 95.06,
+  "end": 95.32,
+  "matched": true
+ },
+ {
+  "text": "replaced",
+  "start": 95.32,
+  "end": 96.01,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 96.22,
+  "end": 96.27,
+  "matched": true
+ },
+ {
+  "text": "device.",
+  "start": 96.27,
+  "end": 97.08,
+  "matched": true
+ },
+ {
+  "text": "But",
+  "start": 97.08,
+  "end": 97.31,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 97.31,
+  "end": 97.46,
+  "matched": true
+ },
+ {
+  "text": "then,",
+  "start": 97.46,
+  "end": 97.91,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 97.91,
+  "end": 98.14,
+  "matched": true
+ },
+ {
+  "text": "report",
+  "start": 98.14,
+  "end": 98.53,
+  "matched": true
+ },
+ {
+  "text": "says,",
+  "start": 98.53,
+  "end": 98.9,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 98.9,
+  "end": 99.13,
+  "matched": true
+ },
+ {
+  "text": "attacker",
+  "start": 99.13,
+  "end": 99.83,
+  "matched": true
+ },
+ {
+  "text": "knew",
+  "start": 99.83,
+  "end": 100.04,
+  "matched": true
+ },
+ {
+  "text": "who",
+  "start": 100.04,
+  "end": 100.32,
+  "matched": true
+ },
+ {
+  "text": "worked",
+  "start": 100.32,
+  "end": 100.87,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 100.87,
+  "end": 101.05,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 101.05,
+  "end": 101.32,
+  "matched": true
+ },
+ {
+  "text": "wallet",
+  "start": 101.32,
+  "end": 101.87,
+  "matched": true
+ },
+ {
+  "text": "infrastructure.",
+  "start": 102.34,
+  "end": 103.48,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 103.48,
+  "end": 103.65,
+  "matched": true
+ },
+ {
+  "text": "September,",
+  "start": 103.65,
+  "end": 104.6,
+  "matched": true
+ },
+ {
+  "text": "according",
+  "start": 104.6,
+  "end": 104.67,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 105.38,
+  "end": 105.55,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 105.55,
+  "end": 105.95,
+  "matched": true
+ },
+ {
+  "text": "report,",
+  "start": 105.95,
+  "end": 106.5,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 106.5,
+  "end": 106.64,
+  "matched": true
+ },
+ {
+  "text": "different",
+  "start": 106.64,
+  "end": 106.91,
+  "matched": true
+ },
+ {
+  "text": "engineer",
+  "start": 106.91,
+  "end": 107.1,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 107.16,
+  "end": 107.4,
+  "matched": true
+ },
+ {
+  "text": "contacted",
+  "start": 107.4,
+  "end": 108.14,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 108.14,
+  "end": 108.3,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 108.3,
+  "end": 108.38,
+  "matched": true
+ },
+ {
+  "text": "job",
+  "start": 108.38,
+  "end": 108.62,
+  "matched": true
+ },
+ {
+  "text": "platform",
+  "start": 109.18,
+  "end": 109.28,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 109.28,
+  "end": 109.42,
+  "matched": true
+ },
+ {
+  "text": "someone",
+  "start": 109.44,
+  "end": 110.02,
+  "matched": true
+ },
+ {
+  "text": "posing",
+  "start": 110.02,
+  "end": 110.51,
+  "matched": true
+ },
+ {
+  "text": "as",
+  "start": 110.51,
+  "end": 110.67,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 110.67,
+  "end": 110.75,
+  "matched": true
+ },
+ {
+  "text": "project",
+  "start": 110.75,
+  "end": 111.33,
+  "matched": true
+ },
+ {
+  "text": "director.",
+  "start": 111.33,
+  "end": 112.23,
+  "matched": true
+ },
+ {
+  "text": "Two",
+  "start": 112.23,
+  "end": 112.47,
+  "matched": true
+ },
+ {
+  "text": "interviews",
+  "start": 112.79,
+  "end": 113.4,
+  "matched": true
+ },
+ {
+  "text": "followed,",
+  "start": 113.4,
+  "end": 114.27,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 114.27,
+  "end": 114.53,
+  "matched": true
+ },
+ {
+  "text": "second",
+  "start": 114.53,
+  "end": 115.06,
+  "matched": true
+ },
+ {
+  "text": "with",
+  "start": 115.06,
+  "end": 115.42,
+  "matched": true
+ },
+ {
+  "text": "someone",
+  "start": 115.42,
+  "end": 116.03,
+  "matched": true
+ },
+ {
+  "text": "claiming",
+  "start": 116.03,
+  "end": 116.73,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 116.73,
+  "end": 116.9,
+  "matched": true
+ },
+ {
+  "text": "run",
+  "start": 116.9,
+  "end": 117.16,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 117.16,
+  "end": 117.24,
+  "matched": true
+ },
+ {
+  "text": "company",
+  "start": 117.24,
+  "end": 117.73,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 117.73,
+  "end": 118.21,
+  "matched": true
+ },
+ {
+  "text": "did",
+  "start": 118.21,
+  "end": 118.47,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 118.47,
+  "end": 118.73,
+  "matched": true
+ },
+ {
+  "text": "exist.",
+  "start": 119.03,
+  "end": 119.52,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 119.52,
+  "end": 119.74,
+  "matched": true
+ },
+ {
+  "text": "ended",
+  "start": 119.74,
+  "end": 120.3,
+  "matched": true
+ },
+ {
+  "text": "with",
+  "start": 120.3,
+  "end": 120.63,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 120.63,
+  "end": 120.71,
+  "matched": true
+ },
+ {
+  "text": "coding",
+  "start": 120.71,
+  "end": 121.2,
+  "matched": true
+ },
+ {
+  "text": "exercise.",
+  "start": 121.2,
+  "end": 122.1,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 122.18,
+  "end": 122.67,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 122.67,
+  "end": 122.95,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 123.05,
+  "end": 123.16,
+  "matched": true
+ },
+ {
+  "text": "hid",
+  "start": 123.16,
+  "end": 123.25,
+  "matched": true
+ },
+ {
+  "text": "malware",
+  "start": 123.4,
+  "end": 123.98,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 123.98,
+  "end": 124.31,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 124.31,
+  "end": 124.55,
+  "matched": true
+ },
+ {
+  "text": "company's",
+  "start": 124.55,
+  "end": 125.36,
+  "matched": true
+ },
+ {
+  "text": "security",
+  "start": 125.36,
+  "end": 125.93,
+  "matched": true
+ },
+ {
+  "text": "tools",
+  "start": 125.93,
+  "end": 126.68,
+  "matched": true
+ },
+ {
+  "text": "did",
+  "start": 126.68,
+  "end": 126.99,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 126.99,
+  "end": 127.3,
+  "matched": true
+ },
+ {
+  "text": "detect.",
+  "start": 127.3,
+  "end": 128.23,
+  "matched": true
+ },
+ {
+  "text": "By",
+  "start": 128.23,
+  "end": 128.43,
+  "matched": true
+ },
+ {
+  "text": "October",
+  "start": 128.7,
+  "end": 129.15,
+  "matched": true
+ },
+ {
+  "text": "twentieth,",
+  "start": 129.15,
+  "end": 129.97,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 129.97,
+  "end": 130.28,
+  "matched": true
+ },
+ {
+  "text": "report",
+  "start": 130.28,
+  "end": 130.89,
+  "matched": true
+ },
+ {
+  "text": "says,",
+  "start": 130.89,
+  "end": 131.02,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 131.31,
+  "end": 131.62,
+  "matched": true
+ },
+ {
+  "text": "attacker",
+  "start": 132.3,
+  "end": 132.48,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 132.48,
+  "end": 132.72,
+  "matched": true
+ },
+ {
+  "text": "used",
+  "start": 132.72,
+  "end": 133.1,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 133.1,
+  "end": 133.46,
+  "matched": true
+ },
+ {
+  "text": "computer,",
+  "start": 133.54,
+  "end": 134.24,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 134.24,
+  "end": 134.39,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 134.44,
+  "end": 134.62,
+  "matched": true
+ },
+ {
+  "text": "internal",
+  "start": 134.62,
+  "end": 135.35,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 135.35,
+  "end": 135.4,
+  "matched": false
+ },
+ {
+  "text": "I",
+  "start": 135.35,
+  "end": 135.53,
+  "matched": true
+ },
+ {
+  "text": "tool,",
+  "start": 135.53,
+  "end": 135.89,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 135.89,
+  "end": 136.07,
+  "matched": true
+ },
+ {
+  "text": "take",
+  "start": 136.07,
+  "end": 136.46,
+  "matched": true
+ },
+ {
+  "text": "over",
+  "start": 136.46,
+  "end": 136.79,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 136.79,
+  "end": 137.06,
+  "matched": true
+ },
+ {
+  "text": "more",
+  "start": 137.06,
+  "end": 137.4,
+  "matched": true
+ },
+ {
+  "text": "wallet",
+  "start": 137.54,
+  "end": 137.96,
+  "matched": true
+ },
+ {
+  "text": "engineers'",
+  "start": 137.96,
+  "end": 138.78,
+  "matched": true
+ },
+ {
+  "text": "machines.",
+  "start": 139.6,
+  "end": 139.92,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 139.92,
+  "end": 140.07,
+  "matched": true
+ },
+ {
+  "text": "October",
+  "start": 140.07,
+  "end": 140.56,
+  "matched": true
+ },
+ {
+  "text": "twenty-ninth,",
+  "start": 140.56,
+  "end": 141.68,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 141.68,
+  "end": 141.83,
+  "matched": true
+ },
+ {
+  "text": "used",
+  "start": 141.83,
+  "end": 142.13,
+  "matched": true
+ },
+ {
+  "text": "stolen",
+  "start": 142.13,
+  "end": 142.59,
+  "matched": true
+ },
+ {
+  "text": "credentials",
+  "start": 142.59,
+  "end": 143.43,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 143.43,
+  "end": 143.7,
+  "matched": true
+ },
+ {
+  "text": "run",
+  "start": 143.7,
+  "end": 143.81,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 143.81,
+  "end": 143.88,
+  "matched": true
+ },
+ {
+  "text": "malicious",
+  "start": 143.88,
+  "end": 144.57,
+  "matched": true
+ },
+ {
+  "text": "script,",
+  "start": 144.57,
+  "end": 145.03,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 145.03,
+  "end": 145.26,
+  "matched": true
+ },
+ {
+  "text": "reached",
+  "start": 145.26,
+  "end": 145.8,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 145.8,
+  "end": 146.01,
+  "matched": true
+ },
+ {
+  "text": "service",
+  "start": 146.01,
+  "end": 146.03,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 146.57,
+  "end": 146.87,
+  "matched": true
+ },
+ {
+  "text": "signs",
+  "start": 147.3,
+  "end": 147.32,
+  "matched": true
+ },
+ {
+  "text": "wallet",
+  "start": 147.32,
+  "end": 148.05,
+  "matched": true
+ },
+ {
+  "text": "transactions.",
+  "start": 149.34,
+  "end": 149.86,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 149.91,
+  "end": 150.28,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 150.42,
+  "end": 150.66,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 150.66,
+  "end": 150.8,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 150.8,
+  "end": 151.01,
+  "matched": true
+ },
+ {
+  "text": "report:",
+  "start": 151.01,
+  "end": 151.58,
+  "matched": true
+ },
+ {
+  "text": "this",
+  "start": 151.58,
+  "end": 151.66,
+  "matched": true
+ },
+ {
+  "text": "should",
+  "start": 151.66,
+  "end": 152.29,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 152.29,
+  "end": 152.56,
+  "matched": true
+ },
+ {
+  "text": "have",
+  "start": 152.56,
+  "end": 152.95,
+  "matched": true
+ },
+ {
+  "text": "happened,",
+  "start": 152.95,
+  "end": 153.35,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 153.35,
+  "end": 153.56,
+  "matched": true
+ },
+ {
+  "text": "apologised.",
+  "start": 153.56,
+  "end": 155.74,
+  "matched": true
+ },
+ {
+  "text": "TRM",
+  "start": 155.96,
+  "end": 156.21,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 156.21,
+  "end": 156.55,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 156.55,
+  "end": 156.81,
+  "matched": true
+ },
+ {
+  "text": "attacker",
+  "start": 156.81,
+  "end": 157.5,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 157.5,
+  "end": 157.76,
+  "matched": true
+ },
+ {
+  "text": "prepared",
+  "start": 157.98,
+  "end": 158.45,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 158.45,
+  "end": 158.7,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 158.71,
+  "end": 158.88,
+  "matched": true
+ },
+ {
+  "text": "least",
+  "start": 158.88,
+  "end": 159.31,
+  "matched": true
+ },
+ {
+  "text": "thirty-six",
+  "start": 159.31,
+  "end": 159.83,
+  "matched": true
+ },
+ {
+  "text": "hours.",
+  "start": 159.83,
+  "end": 160.31,
+  "matched": true
+ },
+ {
+  "text": "Small",
+  "start": 160.31,
+  "end": 161.58,
+  "matched": true
+ },
+ {
+  "text": "withdrawals",
+  "start": 161.58,
+  "end": 161.81,
+  "matched": true
+ },
+ {
+  "text": "from",
+  "start": 161.81,
+  "end": 162.15,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 162.15,
+  "end": 162.32,
+  "matched": true
+ },
+ {
+  "text": "mixing",
+  "start": 162.32,
+  "end": 162.7,
+  "matched": true
+ },
+ {
+  "text": "service,",
+  "start": 162.7,
+  "end": 163.82,
+  "matched": true
+ },
+ {
+  "text": "then",
+  "start": 163.82,
+  "end": 164.32,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 164.32,
+  "end": 164.44,
+  "matched": true
+ },
+ {
+  "text": "rehearsal.",
+  "start": 164.72,
+  "end": 165.96,
+  "matched": true
+ },
+ {
+  "text": "Within",
+  "start": 165.96,
+  "end": 166.41,
+  "matched": true
+ },
+ {
+  "text": "hours,",
+  "start": 166.41,
+  "end": 166.91,
+  "matched": true
+ },
+ {
+  "text": "Tether,",
+  "start": 166.92,
+  "end": 167.5,
+  "matched": true
+ },
+ {
+  "text": "Circle,",
+  "start": 167.5,
+  "end": 168.09,
+  "matched": true
+ },
+ {
+  "text": "Ripple",
+  "start": 168.33,
+  "end": 168.68,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 168.68,
+  "end": 168.95,
+  "matched": true
+ },
+ {
+  "text": "World",
+  "start": 169.0,
+  "end": 169.24,
+  "matched": true
+ },
+ {
+  "text": "Liberty",
+  "start": 169.24,
+  "end": 169.58,
+  "matched": true
+ },
+ {
+  "text": "Financial",
+  "start": 169.58,
+  "end": 170.28,
+  "matched": true
+ },
+ {
+  "text": "froze",
+  "start": 170.28,
+  "end": 170.93,
+  "matched": true
+ },
+ {
+  "text": "stablecoins.",
+  "start": 170.93,
+  "end": 172.72,
+  "matched": true
+ },
+ {
+  "text": "TRM",
+  "start": 172.72,
+  "end": 173.11,
+  "matched": true
+ },
+ {
+  "text": "counts",
+  "start": 173.11,
+  "end": 173.89,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 173.89,
+  "end": 174.54,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 174.54,
+  "end": 174.565,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 174.565,
+  "end": 174.59,
+  "matched": false
+ },
+ {
+  "text": "seven",
+  "start": 174.565,
+  "end": 175.81,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 175.91,
+  "end": 176.72,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 176.72,
+  "end": 176.77,
+  "matched": false
+ },
+ {
+  "text": "frozen.",
+  "start": 176.72,
+  "end": 177.96,
+  "matched": true
+ },
+ {
+  "text": "Stablecoins",
+  "start": 177.96,
+  "end": 178.7,
+  "matched": true
+ },
+ {
+  "text": "can",
+  "start": 178.7,
+  "end": 179.19,
+  "matched": true
+ },
+ {
+  "text": "be",
+  "start": 179.19,
+  "end": 179.38,
+  "matched": true
+ },
+ {
+  "text": "frozen.",
+  "start": 179.38,
+  "end": 180.4,
+  "matched": true
+ },
+ {
+  "text": "So,",
+  "start": 180.4,
+  "end": 180.5,
+  "matched": true
+ },
+ {
+  "text": "according",
+  "start": 180.5,
+  "end": 180.92,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 180.96,
+  "end": 181.14,
+  "matched": true
+ },
+ {
+  "text": "TRM,",
+  "start": 181.14,
+  "end": 181.59,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 181.59,
+  "end": 181.86,
+  "matched": true
+ },
+ {
+  "text": "attacker",
+  "start": 181.86,
+  "end": 182.58,
+  "matched": true
+ },
+ {
+  "text": "sold",
+  "start": 182.58,
+  "end": 182.98,
+  "matched": true
+ },
+ {
+  "text": "some",
+  "start": 182.98,
+  "end": 183.3,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 183.3,
+  "end": 183.48,
+  "matched": true
+ },
+ {
+  "text": "them",
+  "start": 183.48,
+  "end": 183.84,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 183.84,
+  "end": 183.91,
+  "matched": true
+ },
+ {
+  "text": "market",
+  "start": 184.06,
+  "end": 184.56,
+  "matched": true
+ },
+ {
+  "text": "makers,",
+  "start": 184.56,
+  "end": 185.1,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 185.1,
+  "end": 185.28,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 185.28,
+  "end": 185.3,
+  "matched": true
+ },
+ {
+  "text": "discount",
+  "start": 185.3,
+  "end": 186.09,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 186.09,
+  "end": 186.27,
+  "matched": true
+ },
+ {
+  "text": "more",
+  "start": 186.58,
+  "end": 186.63,
+  "matched": true
+ },
+ {
+  "text": "than",
+  "start": 186.63,
+  "end": 187.04,
+  "matched": true
+ },
+ {
+  "text": "ten",
+  "start": 187.04,
+  "end": 187.09,
+  "matched": false
+ },
+ {
+  "text": "percent,",
+  "start": 187.04,
+  "end": 188.19,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 188.22,
+  "end": 188.54,
+  "matched": true
+ },
+ {
+  "text": "ether,",
+  "start": 188.54,
+  "end": 189.29,
+  "matched": true
+ },
+ {
+  "text": "which",
+  "start": 189.29,
+  "end": 189.83,
+  "matched": true
+ },
+ {
+  "text": "no",
+  "start": 189.83,
+  "end": 190.04,
+  "matched": true
+ },
+ {
+  "text": "issuer",
+  "start": 190.24,
+  "end": 190.68,
+  "matched": true
+ },
+ {
+  "text": "can",
+  "start": 190.68,
+  "end": 191.0,
+  "matched": true
+ },
+ {
+  "text": "freeze.",
+  "start": 191.0,
+  "end": 192.0,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 192.0,
+  "end": 192.17,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 192.17,
+  "end": 192.42,
+  "matched": true
+ },
+ {
+  "text": "weeks",
+  "start": 192.42,
+  "end": 192.56,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 192.84,
+  "end": 193.18,
+  "matched": true
+ },
+ {
+  "text": "followed,",
+  "start": 193.84,
+  "end": 194.02,
+  "matched": true
+ },
+ {
+  "text": "TRM,",
+  "start": 194.02,
+  "end": 194.43,
+  "matched": true
+ },
+ {
+  "text": "Elliptic",
+  "start": 194.43,
+  "end": 195.32,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 195.32,
+  "end": 195.6,
+  "matched": true
+ },
+ {
+  "text": "Chainalysis",
+  "start": 195.99,
+  "end": 196.62,
+  "matched": true
+ },
+ {
+  "text": "reported",
+  "start": 196.62,
+  "end": 197.25,
+  "matched": true
+ },
+ {
+  "text": "funds",
+  "start": 197.62,
+  "end": 197.64,
+  "matched": true
+ },
+ {
+  "text": "moving",
+  "start": 197.64,
+  "end": 198.11,
+  "matched": true
+ },
+ {
+  "text": "through",
+  "start": 198.11,
+  "end": 198.56,
+  "matched": true
+ },
+ {
+  "text": "thousands",
+  "start": 198.7,
+  "end": 199.37,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 199.37,
+  "end": 199.52,
+  "matched": true
+ },
+ {
+  "text": "addresses,",
+  "start": 199.52,
+  "end": 200.38,
+  "matched": true
+ },
+ {
+  "text": "self-made",
+  "start": 200.38,
+  "end": 201.07,
+  "matched": true
+ },
+ {
+  "text": "tokens",
+  "start": 201.23,
+  "end": 201.76,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 201.76,
+  "end": 202.04,
+  "matched": true
+ },
+ {
+  "text": "chained",
+  "start": 202.04,
+  "end": 202.69,
+  "matched": true
+ },
+ {
+  "text": "cross-chain",
+  "start": 202.69,
+  "end": 203.7,
+  "matched": true
+ },
+ {
+  "text": "swaps.",
+  "start": 203.78,
+  "end": 204.41,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 204.51,
+  "end": 204.63,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 204.63,
+  "end": 205.26,
+  "matched": true
+ },
+ {
+  "text": "twenty-third,",
+  "start": 205.26,
+  "end": 205.88,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 205.88,
+  "end": 206.09,
+  "matched": true
+ },
+ {
+  "text": "U",
+  "start": 206.09,
+  "end": 206.14,
+  "matched": false
+ },
+ {
+  "text": "S",
+  "start": 206.09,
+  "end": 206.71,
+  "matched": true
+ },
+ {
+  "text": "Justice",
+  "start": 206.71,
+  "end": 207.39,
+  "matched": true
+ },
+ {
+  "text": "Department",
+  "start": 207.39,
+  "end": 208.12,
+  "matched": true
+ },
+ {
+  "text": "filed",
+  "start": 208.12,
+  "end": 208.44,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 208.47,
+  "end": 208.55,
+  "matched": true
+ },
+ {
+  "text": "forfeit",
+  "start": 208.62,
+  "end": 209.04,
+  "matched": true
+ },
+ {
+  "text": "more",
+  "start": 209.04,
+  "end": 209.58,
+  "matched": true
+ },
+ {
+  "text": "than",
+  "start": 209.58,
+  "end": 210.12,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 210.12,
+  "end": 210.145,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 210.145,
+  "end": 210.17,
+  "matched": false
+ },
+ {
+  "text": "one",
+  "start": 210.145,
+  "end": 211.45,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 211.45,
+  "end": 212.4,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 212.4,
+  "end": 212.45,
+  "matched": false
+ },
+ {
+  "text": "in",
+  "start": 212.4,
+  "end": 212.67,
+  "matched": true
+ },
+ {
+  "text": "frozen",
+  "start": 212.67,
+  "end": 213.36,
+  "matched": true
+ },
+ {
+  "text": "U",
+  "start": 213.36,
+  "end": 213.64,
+  "matched": false
+ },
+ {
+  "text": "S",
+  "start": 213.64,
+  "end": 213.92,
+  "matched": false
+ },
+ {
+  "text": "D",
+  "start": 213.92,
+  "end": 214.2,
+  "matched": false
+ },
+ {
+  "text": "C.",
+  "start": 214.2,
+  "end": 214.48,
+  "matched": false
+ },
+ {
+  "text": "It",
+  "start": 214.48,
+  "end": 214.67,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 214.67,
+  "end": 214.94,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 214.94,
+  "end": 215.17,
+  "matched": true
+ },
+ {
+  "text": "United",
+  "start": 215.17,
+  "end": 215.64,
+  "matched": true
+ },
+ {
+  "text": "States",
+  "start": 215.64,
+  "end": 216.11,
+  "matched": true
+ },
+ {
+  "text": "has",
+  "start": 216.11,
+  "end": 216.34,
+  "matched": true
+ },
+ {
+  "text": "helped",
+  "start": 216.34,
+  "end": 216.75,
+  "matched": true
+ },
+ {
+  "text": "freeze,",
+  "start": 216.82,
+  "end": 217.46,
+  "matched": true
+ },
+ {
+  "text": "seize",
+  "start": 217.48,
+  "end": 218.29,
+  "matched": true
+ },
+ {
+  "text": "or",
+  "start": 218.29,
+  "end": 218.52,
+  "matched": true
+ },
+ {
+  "text": "return",
+  "start": 218.52,
+  "end": 219.22,
+  "matched": true
+ },
+ {
+  "text": "more",
+  "start": 219.5,
+  "end": 219.68,
+  "matched": true
+ },
+ {
+  "text": "than",
+  "start": 219.68,
+  "end": 220.13,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 220.13,
+  "end": 220.175,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 220.175,
+  "end": 220.22,
+  "matched": false
+ },
+ {
+  "text": "nine",
+  "start": 220.22,
+  "end": 221.3,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 221.3,
+  "end": 221.81,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 221.81,
+  "end": 222.12,
+  "matched": false
+ },
+ {
+  "text": "since",
+  "start": 222.12,
+  "end": 222.7,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 222.7,
+  "end": 223.11,
+  "matched": true
+ },
+ {
+  "text": "attack.",
+  "start": 223.11,
+  "end": 224.15,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 224.15,
+  "end": 224.71,
+  "matched": true
+ },
+ {
+  "text": "paused",
+  "start": 224.75,
+  "end": 225.25,
+  "matched": true
+ },
+ {
+  "text": "customer",
+  "start": 225.26,
+  "end": 225.89,
+  "matched": true
+ },
+ {
+  "text": "withdrawals.",
+  "start": 226.39,
+  "end": 227.13,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 227.16,
+  "end": 227.32,
+  "matched": true
+ },
+ {
+  "text": "Saturday",
+  "start": 227.32,
+  "end": 228.15,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 228.15,
+  "end": 228.31,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 228.31,
+  "end": 228.64,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 228.64,
+  "end": 228.8,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 228.8,
+  "end": 229.18,
+  "matched": true
+ },
+ {
+  "text": "restored",
+  "start": 229.18,
+  "end": 229.71,
+  "matched": true
+ },
+ {
+  "text": "backing",
+  "start": 229.75,
+  "end": 230.3,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 230.3,
+  "end": 230.52,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 230.56,
+  "end": 230.97,
+  "matched": true
+ },
+ {
+  "text": "ninety",
+  "start": 230.97,
+  "end": 231.02,
+  "matched": false
+ },
+ {
+  "text": "percent",
+  "start": 230.97,
+  "end": 231.5,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 231.5,
+  "end": 231.71,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 231.71,
+  "end": 231.96,
+  "matched": true
+ },
+ {
+  "text": "stolen",
+  "start": 231.96,
+  "end": 232.46,
+  "matched": true
+ },
+ {
+  "text": "assets,",
+  "start": 232.79,
+  "end": 232.96,
+  "matched": true
+ },
+ {
+  "text": "using",
+  "start": 232.96,
+  "end": 233.38,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 233.38,
+  "end": 233.72,
+  "matched": true
+ },
+ {
+  "text": "own",
+  "start": 233.72,
+  "end": 234.0,
+  "matched": true
+ },
+ {
+  "text": "emergency",
+  "start": 234.0,
+  "end": 234.86,
+  "matched": true
+ },
+ {
+  "text": "fund,",
+  "start": 234.86,
+  "end": 235.43,
+  "matched": true
+ },
+ {
+  "text": "part",
+  "start": 235.74,
+  "end": 235.81,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 235.81,
+  "end": 235.99,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 236.0,
+  "end": 236.09,
+  "matched": true
+ },
+ {
+  "text": "futures",
+  "start": 236.09,
+  "end": 236.68,
+  "matched": true
+ },
+ {
+  "text": "insurance",
+  "start": 236.82,
+  "end": 237.61,
+  "matched": true
+ },
+ {
+  "text": "fund,",
+  "start": 237.61,
+  "end": 238.06,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 238.06,
+  "end": 238.46,
+  "matched": true
+ },
+ {
+  "text": "company",
+  "start": 238.46,
+  "end": 239.12,
+  "matched": true
+ },
+ {
+  "text": "money.",
+  "start": 239.35,
+  "end": 239.94,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 239.94,
+  "end": 240.1,
+  "matched": true
+ },
+ {
+  "text": "Sunday,",
+  "start": 240.1,
+  "end": 240.74,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 240.74,
+  "end": 241.38,
+  "matched": true
+ },
+ {
+  "text": "first,",
+  "start": 241.38,
+  "end": 241.78,
+  "matched": true
+ },
+ {
+  "text": "withdrawals",
+  "start": 241.96,
+  "end": 242.59,
+  "matched": true
+ },
+ {
+  "text": "began",
+  "start": 242.7,
+  "end": 243.06,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 243.06,
+  "end": 243.22,
+  "matched": true
+ },
+ {
+  "text": "reopen.",
+  "start": 243.22,
+  "end": 243.94,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 243.94,
+  "end": 244.27,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 244.5,
+  "end": 244.82,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 244.82,
+  "end": 245.3,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 245.3,
+  "end": 245.57,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 245.57,
+  "end": 245.7,
+  "matched": true
+ },
+ {
+  "text": "first",
+  "start": 245.7,
+  "end": 246.1,
+  "matched": true
+ },
+ {
+  "text": "nine",
+  "start": 246.1,
+  "end": 246.48,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 246.48,
+  "end": 246.79,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 246.79,
+  "end": 246.89,
+  "matched": true
+ },
+ {
+  "text": "half",
+  "start": 246.89,
+  "end": 247.3,
+  "matched": true
+ },
+ {
+  "text": "hours,",
+  "start": 247.3,
+  "end": 248.01,
+  "matched": true
+ },
+ {
+  "text": "customers",
+  "start": 248.5,
+  "end": 248.94,
+  "matched": true
+ },
+ {
+  "text": "took",
+  "start": 248.94,
+  "end": 249.35,
+  "matched": true
+ },
+ {
+  "text": "out",
+  "start": 249.35,
+  "end": 249.66,
+  "matched": true
+ },
+ {
+  "text": "four",
+  "start": 249.66,
+  "end": 249.677,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 249.677,
+  "end": 249.693,
+  "matched": false
+ },
+ {
+  "text": "six",
+  "start": 249.693,
+  "end": 249.71,
+  "matched": false
+ },
+ {
+  "text": "five",
+  "start": 249.693,
+  "end": 250.81,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 250.81,
+  "end": 251.46,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 251.46,
+  "end": 251.51,
+  "matched": false
+ },
+ {
+  "text": "and",
+  "start": 251.46,
+  "end": 252.11,
+  "matched": true
+ },
+ {
+  "text": "put",
+  "start": 252.11,
+  "end": 252.34,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 252.34,
+  "end": 252.54,
+  "matched": true
+ },
+ {
+  "text": "one",
+  "start": 252.54,
+  "end": 252.557,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 252.557,
+  "end": 252.573,
+  "matched": false
+ },
+ {
+  "text": "zero",
+  "start": 252.573,
+  "end": 252.59,
+  "matched": false
+ },
+ {
+  "text": "one.",
+  "start": 252.573,
+  "end": 254.08,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 254.08,
+  "end": 254.18,
+  "matched": true
+ },
+ {
+  "text": "net",
+  "start": 254.18,
+  "end": 254.49,
+  "matched": true
+ },
+ {
+  "text": "outflow",
+  "start": 254.49,
+  "end": 254.91,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 255.39,
+  "end": 255.52,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 255.52,
+  "end": 256.06,
+  "matched": true
+ },
+ {
+  "text": "three",
+  "start": 256.06,
+  "end": 256.077,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 256.077,
+  "end": 256.093,
+  "matched": false
+ },
+ {
+  "text": "six",
+  "start": 256.093,
+  "end": 256.11,
+  "matched": false
+ },
+ {
+  "text": "four",
+  "start": 256.093,
+  "end": 257.46,
+  "matched": true
+ },
+ {
+  "text": "billion.",
+  "start": 257.54,
+  "end": 258.48,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 258.62,
+  "end": 259.3,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 259.3,
+  "end": 259.73,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 259.73,
+  "end": 260.27,
+  "matched": false
+ },
+ {
+  "text": "was",
+  "start": 260.27,
+  "end": 260.59,
+  "matched": true
+ },
+ {
+  "text": "just",
+  "start": 260.59,
+  "end": 261.15,
+  "matched": true
+ },
+ {
+  "text": "over",
+  "start": 261.15,
+  "end": 261.45,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 261.45,
+  "end": 261.5,
+  "matched": false
+ },
+ {
+  "text": "percent",
+  "start": 261.45,
+  "end": 261.87,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 261.87,
+  "end": 262.08,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 262.08,
+  "end": 262.4,
+  "matched": true
+ },
+ {
+  "text": "assets",
+  "start": 262.4,
+  "end": 263.05,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 263.05,
+  "end": 263.23,
+  "matched": true
+ },
+ {
+  "text": "held.",
+  "start": 263.3,
+  "end": 263.95,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 264.16,
+  "end": 264.34,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 264.34,
+  "end": 265.07,
+  "matched": true
+ },
+ {
+  "text": "twelfth,",
+  "start": 265.07,
+  "end": 265.79,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 265.79,
+  "end": 265.97,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 266.18,
+  "end": 266.33,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 266.33,
+  "end": 266.51,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 266.51,
+  "end": 266.78,
+  "matched": true
+ },
+ {
+  "text": "covered",
+  "start": 266.78,
+  "end": 267.42,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 267.42,
+  "end": 267.69,
+  "matched": true
+ },
+ {
+  "text": "full",
+  "start": 267.69,
+  "end": 268.05,
+  "matched": true
+ },
+ {
+  "text": "six",
+  "start": 268.05,
+  "end": 268.067,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 268.067,
+  "end": 268.083,
+  "matched": false
+ },
+ {
+  "text": "three",
+  "start": 268.083,
+  "end": 268.1,
+  "matched": false
+ },
+ {
+  "text": "four",
+  "start": 268.083,
+  "end": 269.22,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 269.78,
+  "end": 270.2,
+  "matched": true
+ },
+ {
+  "text": "dollars.",
+  "start": 270.2,
+  "end": 270.25,
+  "matched": false
+ },
+ {
+  "text": "On",
+  "start": 270.2,
+  "end": 270.38,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 270.38,
+  "end": 271.11,
+  "matched": true
+ },
+ {
+  "text": "twenty-sixth,",
+  "start": 271.11,
+  "end": 271.83,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 271.83,
+  "end": 272.01,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 272.01,
+  "end": 272.4,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 272.4,
+  "end": 272.71,
+  "matched": true
+ },
+ {
+  "text": "suspension",
+  "start": 272.71,
+  "end": 273.74,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 273.74,
+  "end": 274.05,
+  "matched": true
+ },
+ {
+  "text": "fully",
+  "start": 274.42,
+  "end": 274.57,
+  "matched": true
+ },
+ {
+  "text": "lifted.",
+  "start": 274.57,
+  "end": 275.52,
+  "matched": true
+ },
+ {
+  "text": "Nine",
+  "start": 275.52,
+  "end": 275.84,
+  "matched": true
+ },
+ {
+  "text": "days",
+  "start": 275.84,
+  "end": 276.16,
+  "matched": true
+ },
+ {
+  "text": "after",
+  "start": 276.16,
+  "end": 276.56,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 276.56,
+  "end": 276.73,
+  "matched": true
+ },
+ {
+  "text": "attack,",
+  "start": 277.27,
+  "end": 277.42,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 277.42,
+  "end": 277.97,
+  "matched": true
+ },
+ {
+  "text": "named",
+  "start": 278.03,
+  "end": 278.4,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 278.4,
+  "end": 278.48,
+  "matched": true
+ },
+ {
+  "text": "new",
+  "start": 278.48,
+  "end": 278.72,
+  "matched": true
+ },
+ {
+  "text": "chief",
+  "start": 278.72,
+  "end": 279.12,
+  "matched": true
+ },
+ {
+  "text": "financial",
+  "start": 279.12,
+  "end": 279.84,
+  "matched": true
+ },
+ {
+  "text": "officer.",
+  "start": 280.4,
+  "end": 280.64,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 280.64,
+  "end": 280.69,
+  "matched": true
+ },
+ {
+  "text": "spokesperson",
+  "start": 280.73,
+  "end": 281.68,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 281.68,
+  "end": 282.0,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 282.0,
+  "end": 282.24,
+  "matched": true
+ },
+ {
+  "text": "change",
+  "start": 282.24,
+  "end": 282.72,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 282.72,
+  "end": 282.75,
+  "matched": true
+ },
+ {
+  "text": "been",
+  "start": 282.96,
+  "end": 283.32,
+  "matched": true
+ },
+ {
+  "text": "planned",
+  "start": 283.32,
+  "end": 283.8,
+  "matched": true
+ },
+ {
+  "text": "for",
+  "start": 283.8,
+  "end": 284.03,
+  "matched": true
+ },
+ {
+  "text": "more",
+  "start": 284.03,
+  "end": 284.2,
+  "matched": true
+ },
+ {
+  "text": "than",
+  "start": 284.2,
+  "end": 284.62,
+  "matched": true
+ },
+ {
+  "text": "six",
+  "start": 284.62,
+  "end": 284.93,
+  "matched": true
+ },
+ {
+  "text": "months,",
+  "start": 284.93,
+  "end": 285.56,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 285.56,
+  "end": 285.87,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 285.87,
+  "end": 286.22,
+  "matched": true
+ },
+ {
+  "text": "no",
+  "start": 286.22,
+  "end": 286.39,
+  "matched": true
+ },
+ {
+  "text": "connection",
+  "start": 286.39,
+  "end": 287.44,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 287.44,
+  "end": 287.65,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 287.65,
+  "end": 287.96,
+  "matched": true
+ },
+ {
+  "text": "attack.",
+  "start": 287.96,
+  "end": 288.96,
+  "matched": true
+ },
+ {
+  "text": "Who",
+  "start": 288.96,
+  "end": 289.49,
+  "matched": true
+ },
+ {
+  "text": "did",
+  "start": 289.49,
+  "end": 290.02,
+  "matched": true
+ },
+ {
+  "text": "it?",
+  "start": 290.02,
+  "end": 290.92,
+  "matched": true
+ },
+ {
+  "text": "On",
+  "start": 290.98,
+  "end": 291.13,
+  "matched": true
+ },
+ {
+  "text": "October",
+  "start": 291.13,
+  "end": 291.88,
+  "matched": true
+ },
+ {
+  "text": "thirty-first,",
+  "start": 291.88,
+  "end": 292.73,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 292.73,
+  "end": 293.05,
+  "matched": true
+ },
+ {
+  "text": "F",
+  "start": 293.05,
+  "end": 293.13,
+  "matched": false
+ },
+ {
+  "text": "B",
+  "start": 293.13,
+  "end": 293.21,
+  "matched": false
+ },
+ {
+  "text": "I",
+  "start": 293.21,
+  "end": 293.29,
+  "matched": false
+ },
+ {
+  "text": "said",
+  "start": 293.29,
+  "end": 293.8,
+  "matched": true
+ },
+ {
+  "text": "North",
+  "start": 293.8,
+  "end": 294.34,
+  "matched": true
+ },
+ {
+  "text": "Korea",
+  "start": 294.59,
+  "end": 294.92,
+  "matched": true
+ },
+ {
+  "text": "was",
+  "start": 294.92,
+  "end": 295.2,
+  "matched": true
+ },
+ {
+  "text": "responsible,",
+  "start": 295.2,
+  "end": 296.28,
+  "matched": true
+ },
+ {
+  "text": "naming",
+  "start": 296.28,
+  "end": 296.78,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 296.78,
+  "end": 296.86,
+  "matched": true
+ },
+ {
+  "text": "group",
+  "start": 297.22,
+  "end": 297.28,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 297.28,
+  "end": 297.44,
+  "matched": true
+ },
+ {
+  "text": "calls",
+  "start": 297.44,
+  "end": 297.85,
+  "matched": true
+ },
+ {
+  "text": "TraderTraitor.",
+  "start": 298.36,
+  "end": 299.16,
+  "matched": true
+ },
+ {
+  "text": "TRM",
+  "start": 299.16,
+  "end": 299.49,
+  "matched": true
+ },
+ {
+  "text": "Labs",
+  "start": 299.49,
+  "end": 299.55,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 299.94,
+  "end": 300.28,
+  "matched": true
+ },
+ {
+  "text": "Elliptic",
+  "start": 300.28,
+  "end": 301.17,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 301.17,
+  "end": 301.5,
+  "matched": true
+ },
+ {
+  "text": "pointed",
+  "start": 301.51,
+  "end": 302.32,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 302.4,
+  "end": 302.48,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 302.48,
+  "end": 302.81,
+  "matched": true
+ },
+ {
+  "text": "same",
+  "start": 302.81,
+  "end": 303.26,
+  "matched": true
+ },
+ {
+  "text": "group",
+  "start": 303.26,
+  "end": 303.82,
+  "matched": true
+ },
+ {
+  "text": "earlier.",
+  "start": 304.5,
+  "end": 304.96,
+  "matched": true
+ },
+ {
+  "text": "North",
+  "start": 304.96,
+  "end": 305.42,
+  "matched": true
+ },
+ {
+  "text": "Korea",
+  "start": 305.42,
+  "end": 305.88,
+  "matched": true
+ },
+ {
+  "text": "denies",
+  "start": 305.88,
+  "end": 306.43,
+  "matched": true
+ },
+ {
+  "text": "it.",
+  "start": 306.43,
+  "end": 306.81,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 306.81,
+  "end": 307.455,
+  "matched": true
+ },
+ {
+  "text": "senior",
+  "start": 307.455,
+  "end": 308.1,
+  "matched": true
+ },
+ {
+  "text": "official,",
+  "start": 308.1,
+  "end": 308.52,
+  "matched": true
+ },
+ {
+  "text": "quoted",
+  "start": 308.52,
+  "end": 308.56,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 308.58,
+  "end": 308.8,
+  "matched": true
+ },
+ {
+  "text": "state",
+  "start": 308.8,
+  "end": 309.35,
+  "matched": true
+ },
+ {
+  "text": "media,",
+  "start": 309.35,
+  "end": 310.12,
+  "matched": true
+ },
+ {
+  "text": "called",
+  "start": 310.6,
+  "end": 310.78,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 310.78,
+  "end": 311.11,
+  "matched": true
+ },
+ {
+  "text": "accusation",
+  "start": 311.11,
+  "end": 312.22,
+  "matched": true
+ },
+ {
+  "text": "absurd",
+  "start": 312.22,
+  "end": 312.87,
+  "matched": true
+ },
+ {
+  "text": "rhetoric.",
+  "start": 312.87,
+  "end": 314.16,
+  "matched": true
+ },
+ {
+  "text": "Binance's",
+  "start": 314.21,
+  "end": 314.83,
+  "matched": true
+ },
+ {
+  "text": "co-chief",
+  "start": 314.88,
+  "end": 315.36,
+  "matched": true
+ },
+ {
+  "text": "executive",
+  "start": 315.44,
+  "end": 316.16,
+  "matched": true
+ },
+ {
+  "text": "did",
+  "start": 316.16,
+  "end": 316.28,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 316.28,
+  "end": 316.57,
+  "matched": true
+ },
+ {
+  "text": "himself",
+  "start": 316.57,
+  "end": 317.26,
+  "matched": true
+ },
+ {
+  "text": "name",
+  "start": 317.26,
+  "end": 317.65,
+  "matched": true
+ },
+ {
+  "text": "North",
+  "start": 317.65,
+  "end": 318.14,
+  "matched": true
+ },
+ {
+  "text": "Korea,",
+  "start": 318.3,
+  "end": 318.63,
+  "matched": true
+ },
+ {
+  "text": "but",
+  "start": 318.63,
+  "end": 318.92,
+  "matched": true
+ },
+ {
+  "text": "acknowledged",
+  "start": 318.92,
+  "end": 320.11,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 320.11,
+  "end": 320.4,
+  "matched": true
+ },
+ {
+  "text": "F",
+  "start": 320.4,
+  "end": 320.425,
+  "matched": false
+ },
+ {
+  "text": "B",
+  "start": 320.425,
+  "end": 320.45,
+  "matched": false
+ },
+ {
+  "text": "I's",
+  "start": 320.425,
+  "end": 320.88,
+  "matched": true
+ },
+ {
+  "text": "finding.",
+  "start": 320.88,
+  "end": 321.96,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 321.96,
+  "end": 322.61,
+  "matched": true
+ },
+ {
+  "text": "calls",
+  "start": 322.61,
+  "end": 323.08,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 323.08,
+  "end": 323.36,
+  "matched": true
+ },
+ {
+  "text": "report",
+  "start": 323.36,
+  "end": 323.98,
+  "matched": true
+ },
+ {
+  "text": "initial,",
+  "start": 323.98,
+  "end": 324.58,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 324.58,
+  "end": 324.86,
+  "matched": true
+ },
+ {
+  "text": "says",
+  "start": 324.86,
+  "end": 325.23,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 325.23,
+  "end": 325.41,
+  "matched": true
+ },
+ {
+  "text": "independent",
+  "start": 325.41,
+  "end": 326.28,
+  "matched": true
+ },
+ {
+  "text": "expert",
+  "start": 326.28,
+  "end": 327.01,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 327.01,
+  "end": 327.19,
+  "matched": true
+ },
+ {
+  "text": "reviewing",
+  "start": 327.59,
+  "end": 328.04,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 328.04,
+  "end": 328.32,
+  "matched": true
+ },
+ {
+  "text": "work.",
+  "start": 328.32,
+  "end": 329.06,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 329.06,
+  "end": 329.66,
+  "matched": true
+ },
+ {
+  "text": "covered",
+  "start": 329.66,
+  "end": 330.27,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 330.27,
+  "end": 330.53,
+  "matched": true
+ },
+ {
+  "text": "customers",
+  "start": 331.08,
+  "end": 331.31,
+  "matched": true
+ },
+ {
+  "text": "from",
+  "start": 331.31,
+  "end": 331.66,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 331.66,
+  "end": 331.92,
+  "matched": true
+ },
+ {
+  "text": "own",
+  "start": 331.92,
+  "end": 332.18,
+  "matched": true
+ },
+ {
+  "text": "funds.",
+  "start": 332.18,
+  "end": 332.92,
+  "matched": true
+ },
+ {
+  "text": "That",
+  "start": 332.92,
+  "end": 333.19,
+  "matched": true
+ },
+ {
+  "text": "is",
+  "start": 333.19,
+  "end": 333.32,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 333.32,
+  "end": 333.4,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 333.4,
+  "end": 333.72,
+  "matched": true
+ },
+ {
+  "text": "same",
+  "start": 333.72,
+  "end": 333.99,
+  "matched": true
+ },
+ {
+  "text": "as",
+  "start": 333.99,
+  "end": 334.12,
+  "matched": true
+ },
+ {
+  "text": "getting",
+  "start": 334.12,
+  "end": 334.69,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 334.69,
+  "end": 334.84,
+  "matched": true
+ },
+ {
+  "text": "money",
+  "start": 334.84,
+  "end": 335.35,
+  "matched": true
+ },
+ {
+  "text": "back.",
+  "start": 335.35,
+  "end": 336.06,
+  "matched": true
+ },
+ {
+  "text": "As",
+  "start": 336.06,
+  "end": 336.26,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 336.26,
+  "end": 336.46,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 336.86,
+  "end": 337.28,
+  "matched": true
+ },
+ {
+  "text": "third,",
+  "start": 337.28,
+  "end": 337.78,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 337.78,
+  "end": 338.49,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 338.49,
+  "end": 338.9,
+  "matched": true
+ },
+ {
+  "text": "about",
+  "start": 338.9,
+  "end": 339.17,
+  "matched": true
+ },
+ {
+  "text": "two",
+  "start": 339.17,
+  "end": 339.25,
+  "matched": false
+ },
+ {
+  "text": "point",
+  "start": 339.25,
+  "end": 339.33,
+  "matched": false
+ },
+ {
+  "text": "eight",
+  "start": 339.33,
+  "end": 339.41,
+  "matched": false
+ },
+ {
+  "text": "five",
+  "start": 339.41,
+  "end": 340.8,
+  "matched": true
+ },
+ {
+  "text": "billion",
+  "start": 340.8,
+  "end": 342.07,
+  "matched": true
+ },
+ {
+  "text": "dollars",
+  "start": 342.07,
+  "end": 342.12,
+  "matched": false
+ },
+ {
+  "text": "had",
+  "start": 342.1,
+  "end": 342.43,
+  "matched": true
+ },
+ {
+  "text": "been",
+  "start": 342.43,
+  "end": 342.9,
+  "matched": true
+ },
+ {
+  "text": "frozen",
+  "start": 342.9,
+  "end": 343.27,
+  "matched": true
+ },
+ {
+  "text": "or",
+  "start": 343.75,
+  "end": 343.83,
+  "matched": true
+ },
+ {
+  "text": "intercepted.",
+  "start": 343.83,
+  "end": 345.48,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 345.5,
+  "end": 345.76,
+  "matched": true
+ },
+ {
+  "text": "theft",
+  "start": 345.76,
+  "end": 346.2,
+  "matched": true
+ },
+ {
+  "text": "has",
+  "start": 346.2,
+  "end": 346.46,
+  "matched": true
+ },
+ {
+  "text": "reached",
+  "start": 346.46,
+  "end": 347.08,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 347.08,
+  "end": 347.34,
+  "matched": true
+ },
+ {
+  "text": "insurers.",
+  "start": 347.52,
+  "end": 348.31,
+  "matched": true
+ },
+ {
+  "text": "Reuters",
+  "start": 348.31,
+  "end": 348.93,
+  "matched": true
+ },
+ {
+  "text": "reported",
+  "start": 348.93,
+  "end": 349.64,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 349.64,
+  "end": 349.82,
+  "matched": true
+ },
+ {
+  "text": "November",
+  "start": 349.82,
+  "end": 349.85,
+  "matched": true
+ },
+ {
+  "text": "sixth",
+  "start": 350.53,
+  "end": 350.79,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 351.12,
+  "end": 351.14,
+  "matched": true
+ },
+ {
+  "text": "underwriters",
+  "start": 351.14,
+  "end": 352.28,
+  "matched": true
+ },
+ {
+  "text": "are",
+  "start": 352.36,
+  "end": 352.42,
+  "matched": true
+ },
+ {
+  "text": "expected",
+  "start": 352.42,
+  "end": 353.17,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 353.17,
+  "end": 353.35,
+  "matched": true
+ },
+ {
+  "text": "look",
+  "start": 353.35,
+  "end": 353.72,
+  "matched": true
+ },
+ {
+  "text": "harder",
+  "start": 353.72,
+  "end": 354.28,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 354.44,
+  "end": 354.46,
+  "matched": true
+ },
+ {
+  "text": "crypto",
+  "start": 354.46,
+  "end": 355.02,
+  "matched": true
+ },
+ {
+  "text": "firms'",
+  "start": 355.02,
+  "end": 355.58,
+  "matched": true
+ },
+ {
+  "text": "security,",
+  "start": 355.58,
+  "end": 356.33,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 356.33,
+  "end": 356.61,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 356.61,
+  "end": 356.75,
+  "matched": true
+ },
+ {
+  "text": "their",
+  "start": 356.75,
+  "end": 357.4,
+  "matched": true
+ },
+ {
+  "text": "exposure",
+  "start": 357.4,
+  "end": 358.05,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 358.05,
+  "end": 358.19,
+  "matched": true
+ },
+ {
+  "text": "Binance.",
+  "start": 358.19,
+  "end": 359.2,
+  "matched": true
+ },
+ {
+  "text": "Experts",
+  "start": 359.2,
+  "end": 359.76,
+  "matched": false
+ },
+ {
+  "text": "told",
+  "start": 359.76,
+  "end": 360.08,
+  "matched": true
+ },
+ {
+  "text": "Reuters",
+  "start": 360.08,
+  "end": 360.64,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 360.64,
+  "end": 360.96,
+  "matched": true
+ },
+ {
+  "text": "no",
+  "start": 360.96,
+  "end": 361.22,
+  "matched": true
+ },
+ {
+  "text": "available",
+  "start": 361.22,
+  "end": 361.84,
+  "matched": true
+ },
+ {
+  "text": "crypto",
+  "start": 361.84,
+  "end": 362.32,
+  "matched": true
+ },
+ {
+  "text": "policy",
+  "start": 362.32,
+  "end": 362.8,
+  "matched": true
+ },
+ {
+  "text": "could",
+  "start": 362.8,
+  "end": 363.2,
+  "matched": true
+ },
+ {
+  "text": "cover",
+  "start": 363.2,
+  "end": 363.53,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 363.53,
+  "end": 363.765,
+  "matched": true
+ },
+ {
+  "text": "loss",
+  "start": 363.765,
+  "end": 364.0,
+  "matched": true
+ },
+ {
+  "text": "this",
+  "start": 364.0,
+  "end": 364.32,
+  "matched": true
+ },
+ {
+  "text": "size,",
+  "start": 364.32,
+  "end": 364.64,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 364.83,
+  "end": 364.88,
+  "matched": true
+ },
+ {
+  "text": "that",
+  "start": 364.88,
+  "end": 365.22,
+  "matched": true
+ },
+ {
+  "text": "many",
+  "start": 365.22,
+  "end": 365.62,
+  "matched": true
+ },
+ {
+  "text": "policies",
+  "start": 365.62,
+  "end": 366.43,
+  "matched": true
+ },
+ {
+  "text": "exclude",
+  "start": 366.43,
+  "end": 367.24,
+  "matched": true
+ },
+ {
+  "text": "state-backed",
+  "start": 367.24,
+  "end": 368.36,
+  "matched": true
+ },
+ {
+  "text": "attacks.",
+  "start": 368.36,
+  "end": 369.39,
+  "matched": true
+ },
+ {
+  "text": "Binance's",
+  "start": 369.4,
+  "end": 370.25,
+  "matched": true
+ },
+ {
+  "text": "report",
+  "start": 370.25,
+  "end": 370.85,
+  "matched": true
+ },
+ {
+  "text": "describes",
+  "start": 370.85,
+  "end": 371.68,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 371.68,
+  "end": 371.77,
+  "matched": true
+ },
+ {
+  "text": "chain",
+  "start": 371.77,
+  "end": 372.25,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 372.25,
+  "end": 372.45,
+  "matched": true
+ },
+ {
+  "text": "ordinary",
+  "start": 372.49,
+  "end": 372.99,
+  "matched": true
+ },
+ {
+  "text": "access.",
+  "start": 373.0,
+  "end": 374.02,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 374.02,
+  "end": 374.14,
+  "matched": true
+ },
+ {
+  "text": "laptop.",
+  "start": 374.91,
+  "end": 375.16,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 375.16,
+  "end": 375.26,
+  "matched": true
+ },
+ {
+  "text": "credential.",
+  "start": 375.28,
+  "end": 376.81,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 376.81,
+  "end": 376.93,
+  "matched": true
+ },
+ {
+  "text": "deployment",
+  "start": 376.93,
+  "end": 377.34,
+  "matched": true
+ },
+ {
+  "text": "token.",
+  "start": 378.63,
+  "end": 379.08,
+  "matched": true
+ },
+ {
+  "text": "A",
+  "start": 379.11,
+  "end": 379.22,
+  "matched": true
+ },
+ {
+  "text": "signing",
+  "start": 379.22,
+  "end": 380.11,
+  "matched": true
+ },
+ {
+  "text": "service.",
+  "start": 380.11,
+  "end": 381.41,
+  "matched": true
+ },
+ {
+  "text": "One",
+  "start": 381.48,
+  "end": 381.76,
+  "matched": true
+ },
+ {
+  "text": "insurance",
+  "start": 381.76,
+  "end": 382.6,
+  "matched": true
+ },
+ {
+  "text": "broker",
+  "start": 382.6,
+  "end": 383.16,
+  "matched": true
+ },
+ {
+  "text": "put",
+  "start": 383.16,
+  "end": 383.5,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 383.5,
+  "end": 383.62,
+  "matched": true
+ },
+ {
+  "text": "this",
+  "start": 383.62,
+  "end": 383.99,
+  "matched": true
+ },
+ {
+  "text": "way:",
+  "start": 383.99,
+  "end": 384.44,
+  "matched": true
+ },
+ {
+  "text": "authenticated",
+  "start": 384.58,
+  "end": 385.65,
+  "matched": true
+ },
+ {
+  "text": "does",
+  "start": 385.65,
+  "end": 385.82,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 386.03,
+  "end": 386.31,
+  "matched": true
+ },
+ {
+  "text": "mean",
+  "start": 386.31,
+  "end": 386.68,
+  "matched": true
+ },
+ {
+  "text": "authorized.",
+  "start": 387.11,
+  "end": 387.94,
+  "matched": true
+ },
+ {
+  "text": "One",
+  "start": 387.94,
+  "end": 388.17,
+  "matched": true
+ },
+ {
+  "text": "security",
+  "start": 388.17,
+  "end": 388.79,
+  "matched": true
+ },
+ {
+  "text": "writer,",
+  "start": 388.79,
+  "end": 389.26,
+  "matched": true
+ },
+ {
+  "text": "on",
+  "start": 389.26,
+  "end": 389.41,
+  "matched": true
+ },
+ {
+  "text": "HackerNoon,",
+  "start": 389.41,
+  "end": 389.96,
+  "matched": true
+ },
+ {
+  "text": "calls",
+  "start": 390.19,
+  "end": 390.58,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 390.58,
+  "end": 390.73,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 390.73,
+  "end": 390.8,
+  "matched": true
+ },
+ {
+  "text": "problem",
+  "start": 390.8,
+  "end": 391.35,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 391.35,
+  "end": 391.5,
+  "matched": true
+ },
+ {
+  "text": "privileged",
+  "start": 391.5,
+  "end": 392.25,
+  "matched": true
+ },
+ {
+  "text": "access:",
+  "start": 392.25,
+  "end": 392.9,
+  "matched": true
+ },
+ {
+  "text": "who",
+  "start": 392.9,
+  "end": 393.13,
+  "matched": true
+ },
+ {
+  "text": "can",
+  "start": 393.13,
+  "end": 393.36,
+  "matched": true
+ },
+ {
+  "text": "tell",
+  "start": 393.57,
+  "end": 393.76,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 393.76,
+  "end": 393.9,
+  "matched": true
+ },
+ {
+  "text": "system",
+  "start": 393.9,
+  "end": 394.79,
+  "matched": true
+ },
+ {
+  "text": "yes,",
+  "start": 394.79,
+  "end": 395.23,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 395.23,
+  "end": 395.78,
+  "matched": true
+ },
+ {
+  "text": "who",
+  "start": 395.78,
+  "end": 396.11,
+  "matched": true
+ },
+ {
+  "text": "checks.",
+  "start": 396.11,
+  "end": 397.48,
+  "matched": true
+ },
+ {
+  "text": "In",
+  "start": 397.48,
+  "end": 397.63,
+  "matched": true
+ },
+ {
+  "text": "its",
+  "start": 397.63,
+  "end": 397.85,
+  "matched": true
+ },
+ {
+  "text": "first",
+  "start": 397.85,
+  "end": 398.09,
+  "matched": true
+ },
+ {
+  "text": "statement,",
+  "start": 398.89,
+  "end": 399.04,
+  "matched": true
+ },
+ {
+  "text": "Binance",
+  "start": 399.04,
+  "end": 399.56,
+  "matched": true
+ },
+ {
+  "text": "said",
+  "start": 399.56,
+  "end": 399.84,
+  "matched": true
+ },
+ {
+  "text": "it",
+  "start": 399.87,
+  "end": 400.01,
+  "matched": true
+ },
+ {
+  "text": "had",
+  "start": 400.06,
+  "end": 400.14,
+  "matched": true
+ },
+ {
+  "text": "found",
+  "start": 400.14,
+  "end": 400.59,
+  "matched": true
+ },
+ {
+  "text": "no",
+  "start": 400.59,
+  "end": 400.77,
+  "matched": true
+ },
+ {
+  "text": "evidence",
+  "start": 400.77,
+  "end": 401.49,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 401.49,
+  "end": 401.67,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 401.67,
+  "end": 401.76,
+  "matched": true
+ },
+ {
+  "text": "private",
+  "start": 402.16,
+  "end": 402.39,
+  "matched": true
+ },
+ {
+  "text": "key",
+  "start": 402.39,
+  "end": 402.66,
+  "matched": true
+ },
+ {
+  "text": "leak.",
+  "start": 402.66,
+  "end": 403.29,
+  "matched": true
+ },
+ {
+  "text": "Analysts",
+  "start": 403.29,
+  "end": 404.01,
+  "matched": true
+ },
+ {
+  "text": "at",
+  "start": 404.01,
+  "end": 404.19,
+  "matched": true
+ },
+ {
+  "text": "Elliptic",
+  "start": 404.19,
+  "end": 404.91,
+  "matched": true
+ },
+ {
+  "text": "describe",
+  "start": 404.91,
+  "end": 405.77,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 405.77,
+  "end": 405.9,
+  "matched": true
+ },
+ {
+  "text": "same",
+  "start": 405.9,
+  "end": 406.26,
+  "matched": true
+ },
+ {
+  "text": "thing",
+  "start": 406.26,
+  "end": 406.8,
+  "matched": true
+ },
+ {
+  "text": "from",
+  "start": 406.8,
+  "end": 407.08,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 407.08,
+  "end": 407.37,
+  "matched": true
+ },
+ {
+  "text": "outside:",
+  "start": 407.4,
+  "end": 408.3,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 408.3,
+  "end": 408.57,
+  "matched": true
+ },
+ {
+  "text": "attacker",
+  "start": 408.57,
+  "end": 409.42,
+  "matched": true
+ },
+ {
+  "text": "did",
+  "start": 409.42,
+  "end": 409.56,
+  "matched": true
+ },
+ {
+  "text": "not",
+  "start": 409.56,
+  "end": 409.83,
+  "matched": true
+ },
+ {
+  "text": "steal",
+  "start": 409.83,
+  "end": 410.28,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 410.28,
+  "end": 410.55,
+  "matched": true
+ },
+ {
+  "text": "keys.",
+  "start": 410.55,
+  "end": 411.2,
+  "matched": true
+ },
+ {
+  "text": "It",
+  "start": 411.2,
+  "end": 411.32,
+  "matched": true
+ },
+ {
+  "text": "got",
+  "start": 411.32,
+  "end": 411.5,
+  "matched": true
+ },
+ {
+  "text": "Binance's",
+  "start": 411.5,
+  "end": 412.69,
+  "matched": true
+ },
+ {
+  "text": "own",
+  "start": 413.02,
+  "end": 413.09,
+  "matched": true
+ },
+ {
+  "text": "systems",
+  "start": 413.09,
+  "end": 414.02,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 414.02,
+  "end": 414.28,
+  "matched": true
+ },
+ {
+  "text": "sign.",
+  "start": 414.28,
+  "end": 415.26,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 415.26,
+  "end": 415.56,
+  "matched": true
+ },
+ {
+  "text": "path",
+  "start": 415.56,
+  "end": 415.96,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 415.96,
+  "end": 416.16,
+  "matched": true
+ },
+ {
+  "text": "those",
+  "start": 416.16,
+  "end": 416.66,
+  "matched": true
+ },
+ {
+  "text": "systems",
+  "start": 417.28,
+  "end": 417.37,
+  "matched": true
+ },
+ {
+  "text": "ran",
+  "start": 417.37,
+  "end": 417.67,
+  "matched": true
+ },
+ {
+  "text": "through",
+  "start": 417.67,
+  "end": 418.38,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 418.38,
+  "end": 418.58,
+  "matched": true
+ },
+ {
+  "text": "advert,",
+  "start": 418.58,
+  "end": 419.39,
+  "matched": true
+ },
+ {
+  "text": "an",
+  "start": 419.39,
+  "end": 419.59,
+  "matched": true
+ },
+ {
+  "text": "interview,",
+  "start": 419.59,
+  "end": 420.7,
+  "matched": true
+ },
+ {
+  "text": "and",
+  "start": 420.89,
+  "end": 421.0,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 421.0,
+  "end": 421.1,
+  "matched": true
+ },
+ {
+  "text": "laptop.",
+  "start": 421.1,
+  "end": 422.04,
+  "matched": true
+ },
+ {
+  "text": "The",
+  "start": 422.08,
+  "end": 422.3,
+  "matched": true
+ },
+ {
+  "text": "twenty",
+  "start": 422.3,
+  "end": 422.75,
+  "matched": true
+ },
+ {
+  "text": "minutes",
+  "start": 422.75,
+  "end": 423.27,
+  "matched": true
+ },
+ {
+  "text": "were",
+  "start": 423.27,
+  "end": 423.57,
+  "matched": true
+ },
+ {
+  "text": "the",
+  "start": 423.57,
+  "end": 423.79,
+  "matched": true
+ },
+ {
+  "text": "last",
+  "start": 423.79,
+  "end": 424.1,
+  "matched": true
+ },
+ {
+  "text": "step",
+  "start": 424.1,
+  "end": 424.37,
+  "matched": true
+ },
+ {
+  "text": "of",
+  "start": 424.41,
+  "end": 424.53,
+  "matched": true
+ },
+ {
+  "text": "a",
+  "start": 424.54,
+  "end": 424.61,
+  "matched": true
+ },
+ {
+  "text": "plan",
+  "start": 424.61,
+  "end": 424.91,
+  "matched": true
+ },
+ {
+  "text": "that,",
+  "start": 424.91,
+  "end": 425.36,
+  "matched": true
+ },
+ {
+  "text": "by",
+  "start": 425.36,
+  "end": 425.51,
+  "matched": true
+ },
+ {
+  "text": "Binance's",
+  "start": 425.51,
+  "end": 426.18,
+  "matched": true
+ },
+ {
+  "text": "account,",
+  "start": 426.18,
+  "end": 426.85,
+  "matched": true
+ },
+ {
+  "text": "began",
+  "start": 426.85,
+  "end": 427.22,
+  "matched": true
+ },
+ {
+  "text": "in",
+  "start": 427.22,
+  "end": 427.37,
+  "matched": true
+ },
+ {
+  "text": "June.",
+  "start": 427.67,
+  "end": 427.98,
+  "matched": true
+ }
+]

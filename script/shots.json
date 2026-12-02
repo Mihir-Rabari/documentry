@@ -1,0 +1,633 @@
+{
+ "film": 438.02,
+ "shots": [
+  {
+   "id": "S001",
+   "beat": 1,
+   "t0": 0.0,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "$6.3 BILLION",
+    "kicker": "BINANCE, 29 OCTOBER 2026",
+    "size": "96"
+   },
+   "word": "About",
+   "t1": 4.25,
+   "dur": 4.25
+  },
+  {
+   "id": "S002",
+   "beat": 1,
+   "t0": 4.25,
+   "recipe": "timeline_rule",
+   "args": {
+    "events": "20:05 UTC~First transfers|20:25 UTC~Most funds gone"
+   },
+   "word": "According",
+   "t1": 17.386,
+   "dur": 13.136
+  },
+  {
+   "id": "S003",
+   "beat": 2,
+   "t0": 17.386,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "TWENTY MINUTES",
+    "kicker": "REMY BRIEFS",
+    "size": "84"
+   },
+   "word": "This",
+   "t1": 22.945,
+   "dur": 5.559
+  },
+  {
+   "id": "S004",
+   "beat": 3,
+   "t0": 22.945,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "I. THE EVENING",
+    "kicker": "29 OCTOBER 2026",
+    "size": "64"
+   },
+   "word": "It",
+   "t1": 26.05,
+   "dur": 3.105
+  },
+  {
+   "id": "S005",
+   "beat": 3,
+   "t0": 26.05,
+   "recipe": "globe_arcs",
+   "args": {
+    "arcs": "1,103,40,-74;25,55,51,0;-33,151,37,-122",
+    "label": "TEN BLOCKCHAINS, ACCORDING TO TRM LABS"
+   },
+   "word": "TRM",
+   "t1": 39.56,
+   "dur": 13.51
+  },
+  {
+   "id": "S006",
+   "beat": 3,
+   "t0": 39.56,
+   "recipe": "ledger_scroll",
+   "args": {
+    "rows": "20:05 UTC  XRP LEDGER|20:10 UTC  SOLANA|20:20 UTC  BITCOIN|~20:22 UTC  TRON|~20:24 UTC  ETHEREUM|23:05 UTC  AVALANCHE, POLYGON",
+    "hi": "0"
+   },
+   "word": "The",
+   "t1": 47.8,
+   "dur": 8.24
+  },
+  {
+   "id": "S007",
+   "beat": 3,
+   "t0": 47.8,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "HOT WALLET|50 SIGNED AUTHORIZATIONS|ATTACKER CODE",
+    "text": "ETHEREUM, EIP-7702, PER TRM LABS AND ELLIPTIC"
+   },
+   "word": "On",
+   "t1": 61.6,
+   "dur": 13.8
+  },
+  {
+   "id": "S008",
+   "beat": 3,
+   "t0": 61.6,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "A HOT WALLET",
+    "kicker": "A WALLET KEPT ONLINE TO PROCESS WITHDRAWALS",
+    "size": "64"
+   },
+   "word": "A",
+   "t1": 67.96,
+   "dur": 6.36
+  },
+  {
+   "id": "S009",
+   "beat": 3,
+   "t0": 67.96,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "SUSPENDED",
+    "kicker": "BINANCE, THAT NIGHT"
+   },
+   "word": "Binance",
+   "t1": 76.041,
+   "dur": 8.081
+  },
+  {
+   "id": "S010",
+   "beat": 4,
+   "t0": 76.041,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "II. THE WAY IN",
+    "kicker": "JUNE TO OCTOBER 2026",
+    "size": "64"
+   },
+   "word": "Binance's",
+   "t1": 83.92,
+   "dur": 7.879
+  },
+  {
+   "id": "S011",
+   "beat": 4,
+   "t0": 83.92,
+   "recipe": "document_reveal",
+   "args": {
+    "title": "RECONSTRUCTION, JUNE",
+    "rows": "ENGINEER, WALLET TEAM|SEARCH: AI CODING TOOL|CLICK: AD FOR A TOOL|INSTALL: TAMPERED VERSION|DETECTED, DEVICE REPLACED|ROLE EXPOSED TO ATTACKER",
+    "redact": "1,4"
+   },
+   "word": "In",
+   "t1": 92.93,
+   "dur": 9.01
+  },
+  {
+   "id": "S012",
+   "beat": 4,
+   "t0": 92.93,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "INSTALLED|NOTICED|DEVICE REPLACED",
+    "text": "JUNE, PER BINANCE'S REPORT"
+   },
+   "word": "Binance",
+   "t1": 103.4,
+   "dur": 10.47
+  },
+  {
+   "id": "S013",
+   "beat": 4,
+   "t0": 103.4,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "JOB PLATFORM|VIDEO INTERVIEW|SECOND INTERVIEW|CODING TASK",
+    "text": "SEPTEMBER, PER BINANCE'S REPORT"
+   },
+   "word": "In",
+   "t1": 119.44,
+   "dur": 16.04
+  },
+  {
+   "id": "S014",
+   "beat": 4,
+   "t0": 119.44,
+   "recipe": "document_reveal",
+   "args": {
+    "title": "RECONSTRUCTION, SEPTEMBER",
+    "rows": "CODING EXERCISE|MALWARE HIDDEN, PER BINANCE|NOT DETECTED BY SECURITY TOOLS",
+    "redact": ""
+   },
+   "word": "It",
+   "t1": 128.15,
+   "dur": 8.71
+  },
+  {
+   "id": "S015",
+   "beat": 4,
+   "t0": 128.15,
+   "recipe": "document_reveal",
+   "args": {
+    "title": "RECONSTRUCTION, 20 OCTOBER",
+    "rows": "ENGINEER B: CONTROLLED|INTERNAL AI TOOL: USED|ENGINEER A: CONTROLLED|ENGINEER C: CONTROLLED|CONTAINER DEPLOY TOKEN FOUND",
+    "redact": "3"
+   },
+   "word": "By",
+   "t1": 139.84,
+   "dur": 11.69
+  },
+  {
+   "id": "S016",
+   "beat": 4,
+   "t0": 139.84,
+   "recipe": "reconstruction_3d",
+   "args": {
+    "label": "WALLET SIGNING SERVICE, PER BINANCE"
+   },
+   "word": "On",
+   "t1": 149.83,
+   "dur": 9.99
+  },
+  {
+   "id": "S017",
+   "beat": 4,
+   "t0": 149.83,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "\"THIS SHOULD NOT HAVE HAPPENED\"",
+    "kicker": "BINANCE, IN ITS REPORT OF 3 NOVEMBER",
+    "size": "56"
+   },
+   "word": "Binance",
+   "t1": 154.882,
+   "dur": 5.052
+  },
+  {
+   "id": "S018",
+   "beat": 5,
+   "t0": 154.882,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "III. THE MONEY",
+    "kicker": "29 OCTOBER TO 23 NOVEMBER",
+    "size": "64"
+   },
+   "word": "TRM",
+   "t1": 165.88,
+   "dur": 10.998
+  },
+  {
+   "id": "S019",
+   "beat": 5,
+   "t0": 165.88,
+   "recipe": "map_push",
+   "args": {
+    "x": "0.62",
+    "y": "0.38",
+    "label": "STABLECOINS FROZEN, ABOUT $2.7 BILLION, PER TRM LABS"
+   },
+   "word": "Within",
+   "t1": 177.88,
+   "dur": 12.0
+  },
+  {
+   "id": "S020",
+   "beat": 5,
+   "t0": 177.88,
+   "recipe": "ledger_scroll",
+   "args": {
+    "rows": "STABLECOIN  CAN BE FROZEN|ETHER  NO ISSUER|BITCOIN  NO ISSUER|ATTACKER SOLD AT A DISCOUNT",
+    "hi": "3"
+   },
+   "word": "Stablecoins",
+   "t1": 191.92,
+   "dur": 14.04
+  },
+  {
+   "id": "S021",
+   "beat": 5,
+   "t0": 191.92,
+   "recipe": "timeline_rule",
+   "args": {
+    "events": "29 OCT~THEFT|31 OCT~FBI LISTS ADDRESSES|3 NOV~TRM REPORTS NEW ROUTES|23 NOV~FORFEITURE FILED"
+   },
+   "word": "In",
+   "t1": 204.43,
+   "dur": 12.51
+  },
+  {
+   "id": "S022",
+   "beat": 5,
+   "t0": 204.43,
+   "recipe": "document_reveal",
+   "args": {
+    "title": "RECONSTRUCTION, 23 NOVEMBER",
+    "rows": "CIVIL FORFEITURE COMPLAINT|US DISTRICT COURT, D.C.|USDC AT 36 ADDRESSES|ABOUT $1.1 BILLION",
+    "redact": ""
+   },
+   "word": "On",
+   "t1": 214.4,
+   "dur": 9.97
+  },
+  {
+   "id": "S023",
+   "beat": 5,
+   "t0": 214.4,
+   "recipe": "ledger_scroll",
+   "args": {
+    "rows": "MORE THAN $2.9 BILLION|FROZEN, SEIZED OR RETURNED|SINCE THE ATTACK, PER THE DOJ",
+    "hi": "0"
+   },
+   "word": "It",
+   "t1": 222.68,
+   "dur": 8.28
+  },
+  {
+   "id": "S024",
+   "beat": 6,
+   "t0": 222.68,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "IV. THE WITHDRAWALS",
+    "kicker": "30 OCTOBER TO 26 NOVEMBER",
+    "size": "64"
+   },
+   "word": "Binance",
+   "t1": 227.08,
+   "dur": 4.4
+  },
+  {
+   "id": "S025",
+   "beat": 6,
+   "t0": 227.08,
+   "recipe": "ledger_scroll",
+   "args": {
+    "rows": "SAFU FUND  PARTLY USED|FUTURES INSURANCE FUND  PARTLY USED|CORPORATE TREASURY  USED",
+    "hi": "2"
+   },
+   "word": "On",
+   "t1": 239.86,
+   "dur": 12.78
+  },
+  {
+   "id": "S026",
+   "beat": 6,
+   "t0": 239.86,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "1 NOVEMBER",
+    "kicker": "WITHDRAWALS BEGIN TO REOPEN",
+    "size": "72"
+   },
+   "word": "On",
+   "t1": 243.86,
+   "dur": 4.0
+  },
+  {
+   "id": "S027",
+   "beat": 6,
+   "t0": 243.86,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "$4.65B OUT|$1.01B IN|$3.64B NET",
+    "text": "1 NOVEMBER, 06:00 TO 15:30 GMT, PER BINANCE"
+   },
+   "word": "Binance",
+   "t1": 258.54,
+   "dur": 14.68
+  },
+  {
+   "id": "S028",
+   "beat": 6,
+   "t0": 258.54,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "JUST OVER 2%",
+    "kicker": "OF $171 BILLION IN ASSETS, PER BINANCE"
+   },
+   "word": "Binance",
+   "t1": 264.08,
+   "dur": 5.54
+  },
+  {
+   "id": "S029",
+   "beat": 6,
+   "t0": 264.08,
+   "recipe": "timeline_rule",
+   "args": {
+    "events": "12 NOV~LOSSES FULLY COVERED|26 NOV~SUSPENSION LIFTED"
+   },
+   "word": "On",
+   "t1": 275.44,
+   "dur": 11.36
+  },
+  {
+   "id": "S030",
+   "beat": 6,
+   "t0": 275.44,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "NINE DAYS LATER",
+    "kicker": "A NEW CHIEF FINANCIAL OFFICER, PER BINANCE",
+    "size": "64"
+   },
+   "word": "Nine",
+   "t1": 287.842,
+   "dur": 12.402
+  },
+  {
+   "id": "S031",
+   "beat": 7,
+   "t0": 287.842,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "V. WHO",
+    "kicker": "ATTRIBUTION, AS OF 2 DECEMBER",
+    "size": "64"
+   },
+   "word": "Who",
+   "t1": 290.9,
+   "dur": 3.058
+  },
+  {
+   "id": "S032",
+   "beat": 7,
+   "t0": 290.9,
+   "recipe": "document_reveal",
+   "args": {
+    "title": "RECONSTRUCTION, FBI STATEMENT",
+    "rows": "31 OCTOBER 2026|FBI SAYS: NORTH KOREA RESPONSIBLE|GROUP NAMED: TRADERTRAITOR|628 ADDRESSES PUBLISHED|PARTNERS ASKED TO BLOCK",
+    "redact": ""
+   },
+   "word": "On",
+   "t1": 304.88,
+   "dur": 13.98
+  },
+  {
+   "id": "S033",
+   "beat": 7,
+   "t0": 304.88,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "\"ABSURD RHETORIC\"",
+    "kicker": "NORTH KOREA, VIA STATE MEDIA, 3 NOVEMBER"
+   },
+   "word": "North",
+   "t1": 314.13,
+   "dur": 9.25
+  },
+  {
+   "id": "S034",
+   "beat": 7,
+   "t0": 314.13,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "WHAT IS STILL OPEN",
+    "kicker": "AS OF 2 DECEMBER"
+   },
+   "word": "Binance's",
+   "t1": 321.88,
+   "dur": 7.75
+  },
+  {
+   "id": "S035",
+   "beat": 7,
+   "t0": 321.88,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "AN INITIAL REPORT",
+    "kicker": "AN INDEPENDENT EXPERT IS REVIEWING, PER BINANCE",
+    "size": "64"
+   },
+   "word": "Binance",
+   "t1": 328.98,
+   "dur": 7.1
+  },
+  {
+   "id": "S036",
+   "beat": 7,
+   "t0": 328.98,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "COVERED|IS NOT|RECOVERED",
+    "text": "BINANCE REPLACED CUSTOMER ASSETS FROM ITS OWN FUNDS"
+   },
+   "word": "Binance",
+   "t1": 335.98,
+   "dur": 7.0
+  },
+  {
+   "id": "S037",
+   "beat": 7,
+   "t0": 335.98,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "$2.85 BILLION",
+    "kicker": "FROZEN OR INTERCEPTED, PER BINANCE, 3 NOVEMBER",
+    "size": "84"
+   },
+   "word": "As",
+   "t1": 344.416,
+   "dur": 8.436
+  },
+  {
+   "id": "S038",
+   "beat": 8,
+   "t0": 344.416,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "VI. THE LESSON",
+    "kicker": "INSURERS AND ACCESS",
+    "size": "64"
+   },
+   "word": "The",
+   "t1": 348.23,
+   "dur": 3.814
+  },
+  {
+   "id": "S039",
+   "beat": 8,
+   "t0": 348.23,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "REUTERS, 6 NOVEMBER",
+    "kicker": "INSURERS EXPECTED TO LOOK HARDER",
+    "size": "64"
+   },
+   "word": "Reuters",
+   "t1": 359.12,
+   "dur": 10.89
+  },
+  {
+   "id": "S040",
+   "beat": 8,
+   "t0": 359.12,
+   "recipe": "ledger_scroll",
+   "args": {
+    "rows": "NO POLICY COVERS A LOSS THIS SIZE|MANY EXCLUDE STATE-BACKED ATTACKS|UNDERWRITERS: QUESTIONS AT RENEWAL",
+    "hi": "0"
+   },
+   "word": "Experts",
+   "t1": 369.32,
+   "dur": 10.2
+  },
+  {
+   "id": "S041",
+   "beat": 8,
+   "t0": 369.32,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "LAPTOP|CREDENTIAL|DEPLOY TOKEN|SIGNING SERVICE",
+    "text": "EACH STEP USED ACCESS THAT SOMEONE LEGITIMATELY HELD"
+   },
+   "word": "Binance's",
+   "t1": 381.4,
+   "dur": 12.08
+  },
+  {
+   "id": "S042",
+   "beat": 8,
+   "t0": 381.4,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "AUTHENTICATED IS NOT AUTHORIZED",
+    "kicker": "A BROKER, TO INSURANCE BUSINESS"
+   },
+   "word": "One",
+   "t1": 387.86,
+   "dur": 6.46
+  },
+  {
+   "id": "S043",
+   "beat": 8,
+   "t0": 387.86,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "PRIVILEGED ACCESS",
+    "kicker": "A SECURITY WRITER, HACKERNOON",
+    "size": "64"
+   },
+   "word": "One",
+   "t1": 396.18,
+   "dur": 8.32
+  },
+  {
+   "id": "S044",
+   "beat": 9,
+   "t0": 396.18,
+   "recipe": "reconstruction_3d",
+   "args": {
+    "label": "NO PRIVATE KEY LEAK FOUND, PER BINANCE, EARLY ACCOUNT"
+   },
+   "word": "In",
+   "t1": 403.21,
+   "dur": 7.03
+  },
+  {
+   "id": "S045",
+   "beat": 9,
+   "t0": 403.21,
+   "recipe": "flow_diagram",
+   "args": {
+    "nodes": "ATTACKER|BINANCE'S OWN SYSTEMS|SIGNATURE",
+    "text": "PER ELLIPTIC, DESCRIBED FROM THE OUTSIDE"
+   },
+   "word": "Analysts",
+   "t1": 415.18,
+   "dur": 11.97
+  },
+  {
+   "id": "S046",
+   "beat": 9,
+   "t0": 415.18,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "THE PATH, NOT THE LOCK",
+    "kicker": "AN ADVERT, AN INTERVIEW, A LAPTOP"
+   },
+   "word": "The",
+   "t1": 422.0,
+   "dur": 6.82
+  },
+  {
+   "id": "S047",
+   "beat": 9,
+   "t0": 422.0,
+   "recipe": "negative_space_title",
+   "args": {
+    "text": "TWENTY MINUTES",
+    "kicker": "SOURCES IN THE DESCRIPTION. REMY BRIEFS"
+   },
+   "word": "The",
+   "t1": 438.02,
+   "dur": 16.02
+  }
+ ]
+}

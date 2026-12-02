@@ -11,7 +11,7 @@ beats = {}
 for s in SHOTS:
     beats.setdefault(s["beat"], []).append(s)
 keys = sorted(beats)
-MAXN = 5  # shots per composition: keeps heavy-overlay elements per file low (hyperframes lint)
+MAXN = 3  # shots per composition: keeps heavy-overlay elements per file low (hyperframes lint)
 scenes, caps = [], []
 for n, b in enumerate(keys):
     bt0 = beats[b][0]["t0"]

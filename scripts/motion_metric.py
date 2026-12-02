@@ -16,16 +16,20 @@ D = ROOT / "assets/_raw/motion"
 ap = argparse.ArgumentParser()
 ap.add_argument("--step", type=float, default=1.0)
 ap.add_argument("--chunk", type=int, default=60)
-ap.add_argument("--thr", type=float, default=1.2)
+ap.add_argument("--thr", type=float, default=0.3)
 ap.add_argument("--from", dest="a", type=float, default=0.0)
-ap.add_argument("--to", dest="b", type=float, default=415.0)
+ap.add_argument("--to", dest="b", type=float, default=437.0)
 ap.add_argument("--report-only", action="store_true")
+ap.add_argument("--video", help="extract frames from this mp4 with ffmpeg instead of hyperframes snapshot")
 args = ap.parse_args()
 D.mkdir(parents=True, exist_ok=True)
 times = [round(args.a + i * args.step, 2) for i in range(int((args.b - args.a) / args.step) + 1)]
 name = lambda t: D / ("at-%ss.png" % ("%g" % t))
 todo = [t for t in times if not name(t).exists()]
-if not args.report_only:
+if args.video and todo:
+    for t in todo:
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", "%g" % t, "-i", args.video, "-frames:v", "1", "-vf", "scale=384:216", str(name(t))], check=True)
+elif not args.report_only:
     for i in range(0, len(todo), args.chunk):
         grp = todo[i:i + args.chunk]
         subprocess.run(["npx", "-y", "hyperframes@0.9.100", "snapshot", "--no-end", "--keep", "-o", str(D), "--at", ",".join("%g" % t for t in grp)],

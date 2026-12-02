@@ -1,0 +1,71 @@
+{
+ "cues": [],
+ "duck": [
+  {
+   "t0": 0.0,
+   "t1": 17.785999999999998,
+   "gain_db": -80,
+   "targets": [
+    "music",
+    "room",
+    "sfx"
+   ],
+   "why": "cold open: voice alone"
+  },
+  {
+   "t0": 149.61,
+   "t1": 156.54,
+   "gain_db": -80,
+   "targets": [
+    "music",
+    "room",
+    "sfx"
+   ],
+   "why": "this should not have happened"
+  },
+  {
+   "t0": 288.66,
+   "t1": 291.09,
+   "gain_db": -80,
+   "targets": [
+    "music",
+    "room",
+    "sfx"
+   ],
+   "why": "who did it"
+  },
+  {
+   "t0": 335.76,
+   "t1": 346.28,
+   "gain_db": -80,
+   "targets": [
+    "music",
+    "room",
+    "sfx"
+   ],
+   "why": "frozen or intercepted"
+  },
+  {
+   "t0": 381.18,
+   "t1": 388.74,
+   "gain_db": -80,
+   "targets": [
+    "music",
+    "room",
+    "sfx"
+   ],
+   "why": "authenticated is not authorized"
+  },
+  {
+   "t0": 421.78,
+   "t1": 428.78,
+   "gain_db": -80,
+   "targets": [
+    "music",
+    "room",
+    "sfx"
+   ],
+   "why": "closing line"
+  }
+ ]
+}

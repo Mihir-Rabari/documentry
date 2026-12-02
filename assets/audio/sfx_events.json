@@ -1,0 +1,86 @@
+[
+{
+"t": 19.39,
+"kind": "thud"
+},
+{
+"t": 40.76,
+"kind": "keyboard"
+},
+{
+"t": 69.96,
+"kind": "thud"
+},
+{
+"t": 84.82,
+"kind": "paper"
+},
+{
+"t": 120.34,
+"kind": "paper"
+},
+{
+"t": 129.05,
+"kind": "paper"
+},
+{
+"t": 166.88,
+"kind": "thud"
+},
+{
+"t": 179.08,
+"kind": "keyboard"
+},
+{
+"t": 193.22,
+"kind": "tick"
+},
+{
+"t": 196.39,
+"kind": "tick"
+},
+{
+"t": 199.56,
+"kind": "tick"
+},
+{
+"t": 202.73,
+"kind": "tick"
+},
+{
+"t": 205.33,
+"kind": "paper"
+},
+{
+"t": 215.6,
+"kind": "keyboard"
+},
+{
+"t": 228.28,
+"kind": "keyboard"
+},
+{
+"t": 260.54,
+"kind": "thud"
+},
+{
+"t": 265.38,
+"kind": "tick"
+},
+{
+"t": 273.74,
+"kind": "tick"
+},
+{
+"t": 277.44,
+"kind": "thud"
+},
+{
+"t": 291.8,
+"kind": "paper"
+},
+{
+"t": 360.32,
+"kind": "keyboard"
+}
+]

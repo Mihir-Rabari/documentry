@@ -223,7 +223,7 @@ CSS = """
 .shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0E0E0F}
 .abs{position:absolute}
 .serif{font-family:'EB Garamond',serif;font-weight:400;letter-spacing:.01em;line-height:1.15}
-.sans{font-family:'Inter',sans-serif;font-weight:400;letter-spacing:.22em;text-transform:uppercase;line-height:1.4}
+.sans{font-family:'Inter',sans-serif;font-weight:400;letter-spacing:.14em;text-transform:uppercase;line-height:1.4}
 .mono{font-family:'IBM Plex Mono',monospace;white-space:nowrap}
 .bgf{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#161617 0,#0E0E0F 70%)}
 .phw{position:absolute;left:0;top:0;width:1920px;height:1080px}

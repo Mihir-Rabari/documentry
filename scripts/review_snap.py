@@ -10,7 +10,7 @@ g = int(sys.argv[3]) if len(sys.argv) > 3 else 12
 sel = shots[a - 1:b]
 for i in range(0, len(sel), g):
     grp = sel[i:i + g]
-    ts = ",".join("%.2f" % (s["t0"] + min(1.1, s["dur"] * 0.55)) for s in grp)
+    ts = ",".join("%.2f" % (s["t0"] + min(5.0, s["dur"] * 0.7)) for s in grp)
     out = subprocess.run(["npx", "-y", "hyperframes@0.9.100", "snapshot", "--no-end", "--at", ts], cwd=ROOT, capture_output=True, text=True).stdout
     m = re.search(r"(\S+contact-sheet\.jpg)", out)
     print(grp[0]["id"], "-", grp[-1]["id"], m.group(1) if m else out[-300:])
