@@ -2,7 +2,7 @@
 
 Fern-style calm documentary about the 29 October 2026 Binance hack, built with HyperFrames. Pipeline copied from `../ai-documentary-2` with a new look (see `script/STYLE.md`).
 
-**Deliverable:** `renders/remy-binance-heist.mp4` (438.13 s, 1920x1080, 30 fps, H.264 + AAC, -15.0 LUFS, md5 in `REVIEW.md`). The mp4 is git-ignored; rebuild it with the commands below.
+**Deliverable:** `renders/remy-binance-heist.mp4` (438.06 s, 1920x1080, 30 fps, H.264 + AAC, -15.0 LUFS, md5 in `REVIEW.md`). The mp4 is git-ignored; rebuild it with the commands below.
 
 **Status:** done. Audio, visuals, render, fact re-check and YouTube package are complete. See `REVIEW.md` for gates, the fact-check table, defects fixed and known gaps (the audio has been checked by ASR and loudness tools only, not by a human listener).
 

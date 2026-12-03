@@ -9,29 +9,29 @@
       156.04
     ],
     [
-      290.74,
-      292.84
+      289.32,
+      291.52
     ],
     [
-      336.42,
-      345.95
+      336.34,
+      345.87
     ],
     [
-      381.24,
-      388.8
+      381.18,
+      388.76
     ],
     [
-      421.86,
-      428.92
+      421.82,
+      428.84
     ]
   ],
   "unplanned_bed_gaps_s": [],
   "bed_gaps_over_0p5s_below_minus62dbfs": [
     0.0,
     149.7,
-    290.7,
+    289.3,
     336.4,
-    381.3,
+    381.2,
     421.8
   ],
   "bed_min_rms_db": -161.5,
@@ -39,7 +39,7 @@
   "true_peak_dbfs": -1.5,
   "lra": 2.3,
   "clipped_samples": 0,
-  "duration_s": 438.13,
+  "duration_s": 438.05,
   "long_silences_start_s": [],
   "per_beat": [
     {
@@ -88,12 +88,12 @@
       "beat": 7,
       "voice_db": -18.2,
       "music_db": -43.3,
-      "sfx_db": -57.0,
+      "sfx_db": -38.6,
       "voice_minus_music_db": 25.2
     },
     {
       "beat": 8,
-      "voice_db": -18.1,
+      "voice_db": -18.2,
       "music_db": -46.9,
       "sfx_db": -44.9,
       "voice_minus_music_db": 28.7
@@ -101,9 +101,9 @@
     {
       "beat": 9,
       "voice_db": -18.3,
-      "music_db": -48.9,
+      "music_db": -48.8,
       "sfx_db": -57.0,
-      "voice_minus_music_db": 30.6
+      "voice_minus_music_db": 30.5
     }
   ]
 }

@@ -49,7 +49,7 @@ html = f'''<!doctype html>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
     <title>The $6.3 Billion Binance Hack | Remy</title>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/vendor/gsap.min.js"></script>
     <script src="assets/vendor/three.min.js"></script>
     <style>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}

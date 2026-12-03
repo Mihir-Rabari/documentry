@@ -68,7 +68,7 @@ def document_reveal(sh):
 
 def timeline_rule(sh):
     """A single horizontal hairline with dated ticks that appear one after another. args: events (date~label | ...)."""
-    ev = [e.split("~") for e in sh.args.get("events", "").split("|") if e]
+    ev = [e.rsplit("~", 1) for e in sh.args.get("events", "").split("|") if e]
     n = max(1, len(ev))
     sh.bg()
     sh.rule(160, 540, 1600, 0.3, 2.0, DIM)

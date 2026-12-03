@@ -5,16 +5,16 @@ All sounds are synthesized. Designed silences (no music, room tone or sfx):
 
 - 0.0 to 17.8 s: cold open: voice alone
 - 149.7 to 156.0 s: this should not have happened
-- 290.7 to 292.8 s: who did it
-- 336.4 to 345.9 s: frozen or intercepted
+- 289.3 to 291.5 s: who did it
+- 336.3 to 345.9 s: frozen or intercepted
 - 381.2 to 388.8 s: authenticated is not authorized
-- 421.9 to 428.9 s: closing line
+- 421.8 to 428.8 s: closing line
 
-20 events over 47 shots.
+21 events over 47 shots.
 
 | Cue kind | Count |
 |---|---|
 | tick | 6 |
 | thud | 5 |
 | keyboard | 5 |
-| paper | 4 |
+| paper | 5 |

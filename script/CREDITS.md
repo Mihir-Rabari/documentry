@@ -12,6 +12,7 @@ No third-party images are used. `assets/MANIFEST.json` lists no licensed photos,
 | Recreated documents and ledgers | original recreations, labelled on screen "Recreated for illustration. Not an original document." No real wallet addresses, no screenshots | original work |
 | Thumbnail `assets/thumbnail.jpg` | original, `thumbnail/index.html` rendered by `scripts/make_thumbnail.sh` | original work |
 | three.js r160 (3D scenes) | vendored in `assets/vendor/three.min.js` | MIT, `assets/vendor/three.LICENSE` |
+| GSAP 3.15.0 (animation timeline) | vendored in `assets/vendor/gsap.min.js` (header carries the licence notice) | GreenSock Standard "no charge" License, https://gsap.com/standard-license ; free for this use, not an open-source licence |
 | Fonts EB Garamond, Inter, IBM Plex Mono | loaded by HyperFrames at render time | SIL Open Font License 1.1 |
 | Organisation names (Binance, TRM Labs, Elliptic, FBI and others) | plain text only, for identification (nominative use) | no logos used |
 

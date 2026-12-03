@@ -2864,2557 +2864,2563 @@
  {
   "text": "had",
   "start": 228.58,
-  "end": 228.72,
+  "end": 228.73,
   "matched": true
  },
  {
   "text": "restored",
-  "start": 228.72,
-  "end": 229.28,
+  "start": 228.73,
+  "end": 229.32,
   "matched": true
  },
  {
   "text": "backing",
-  "start": 229.28,
-  "end": 229.89,
+  "start": 229.32,
+  "end": 229.93,
   "matched": true
  },
  {
   "text": "for",
-  "start": 229.89,
-  "end": 230.15,
+  "start": 229.93,
+  "end": 230.19,
   "matched": true
  },
  {
-  "text": "about",
-  "start": 230.15,
-  "end": 230.59,
+  "text": "up",
+  "start": 230.19,
+  "end": 230.36,
+  "matched": true
+ },
+ {
+  "text": "to",
+  "start": 230.36,
+  "end": 230.53,
   "matched": true
  },
  {
   "text": "ninety",
-  "start": 230.59,
-  "end": 231.11,
+  "start": 230.53,
+  "end": 231.05,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 231.3,
-  "end": 231.72,
+  "start": 231.34,
+  "end": 231.66,
   "matched": true
  },
  {
   "text": "of",
-  "start": 231.72,
-  "end": 231.89,
+  "start": 231.66,
+  "end": 231.83,
   "matched": true
  },
  {
   "text": "the",
-  "start": 231.89,
-  "end": 232.15,
+  "start": 231.83,
+  "end": 232.09,
   "matched": true
  },
  {
   "text": "stolen",
-  "start": 232.15,
-  "end": 232.65,
+  "start": 232.09,
+  "end": 232.61,
   "matched": true
  },
  {
   "text": "assets,",
-  "start": 232.68,
-  "end": 233.19,
+  "start": 232.61,
+  "end": 233.13,
   "matched": true
  },
  {
   "text": "using",
-  "start": 233.19,
-  "end": 233.61,
+  "start": 233.13,
+  "end": 233.57,
   "matched": true
  },
  {
   "text": "its",
-  "start": 233.61,
-  "end": 233.63,
+  "start": 233.57,
+  "end": 233.66,
   "matched": true
  },
  {
   "text": "own",
-  "start": 233.89,
-  "end": 234.15,
+  "start": 233.66,
+  "end": 234.305,
   "matched": true
  },
  {
   "text": "emergency",
-  "start": 234.9,
-  "end": 234.94,
+  "start": 234.305,
+  "end": 234.95,
   "matched": true
  },
  {
   "text": "fund,",
-  "start": 234.94,
-  "end": 235.46,
+  "start": 234.95,
+  "end": 235.39,
   "matched": true
  },
  {
   "text": "part",
-  "start": 235.46,
-  "end": 235.88,
+  "start": 235.39,
+  "end": 235.84,
   "matched": true
  },
  {
   "text": "of",
-  "start": 235.88,
-  "end": 236.06,
+  "start": 235.84,
+  "end": 236.02,
   "matched": true
  },
  {
   "text": "a",
-  "start": 236.06,
-  "end": 236.15,
+  "start": 236.02,
+  "end": 236.11,
   "matched": true
  },
  {
   "text": "futures",
-  "start": 236.15,
-  "end": 236.78,
+  "start": 236.11,
+  "end": 236.74,
   "matched": true
  },
  {
   "text": "insurance",
-  "start": 236.78,
-  "end": 237.6,
+  "start": 236.74,
+  "end": 237.55,
   "matched": true
  },
  {
   "text": "fund,",
-  "start": 237.9,
-  "end": 238.14,
+  "start": 237.86,
+  "end": 238.09,
   "matched": true
  },
  {
   "text": "and",
-  "start": 238.14,
-  "end": 238.41,
+  "start": 238.09,
+  "end": 238.36,
   "matched": true
  },
  {
   "text": "company",
-  "start": 238.41,
-  "end": 239.04,
+  "start": 238.36,
+  "end": 238.99,
   "matched": true
  },
  {
   "text": "money.",
-  "start": 239.04,
-  "end": 239.76,
+  "start": 238.99,
+  "end": 239.71,
   "matched": true
  },
  {
   "text": "On",
-  "start": 239.76,
-  "end": 239.94,
+  "start": 239.71,
+  "end": 239.89,
   "matched": true
  },
  {
   "text": "Sunday,",
-  "start": 239.94,
-  "end": 240.66,
+  "start": 239.89,
+  "end": 240.61,
   "matched": true
  },
  {
   "text": "November",
-  "start": 240.66,
-  "end": 241.51,
+  "start": 240.61,
+  "end": 241.47,
   "matched": true
  },
  {
   "text": "first,",
-  "start": 241.51,
-  "end": 241.84,
+  "start": 241.47,
+  "end": 241.78,
   "matched": true
  },
  {
   "text": "withdrawals",
-  "start": 241.84,
-  "end": 242.84,
+  "start": 241.78,
+  "end": 242.77,
   "matched": true
  },
  {
   "text": "began",
-  "start": 242.84,
-  "end": 243.29,
+  "start": 242.77,
+  "end": 243.24,
   "matched": true
  },
  {
   "text": "to",
-  "start": 243.29,
-  "end": 243.56,
+  "start": 243.24,
+  "end": 243.55,
   "matched": true
  },
  {
   "text": "reopen.",
-  "start": 243.56,
-  "end": 244.17,
+  "start": 243.6,
+  "end": 244.18,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 244.17,
-  "end": 244.65,
+  "start": 244.18,
+  "end": 244.62,
   "matched": true
  },
  {
   "text": "said",
-  "start": 244.65,
-  "end": 244.92,
+  "start": 244.62,
+  "end": 244.88,
   "matched": true
  },
  {
   "text": "that",
-  "start": 244.92,
-  "end": 245.32,
+  "start": 244.88,
+  "end": 245.26,
   "matched": true
  },
  {
   "text": "in",
-  "start": 245.32,
-  "end": 245.58,
+  "start": 245.26,
+  "end": 245.39,
   "matched": true
  },
  {
   "text": "the",
-  "start": 245.58,
-  "end": 245.66,
+  "start": 245.39,
+  "end": 245.62,
   "matched": true
  },
  {
   "text": "first",
-  "start": 245.66,
-  "end": 245.99,
+  "start": 245.62,
+  "end": 245.89,
   "matched": true
  },
  {
   "text": "nine",
-  "start": 245.99,
-  "end": 246.273,
+  "start": 245.89,
+  "end": 246.147,
   "matched": false
  },
  {
   "text": "and",
-  "start": 246.273,
-  "end": 246.555,
+  "start": 246.147,
+  "end": 246.405,
   "matched": false
  },
  {
   "text": "a",
-  "start": 246.555,
-  "end": 246.838,
+  "start": 246.405,
+  "end": 246.662,
   "matched": false
  },
  {
   "text": "half",
-  "start": 246.838,
-  "end": 247.12,
+  "start": 246.662,
+  "end": 246.92,
   "matched": false
  },
  {
   "text": "hours,",
-  "start": 247.12,
-  "end": 247.8,
+  "start": 246.92,
+  "end": 247.61,
   "matched": true
  },
  {
   "text": "customers",
-  "start": 247.8,
-  "end": 247.91,
+  "start": 247.61,
+  "end": 247.94,
   "matched": true
  },
  {
   "text": "took",
-  "start": 247.91,
-  "end": 249.19,
+  "start": 248.5,
+  "end": 248.9,
   "matched": true
  },
  {
   "text": "out",
-  "start": 249.19,
-  "end": 249.36,
+  "start": 248.9,
+  "end": 249.23,
   "matched": true
  },
  {
   "text": "four",
-  "start": 249.36,
-  "end": 249.377,
+  "start": 249.23,
+  "end": 249.247,
   "matched": false
  },
  {
   "text": "point",
-  "start": 249.377,
-  "end": 249.393,
+  "start": 249.247,
+  "end": 249.263,
   "matched": false
  },
  {
   "text": "six",
-  "start": 249.393,
-  "end": 249.41,
+  "start": 249.263,
+  "end": 249.28,
   "matched": false
  },
  {
   "text": "five",
-  "start": 249.393,
-  "end": 250.68,
+  "start": 249.263,
+  "end": 250.52,
   "matched": true
  },
  {
   "text": "billion",
-  "start": 250.68,
-  "end": 251.96,
+  "start": 250.52,
+  "end": 251.92,
   "matched": true
  },
  {
   "text": "dollars",
-  "start": 251.96,
-  "end": 252.01,
+  "start": 251.92,
+  "end": 251.97,
   "matched": false
  },
  {
   "text": "and",
-  "start": 251.96,
-  "end": 251.99,
+  "start": 251.92,
+  "end": 251.92,
   "matched": true
  },
  {
   "text": "put",
-  "start": 252.0,
-  "end": 252.29,
+  "start": 251.92,
+  "end": 252.22,
   "matched": true
  },
  {
   "text": "in",
-  "start": 252.29,
-  "end": 252.48,
+  "start": 252.22,
+  "end": 252.42,
   "matched": true
  },
  {
   "text": "one",
-  "start": 252.48,
-  "end": 252.505,
+  "start": 252.42,
+  "end": 252.437,
   "matched": false
  },
  {
   "text": "point",
-  "start": 252.505,
-  "end": 252.53,
+  "start": 252.437,
+  "end": 252.453,
   "matched": false
  },
  {
   "text": "zero",
-  "start": 252.505,
-  "end": 253.73,
-  "matched": true
- },
- {
-  "text": "one.",
-  "start": 253.73,
-  "end": 254.6,
+  "start": 252.453,
+  "end": 252.47,
   "matched": false
  },
  {
+  "text": "one.",
+  "start": 252.453,
+  "end": 253.92,
+  "matched": true
+ },
+ {
   "text": "A",
-  "start": 254.6,
-  "end": 254.65,
+  "start": 253.94,
+  "end": 254.02,
   "matched": true
  },
  {
   "text": "net",
-  "start": 254.74,
-  "end": 254.96,
+  "start": 254.02,
+  "end": 254.32,
   "matched": true
  },
  {
   "text": "outflow",
-  "start": 255.1,
-  "end": 255.66,
+  "start": 254.32,
+  "end": 255.02,
   "matched": true
  },
  {
   "text": "of",
-  "start": 255.66,
-  "end": 255.85,
+  "start": 255.02,
+  "end": 255.22,
   "matched": true
  },
  {
   "text": "about",
-  "start": 255.85,
-  "end": 256.33,
+  "start": 255.22,
+  "end": 255.72,
   "matched": true
  },
  {
   "text": "three",
-  "start": 256.33,
-  "end": 256.347,
+  "start": 255.72,
+  "end": 255.737,
   "matched": false
  },
  {
   "text": "point",
-  "start": 256.347,
-  "end": 256.363,
+  "start": 255.737,
+  "end": 255.753,
   "matched": false
  },
  {
   "text": "six",
-  "start": 256.363,
-  "end": 256.38,
+  "start": 255.753,
+  "end": 255.77,
   "matched": false
  },
  {
   "text": "four",
-  "start": 256.363,
-  "end": 257.59,
+  "start": 255.753,
+  "end": 257.02,
   "matched": true
  },
  {
   "text": "billion.",
-  "start": 257.63,
-  "end": 258.67,
+  "start": 257.55,
+  "end": 258.0,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 258.67,
-  "end": 259.23,
+  "start": 258.03,
+  "end": 258.7,
   "matched": true
  },
  {
   "text": "said",
-  "start": 259.27,
-  "end": 259.58,
+  "start": 258.78,
+  "end": 259.04,
   "matched": true
  },
  {
   "text": "that",
-  "start": 259.58,
-  "end": 259.99,
+  "start": 259.04,
+  "end": 259.62,
   "matched": false
  },
  {
   "text": "was",
-  "start": 259.99,
-  "end": 260.24,
+  "start": 259.62,
+  "end": 259.92,
   "matched": true
  },
  {
   "text": "just",
-  "start": 260.24,
-  "end": 260.43,
+  "start": 259.92,
+  "end": 260.31,
   "matched": true
  },
  {
   "text": "over",
-  "start": 260.6,
-  "end": 260.94,
+  "start": 260.31,
+  "end": 260.35,
   "matched": true
  },
  {
   "text": "two",
-  "start": 260.94,
-  "end": 261.19,
+  "start": 260.76,
+  "end": 261.02,
   "matched": true
  },
  {
   "text": "percent",
-  "start": 261.19,
-  "end": 261.79,
+  "start": 261.02,
+  "end": 261.63,
   "matched": true
  },
  {
   "text": "of",
-  "start": 261.79,
-  "end": 261.96,
+  "start": 261.63,
+  "end": 261.8,
   "matched": true
  },
  {
   "text": "the",
-  "start": 261.96,
-  "end": 262.21,
+  "start": 261.8,
+  "end": 262.06,
   "matched": true
  },
  {
   "text": "assets",
-  "start": 262.62,
-  "end": 262.72,
+  "start": 262.06,
+  "end": 262.58,
   "matched": true
  },
  {
   "text": "it",
-  "start": 262.72,
-  "end": 262.89,
+  "start": 262.58,
+  "end": 262.78,
   "matched": true
  },
  {
   "text": "held.",
-  "start": 262.89,
-  "end": 263.48,
+  "start": 262.78,
+  "end": 263.36,
   "matched": true
  },
  {
   "text": "On",
-  "start": 263.48,
-  "end": 263.55,
+  "start": 263.36,
+  "end": 263.53,
   "matched": true
  },
  {
   "text": "November",
-  "start": 263.7,
-  "end": 264.33,
+  "start": 263.53,
+  "end": 264.22,
   "matched": true
  },
  {
   "text": "twelfth,",
-  "start": 264.33,
-  "end": 264.94,
+  "start": 264.22,
+  "end": 264.91,
   "matched": true
  },
  {
   "text": "it",
-  "start": 264.94,
-  "end": 265.18,
+  "start": 264.91,
+  "end": 265.08,
   "matched": true
  },
  {
   "text": "said",
-  "start": 265.18,
-  "end": 265.52,
+  "start": 265.08,
+  "end": 265.11,
   "matched": true
  },
  {
   "text": "it",
-  "start": 265.52,
-  "end": 265.69,
+  "start": 265.43,
+  "end": 265.6,
   "matched": true
  },
  {
   "text": "had",
-  "start": 265.69,
-  "end": 265.94,
+  "start": 265.6,
+  "end": 265.86,
   "matched": true
  },
  {
   "text": "covered",
-  "start": 266.23,
-  "end": 266.54,
+  "start": 266.38,
+  "end": 266.46,
   "matched": true
  },
  {
   "text": "the",
-  "start": 266.54,
-  "end": 266.85,
+  "start": 266.5,
+  "end": 266.8,
   "matched": true
  },
  {
   "text": "full",
-  "start": 266.9,
-  "end": 267.38,
+  "start": 266.8,
+  "end": 267.28,
   "matched": true
  },
  {
   "text": "six",
-  "start": 267.38,
-  "end": 267.407,
+  "start": 267.28,
+  "end": 267.297,
   "matched": false
  },
  {
   "text": "point",
-  "start": 267.407,
-  "end": 267.433,
+  "start": 267.297,
+  "end": 267.313,
   "matched": false
  },
  {
   "text": "three",
-  "start": 267.433,
-  "end": 267.46,
+  "start": 267.313,
+  "end": 267.33,
   "matched": false
  },
  {
   "text": "four",
-  "start": 267.46,
-  "end": 268.96,
+  "start": 267.313,
+  "end": 268.84,
   "matched": true
  },
  {
   "text": "billion",
-  "start": 268.96,
-  "end": 270.0,
+  "start": 268.84,
+  "end": 269.88,
   "matched": true
  },
  {
   "text": "dollars.",
-  "start": 270.0,
-  "end": 270.05,
+  "start": 269.88,
+  "end": 269.93,
   "matched": false
  },
  {
   "text": "On",
-  "start": 270.0,
-  "end": 270.21,
+  "start": 269.88,
+  "end": 270.09,
   "matched": true
  },
  {
   "text": "November",
-  "start": 270.98,
-  "end": 271.04,
+  "start": 270.86,
+  "end": 270.92,
   "matched": true
  },
  {
   "text": "twenty-sixth,",
-  "start": 271.04,
-  "end": 271.86,
+  "start": 270.92,
+  "end": 271.74,
   "matched": true
  },
  {
   "text": "it",
-  "start": 271.86,
-  "end": 272.07,
+  "start": 271.74,
+  "end": 271.95,
   "matched": true
  },
  {
   "text": "said",
-  "start": 272.07,
-  "end": 272.48,
+  "start": 271.95,
+  "end": 272.37,
   "matched": true
  },
  {
   "text": "the",
-  "start": 272.48,
-  "end": 272.79,
+  "start": 272.37,
+  "end": 272.68,
   "matched": true
  },
  {
   "text": "suspension",
-  "start": 272.79,
-  "end": 273.29,
+  "start": 272.68,
+  "end": 273.17,
   "matched": true
  },
  {
   "text": "was",
-  "start": 273.83,
-  "end": 274.14,
+  "start": 273.72,
+  "end": 274.03,
   "matched": true
  },
  {
   "text": "fully",
-  "start": 274.58,
-  "end": 274.66,
+  "start": 274.46,
+  "end": 274.54,
   "matched": true
  },
  {
   "text": "lifted.",
-  "start": 274.7,
-  "end": 275.64,
+  "start": 274.58,
+  "end": 275.56,
   "matched": true
  },
  {
   "text": "Nine",
-  "start": 275.67,
-  "end": 275.98,
+  "start": 275.56,
+  "end": 275.88,
   "matched": true
  },
  {
   "text": "days",
-  "start": 275.98,
-  "end": 276.3,
+  "start": 275.88,
+  "end": 276.2,
   "matched": true
  },
  {
   "text": "after",
-  "start": 276.3,
-  "end": 276.67,
+  "start": 276.2,
+  "end": 276.55,
   "matched": true
  },
  {
   "text": "the",
-  "start": 276.74,
-  "end": 276.94,
+  "start": 276.62,
+  "end": 276.84,
   "matched": true
  },
  {
   "text": "attack,",
-  "start": 276.94,
-  "end": 277.96,
+  "start": 276.84,
+  "end": 277.88,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 277.96,
-  "end": 278.47,
+  "start": 277.88,
+  "end": 278.39,
   "matched": true
  },
  {
   "text": "named",
-  "start": 278.47,
-  "end": 278.84,
+  "start": 278.39,
+  "end": 278.76,
   "matched": true
  },
  {
   "text": "a",
-  "start": 278.84,
-  "end": 278.91,
+  "start": 278.76,
+  "end": 278.83,
   "matched": true
  },
  {
   "text": "new",
-  "start": 278.91,
-  "end": 279.13,
+  "start": 278.83,
+  "end": 279.05,
   "matched": true
  },
  {
   "text": "chief",
-  "start": 279.13,
-  "end": 279.5,
+  "start": 279.05,
+  "end": 279.42,
   "matched": true
  },
  {
   "text": "financial",
-  "start": 279.98,
-  "end": 280.16,
+  "start": 279.9,
+  "end": 280.08,
   "matched": true
  },
  {
   "text": "officer.",
-  "start": 280.16,
-  "end": 280.9,
+  "start": 280.08,
+  "end": 280.82,
   "matched": true
  },
  {
   "text": "A",
-  "start": 280.9,
-  "end": 280.92,
+  "start": 280.82,
+  "end": 280.84,
   "matched": true
  },
  {
   "text": "spokesperson",
-  "start": 281.06,
-  "end": 281.86,
+  "start": 280.98,
+  "end": 281.78,
   "matched": true
  },
  {
   "text": "said",
-  "start": 281.86,
-  "end": 282.15,
+  "start": 281.78,
+  "end": 282.07,
   "matched": true
  },
  {
   "text": "the",
-  "start": 282.15,
-  "end": 282.29,
+  "start": 282.07,
+  "end": 282.21,
   "matched": true
  },
  {
   "text": "change",
-  "start": 282.29,
-  "end": 282.81,
+  "start": 282.21,
+  "end": 282.73,
   "matched": true
  },
  {
   "text": "had",
-  "start": 282.81,
-  "end": 283.03,
+  "start": 282.73,
+  "end": 282.95,
   "matched": true
  },
  {
   "text": "been",
-  "start": 283.03,
-  "end": 283.32,
+  "start": 282.95,
+  "end": 283.24,
   "matched": true
  },
  {
   "text": "planned",
-  "start": 283.59,
-  "end": 283.92,
+  "start": 283.51,
+  "end": 283.84,
   "matched": true
  },
  {
   "text": "for",
-  "start": 283.92,
-  "end": 284.33,
+  "start": 283.84,
+  "end": 284.17,
   "matched": true
  },
  {
   "text": "more",
-  "start": 284.33,
-  "end": 284.87,
+  "start": 284.17,
+  "end": 284.62,
   "matched": true
  },
  {
   "text": "than",
-  "start": 284.87,
-  "end": 285.41,
+  "start": 284.62,
+  "end": 285.07,
   "matched": true
  },
  {
   "text": "six",
-  "start": 285.41,
-  "end": 285.94,
+  "start": 285.07,
+  "end": 285.4,
   "matched": true
  },
  {
   "text": "months,",
-  "start": 285.94,
-  "end": 286.57,
+  "start": 285.86,
+  "end": 286.07,
   "matched": true
  },
  {
   "text": "and",
-  "start": 286.68,
-  "end": 287.05,
+  "start": 286.07,
+  "end": 286.39,
   "matched": true
  },
  {
   "text": "had",
-  "start": 287.05,
-  "end": 287.46,
+  "start": 286.43,
+  "end": 286.73,
   "matched": true
  },
  {
   "text": "no",
-  "start": 287.46,
-  "end": 287.73,
+  "start": 286.73,
+  "end": 286.95,
   "matched": true
  },
  {
   "text": "connection",
-  "start": 287.73,
-  "end": 288.25,
+  "start": 286.95,
+  "end": 288.06,
   "matched": true
  },
  {
   "text": "to",
-  "start": 289.09,
-  "end": 289.36,
+  "start": 288.06,
+  "end": 288.18,
   "matched": true
  },
  {
   "text": "the",
-  "start": 289.55,
-  "end": 289.77,
+  "start": 288.18,
+  "end": 288.62,
   "matched": true
  },
  {
   "text": "attack.",
-  "start": 289.77,
-  "end": 291.04,
+  "start": 288.62,
+  "end": 289.62,
   "matched": true
  },
  {
   "text": "Who",
-  "start": 291.04,
-  "end": 291.24,
+  "start": 289.62,
+  "end": 289.92,
   "matched": true
  },
  {
   "text": "did",
-  "start": 291.24,
-  "end": 291.44,
+  "start": 289.95,
+  "end": 290.28,
   "matched": true
  },
  {
   "text": "it?",
-  "start": 291.44,
-  "end": 291.77,
+  "start": 290.28,
+  "end": 290.96,
   "matched": true
  },
  {
   "text": "On",
-  "start": 291.77,
-  "end": 291.9,
+  "start": 290.96,
+  "end": 291.18,
   "matched": true
  },
  {
   "text": "October",
-  "start": 291.9,
-  "end": 292.33,
+  "start": 291.18,
+  "end": 291.95,
   "matched": true
  },
  {
   "text": "thirty-first,",
-  "start": 292.76,
-  "end": 292.92,
+  "start": 291.95,
+  "end": 292.84,
   "matched": true
  },
  {
   "text": "the",
-  "start": 292.92,
-  "end": 293.2,
+  "start": 292.84,
+  "end": 293.1,
   "matched": true
  },
  {
   "text": "F",
-  "start": 293.2,
-  "end": 293.293,
+  "start": 293.1,
+  "end": 293.187,
   "matched": false
  },
  {
   "text": "B",
-  "start": 293.293,
-  "end": 293.387,
+  "start": 293.187,
+  "end": 293.273,
   "matched": false
  },
  {
   "text": "I",
-  "start": 293.387,
-  "end": 293.48,
+  "start": 293.273,
+  "end": 293.36,
   "matched": false
  },
  {
   "text": "said",
-  "start": 293.48,
-  "end": 293.86,
+  "start": 293.36,
+  "end": 293.71,
   "matched": true
  },
  {
   "text": "North",
-  "start": 293.86,
-  "end": 294.34,
+  "start": 293.71,
+  "end": 294.15,
   "matched": true
  },
  {
   "text": "Korea",
-  "start": 294.34,
-  "end": 294.94,
+  "start": 294.15,
+  "end": 294.59,
   "matched": true
  },
  {
   "text": "was",
-  "start": 294.94,
-  "end": 295.1,
+  "start": 294.59,
+  "end": 294.86,
   "matched": true
  },
  {
   "text": "responsible,",
-  "start": 295.1,
-  "end": 296.34,
+  "start": 294.86,
+  "end": 295.99,
   "matched": true
  },
  {
   "text": "naming",
-  "start": 296.34,
-  "end": 296.91,
+  "start": 295.99,
+  "end": 296.52,
   "matched": true
  },
  {
   "text": "a",
-  "start": 296.91,
-  "end": 297.0,
+  "start": 296.52,
+  "end": 296.6,
   "matched": true
  },
  {
   "text": "group",
-  "start": 297.0,
-  "end": 297.25,
+  "start": 296.6,
+  "end": 297.04,
   "matched": true
  },
  {
   "text": "it",
-  "start": 297.48,
-  "end": 297.67,
+  "start": 297.04,
+  "end": 297.17,
   "matched": true
  },
  {
   "text": "calls",
-  "start": 297.67,
-  "end": 298.15,
+  "start": 297.17,
+  "end": 297.65,
   "matched": true
  },
  {
   "text": "TraderTraitor.",
-  "start": 298.72,
-  "end": 299.57,
+  "start": 298.47,
+  "end": 299.04,
   "matched": true
  },
  {
   "text": "TRM",
-  "start": 299.57,
-  "end": 299.96,
+  "start": 299.04,
+  "end": 299.88,
   "matched": true
  },
  {
   "text": "Labs",
-  "start": 299.96,
-  "end": 300.76,
+  "start": 299.88,
+  "end": 300.68,
   "matched": true
  },
  {
   "text": "and",
-  "start": 300.76,
-  "end": 301.04,
+  "start": 300.68,
+  "end": 300.96,
   "matched": true
  },
  {
   "text": "Elliptic",
-  "start": 301.04,
-  "end": 301.78,
+  "start": 300.96,
+  "end": 301.7,
   "matched": true
  },
  {
   "text": "had",
-  "start": 301.78,
-  "end": 302.06,
+  "start": 301.7,
+  "end": 301.98,
   "matched": true
  },
  {
   "text": "pointed",
-  "start": 302.06,
-  "end": 302.78,
+  "start": 301.98,
+  "end": 302.7,
   "matched": true
  },
  {
   "text": "to",
-  "start": 302.78,
-  "end": 302.92,
+  "start": 302.7,
+  "end": 302.84,
   "matched": true
  },
  {
   "text": "the",
-  "start": 302.92,
-  "end": 303.19,
+  "start": 302.84,
+  "end": 303.11,
   "matched": true
  },
  {
   "text": "same",
-  "start": 303.19,
-  "end": 303.58,
+  "start": 303.11,
+  "end": 303.5,
   "matched": true
  },
  {
   "text": "group",
-  "start": 303.58,
-  "end": 304.06,
+  "start": 303.5,
+  "end": 303.98,
   "matched": true
  },
  {
   "text": "earlier.",
-  "start": 304.06,
-  "end": 305.08,
+  "start": 303.98,
+  "end": 305.0,
   "matched": true
  },
  {
   "text": "North",
-  "start": 305.08,
-  "end": 305.11,
+  "start": 305.0,
+  "end": 305.03,
   "matched": true
  },
  {
   "text": "Korea",
-  "start": 305.53,
-  "end": 305.98,
+  "start": 305.45,
+  "end": 305.9,
   "matched": true
  },
  {
   "text": "denies",
-  "start": 306.39,
-  "end": 306.52,
+  "start": 306.31,
+  "end": 306.44,
   "matched": true
  },
  {
   "text": "it.",
-  "start": 306.52,
-  "end": 306.97,
+  "start": 306.44,
+  "end": 306.89,
   "matched": true
  },
  {
   "text": "A",
-  "start": 306.97,
-  "end": 307.01,
+  "start": 306.89,
+  "end": 306.93,
   "matched": true
  },
  {
   "text": "senior",
-  "start": 307.06,
-  "end": 307.54,
+  "start": 306.98,
+  "end": 307.46,
   "matched": true
  },
  {
   "text": "official,",
-  "start": 307.62,
-  "end": 308.6,
+  "start": 307.54,
+  "end": 308.52,
   "matched": true
  },
  {
   "text": "quoted",
-  "start": 308.6,
-  "end": 309.45,
+  "start": 308.52,
+  "end": 309.37,
   "matched": true
  },
  {
   "text": "by",
-  "start": 309.45,
-  "end": 309.64,
+  "start": 309.37,
+  "end": 309.56,
   "matched": true
  },
  {
   "text": "state",
-  "start": 309.64,
-  "end": 310.11,
+  "start": 309.56,
+  "end": 310.03,
   "matched": true
  },
  {
   "text": "media,",
-  "start": 310.58,
-  "end": 310.77,
+  "start": 310.5,
+  "end": 310.69,
   "matched": true
  },
  {
   "text": "called",
-  "start": 310.77,
-  "end": 311.24,
+  "start": 310.69,
+  "end": 311.16,
   "matched": true
  },
  {
   "text": "the",
-  "start": 311.34,
-  "end": 311.56,
+  "start": 311.26,
+  "end": 311.48,
   "matched": true
  },
  {
   "text": "accusation",
-  "start": 311.7,
-  "end": 312.57,
+  "start": 311.62,
+  "end": 312.49,
   "matched": true
  },
  {
   "text": "absurd",
-  "start": 312.57,
-  "end": 312.93,
+  "start": 312.49,
+  "end": 312.85,
   "matched": true
  },
  {
   "text": "rhetoric.",
-  "start": 313.9,
-  "end": 314.24,
+  "start": 313.82,
+  "end": 314.16,
   "matched": true
  },
  {
   "text": "Binance's",
-  "start": 314.24,
-  "end": 314.92,
+  "start": 314.16,
+  "end": 314.84,
   "matched": true
  },
  {
   "text": "co-chief",
-  "start": 314.92,
-  "end": 315.52,
+  "start": 314.84,
+  "end": 315.44,
   "matched": true
  },
  {
   "text": "executive",
-  "start": 315.52,
-  "end": 316.24,
+  "start": 315.44,
+  "end": 316.16,
   "matched": true
  },
  {
   "text": "did",
-  "start": 316.24,
-  "end": 316.53,
+  "start": 316.16,
+  "end": 316.44,
   "matched": true
  },
  {
   "text": "not",
-  "start": 316.53,
-  "end": 316.82,
+  "start": 316.44,
+  "end": 316.72,
   "matched": true
  },
  {
   "text": "himself",
-  "start": 316.82,
-  "end": 317.5,
+  "start": 316.72,
+  "end": 317.37,
   "matched": true
  },
  {
   "text": "name",
-  "start": 317.5,
-  "end": 317.88,
+  "start": 317.37,
+  "end": 317.74,
   "matched": true
  },
  {
   "text": "North",
-  "start": 318.26,
-  "end": 318.36,
+  "start": 318.18,
+  "end": 318.21,
   "matched": true
  },
  {
   "text": "Korea,",
-  "start": 318.36,
-  "end": 318.84,
+  "start": 318.21,
+  "end": 318.81,
   "matched": true
  },
  {
   "text": "but",
-  "start": 318.84,
-  "end": 319.13,
+  "start": 318.9,
+  "end": 319.12,
   "matched": true
  },
  {
   "text": "acknowledged",
-  "start": 319.13,
-  "end": 320.29,
+  "start": 319.26,
+  "end": 320.26,
   "matched": true
  },
  {
   "text": "the",
-  "start": 320.29,
-  "end": 320.57,
+  "start": 320.26,
+  "end": 320.49,
   "matched": true
  },
  {
   "text": "F",
-  "start": 320.57,
-  "end": 320.595,
+  "start": 320.49,
+  "end": 320.655,
   "matched": false
  },
  {
   "text": "B",
-  "start": 320.595,
-  "end": 320.62,
+  "start": 320.655,
+  "end": 320.82,
   "matched": false
  },
  {
   "text": "I's",
-  "start": 320.595,
-  "end": 321.06,
+  "start": 320.82,
+  "end": 321.0,
   "matched": true
  },
  {
   "text": "finding.",
-  "start": 321.74,
-  "end": 322.08,
+  "start": 321.65,
+  "end": 322.0,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 322.08,
-  "end": 322.59,
+  "start": 322.0,
+  "end": 322.51,
   "matched": true
  },
  {
   "text": "calls",
-  "start": 322.59,
-  "end": 322.96,
+  "start": 322.51,
+  "end": 322.88,
   "matched": true
  },
  {
   "text": "its",
-  "start": 322.96,
-  "end": 323.2,
+  "start": 322.88,
+  "end": 323.12,
   "matched": true
  },
  {
   "text": "report",
-  "start": 323.2,
-  "end": 323.64,
+  "start": 323.12,
+  "end": 323.56,
   "matched": true
  },
  {
   "text": "initial,",
-  "start": 323.64,
-  "end": 324.35,
+  "start": 323.56,
+  "end": 324.27,
   "matched": true
  },
  {
   "text": "and",
-  "start": 324.35,
-  "end": 324.65,
+  "start": 324.27,
+  "end": 324.57,
   "matched": true
  },
  {
   "text": "says",
-  "start": 324.65,
-  "end": 325.05,
+  "start": 324.57,
+  "end": 324.97,
   "matched": true
  },
  {
   "text": "an",
-  "start": 325.05,
-  "end": 325.25,
+  "start": 324.97,
+  "end": 325.17,
   "matched": true
  },
  {
   "text": "independent",
-  "start": 325.66,
-  "end": 326.29,
+  "start": 325.58,
+  "end": 326.21,
   "matched": true
  },
  {
   "text": "expert",
-  "start": 326.4,
-  "end": 326.98,
+  "start": 326.32,
+  "end": 326.9,
   "matched": true
  },
  {
   "text": "is",
-  "start": 326.98,
-  "end": 327.18,
+  "start": 326.9,
+  "end": 327.1,
   "matched": true
  },
  {
   "text": "reviewing",
-  "start": 327.18,
-  "end": 327.96,
+  "start": 327.1,
+  "end": 327.88,
   "matched": true
  },
  {
   "text": "its",
-  "start": 327.96,
-  "end": 328.39,
+  "start": 327.88,
+  "end": 328.31,
   "matched": true
  },
  {
   "text": "work.",
-  "start": 328.39,
-  "end": 329.16,
+  "start": 328.31,
+  "end": 329.08,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 329.23,
-  "end": 329.7,
+  "start": 329.15,
+  "end": 329.62,
   "matched": true
  },
  {
   "text": "covered",
-  "start": 329.7,
-  "end": 330.24,
+  "start": 329.62,
+  "end": 330.16,
   "matched": true
  },
  {
   "text": "its",
-  "start": 330.24,
-  "end": 330.42,
+  "start": 330.16,
+  "end": 330.34,
   "matched": true
  },
  {
   "text": "customers",
-  "start": 330.5,
-  "end": 331.2,
+  "start": 330.42,
+  "end": 331.12,
   "matched": true
  },
  {
   "text": "from",
-  "start": 331.2,
-  "end": 331.58,
+  "start": 331.12,
+  "end": 331.5,
   "matched": true
  },
  {
   "text": "its",
-  "start": 331.58,
-  "end": 331.86,
+  "start": 331.5,
+  "end": 331.78,
   "matched": true
  },
  {
   "text": "own",
-  "start": 331.86,
-  "end": 332.14,
+  "start": 331.78,
+  "end": 332.06,
   "matched": true
  },
  {
   "text": "funds.",
-  "start": 332.14,
-  "end": 332.89,
+  "start": 332.06,
+  "end": 332.81,
   "matched": true
  },
  {
   "text": "That",
-  "start": 333.22,
-  "end": 333.27,
+  "start": 333.14,
+  "end": 333.19,
   "matched": true
  },
  {
   "text": "is",
-  "start": 333.27,
-  "end": 333.46,
+  "start": 333.19,
+  "end": 333.38,
   "matched": true
  },
  {
   "text": "not",
-  "start": 333.46,
-  "end": 333.74,
+  "start": 333.38,
+  "end": 333.66,
   "matched": true
  },
  {
   "text": "the",
-  "start": 333.74,
-  "end": 334.02,
+  "start": 333.66,
+  "end": 333.94,
   "matched": true
  },
  {
   "text": "same",
-  "start": 334.02,
-  "end": 334.4,
+  "start": 333.94,
+  "end": 334.32,
   "matched": true
  },
  {
   "text": "as",
-  "start": 334.4,
-  "end": 334.56,
+  "start": 334.32,
+  "end": 334.48,
   "matched": true
  },
  {
   "text": "getting",
-  "start": 334.59,
-  "end": 335.25,
+  "start": 334.51,
+  "end": 335.17,
   "matched": true
  },
  {
   "text": "the",
-  "start": 335.25,
-  "end": 335.53,
+  "start": 335.17,
+  "end": 335.45,
   "matched": true
  },
  {
   "text": "money",
-  "start": 335.53,
-  "end": 335.55,
+  "start": 335.45,
+  "end": 335.47,
   "matched": true
  },
  {
   "text": "back.",
-  "start": 336.0,
-  "end": 336.72,
+  "start": 335.92,
+  "end": 336.64,
   "matched": true
  },
  {
   "text": "As",
-  "start": 336.72,
-  "end": 336.93,
+  "start": 336.64,
+  "end": 336.85,
   "matched": true
  },
  {
   "text": "of",
-  "start": 336.93,
-  "end": 337.14,
+  "start": 336.85,
+  "end": 337.06,
   "matched": true
  },
  {
   "text": "November",
-  "start": 337.14,
-  "end": 338.0,
+  "start": 337.06,
+  "end": 337.92,
   "matched": true
  },
  {
   "text": "third,",
-  "start": 338.0,
-  "end": 338.53,
+  "start": 337.92,
+  "end": 338.45,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 338.63,
-  "end": 339.27,
+  "start": 338.55,
+  "end": 339.19,
   "matched": true
  },
  {
   "text": "said",
-  "start": 339.27,
-  "end": 339.68,
+  "start": 339.19,
+  "end": 339.6,
   "matched": true
  },
  {
   "text": "about",
-  "start": 339.82,
-  "end": 340.23,
+  "start": 339.74,
+  "end": 340.15,
   "matched": true
  },
  {
   "text": "two",
-  "start": 340.23,
-  "end": 340.247,
+  "start": 340.15,
+  "end": 340.167,
   "matched": false
  },
  {
   "text": "point",
-  "start": 340.247,
-  "end": 340.263,
+  "start": 340.167,
+  "end": 340.183,
   "matched": false
  },
  {
   "text": "eight",
-  "start": 340.263,
-  "end": 340.28,
+  "start": 340.183,
+  "end": 340.2,
   "matched": false
  },
  {
   "text": "five",
-  "start": 340.263,
-  "end": 341.07,
+  "start": 340.183,
+  "end": 340.99,
   "matched": true
  },
  {
   "text": "billion",
-  "start": 342.34,
-  "end": 342.36,
+  "start": 342.26,
+  "end": 342.28,
   "matched": true
  },
  {
   "text": "dollars",
-  "start": 342.36,
-  "end": 342.41,
+  "start": 342.28,
+  "end": 342.33,
   "matched": false
  },
  {
   "text": "had",
-  "start": 342.36,
-  "end": 342.68,
+  "start": 342.28,
+  "end": 342.6,
   "matched": true
  },
  {
   "text": "been",
-  "start": 342.68,
-  "end": 343.11,
+  "start": 342.6,
+  "end": 343.03,
   "matched": true
  },
  {
   "text": "frozen",
-  "start": 343.11,
-  "end": 343.75,
+  "start": 343.03,
+  "end": 343.67,
   "matched": true
  },
  {
   "text": "or",
-  "start": 343.75,
-  "end": 343.95,
+  "start": 343.67,
+  "end": 343.87,
   "matched": true
  },
  {
   "text": "intercepted.",
-  "start": 343.99,
-  "end": 345.15,
+  "start": 343.91,
+  "end": 345.07,
   "matched": true
  },
  {
   "text": "The",
-  "start": 345.15,
-  "end": 345.56,
+  "start": 345.07,
+  "end": 345.48,
   "matched": true
  },
  {
   "text": "theft",
-  "start": 345.56,
-  "end": 346.02,
+  "start": 345.48,
+  "end": 345.94,
   "matched": true
  },
  {
   "text": "has",
-  "start": 346.02,
-  "end": 346.3,
+  "start": 345.94,
+  "end": 346.22,
   "matched": true
  },
  {
   "text": "reached",
-  "start": 346.3,
-  "end": 346.95,
+  "start": 346.22,
+  "end": 346.87,
   "matched": true
  },
  {
   "text": "the",
-  "start": 346.95,
-  "end": 347.23,
+  "start": 346.87,
+  "end": 347.15,
   "matched": true
  },
  {
   "text": "insurers.",
-  "start": 347.58,
-  "end": 348.21,
+  "start": 347.5,
+  "end": 348.13,
   "matched": true
  },
  {
   "text": "Reuters",
-  "start": 348.32,
-  "end": 348.9,
+  "start": 348.24,
+  "end": 348.82,
   "matched": true
  },
  {
   "text": "reported",
-  "start": 348.9,
-  "end": 349.64,
+  "start": 348.82,
+  "end": 349.56,
   "matched": true
  },
  {
   "text": "on",
-  "start": 349.64,
-  "end": 349.82,
+  "start": 349.56,
+  "end": 349.74,
   "matched": true
  },
  {
   "text": "November",
-  "start": 349.82,
-  "end": 349.91,
+  "start": 349.74,
+  "end": 349.83,
   "matched": true
  },
  {
   "text": "sixth",
-  "start": 350.56,
-  "end": 350.84,
+  "start": 350.48,
+  "end": 350.76,
   "matched": true
  },
  {
   "text": "that",
-  "start": 351.18,
-  "end": 351.21,
+  "start": 351.1,
+  "end": 351.13,
   "matched": true
  },
  {
   "text": "underwriters",
-  "start": 351.21,
-  "end": 352.34,
+  "start": 351.13,
+  "end": 352.26,
   "matched": true
  },
  {
   "text": "are",
-  "start": 352.42,
-  "end": 352.59,
+  "start": 352.34,
+  "end": 352.51,
   "matched": true
  },
  {
   "text": "expected",
-  "start": 352.59,
-  "end": 353.12,
+  "start": 352.51,
+  "end": 353.04,
   "matched": true
  },
  {
   "text": "to",
-  "start": 353.12,
-  "end": 353.31,
+  "start": 353.04,
+  "end": 353.23,
   "matched": true
  },
  {
   "text": "look",
-  "start": 353.31,
-  "end": 353.69,
+  "start": 353.23,
+  "end": 353.61,
   "matched": true
  },
  {
   "text": "harder",
-  "start": 353.69,
-  "end": 354.26,
+  "start": 353.61,
+  "end": 354.18,
   "matched": true
  },
  {
   "text": "at",
-  "start": 354.26,
-  "end": 354.45,
+  "start": 354.18,
+  "end": 354.37,
   "matched": true
  },
  {
   "text": "crypto",
-  "start": 354.45,
-  "end": 355.14,
+  "start": 354.37,
+  "end": 355.06,
   "matched": true
  },
  {
   "text": "firms'",
-  "start": 355.14,
-  "end": 355.57,
+  "start": 355.06,
+  "end": 355.49,
   "matched": true
  },
  {
   "text": "security,",
-  "start": 355.58,
-  "end": 356.34,
+  "start": 355.5,
+  "end": 356.26,
   "matched": true
  },
  {
   "text": "and",
-  "start": 356.34,
-  "end": 356.62,
+  "start": 356.26,
+  "end": 356.54,
   "matched": true
  },
  {
   "text": "at",
-  "start": 356.62,
-  "end": 356.81,
+  "start": 356.54,
+  "end": 356.73,
   "matched": true
  },
  {
   "text": "their",
-  "start": 356.81,
-  "end": 357.28,
+  "start": 356.73,
+  "end": 357.2,
   "matched": true
  },
  {
   "text": "exposure",
-  "start": 357.28,
-  "end": 357.47,
+  "start": 357.2,
+  "end": 357.39,
   "matched": true
  },
  {
   "text": "to",
-  "start": 358.04,
-  "end": 358.23,
+  "start": 357.96,
+  "end": 358.15,
   "matched": true
  },
  {
   "text": "Binance.",
-  "start": 358.23,
-  "end": 359.24,
+  "start": 358.15,
+  "end": 359.16,
   "matched": true
  },
  {
   "text": "Experts",
-  "start": 359.24,
-  "end": 359.26,
+  "start": 359.16,
+  "end": 359.2,
   "matched": true
  },
  {
   "text": "told",
-  "start": 359.26,
-  "end": 359.6,
+  "start": 359.2,
+  "end": 359.54,
   "matched": true
  },
  {
   "text": "Reuters",
-  "start": 359.6,
-  "end": 360.21,
+  "start": 359.54,
+  "end": 360.15,
   "matched": true
  },
  {
   "text": "that",
-  "start": 360.21,
-  "end": 360.55,
+  "start": 360.15,
+  "end": 360.49,
   "matched": true
  },
  {
   "text": "no",
-  "start": 360.55,
-  "end": 360.72,
+  "start": 360.49,
+  "end": 360.66,
   "matched": true
  },
  {
   "text": "available",
-  "start": 361.28,
-  "end": 361.5,
+  "start": 361.22,
+  "end": 361.44,
   "matched": true
  },
  {
   "text": "crypto",
-  "start": 361.5,
-  "end": 362.01,
+  "start": 361.44,
+  "end": 361.95,
   "matched": true
  },
  {
   "text": "policy",
-  "start": 362.02,
-  "end": 362.54,
+  "start": 361.96,
+  "end": 362.48,
   "matched": true
  },
  {
   "text": "could",
-  "start": 362.54,
-  "end": 362.97,
+  "start": 362.48,
+  "end": 362.91,
   "matched": true
  },
  {
   "text": "cover",
-  "start": 362.97,
-  "end": 363.4,
+  "start": 362.91,
+  "end": 363.34,
   "matched": true
  },
  {
   "text": "a",
-  "start": 363.4,
-  "end": 363.47,
+  "start": 363.34,
+  "end": 363.41,
   "matched": true
  },
  {
   "text": "loss",
-  "start": 363.47,
-  "end": 363.6,
+  "start": 363.41,
+  "end": 363.54,
   "matched": true
  },
  {
   "text": "this",
-  "start": 363.82,
-  "end": 364.16,
+  "start": 363.76,
+  "end": 364.1,
   "matched": true
  },
  {
   "text": "size,",
-  "start": 364.16,
-  "end": 364.5,
+  "start": 364.1,
+  "end": 364.44,
   "matched": true
  },
  {
   "text": "and",
-  "start": 364.5,
-  "end": 364.89,
+  "start": 364.44,
+  "end": 364.83,
   "matched": true
  },
  {
   "text": "that",
-  "start": 364.89,
-  "end": 365.1,
+  "start": 364.83,
+  "end": 365.04,
   "matched": true
  },
  {
   "text": "many",
-  "start": 365.1,
-  "end": 365.51,
+  "start": 365.04,
+  "end": 365.45,
   "matched": true
  },
  {
   "text": "policies",
-  "start": 365.54,
-  "end": 366.39,
+  "start": 365.48,
+  "end": 366.35,
   "matched": true
  },
  {
   "text": "exclude",
-  "start": 366.39,
-  "end": 367.13,
+  "start": 366.35,
+  "end": 367.11,
   "matched": true
  },
  {
   "text": "state-backed",
-  "start": 367.56,
-  "end": 368.39,
+  "start": 367.65,
+  "end": 368.3,
   "matched": true
  },
  {
   "text": "attacks.",
-  "start": 368.39,
-  "end": 369.48,
+  "start": 368.3,
+  "end": 369.4,
   "matched": true
  },
  {
   "text": "Binance's",
-  "start": 369.48,
-  "end": 370.33,
+  "start": 369.4,
+  "end": 370.25,
   "matched": true
  },
  {
   "text": "report",
-  "start": 370.33,
-  "end": 370.9,
+  "start": 370.25,
+  "end": 370.82,
   "matched": true
  },
  {
   "text": "describes",
-  "start": 371.17,
-  "end": 371.75,
+  "start": 371.11,
+  "end": 371.68,
   "matched": true
  },
  {
   "text": "a",
-  "start": 371.75,
-  "end": 371.79,
+  "start": 371.68,
+  "end": 371.73,
   "matched": true
  },
  {
   "text": "chain",
-  "start": 371.84,
-  "end": 372.31,
+  "start": 371.78,
+  "end": 372.25,
   "matched": true
  },
  {
   "text": "of",
-  "start": 372.31,
-  "end": 372.54,
+  "start": 372.25,
+  "end": 372.48,
   "matched": true
  },
  {
   "text": "ordinary",
-  "start": 372.54,
-  "end": 373.08,
+  "start": 372.48,
+  "end": 373.04,
   "matched": true
  },
  {
   "text": "access.",
-  "start": 373.08,
-  "end": 373.96,
+  "start": 373.04,
+  "end": 373.9,
   "matched": true
  },
  {
   "text": "A",
-  "start": 374.12,
-  "end": 374.23,
+  "start": 374.08,
+  "end": 374.2,
   "matched": true
  },
  {
   "text": "laptop.",
-  "start": 374.23,
-  "end": 375.22,
+  "start": 374.2,
+  "end": 375.21,
   "matched": true
  },
  {
   "text": "A",
-  "start": 375.22,
+  "start": 375.21,
   "end": 375.33,
   "matched": true
  },
  {
   "text": "credential.",
-  "start": 376.14,
-  "end": 376.77,
+  "start": 376.1,
+  "end": 376.85,
   "matched": true
  },
  {
   "text": "A",
-  "start": 376.77,
-  "end": 376.88,
+  "start": 376.85,
+  "end": 376.97,
   "matched": true
  },
  {
   "text": "deployment",
-  "start": 376.88,
-  "end": 377.99,
+  "start": 376.97,
+  "end": 378.24,
   "matched": true
  },
  {
   "text": "token.",
-  "start": 377.99,
-  "end": 378.87,
+  "start": 378.24,
+  "end": 379.12,
   "matched": true
  },
  {
   "text": "A",
-  "start": 378.87,
-  "end": 378.98,
+  "start": 379.12,
+  "end": 379.24,
   "matched": true
  },
  {
   "text": "signing",
-  "start": 379.74,
-  "end": 379.8,
+  "start": 379.71,
+  "end": 380.13,
   "matched": true
  },
  {
   "text": "service.",
-  "start": 379.8,
-  "end": 381.54,
+  "start": 380.13,
+  "end": 381.48,
   "matched": true
  },
  {
   "text": "One",
-  "start": 381.54,
-  "end": 381.75,
+  "start": 381.48,
+  "end": 381.69,
   "matched": true
  },
  {
   "text": "insurance",
-  "start": 381.75,
-  "end": 382.4,
+  "start": 381.69,
+  "end": 382.34,
   "matched": true
  },
  {
   "text": "broker",
-  "start": 382.4,
-  "end": 382.55,
+  "start": 382.34,
+  "end": 382.51,
   "matched": true
  },
  {
   "text": "put",
-  "start": 383.03,
-  "end": 383.06,
+  "start": 382.99,
+  "end": 383.0,
   "matched": true
  },
  {
   "text": "it",
-  "start": 383.06,
-  "end": 383.26,
+  "start": 383.0,
+  "end": 383.2,
   "matched": true
  },
  {
   "text": "this",
-  "start": 383.26,
-  "end": 383.66,
+  "start": 383.2,
+  "end": 383.61,
   "matched": true
  },
  {
   "text": "way:",
-  "start": 383.66,
-  "end": 384.26,
+  "start": 383.61,
+  "end": 384.12,
   "matched": true
  },
  {
   "text": "authenticated",
-  "start": 384.96,
-  "end": 385.56,
+  "start": 385.02,
+  "end": 385.46,
   "matched": true
  },
  {
   "text": "does",
-  "start": 385.56,
-  "end": 385.96,
+  "start": 385.46,
+  "end": 385.87,
   "matched": true
  },
  {
   "text": "not",
-  "start": 385.96,
-  "end": 386.26,
+  "start": 385.87,
+  "end": 386.18,
   "matched": true
  },
  {
   "text": "mean",
-  "start": 386.26,
-  "end": 386.66,
+  "start": 386.18,
+  "end": 386.59,
   "matched": true
  },
  {
   "text": "authorized.",
-  "start": 386.66,
-  "end": 388.0,
+  "start": 386.59,
+  "end": 387.96,
   "matched": true
  },
  {
   "text": "One",
-  "start": 388.0,
-  "end": 388.24,
+  "start": 387.96,
+  "end": 388.2,
   "matched": true
  },
  {
   "text": "security",
-  "start": 388.69,
-  "end": 388.87,
+  "start": 388.63,
+  "end": 388.86,
   "matched": true
  },
  {
   "text": "writer,",
-  "start": 388.87,
-  "end": 389.31,
+  "start": 388.86,
+  "end": 389.35,
   "matched": true
  },
  {
   "text": "on",
-  "start": 389.36,
-  "end": 389.5,
+  "start": 389.35,
+  "end": 389.51,
   "matched": true
  },
  {
   "text": "HackerNoon,",
-  "start": 389.5,
-  "end": 389.97,
+  "start": 389.51,
+  "end": 390.0,
   "matched": true
  },
  {
   "text": "calls",
-  "start": 390.29,
-  "end": 390.72,
+  "start": 390.36,
+  "end": 390.64,
   "matched": true
  },
  {
   "text": "it",
-  "start": 390.72,
-  "end": 390.77,
+  "start": 390.64,
+  "end": 390.71,
   "matched": true
  },
  {
   "text": "a",
-  "start": 390.84,
-  "end": 390.94,
+  "start": 390.76,
+  "end": 390.86,
   "matched": true
  },
  {
   "text": "problem",
-  "start": 390.94,
-  "end": 391.68,
+  "start": 390.86,
+  "end": 391.6,
   "matched": true
  },
  {
   "text": "of",
-  "start": 391.68,
-  "end": 391.89,
+  "start": 391.6,
+  "end": 391.81,
   "matched": true
  },
  {
   "text": "privileged",
-  "start": 392.86,
-  "end": 392.95,
+  "start": 392.78,
+  "end": 392.87,
   "matched": true
  },
  {
   "text": "access:",
-  "start": 392.95,
-  "end": 393.78,
+  "start": 392.87,
+  "end": 393.7,
   "matched": true
  },
  {
   "text": "who",
-  "start": 393.79,
-  "end": 394.11,
+  "start": 393.71,
+  "end": 394.03,
   "matched": true
  },
  {
   "text": "can",
-  "start": 394.11,
-  "end": 394.43,
+  "start": 394.03,
+  "end": 394.35,
   "matched": true
  },
  {
   "text": "tell",
-  "start": 394.43,
-  "end": 394.85,
+  "start": 394.35,
+  "end": 394.77,
   "matched": true
  },
  {
   "text": "a",
-  "start": 394.85,
-  "end": 394.95,
+  "start": 394.77,
+  "end": 394.87,
   "matched": true
  },
  {
   "text": "system",
-  "start": 394.95,
-  "end": 395.18,
+  "start": 394.87,
+  "end": 395.1,
   "matched": true
  },
  {
   "text": "yes,",
-  "start": 395.58,
-  "end": 395.9,
+  "start": 395.5,
+  "end": 395.82,
   "matched": true
  },
  {
   "text": "and",
-  "start": 395.9,
-  "end": 396.22,
+  "start": 395.82,
+  "end": 396.14,
   "matched": true
  },
  {
   "text": "who",
-  "start": 396.47,
-  "end": 396.54,
+  "start": 396.39,
+  "end": 396.46,
   "matched": true
  },
  {
   "text": "checks.",
-  "start": 396.58,
-  "end": 397.56,
+  "start": 396.5,
+  "end": 397.48,
   "matched": true
  },
  {
   "text": "In",
-  "start": 397.56,
-  "end": 397.73,
+  "start": 397.48,
+  "end": 397.65,
   "matched": true
  },
  {
   "text": "its",
-  "start": 397.73,
-  "end": 397.99,
+  "start": 397.65,
+  "end": 397.91,
   "matched": true
  },
  {
   "text": "first",
-  "start": 397.99,
-  "end": 398.42,
+  "start": 397.91,
+  "end": 398.34,
   "matched": true
  },
  {
   "text": "statement,",
-  "start": 398.42,
-  "end": 399.37,
+  "start": 398.34,
+  "end": 399.29,
   "matched": true
  },
  {
   "text": "Binance",
-  "start": 399.45,
-  "end": 399.97,
+  "start": 399.37,
+  "end": 399.89,
   "matched": true
  },
  {
   "text": "said",
-  "start": 399.97,
-  "end": 400.3,
+  "start": 399.89,
+  "end": 400.22,
   "matched": true
  },
  {
   "text": "it",
-  "start": 400.31,
-  "end": 400.48,
+  "start": 400.23,
+  "end": 400.4,
   "matched": true
  },
  {
   "text": "had",
-  "start": 400.48,
-  "end": 400.74,
+  "start": 400.4,
+  "end": 400.66,
   "matched": true
  },
  {
   "text": "found",
-  "start": 400.74,
-  "end": 401.17,
+  "start": 400.66,
+  "end": 401.09,
   "matched": true
  },
  {
   "text": "no",
-  "start": 401.17,
-  "end": 401.34,
+  "start": 401.09,
+  "end": 401.26,
   "matched": true
  },
  {
   "text": "evidence",
-  "start": 401.34,
-  "end": 401.89,
+  "start": 401.26,
+  "end": 401.81,
   "matched": true
  },
  {
   "text": "of",
-  "start": 401.89,
-  "end": 402.2,
+  "start": 401.81,
+  "end": 402.12,
   "matched": true
  },
  {
   "text": "a",
-  "start": 402.2,
-  "end": 402.28,
+  "start": 402.12,
+  "end": 402.2,
   "matched": true
  },
  {
   "text": "private",
-  "start": 402.28,
-  "end": 402.88,
+  "start": 402.2,
+  "end": 402.8,
   "matched": true
  },
  {
   "text": "key",
-  "start": 402.88,
-  "end": 403.19,
+  "start": 402.8,
+  "end": 403.11,
   "matched": true
  },
  {
   "text": "leak.",
-  "start": 403.19,
-  "end": 403.74,
+  "start": 403.11,
+  "end": 403.66,
   "matched": true
  },
  {
   "text": "Analysts",
-  "start": 403.74,
-  "end": 404.52,
+  "start": 403.66,
+  "end": 404.44,
   "matched": true
  },
  {
   "text": "at",
-  "start": 404.52,
-  "end": 404.69,
+  "start": 404.44,
+  "end": 404.61,
   "matched": true
  },
  {
   "text": "Elliptic",
-  "start": 404.69,
-  "end": 405.26,
+  "start": 404.61,
+  "end": 405.18,
   "matched": true
  },
  {
   "text": "describe",
-  "start": 405.26,
-  "end": 406.02,
+  "start": 405.18,
+  "end": 405.94,
   "matched": true
  },
  {
   "text": "the",
-  "start": 406.02,
-  "end": 406.27,
+  "start": 405.94,
+  "end": 406.19,
   "matched": true
  },
  {
   "text": "same",
-  "start": 406.54,
-  "end": 406.61,
+  "start": 406.46,
+  "end": 406.53,
   "matched": true
  },
  {
   "text": "thing",
-  "start": 406.61,
-  "end": 407.03,
+  "start": 406.53,
+  "end": 406.95,
   "matched": true
  },
  {
   "text": "from",
-  "start": 407.03,
-  "end": 407.37,
+  "start": 406.95,
+  "end": 407.29,
   "matched": true
  },
  {
   "text": "the",
-  "start": 407.37,
-  "end": 407.47,
+  "start": 407.29,
+  "end": 407.39,
   "matched": true
  },
  {
   "text": "outside:",
-  "start": 407.62,
-  "end": 408.52,
+  "start": 407.54,
+  "end": 408.44,
   "matched": true
  },
  {
   "text": "the",
-  "start": 408.52,
-  "end": 408.77,
+  "start": 408.44,
+  "end": 408.71,
   "matched": true
  },
  {
   "text": "attacker",
-  "start": 408.77,
-  "end": 408.87,
+  "start": 408.71,
+  "end": 408.79,
   "matched": true
  },
  {
   "text": "did",
-  "start": 409.45,
+  "start": 409.43,
   "end": 409.7,
   "matched": true
  },
  {
   "text": "not",
   "start": 409.7,
-  "end": 409.95,
+  "end": 410.07,
   "matched": true
  },
  {
   "text": "steal",
-  "start": 410.15,
-  "end": 410.38,
+  "start": 410.07,
+  "end": 410.42,
   "matched": true
  },
  {
   "text": "the",
-  "start": 410.38,
-  "end": 410.6,
+  "start": 410.42,
+  "end": 410.69,
   "matched": true
  },
  {
   "text": "keys.",
-  "start": 410.63,
-  "end": 411.28,
+  "start": 410.69,
+  "end": 411.2,
   "matched": true
  },
  {
   "text": "It",
-  "start": 411.28,
-  "end": 411.52,
+  "start": 411.2,
+  "end": 411.44,
   "matched": true
  },
  {
   "text": "got",
-  "start": 411.52,
-  "end": 411.88,
+  "start": 411.44,
+  "end": 411.81,
   "matched": true
  },
  {
   "text": "Binance's",
-  "start": 411.88,
-  "end": 412.97,
+  "start": 411.81,
+  "end": 412.91,
   "matched": true
  },
  {
   "text": "own",
-  "start": 413.3,
-  "end": 413.33,
+  "start": 413.22,
+  "end": 413.28,
   "matched": true
  },
  {
   "text": "systems",
-  "start": 413.33,
-  "end": 414.18,
+  "start": 413.28,
+  "end": 414.14,
   "matched": true
  },
  {
   "text": "to",
-  "start": 414.18,
-  "end": 414.42,
+  "start": 414.14,
+  "end": 414.38,
   "matched": true
  },
  {
   "text": "sign.",
-  "start": 414.42,
-  "end": 415.32,
+  "start": 414.38,
+  "end": 415.28,
   "matched": true
  },
  {
   "text": "The",
-  "start": 415.32,
-  "end": 415.55,
+  "start": 415.28,
+  "end": 415.5,
   "matched": true
  },
  {
   "text": "path",
-  "start": 415.55,
-  "end": 415.63,
+  "start": 415.5,
+  "end": 415.55,
   "matched": true
  },
  {
   "text": "to",
-  "start": 415.85,
-  "end": 416.0,
+  "start": 415.8,
+  "end": 415.95,
   "matched": true
  },
  {
   "text": "those",
-  "start": 416.0,
-  "end": 416.38,
+  "start": 415.95,
+  "end": 416.32,
   "matched": true
  },
  {
   "text": "systems",
-  "start": 416.9,
-  "end": 416.91,
+  "start": 416.82,
+  "end": 416.85,
   "matched": true
  },
  {
   "text": "ran",
-  "start": 416.91,
-  "end": 417.14,
+  "start": 416.85,
+  "end": 417.07,
   "matched": true
  },
  {
   "text": "through",
-  "start": 417.14,
-  "end": 417.67,
+  "start": 417.07,
+  "end": 417.6,
   "matched": true
  },
  {
   "text": "an",
-  "start": 417.67,
-  "end": 417.82,
+  "start": 417.6,
+  "end": 417.75,
   "matched": true
  },
  {
   "text": "advert,",
-  "start": 417.82,
-  "end": 418.4,
+  "start": 417.75,
+  "end": 418.32,
   "matched": true
  },
  {
   "text": "an",
-  "start": 418.42,
-  "end": 418.7,
+  "start": 418.36,
+  "end": 418.67,
   "matched": true
  },
  {
   "text": "interview,",
-  "start": 418.7,
-  "end": 420.27,
+  "start": 418.67,
+  "end": 420.07,
   "matched": true
  },
  {
   "text": "and",
-  "start": 420.44,
-  "end": 420.7,
+  "start": 420.38,
+  "end": 420.54,
   "matched": true
  },
  {
   "text": "a",
-  "start": 420.7,
-  "end": 420.84,
+  "start": 420.54,
+  "end": 420.65,
   "matched": true
  },
  {
   "text": "laptop.",
-  "start": 420.84,
-  "end": 422.16,
+  "start": 420.69,
+  "end": 422.12,
   "matched": true
  },
  {
   "text": "The",
-  "start": 422.16,
-  "end": 422.34,
+  "start": 422.12,
+  "end": 422.3,
   "matched": true
  },
  {
   "text": "twenty",
-  "start": 422.34,
-  "end": 422.71,
+  "start": 422.3,
+  "end": 422.67,
   "matched": true
  },
  {
   "text": "minutes",
-  "start": 422.71,
-  "end": 422.77,
+  "start": 422.67,
+  "end": 422.71,
   "matched": true
  },
  {
   "text": "were",
-  "start": 423.15,
-  "end": 423.4,
+  "start": 423.1,
+  "end": 423.34,
   "matched": true
  },
  {
   "text": "the",
-  "start": 423.4,
-  "end": 423.58,
+  "start": 423.34,
+  "end": 423.52,
   "matched": true
  },
  {
   "text": "last",
-  "start": 423.58,
-  "end": 423.83,
+  "start": 423.52,
+  "end": 423.76,
   "matched": true
  },
  {
   "text": "step",
-  "start": 424.04,
-  "end": 424.08,
+  "start": 423.98,
+  "end": 424.0,
   "matched": true
  },
  {
   "text": "of",
-  "start": 424.08,
-  "end": 424.2,
+  "start": 424.0,
+  "end": 424.12,
   "matched": true
  },
  {
   "text": "a",
-  "start": 424.2,
-  "end": 424.26,
+  "start": 424.12,
+  "end": 424.18,
   "matched": true
  },
  {
   "text": "plan",
-  "start": 424.26,
-  "end": 424.56,
+  "start": 424.18,
+  "end": 424.48,
   "matched": true
  },
  {
   "text": "that,",
-  "start": 424.56,
-  "end": 425.07,
+  "start": 424.48,
+  "end": 424.99,
   "matched": true
  },
  {
   "text": "by",
-  "start": 425.07,
-  "end": 425.21,
+  "start": 424.99,
+  "end": 425.14,
   "matched": true
  },
  {
   "text": "Binance's",
-  "start": 425.28,
-  "end": 426.04,
+  "start": 425.22,
+  "end": 425.96,
   "matched": true
  },
  {
   "text": "account,",
-  "start": 426.04,
-  "end": 426.85,
+  "start": 425.96,
+  "end": 426.77,
   "matched": true
  },
  {
   "text": "began",
-  "start": 426.85,
-  "end": 427.3,
+  "start": 426.77,
+  "end": 427.22,
   "matched": true
  },
  {
   "text": "in",
-  "start": 427.3,
-  "end": 427.48,
+  "start": 427.22,
+  "end": 427.4,
   "matched": true
  },
  {
   "text": "June.",
-  "start": 427.48,
-  "end": 428.12,
+  "start": 427.4,
+  "end": 428.04,
   "matched": true
  }
 ]

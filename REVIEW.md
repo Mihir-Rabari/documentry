@@ -4,12 +4,12 @@ Deliverable: `renders/remy-binance-heist.mp4` (git-ignored, rebuild with the REA
 
 | Property | Value |
 |---|---|
-| Duration | 438.13 s (7:18); video stream 438.10 s, 13,143 frames |
+| Duration | 438.06 s (7:18); video stream 438.03 s, 13,141 frames |
 | Video | H.264 High, yuv420p, 1920x1080, 30 fps, crf 27 |
 | Audio | AAC LC 256 kb/s, 48 kHz stereo |
-| Loudness (ebur128 on the mp4) | -15.0 LUFS integrated, LRA 2.3 LU, true peak -2.1 dBTP |
-| Size | 125,465,584 bytes |
-| md5 | `3a9eedee5eb3782f3bf049efe7ff139f` |
+| Loudness (ebur128 on the mp4) | -15.0 LUFS integrated, LRA 2.3 LU, true peak -2.0 dBFS |
+| Size | 125,631,483 bytes |
+| md5 | `d11b37c0dfc9c1df89a6cfcc6f7b819c` |
 
 Facts current as of 2026-12-02. Sources re-opened on **2026-12-03** with `scripts/verify_sources.py` (curl, key phrases checked on the live page) and, where curl was blocked, with a browser-like fetcher. Claim IDs and full quotes are in `script/FACTS.md`; URLs in `script/SOURCES.md`.
 
@@ -109,6 +109,16 @@ No third-party images, footage or audio are used (`assets/MANIFEST.json`: 0 imag
 | All film frames and recreated documents | original, project recipes | original |
 | Thumbnail | original, `thumbnail/index.html` | original |
 | three.js r160 | vendored | MIT |
+| GSAP 3.15.0 | vendored `assets/vendor/gsap.min.js` (no CDN at render) | GreenSock Standard "no charge" License, https://gsap.com/standard-license |
 | EB Garamond, Inter, IBM Plex Mono | fonts | SIL OFL 1.1 |
 | Narration | Kokoro-82M TTS, synthetic voice | Apache-2.0 model |
 | Music and sound design | original, synthesized in code | original |
+
+## Review v1 follow-up (2026-12-03)
+
+1. SAFU row now reads "SAFU FUND USED" (C25 gives no amount). Fixed.
+2. Narration now says "up to ninety percent" (CNBC: "covered up to 90%"). One sentence re-synthesized; beats 6 to 9 moved 0.08 s earlier, so the render, captions and chapter 6 (5:44) were regenerated.
+3. Cold open timeline now reads "20:05 UTC, PER TRM" and "~20:25 UTC, PER TRM". Fixed.
+4. NBC and BleepingComputer both say "On Oct. 29 the attacker used the second wallet developer's computer, using stolen credentials from the first wallet developer, and triggered a malicious script". Date evidence added to C15. Narration kept.
+5. GSAP 3.15.0 is vendored at `assets/vendor/gsap.min.js` (no CDN at render) and listed in CREDITS, YOUTUBE and the licence table above.
+6. Description length corrected to about 4,900 characters (4,939 including line breaks, under the 5,000 limit).

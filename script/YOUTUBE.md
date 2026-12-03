@@ -13,7 +13,7 @@ Alternatives (all factual):
 
 ## Description
 
-Copy everything between the two lines below into the YouTube description field (about 4,600 characters, limit 5,000).
+Copy everything between the two lines below into the YouTube description field (about 4,900 characters, limit 5,000).
 
 ---
 
@@ -30,7 +30,7 @@ CHAPTERS
 2:35 III. The money
 3:43 IV. The withdrawals
 4:48 V. Who, and what is not known
-5:45 VI. The lesson
+5:44 VI. The lesson
 6:36 Close
 
 SOURCES (accessed 2 to 3 December 2026)
@@ -62,7 +62,7 @@ HackerNoon (opinion): https://hackernoon.com/the-$63-billion-binance-hack-expose
 Binance's 3 Nov report, the FBI statement and the US Justice Department complaint are quoted as reported by the outlets above.
 
 VISUALS AND CREDITS
-All visuals are original graphics made for this film. Documents, ledgers and diagrams are recreated for illustration and are not original documents. No news photos, screenshots or third-party logos are used; organisation names appear as plain text for identification. 3D scenes use three.js (MIT licence). Fonts: EB Garamond, Inter, IBM Plex Mono (SIL Open Font License 1.1).
+All visuals are original graphics made for this film. Documents, ledgers and diagrams are recreated for illustration and are not original documents. No news photos, screenshots or third-party logos are used; organisation names appear as plain text for identification. 3D scenes use three.js (MIT licence). Animation uses GSAP (GreenSock Standard "no charge" License, gsap.com/standard-license). Fonts: EB Garamond, Inter, IBM Plex Mono (SIL Open Font License 1.1).
 
 AUDIO
 Narration is a synthetic AI voice (Kokoro-82M text to speech, Apache-2.0). Music and sound design are original, synthesized in code for this film. No third-party audio.

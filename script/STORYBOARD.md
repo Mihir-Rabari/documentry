@@ -29,26 +29,26 @@ Every shot is a named recipe (see `STYLE.md`). No shot is a held still: each car
 | S022 | 204.56 to 213.26 | 8.7 | 5 | document_reveal | RECONSTRUCTION, 23 NOVEMBER |  | On |
 | S023 | 213.26 to 222.79 | 9.5 | 5 | ledger_scroll |  |  | It |
 | S024 | 222.79 to 226.98 | 4.2 | 6 | negative_space_title | 29 OCTOBER TO 26 NOVEMBER / IV. THE WITHDRAWALS |  | Binance |
-| S025 | 226.98 to 239.68 | 12.7 | 6 | ledger_scroll |  |  | On |
-| S026 | 239.68 to 244.09 | 4.4 | 6 | negative_space_title | WITHDRAWALS BEGIN TO REOPEN / 1 NOVEMBER |  | On |
-| S027 | 244.09 to 258.59 | 14.5 | 6 | flow_diagram | 1 NOVEMBER, 06:00 TO 15:30 GMT, PER BINANCE |  | Binance |
-| S028 | 258.59 to 263.40 | 4.8 | 6 | negative_space_title | OF $171 BILLION IN ASSETS, PER BINANCE / JUST OVER 2% |  | Binance |
-| S029 | 263.40 to 275.59 | 12.2 | 6 | timeline_rule |  |  | On |
-| S030 | 275.59 to 287.95 | 12.4 | 6 | negative_space_title | A NEW CHIEF FINANCIAL OFFICER, PER BINANCE / NINE DAYS LATER |  | Nine |
-| S031 | 287.95 to 291.69 | 3.7 | 7 | negative_space_title | ATTRIBUTION, AS OF 2 DECEMBER / V. WHO |  | Who |
-| S032 | 291.69 to 305.00 | 13.3 | 7 | document_reveal | RECONSTRUCTION, FBI STATEMENT |  | On |
-| S033 | 305.00 to 314.16 | 9.2 | 7 | negative_space_title | NORTH KOREA, VIA STATE MEDIA, 3 NOVEMBER / "ABSURD RHETORIC" |  | North |
-| S034 | 314.16 to 322.00 | 7.8 | 7 | negative_space_title | AS OF 2 DECEMBER / WHAT IS STILL OPEN |  | Binance's |
-| S035 | 322.00 to 329.15 | 7.2 | 7 | negative_space_title | AN INDEPENDENT EXPERT IS REVIEWING, PER BINANCE / AN INITIAL REPORT |  | Binance |
-| S036 | 329.15 to 336.64 | 7.5 | 7 | flow_diagram | BINANCE REPLACED CUSTOMER ASSETS FROM ITS OWN FUNDS |  | Binance |
-| S037 | 336.64 to 344.52 | 7.9 | 7 | negative_space_title | FROZEN OR INTERCEPTED, PER BINANCE, 3 NOVEMBER / $2.85 BILLION |  | As |
-| S038 | 344.52 to 348.24 | 3.7 | 8 | negative_space_title | INSURERS AND ACCESS / VI. THE LESSON |  | The |
-| S039 | 348.24 to 359.16 | 10.9 | 8 | negative_space_title | INSURERS EXPECTED TO LOOK HARDER / REUTERS, 6 NOVEMBER |  | Reuters |
-| S040 | 359.16 to 369.40 | 10.2 | 8 | ledger_scroll |  |  | Experts |
-| S041 | 369.40 to 381.46 | 12.1 | 8 | flow_diagram | EACH STEP USED ACCESS THAT SOMEONE LEGITIMATELY HELD |  | Binance's |
-| S042 | 381.46 to 387.92 | 6.5 | 8 | negative_space_title | A BROKER, TO INSURANCE BUSINESS / AUTHENTICATED IS NOT AUTHORIZED |  | One |
-| S043 | 387.92 to 396.29 | 8.4 | 8 | negative_space_title | A SECURITY WRITER, HACKERNOON / PRIVILEGED ACCESS |  | One |
-| S044 | 396.29 to 403.66 | 7.4 | 9 | reconstruction_3d | NO PRIVATE KEY LEAK FOUND, PER BINANCE, EARLY ACCOUNT |  | In |
-| S045 | 403.66 to 415.24 | 11.6 | 9 | flow_diagram | PER ELLIPTIC, DESCRIBED FROM THE OUTSIDE |  | Analysts |
-| S046 | 415.24 to 422.08 | 6.8 | 9 | negative_space_title | AN ADVERT, AN INTERVIEW, A LAPTOP / THE PATH, NOT THE LOCK |  | The |
-| S047 | 422.08 to 438.13 | 16.1 | 9 | negative_space_title | SOURCES IN THE DESCRIPTION. REMY BRIEFS / TWENTY MINUTES |  | The |
+| S025 | 226.98 to 239.63 | 12.7 | 6 | ledger_scroll |  |  | On |
+| S026 | 239.63 to 244.10 | 4.5 | 6 | negative_space_title | WITHDRAWALS BEGIN TO REOPEN / 1 NOVEMBER |  | On |
+| S027 | 244.10 to 257.95 | 13.8 | 6 | flow_diagram | 1 NOVEMBER, 06:00 TO 15:30 GMT, PER BINANCE |  | Binance |
+| S028 | 257.95 to 263.28 | 5.3 | 6 | negative_space_title | OF $171 BILLION IN ASSETS, PER BINANCE / JUST OVER 2% |  | Binance |
+| S029 | 263.28 to 275.48 | 12.2 | 6 | timeline_rule |  |  | On |
+| S030 | 275.48 to 287.87 | 12.4 | 6 | negative_space_title | A NEW CHIEF FINANCIAL OFFICER, PER BINANCE / NINE DAYS LATER |  | Nine |
+| S031 | 287.87 to 290.88 | 3.0 | 7 | negative_space_title | ATTRIBUTION, AS OF 2 DECEMBER / V. WHO |  | Who |
+| S032 | 290.88 to 304.92 | 14.0 | 7 | document_reveal | RECONSTRUCTION, FBI STATEMENT |  | On |
+| S033 | 304.92 to 314.08 | 9.2 | 7 | negative_space_title | NORTH KOREA, VIA STATE MEDIA, 3 NOVEMBER / "ABSURD RHETORIC" |  | North |
+| S034 | 314.08 to 321.92 | 7.8 | 7 | negative_space_title | AS OF 2 DECEMBER / WHAT IS STILL OPEN |  | Binance's |
+| S035 | 321.92 to 329.07 | 7.2 | 7 | negative_space_title | AN INDEPENDENT EXPERT IS REVIEWING, PER BINANCE / AN INITIAL REPORT |  | Binance |
+| S036 | 329.07 to 336.56 | 7.5 | 7 | flow_diagram | BINANCE REPLACED CUSTOMER ASSETS FROM ITS OWN FUNDS |  | Binance |
+| S037 | 336.56 to 344.45 | 7.9 | 7 | negative_space_title | FROZEN OR INTERCEPTED, PER BINANCE, 3 NOVEMBER / $2.85 BILLION |  | As |
+| S038 | 344.45 to 348.16 | 3.7 | 8 | negative_space_title | INSURERS AND ACCESS / VI. THE LESSON |  | The |
+| S039 | 348.16 to 359.08 | 10.9 | 8 | negative_space_title | INSURERS EXPECTED TO LOOK HARDER / REUTERS, 6 NOVEMBER |  | Reuters |
+| S040 | 359.08 to 369.32 | 10.2 | 8 | ledger_scroll |  |  | Experts |
+| S041 | 369.32 to 381.40 | 12.1 | 8 | flow_diagram | EACH STEP USED ACCESS THAT SOMEONE LEGITIMATELY HELD |  | Binance's |
+| S042 | 381.40 to 387.88 | 6.5 | 8 | negative_space_title | A BROKER, TO INSURANCE BUSINESS / AUTHENTICATED IS NOT AUTHORIZED |  | One |
+| S043 | 387.88 to 396.21 | 8.3 | 8 | negative_space_title | A SECURITY WRITER, HACKERNOON / PRIVILEGED ACCESS |  | One |
+| S044 | 396.21 to 403.58 | 7.4 | 9 | reconstruction_3d | NO PRIVATE KEY LEAK FOUND, PER BINANCE, EARLY ACCOUNT |  | In |
+| S045 | 403.58 to 415.20 | 11.6 | 9 | flow_diagram | PER ELLIPTIC, DESCRIBED FROM THE OUTSIDE |  | Analysts |
+| S046 | 415.20 to 422.04 | 6.8 | 9 | negative_space_title | AN ADVERT, AN INTERVIEW, A LAPTOP / THE PATH, NOT THE LOCK |  | The |
+| S047 | 422.04 to 438.06 | 16.0 | 9 | negative_space_title | SOURCES IN THE DESCRIPTION. REMY BRIEFS / TWENTY MINUTES |  | The |

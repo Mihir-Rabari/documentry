@@ -61,53 +61,53 @@
     },
     "6": {
       "start": 223.787,
-      "end": 287.699,
-      "dur": 63.912,
+      "end": 287.623,
+      "dur": 63.837,
       "window": [
         222.787,
-        287.699
+        287.623
       ],
-      "words": 150,
+      "words": 151,
       "fits": true
     },
     "7": {
-      "start": 288.949,
-      "end": 344.273,
+      "start": 288.873,
+      "end": 344.197,
       "dur": 55.324,
       "window": [
-        287.949,
-        344.273
+        287.873,
+        344.197
       ],
       "words": 114,
       "fits": true
     },
     "8": {
-      "start": 345.523,
-      "end": 396.036,
+      "start": 345.447,
+      "end": 395.961,
       "dur": 50.514,
       "window": [
-        344.523,
-        396.036
+        344.447,
+        395.961
       ],
       "words": 100,
       "fits": true
     },
     "9": {
-      "start": 397.486,
-      "end": 428.131,
+      "start": 397.411,
+      "end": 428.056,
       "dur": 30.645,
       "window": [
-        396.286,
-        428.131
+        396.211,
+        428.056
       ],
       "words": 71,
       "fits": true
     }
   },
-  "total_words": 903,
-  "speech_seconds": 415.93,
-  "words_per_second": 2.171,
-  "last_word_end": 428.13,
-  "narration_duration": 438.13,
-  "film_duration": 438.13
+  "total_words": 904,
+  "speech_seconds": 415.86,
+  "words_per_second": 2.174,
+  "last_word_end": 428.06,
+  "narration_duration": 438.06,
+  "film_duration": 438.06
 }
