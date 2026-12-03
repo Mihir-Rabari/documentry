@@ -82,6 +82,7 @@ Result of `python3 scripts/verify_sources.py` on 2026-12-03: 23 of 24 sources OK
 - [x] Mix (`assets/audio/mix/qa.json`): -15.0 LUFS, true peak -1.5 dBTP on master.wav, 0 clipped samples, no unplanned bed gaps, voice 24.7 to 30.6 dB above music per beat.
 - [x] Render: one full render (`render --crf 22 --workers 4`, 10 min 55 s, 915.5 MB), then `scripts/finalize.sh` (crf 27 and AAC from master.wav). ffprobe and ebur128 values are in the table at the top.
 - [x] Motion: `motion_metric.py --thr 0.3 --video renders/remy-binance-heist.mp4`: 437 frame pairs, min diff 0.38, median 0.94, no 2 s window below 0.30.
+- [x] ASR re-run on the final mp4 audio (3 Dec, whisper small.en via hyperframes transcribe, md5 d11b37c0dfc9c1df89a6cfcc6f7b819c): the sentence transcribes as "restored backing for up to 90 percent of the stolen assets", matching the captions and script ("up to ninety percent"). The human listen is still required before upload.
 - [x] ASR on the final mp4 audio (whisper-small.en, local): both "hot wallet" sentences transcribe as "hot wallet". Word alignment against the narration gives a similarity of 0.912; the differences are digits written as numerals, spelled-out initialisms (E I P, F B I, U S D C) and spelling variants. "Binance" is transcribed as "By Nance" 8 times, which matches the common "bye-nance" pronunciation.
 
 ## Defects found and fixed in FEAT-004

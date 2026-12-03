@@ -1,6 +1,6 @@
 # CREDITS
 
-Final for `renders/remy-binance-heist.mp4` (438.13 s, 7:18). Facts current as of 2 December 2026, sources re-checked 3 December 2026 (see `REVIEW.md`).
+Final for `renders/remy-binance-heist.mp4` (438.06 s, 7:18). Facts current as of 2 December 2026, sources re-checked 3 December 2026 (see `REVIEW.md`).
 
 ## Visuals
 
@@ -23,7 +23,7 @@ No third-party images are used. `assets/MANIFEST.json` lists no licensed photos,
 | Narration | Kokoro-82M text to speech, voice `bm_george`, generated locally by `scripts/make_vo.py`. Synthetic voice, disclosed in the description | model Apache-2.0 |
 | Music bed | original, synthesized in numpy by `scripts/make_music.py` | original work |
 | Sound design | original, synthesized by `scripts/make_sfx.py` | original work |
-| Mix | `scripts/mix.py`, -15.0 LUFS integrated; final AAC -2.1 dBTP | |
+| Mix | `scripts/mix.py`, -15.0 LUFS integrated; final AAC -2.0 dBTP | |
 
 ## Information sources
 
