@@ -70,14 +70,21 @@ def master_chain(path_in, path_out):
 CACHE = ROOT / "assets" / "_raw" / "vo_cache"
 
 
+def lang_for(text):
+    """bm_george with en-us phonemes says "hot" as "heart" (found in the FEAT-004 ASR check).
+    Sentences with "hot wallet" use en-gb phonemes, which say it correctly."""
+    return "en-gb" if re.search(r"\bhot wallet\b", text) else "en-us"
+
+
 def synth_sentence(k, text, voice, speed):
     import hashlib
     CACHE.mkdir(parents=True, exist_ok=True)
-    key = hashlib.sha1(f"{voice}|{speed}|{fix(text)}".encode()).hexdigest()[:16]
+    lang = lang_for(text)
+    key = hashlib.sha1(f"{voice}|{speed}|{fix(text)}|{lang}".encode()).hexdigest()[:16]
     f = CACHE / f"{key}.npy"
     if f.exists():
         return np.load(f), SR
-    s, sr = k.create(fix(text), voice=voice, speed=speed, lang="en-us")
+    s, sr = k.create(fix(text), voice=voice, speed=speed, lang=lang)
     np.save(f, s)
     return s, sr
 

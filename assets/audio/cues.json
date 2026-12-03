@@ -13,8 +13,8 @@
    "why": "cold open: voice alone"
   },
   {
-   "t0": 149.61,
-   "t1": 156.54,
+   "t0": 149.74,
+   "t1": 156.04,
    "gain_db": -80,
    "targets": [
     "music",
@@ -24,8 +24,8 @@
    "why": "this should not have happened"
   },
   {
-   "t0": 288.66,
-   "t1": 291.09,
+   "t0": 290.74,
+   "t1": 292.84,
    "gain_db": -80,
    "targets": [
     "music",
@@ -35,8 +35,8 @@
    "why": "who did it"
   },
   {
-   "t0": 335.76,
-   "t1": 346.28,
+   "t0": 336.42,
+   "t1": 345.95,
    "gain_db": -80,
    "targets": [
     "music",
@@ -46,8 +46,8 @@
    "why": "frozen or intercepted"
   },
   {
-   "t0": 381.18,
-   "t1": 388.74,
+   "t0": 381.24,
+   "t1": 388.8,
    "gain_db": -80,
    "targets": [
     "music",
@@ -57,8 +57,8 @@
    "why": "authenticated is not authorized"
   },
   {
-   "t0": 421.78,
-   "t1": 428.78,
+   "t0": 421.86,
+   "t1": 428.92,
    "gain_db": -80,
    "targets": [
     "music",
