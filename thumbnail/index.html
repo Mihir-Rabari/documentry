@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-resolution="landscape">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <title>Thumbnail | The $6.3 Billion Binance Hack | Remy</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0E0E0F; }
+      #root { position: absolute; inset: 0; background: #0E0E0F; overflow: hidden; color: #E9E4D8; }
+      .clip { position: absolute; inset: 0; }
+      .corridor { position: absolute; left: 50%; top: 50%; border: 1px solid rgba(233, 228, 216, 0.07); transform: translate(-50%, -50%); }
+      .num { position: absolute; left: 150px; top: 250px; font-family: 'EB Garamond', serif; font-weight: 400; font-size: 470px; line-height: 1; letter-spacing: -0.01em; color: #E9E4D8; white-space: nowrap; }
+      .rule { position: absolute; left: 162px; top: 800px; width: 120px; height: 3px; background: #C8963E; }
+      .kicker { position: absolute; left: 162px; top: 836px; font-family: 'Inter', sans-serif; font-weight: 500; font-size: 52px; letter-spacing: 0.22em; color: #C8963E; text-transform: uppercase; white-space: nowrap; }
+      .vignette { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 70% at 40% 48%, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.72) 100%); }
+      .grain { position: absolute; inset: 0; opacity: 0.16; mix-blend-mode: overlay; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="thumb" data-start="0" data-duration="1" data-width="1920" data-height="1080">
+      <div id="scene" class="clip">
+        <div class="corridor" style="width:1500px;height:900px"></div>
+        <div class="corridor" style="width:1150px;height:690px"></div>
+        <div class="corridor" style="width:860px;height:516px"></div>
+        <div class="corridor" style="width:620px;height:372px"></div>
+        <div class="corridor" style="width:430px;height:258px"></div>
+        <div class="num">$6.3B</div>
+        <div class="rule"></div>
+        <div class="kicker">Most in about 20 minutes</div>
+        <div class="vignette"></div>
+        <svg class="grain" width="1920" height="1080" viewBox="0 0 1920 1080" aria-hidden="true">
+          <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
+          <rect width="1920" height="1080" filter="url(#n)" />
+        </svg>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["thumb"] = gsap.timeline({ paused: true });
+      window.__timelines["thumb"].to("#scene", { opacity: 1, duration: 1 }, 0);
+    </script>
+  </body>
+</html>
