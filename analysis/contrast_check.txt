@@ -1,0 +1,17 @@
+text     background                          no scrim  scrim 80%
+paper    pure white (sky/snow/paper scan)        1.08       9.61 OK
+paper    bright sky #CFE0F0                      1.24      10.62 OK
+paper    warm sand #E8D9B5                       1.29      10.85 OK
+paper    mid gray #808080                        3.65      14.01 OK
+paper    black                                  19.38      17.96 OK
+accent   pure white (sky/snow/paper scan)        2.19       4.75 OK
+accent   bright sky #CFE0F0                      1.62       5.26 OK
+accent   warm sand #E8D9B5                       1.57       5.37 OK
+accent   mid gray #808080                        1.80       6.93 OK
+accent   black                                   9.59       8.89 OK
+muted    pure white (sky/snow/paper scan)        2.12       4.90 OK
+muted    bright sky #CFE0F0                      1.58       5.42 OK
+muted    warm sand #E8D9B5                       1.52       5.53 OK
+muted    mid gray #808080                        1.86       7.15 OK
+muted    black                                   9.89       9.16 OK
+PASS

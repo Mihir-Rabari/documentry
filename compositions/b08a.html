@@ -1,0 +1,74 @@
+<template>
+<style>@font-face{font-family:'Poppins';font-weight:600;src:url('assets/fonts/Poppins-SemiBold.ttf')}
+@font-face{font-family:'Poppins';font-weight:500;src:url('assets/fonts/Poppins-Medium.ttf')}
+@font-face{font-family:'Inter';font-weight:100 900;src:url('assets/fonts/Inter-Variable.ttf')}
+@font-face{font-family:'Playfair Display';font-weight:400 900;src:url('assets/fonts/PlayfairDisplay-Variable.ttf')}
+#root{position:absolute;inset:0;background:#0C1016;overflow:hidden;font-family:'Inter',sans-serif;color:#F4F6F8}
+#root *{box-sizing:border-box}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0C1016}
+.shot.tr{background:transparent}
+.mw{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.mv,.mc{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.mc{object-fit:contain}
+.dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.abs{position:absolute}
+.c{position:absolute;left:0;width:1920px;text-align:center}
+.kick{font-family:'Poppins',sans-serif;font-weight:500;font-size:35px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
+.rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
+.src{position:absolute;left:154px;top:1004px;font-family:'Inter',sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;color:#A9B3BF}
+.lt{position:absolute;left:128px;top:586px;padding:20px 120px 18px 26px;background:linear-gradient(90deg,rgba(12,16,22,0.55) 0,rgba(12,16,22,0.55) 60%,rgba(12,16,22,0) 100%)}
+.ltr{display:block;width:72px;height:3px;background:#5CB6FF;transform-origin:0 50%;margin-bottom:14px}
+.ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:41px;line-height:1.1;color:#F4F6F8;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.ltl{font-family:'Inter',sans-serif;font-weight:400;font-size:26px;margin-top:6px;color:#A9B3BF;text-shadow:0 2px 12px rgba(12,16,22,0.65)}
+.serif{font-family:'Playfair Display',serif}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 59%,rgba(12,16,22,0.4) 66%,rgba(12,16,22,0.8) 72%,rgba(12,16,22,0.8) 100%)}
+.cp{position:absolute;left:154px;width:1612px;bottom:173px;text-align:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:54px;line-height:1.2;color:#F4F6F8;opacity:0;white-space:nowrap;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.cp.up{bottom:240px}
+.cp .kw{color:#5CB6FF;font-size:73px;line-height:1;font-weight:600}
+#vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.5) 100%)}
+#grain{position:absolute;left:0;top:0;width:2400px;height:1400px;background:url('assets/media/grain.png');background-size:256px 256px;opacity:.10;mix-blend-mode:overlay}
+.flash{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#F4F6F8;opacity:0}
+.leak{position:absolute;left:-200px;top:0;width:2300px;height:1080px;opacity:0;background:linear-gradient(100deg,rgba(92,182,255,0) 20%,rgba(92,182,255,0.55) 45%,rgba(244,246,248,0.35) 60%,rgba(244,246,248,0) 80%);mix-blend-mode:screen}
+
+.hl{position:relative;display:inline-block}.hl>b{position:relative;font-weight:inherit}
+.hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:#5CB6FF;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
+.card{position:absolute;background:#E3E8EE;color:#0C1016;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:#4A43C8;text-transform:uppercase}
+.card .sr{font-family:'Inter',sans-serif;font-size:20px;color:rgba(12,16,22,0.62)}
+.qw{display:inline-block;opacity:0}
+.dot{position:absolute;border-radius:50%;background:#F4F6F8}
+.col{position:absolute;transform-origin:50% 100%}
+</style>
+<div id="root" data-composition-id="b08a" data-width="1920" data-height="1080" data-start="0" data-duration="6.372">
+<div class="mw" id="mw-S052" style="transform-origin:50% 50%"><video class="mv clip" id="mv-S052" src="assets/media/V08.mp4" muted playsinline data-start="0" data-duration="1.612" data-media-start="1" data-hf-media-start-basis="local" data-track-index="0"></video></div><div id="S052" class="clip shot tr" data-start="0" data-duration="1.612" data-track-index="1"></div>
+<div class="mw" id="mw-S053" style="transform-origin:50% 50%"><video class="mv clip" id="mv-S053" src="assets/media/V09.mp4" muted playsinline data-start="1.612" data-duration="1.2" data-media-start="4" data-hf-media-start-basis="local" data-track-index="0"></video></div><div id="S053" class="clip shot tr" data-start="1.612" data-duration="1.2" data-track-index="1"></div>
+<div id="S054" class="clip shot" data-start="2.812" data-duration="3.56" data-track-index="1"><div class="mw" id="mw-S054" style="transform-origin:50% 60%"><img class="mv" src="assets/media/P22.jpg" alt="" style="object-position:50% 60%"></div><div class="dim" style="background:rgba(12,16,22,0.7)"></div><div class="abs ew" style="left:0;top:0;width:1920px;height:1080px;transform-origin:50% 50%"><div class="c num en" style="top:300px;font-size:150px;letter-spacing:.32em;padding-left:.32em">REMY</div><i class="rule er" style="left:890px;top:490px;width:140px"></i><div class="c eh" style="top:520px;font-family:Poppins,sans-serif;font-weight:500;font-size:48px;color:#5CB6FF">@RemyBriefs</div><div class="c el" style="top:595px;font-family:Inter,sans-serif;font-size:30px;letter-spacing:.06em;color:#A9B3BF">Startup stories, fast</div></div></div>
+</div>
+<script>
+
+const tl=gsap.timeline({paused:true});
+const P=s=>{const o={};(s||'').split(';').forEach(p=>{if(!p)return;const i=p.indexOf(':');const k=p.slice(0,i).trim();const v=p.slice(i+1).trim();o[k]=/^-?\d*\.?\d+$/.test(v)?parseFloat(v):v;});return o;};
+const seen=new WeakMap();
+const T=sel=>typeof sel==='string'?gsap.utils.toArray(sel):sel;
+function ft(sel,t,d,a,b,ease,ex){const f=P(a),o=P(b),e=P(ex);const els=T(sel);els.forEach(el=>{let m=seen.get(el);if(!m){m=new Set();seen.set(el,m);}const nf={};Object.keys(f).forEach(k=>{if(!m.has(k)){m.add(k);nf[k]=f[k];}});if(Object.keys(nf).length)tl.set(el,nf,0);});
+  return tl.fromTo(els,f,Object.assign({duration:d,ease:ease||'power3.out',immediateRender:false},o,e),t);}
+const fm={i:v=>String(Math.round(v)),c:v=>Math.round(v).toLocaleString('en-US')};
+function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
+  tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
+
+/* S052 */
+ft('#mw-S052',0,1.612,'scale:1;x:0','scale:1.06;x:0','none','');
+/* S053 */
+ft('#mw-S053',1.612,1.2,'scale:1;x:0','scale:1.06;x:0','none','');
+/* S054 */
+ft('#S054 .mw',2.812,3.56,'scale:1.06;x:0','scale:1.15;x:0','none','');
+ft('#S054 .ew',2.812,3.56,'scale:1','scale:1.08','none','');
+ft('#S054 .en',3.162,0.6,'opacity:0;y:20','opacity:1;y:0','power3.out','');
+ft('#S054 .er',3.512,0.5,'scaleX:0','scaleX:1','power3.out','');
+ft('#S054 .eh',3.712,0.4,'opacity:0;y:12','opacity:1;y:0','power3.out','');
+ft('#S054 .el',3.912,0.4,'opacity:0','opacity:1','power2.out','');
+ft('#S054',2.812,0.35,'opacity:0','opacity:1','power2.out','');
+window.__timelines["b08a"]=tl;
+</script>
+</template>

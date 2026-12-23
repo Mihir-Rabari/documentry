@@ -1,0 +1,4 @@
+asset           R      G      B     R-B     hue     band%
+P25          79.7   84.9   88.2    -8.5     174       0.6
+P07          99.4  104.7  108.8    -9.4     207       0.1
+SUMMARY n=2 meanRB=-9.0 minRB=-9.4 maxRB=-8.5 meanBand%=0.4 maxBand%=0.6

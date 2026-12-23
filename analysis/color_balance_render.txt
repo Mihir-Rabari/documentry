@@ -1,0 +1,4 @@
+Colour balance of rendered frames, 1 frame per second (92 frames, 480x270), pooled pixels.
+band = share of saturated (sat>0.25) pixels with hue 20..70 deg (yellow/orange/brass)
+v2 (before)   n=92 meanR=59.3 G=55.3 B=49.7  mean R-B=+9.7  mean hue=34 deg  warm-band share=40.87%  worst frame band=97.6%  worst frame R-B=+34.2
+v3 (after)    n=92 meanR=48.1 G=53.1 B=59.0  mean R-B=-10.9  mean hue=210 deg  warm-band share=0.39%  worst frame band=5.7%  worst frame R-B=-3.2
