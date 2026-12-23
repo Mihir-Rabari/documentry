@@ -128,7 +128,7 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "P17",
+    "bg": "P18",
     "ss": "0",
     "dir": "in",
     "fx": "50.0",
@@ -138,7 +138,7 @@
     "lead": "S006"
    },
    "id": "S007",
-   "tr": "zoom",
+   "tr": "whip",
    "cls": "M"
   },
   {
@@ -151,7 +151,7 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "P17",
+    "bg": "P19",
     "ss": "0",
     "dir": "l",
     "fx": "64.0",
@@ -161,14 +161,14 @@
     "lead": "S006"
    },
    "id": "S008",
-   "tr": "hard",
+   "tr": "glitch",
    "cls": "M"
   },
   {
    "beat": 2,
    "t0": 7.2667,
-   "t1": 7.9333,
-   "dur": 0.667,
+   "t1": 8.8333,
+   "dur": 1.567,
    "word": "It",
    "parent": "S006",
    "burst": false,
@@ -178,47 +178,27 @@
     "ss": "1"
    },
    "id": "S009",
-   "tr": "dissolve",
+   "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 2,
-   "t0": 7.9333,
-   "t1": 8.8,
-   "dur": 0.867,
+   "t0": 8.8333,
+   "t1": 9.3667,
+   "dur": 0.533,
    "word": "It",
    "parent": "S006",
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V03",
+    "clip": "V14",
     "ss": "3.60",
     "zoom": "0.12",
     "dir": "out",
     "fx": "62.0"
    },
    "id": "S010",
-   "tr": "hard",
-   "cls": "M"
-  },
-  {
-   "beat": 2,
-   "t0": 8.8,
-   "t1": 9.3667,
-   "dur": 0.567,
-   "word": "It",
-   "parent": "S006",
-   "burst": false,
-   "recipe": "footage",
-   "args": {
-    "clip": "V03",
-    "ss": "5.30",
-    "zoom": "0",
-    "dir": "in",
-    "fx": "42.0"
-   },
-   "id": "S011",
-   "tr": "hard",
+   "tr": "dissolve",
    "cls": "M"
   },
   {
@@ -234,7 +214,7 @@
     "clip": "V13",
     "ss": "2"
    },
-   "id": "S012",
+   "id": "S011",
    "tr": "hard",
    "cls": "M"
   },
@@ -255,8 +235,8 @@
     "name": "Kevin Systrom",
     "role": "Co-founder"
    },
-   "id": "S013",
-   "tr": "dip",
+   "id": "S012",
+   "tr": "glitch",
    "cls": "L"
   },
   {
@@ -276,8 +256,8 @@
     "name": "Mike Krieger",
     "role": "Co-founder"
    },
-   "id": "S014",
-   "tr": "dissolve",
+   "id": "S013",
+   "tr": "glitch",
    "cls": "L"
   },
   {
@@ -294,15 +274,15 @@
     "hi": "Foursquare",
     "theme": "paper"
    },
-   "id": "S015",
+   "id": "S014",
    "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 2,
    "t0": 14.8667,
-   "t1": 15.6,
-   "dur": 0.733,
+   "t1": 15.4,
+   "dur": 0.533,
    "word": "So",
    "parent": "S011",
    "burst": false,
@@ -311,28 +291,28 @@
     "clip": "V04",
     "ss": "3"
    },
-   "id": "S016",
-   "tr": "dissolve",
+   "id": "S015",
+   "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 2,
-   "t0": 15.6,
+   "t0": 15.4,
    "t1": 16.2,
-   "dur": 0.6,
+   "dur": 0.8,
    "word": "So",
    "parent": "S011",
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V04",
+    "clip": "V03",
     "ss": "5.60",
     "zoom": "0.12",
     "dir": "out",
     "fx": "62.0"
    },
-   "id": "S017",
-   "tr": "zoom",
+   "id": "S016",
+   "tr": "dissolve",
    "cls": "M"
   },
   {
@@ -348,15 +328,15 @@
     "img": "P14",
     "dir": "r"
    },
-   "id": "S018",
-   "tr": "hard",
+   "id": "S017",
+   "tr": "dip",
    "cls": "L"
   },
   {
    "beat": 2,
    "t0": 16.9333,
-   "t1": 17.8667,
-   "dur": 0.933,
+   "t1": 17.7,
+   "dur": 0.767,
    "word": "and",
    "parent": "S013",
    "burst": false,
@@ -367,38 +347,38 @@
     "b": "INSTAGRAM"
    },
    "span_t1": 18.5333,
-   "id": "S019",
-   "tr": "dip",
+   "id": "S018",
+   "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 2,
-   "t0": 17.8667,
+   "t0": 17.7,
    "t1": 18.5333,
-   "dur": 0.667,
+   "dur": 0.833,
    "word": "and",
    "parent": "S013",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "P13",
+    "bg": "P14",
     "ss": "0",
     "dir": "in",
     "fx": "50.0",
     "fy": "40.0",
     "zoom": "0.14",
     "dim": "0.6",
-    "lead": "S019"
+    "lead": "S018"
    },
-   "id": "S020",
-   "tr": "whip",
+   "id": "S019",
+   "tr": "zoom",
    "cls": "L"
   },
   {
    "beat": 2,
    "t0": 18.5333,
-   "t1": 19.8333,
-   "dur": 1.3,
+   "t1": 19.3333,
+   "dur": 0.8,
    "word": "They",
    "parent": "S014",
    "burst": false,
@@ -407,8 +387,28 @@
     "clip": "V11",
     "ss": "4"
    },
-   "id": "S021",
+   "id": "S020",
    "tr": "hard",
+   "cls": "L"
+  },
+  {
+   "beat": 2,
+   "t0": 19.3333,
+   "t1": 19.8333,
+   "dur": 0.5,
+   "word": "They",
+   "parent": "S014",
+   "burst": false,
+   "recipe": "footage",
+   "args": {
+    "clip": "V02",
+    "ss": "6.60",
+    "zoom": "0.12",
+    "dir": "out",
+    "fx": "62.0"
+   },
+   "id": "S021",
+   "tr": "dip",
    "cls": "L"
   },
   {
@@ -430,7 +430,7 @@
     "fmt": "c"
    },
    "id": "S022",
-   "tr": "dissolve",
+   "tr": "whip",
    "cls": "G"
   },
   {
@@ -457,14 +457,14 @@
   {
    "beat": 3,
    "t0": 22.2333,
-   "t1": 23.6667,
-   "dur": 1.433,
+   "t1": 22.7667,
+   "dur": 0.533,
    "word": "It",
    "parent": "S016",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V14",
+    "bg": "V17",
     "ss": "2.60",
     "dir": "out",
     "fx": "62.0",
@@ -479,9 +479,32 @@
   },
   {
    "beat": 3,
+   "t0": 22.7667,
+   "t1": 23.6667,
+   "dur": 0.9,
+   "word": "It",
+   "parent": "S016",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "V05",
+    "ss": "4.30",
+    "dir": "in",
+    "fx": "42.0",
+    "fy": "50",
+    "zoom": "0",
+    "dim": "0.55",
+    "lead": "S023"
+   },
+   "id": "S025",
+   "tr": "glitch",
+   "cls": "M"
+  },
+  {
+   "beat": 3,
    "t0": 23.6667,
-   "t1": 24.8,
-   "dur": 1.133,
+   "t1": 24.4333,
+   "dur": 0.767,
    "word": "One",
    "parent": "S017",
    "burst": false,
@@ -495,15 +518,15 @@
     "fmt": "i"
    },
    "span_t1": 25.6667,
-   "id": "S025",
+   "id": "S026",
    "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 3,
-   "t0": 24.8,
-   "t1": 25.6667,
-   "dur": 0.867,
+   "t0": 24.4333,
+   "t1": 25.0667,
+   "dur": 0.633,
    "word": "One",
    "parent": "S017",
    "burst": false,
@@ -516,17 +539,40 @@
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.5",
-    "lead": "S025"
+    "lead": "S026"
    },
-   "id": "S026",
-   "tr": "glitch",
+   "id": "S027",
+   "tr": "whip",
+   "cls": "M"
+  },
+  {
+   "beat": 3,
+   "t0": 25.0667,
+   "t1": 25.6667,
+   "dur": 0.6,
+   "word": "One",
+   "parent": "S017",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "V16",
+    "ss": "4.30",
+    "dir": "in",
+    "fx": "42.0",
+    "fy": "50",
+    "zoom": "0",
+    "dim": "0.5",
+    "lead": "S026"
+   },
+   "id": "S028",
+   "tr": "dip",
    "cls": "M"
   },
   {
    "beat": 3,
    "t0": 25.6667,
-   "t1": 26.2667,
-   "dur": 0.6,
+   "t1": 26.2333,
+   "dur": 0.567,
    "word": "Ten",
    "parent": "S018",
    "burst": false,
@@ -540,38 +586,38 @@
     "fmt": "i"
    },
    "span_t1": 26.8667,
-   "id": "S027",
+   "id": "S029",
    "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 3,
-   "t0": 26.2667,
+   "t0": 26.2333,
    "t1": 26.8667,
-   "dur": 0.6,
+   "dur": 0.633,
    "word": "Ten",
    "parent": "S018",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "P28",
+    "bg": "P29",
     "ss": "0",
     "dir": "in",
     "fx": "50.0",
     "fy": "40.0",
     "zoom": "0.14",
     "dim": "0.5",
-    "lead": "S027"
+    "lead": "S029"
    },
-   "id": "S028",
+   "id": "S030",
    "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 3,
    "t0": 26.8667,
-   "t1": 27.4667,
-   "dur": 0.6,
+   "t1": 27.5,
+   "dur": 0.633,
    "word": "And",
    "parent": "S019",
    "burst": false,
@@ -580,29 +626,29 @@
     "img": "P29",
     "dir": "l"
    },
-   "id": "S029",
-   "tr": "whip",
+   "id": "S031",
+   "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 3,
-   "t0": 27.4667,
+   "t0": 27.5,
    "t1": 28.1,
-   "dur": 0.633,
+   "dur": 0.6,
    "word": "And",
    "parent": "S019",
    "burst": false,
    "recipe": "photo",
    "args": {
-    "img": "P29",
+    "img": "P15",
     "dir": "in",
     "zoom": "0.14",
     "fx": "50.0",
     "fy": "40.0"
    },
-   "id": "S030",
-   "tr": "glitch",
-   "cls": "M"
+   "id": "S032",
+   "tr": "dissolve",
+   "cls": "L"
   },
   {
    "beat": 3,
@@ -618,15 +664,15 @@
     "label": "EMPLOYEES, APRIL 2012",
     "src": "Count per Business Insider"
    },
-   "id": "S031",
+   "id": "S033",
    "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 4,
    "t0": 29.7333,
-   "t1": 30.4,
-   "dur": 0.667,
+   "t1": 30.3667,
+   "dur": 0.633,
    "word": "Days",
    "parent": "S021",
    "burst": false,
@@ -639,30 +685,30 @@
     "sty": "defocus"
    },
    "span_t1": 31.0333,
-   "id": "S032",
-   "tr": "zoom",
+   "id": "S034",
+   "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 4,
-   "t0": 30.4,
+   "t0": 30.3667,
    "t1": 31.0333,
-   "dur": 0.633,
+   "dur": 0.667,
    "word": "Days",
    "parent": "S021",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V05",
+    "bg": "V15",
     "ss": "4.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.45",
-    "lead": "S032"
+    "lead": "S034"
    },
-   "id": "S033",
+   "id": "S035",
    "tr": "hard",
    "cls": "M"
   },
@@ -680,7 +726,7 @@
     "label": "VALUATION, $ MILLIONS",
     "src": "Source: TechCrunch"
    },
-   "id": "S034",
+   "id": "S036",
    "tr": "hard",
    "cls": "G"
   },
@@ -702,7 +748,7 @@
     "fmt": "i"
    },
    "span_t1": 35.3667,
-   "id": "S035",
+   "id": "S037",
    "tr": "hard",
    "cls": "G"
   },
@@ -716,16 +762,16 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "P08",
+    "bg": "P09",
     "ss": "0",
     "dir": "in",
     "fx": "50.0",
     "fy": "40.0",
     "zoom": "0.14",
     "dim": "0.5",
-    "lead": "S035"
+    "lead": "S037"
    },
-   "id": "S036",
+   "id": "S038",
    "tr": "hard",
    "cls": "L"
   },
@@ -746,15 +792,15 @@
     "tag": "APRIL 9, 2012",
     "src": "Recreated headline, our own type"
    },
-   "id": "S037",
-   "tr": "dissolve",
+   "id": "S039",
+   "tr": "zoom",
    "cls": "G"
   },
   {
    "beat": 4,
    "t0": 36.7333,
-   "t1": 37.3333,
-   "dur": 0.6,
+   "t1": 38.0,
+   "dur": 1.267,
    "word": "in",
    "parent": "S025",
    "burst": false,
@@ -763,28 +809,8 @@
     "clip": "V12",
     "ss": "5"
    },
-   "id": "S038",
+   "id": "S040",
    "tr": "hard",
-   "cls": "L"
-  },
-  {
-   "beat": 4,
-   "t0": 37.3333,
-   "t1": 38.0,
-   "dur": 0.667,
-   "word": "in",
-   "parent": "S025",
-   "burst": false,
-   "recipe": "footage",
-   "args": {
-    "clip": "V12",
-    "ss": "7.60",
-    "zoom": "0.12",
-    "dir": "out",
-    "fx": "62.0"
-   },
-   "id": "S039",
-   "tr": "zoom",
    "cls": "L"
   },
   {
@@ -797,21 +823,21 @@
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V12",
-    "ss": "9.30",
-    "zoom": "0",
-    "dir": "in",
-    "fx": "42.0"
+    "clip": "V11",
+    "ss": "7.60",
+    "zoom": "0.12",
+    "dir": "out",
+    "fx": "62.0"
    },
-   "id": "S040",
-   "tr": "hard",
+   "id": "S041",
+   "tr": "dissolve",
    "cls": "L"
   },
   {
    "beat": 4,
    "t0": 38.5667,
-   "t1": 39.2,
-   "dur": 0.633,
+   "t1": 39.1333,
+   "dur": 0.567,
    "word": "Instagram",
    "parent": "S026",
    "burst": false,
@@ -825,31 +851,31 @@
     "fmt": "i"
    },
    "span_t1": 40.6667,
-   "id": "S041",
-   "tr": "dissolve",
+   "id": "S042",
+   "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 4,
-   "t0": 39.2,
+   "t0": 39.1333,
    "t1": 39.9,
-   "dur": 0.7,
+   "dur": 0.767,
    "word": "Instagram",
    "parent": "S026",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V15",
+    "bg": "V04",
     "ss": "2.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.5",
-    "lead": "S041"
+    "lead": "S042"
    },
-   "id": "S042",
-   "tr": "hard",
+   "id": "S043",
+   "tr": "dissolve",
    "cls": "M"
   },
   {
@@ -862,17 +888,17 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V15",
+    "bg": "V03",
     "ss": "4.30",
     "dir": "in",
     "fx": "42.0",
     "fy": "50",
     "zoom": "0",
     "dim": "0.5",
-    "lead": "S041"
+    "lead": "S042"
    },
-   "id": "S043",
-   "tr": "dissolve",
+   "id": "S044",
+   "tr": "hard",
    "cls": "M"
   },
   {
@@ -888,7 +914,7 @@
     "img": "P11",
     "dir": "out"
    },
-   "id": "S044",
+   "id": "S045",
    "tr": "hard",
    "cls": "L"
   },
@@ -907,15 +933,15 @@
     "fx": "45",
     "imgs": "P09,P06,P08,P10,P07,P11"
    },
-   "id": "S045",
+   "id": "S046",
    "tr": "whip",
    "cls": "L"
   },
   {
    "beat": 4,
    "t0": 41.8333,
-   "t1": 42.1333,
-   "dur": 0.3,
+   "t1": 42.1667,
+   "dur": 0.333,
    "word": "nearly",
    "parent": "S028",
    "burst": true,
@@ -928,15 +954,15 @@
     "zoom": "0.14",
     "fy": "40.0"
    },
-   "id": "S046",
+   "id": "S047",
    "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 4,
-   "t0": 42.1333,
-   "t1": 42.7333,
-   "dur": 0.6,
+   "t0": 42.1667,
+   "t1": 42.6667,
+   "dur": 0.5,
    "word": "nearly",
    "parent": "S028",
    "burst": true,
@@ -949,15 +975,15 @@
     "zoom": "0.04",
     "fy": "50.0"
    },
-   "id": "S047",
+   "id": "S048",
    "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 4,
-   "t0": 42.7333,
+   "t0": 42.6667,
    "t1": 43.4333,
-   "dur": 0.7,
+   "dur": 0.767,
    "word": "nearly",
    "parent": "S028",
    "burst": true,
@@ -970,15 +996,15 @@
     "zoom": "0.2",
     "fy": "40.0"
    },
-   "id": "S048",
+   "id": "S049",
    "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 4,
    "t0": 43.4333,
-   "t1": 44.6,
-   "dur": 1.167,
+   "t1": 44.0,
+   "dur": 0.567,
    "word": "was",
    "parent": "S029",
    "burst": false,
@@ -994,9 +1020,32 @@
     "fmt": "i"
    },
    "span_t1": 45.3667,
-   "id": "S049",
+   "id": "S050",
    "tr": "hard",
    "cls": "G"
+  },
+  {
+   "beat": 4,
+   "t0": 44.0,
+   "t1": 44.6,
+   "dur": 0.6,
+   "word": "was",
+   "parent": "S029",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "P07",
+    "ss": "0",
+    "dir": "in",
+    "fx": "50.0",
+    "fy": "40.0",
+    "zoom": "0.14",
+    "dim": "0.5",
+    "lead": "S050"
+   },
+   "id": "S051",
+   "tr": "whip",
+   "cls": "L"
   },
   {
    "beat": 4,
@@ -1008,17 +1057,17 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "P06",
+    "bg": "P08",
     "ss": "0",
-    "dir": "in",
-    "fx": "50.0",
-    "fy": "40.0",
-    "zoom": "0.14",
+    "dir": "l",
+    "fx": "64.0",
+    "fy": "50.0",
+    "zoom": "0.04",
     "dim": "0.5",
-    "lead": "S049"
+    "lead": "S050"
    },
-   "id": "S050",
-   "tr": "hard",
+   "id": "S052",
+   "tr": "dissolve",
    "cls": "L"
   },
   {
@@ -1037,8 +1086,8 @@
     "name": "Mark Zuckerberg",
     "role": "Facebook CEO, April 2012"
    },
-   "id": "S051",
-   "tr": "whip",
+   "id": "S053",
+   "tr": "hard",
    "cls": "L"
   },
   {
@@ -1055,7 +1104,7 @@
     "text": "we don't plan on doing many more of these,",
     "tag": "ZUCKERBERG, APRIL 9, 2012"
    },
-   "id": "S052",
+   "id": "S054",
    "tr": "hard",
    "cls": "G"
   },
@@ -1074,8 +1123,8 @@
     "b": "AT ALL.",
     "tag": "ZUCKERBERG, APRIL 9, 2012"
    },
-   "id": "S053",
-   "tr": "dissolve",
+   "id": "S055",
+   "tr": "zoom",
    "cls": "G"
   },
   {
@@ -1092,15 +1141,15 @@
     "hi": "moved",
     "theme": "alert"
    },
-   "id": "S054",
+   "id": "S056",
    "tr": "flash",
    "cls": "G"
   },
   {
    "beat": 6,
    "t0": 51.1333,
-   "t1": 52.1667,
-   "dur": 1.033,
+   "t1": 51.8333,
+   "dur": 0.7,
    "word": "Part",
    "parent": "S034",
    "burst": false,
@@ -1113,31 +1162,54 @@
     "sty": "defocus"
    },
    "span_t1": 53.3333,
-   "id": "S055",
+   "id": "S057",
    "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 6,
-   "t0": 52.1667,
-   "t1": 53.3333,
-   "dur": 1.167,
+   "t0": 51.8333,
+   "t1": 52.3,
+   "dur": 0.467,
    "word": "Part",
    "parent": "S034",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V18",
+    "bg": "V19",
     "ss": "4.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.45",
-    "lead": "S055"
+    "lead": "S057"
    },
-   "id": "S056",
+   "id": "S058",
    "tr": "hard",
+   "cls": "M"
+  },
+  {
+   "beat": 6,
+   "t0": 52.3,
+   "t1": 53.3333,
+   "dur": 1.033,
+   "word": "Part",
+   "parent": "S034",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "V07",
+    "ss": "6.30",
+    "dir": "in",
+    "fx": "42.0",
+    "fy": "50",
+    "zoom": "0",
+    "dim": "0.45",
+    "lead": "S057"
+   },
+   "id": "S059",
+   "tr": "dissolve",
    "cls": "M"
   },
   {
@@ -1153,8 +1225,8 @@
     "clip": "V19",
     "ss": "3"
    },
-   "id": "S057",
-   "tr": "dissolve",
+   "id": "S060",
+   "tr": "hard",
    "cls": "M"
   },
   {
@@ -1167,14 +1239,14 @@
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V19",
+    "clip": "V07",
     "ss": "5.60",
     "zoom": "0.12",
     "dir": "out",
     "fx": "62.0"
    },
-   "id": "S058",
-   "tr": "hard",
+   "id": "S061",
+   "tr": "dissolve",
    "cls": "M"
   },
   {
@@ -1190,7 +1262,7 @@
     "img": "P18",
     "dir": "in"
    },
-   "id": "S059",
+   "id": "S062",
    "tr": "hard",
    "cls": "M"
   },
@@ -1204,21 +1276,21 @@
    "burst": false,
    "recipe": "photo",
    "args": {
-    "img": "P18",
+    "img": "P19",
     "dir": "in",
     "zoom": "0.14",
     "fx": "50.0",
     "fy": "40.0"
    },
-   "id": "S060",
-   "tr": "dissolve",
+   "id": "S063",
+   "tr": "flash",
    "cls": "M"
   },
   {
    "beat": 6,
    "t0": 56.0667,
-   "t1": 57.2333,
-   "dur": 1.167,
+   "t1": 57.2667,
+   "dur": 1.2,
    "word": "Facebook's",
    "parent": "S037",
    "burst": false,
@@ -1232,31 +1304,31 @@
     "src": "Facebook annual report, paraphrased"
    },
    "span_t1": 58.3333,
-   "id": "S061",
-   "tr": "hard",
+   "id": "S064",
+   "tr": "flash",
    "cls": "G"
   },
   {
    "beat": 6,
-   "t0": 57.2333,
+   "t0": 57.2667,
    "t1": 58.3333,
-   "dur": 1.1,
+   "dur": 1.067,
    "word": "Facebook's",
    "parent": "S037",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V20",
+    "bg": "V13",
     "ss": "2.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.66",
-    "lead": "S061"
+    "lead": "S064"
    },
-   "id": "S062",
-   "tr": "whip",
+   "id": "S065",
+   "tr": "hard",
    "cls": "M"
   },
   {
@@ -1278,8 +1350,8 @@
     "fmt": "i"
    },
    "span_t1": 60.4333,
-   "id": "S063",
-   "tr": "dissolve",
+   "id": "S066",
+   "tr": "hard",
    "cls": "G"
   },
   {
@@ -1292,24 +1364,24 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V07",
+    "bg": "V20",
     "ss": "2.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.5",
-    "lead": "S063"
+    "lead": "S066"
    },
-   "id": "S064",
-   "tr": "hard",
+   "id": "S067",
+   "tr": "dissolve",
    "cls": "M"
   },
   {
    "beat": 6,
    "t0": 60.4333,
-   "t1": 62.3,
-   "dur": 1.867,
+   "t1": 61.3667,
+   "dur": 0.933,
    "word": "Separately,",
    "parent": "S039",
    "burst": false,
@@ -1324,31 +1396,54 @@
     "fmt": "i"
    },
    "span_t1": 62.9333,
-   "id": "S065",
-   "tr": "dissolve",
+   "id": "S068",
+   "tr": "flash",
    "cls": "G"
   },
   {
    "beat": 6,
-   "t0": 62.3,
-   "t1": 62.9333,
-   "dur": 0.633,
+   "t0": 61.3667,
+   "t1": 62.2667,
+   "dur": 0.9,
    "word": "Separately,",
    "parent": "S039",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V06",
-    "ss": "0.70",
+    "bg": "V18",
+    "ss": "2.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.5",
-    "lead": "S065"
+    "lead": "S068"
    },
-   "id": "S066",
-   "tr": "whip",
+   "id": "S069",
+   "tr": "hard",
+   "cls": "M"
+  },
+  {
+   "beat": 6,
+   "t0": 62.2667,
+   "t1": 62.9333,
+   "dur": 0.667,
+   "word": "Separately,",
+   "parent": "S039",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "V19",
+    "ss": "4.30",
+    "dir": "in",
+    "fx": "42.0",
+    "fy": "50",
+    "zoom": "0",
+    "dim": "0.5",
+    "lead": "S068"
+   },
+   "id": "S070",
+   "tr": "hard",
    "cls": "M"
   },
   {
@@ -1365,15 +1460,15 @@
     "dir": "r",
     "fx": "50"
    },
-   "id": "S067",
+   "id": "S071",
    "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 6,
    "t0": 64.4333,
-   "t1": 65.1333,
-   "dur": 0.7,
+   "t1": 65.0667,
+   "dur": 0.633,
    "word": "for",
    "parent": "S041",
    "burst": false,
@@ -1382,55 +1477,95 @@
     "img": "P24",
     "dir": "in"
    },
-   "id": "S068",
-   "tr": "dissolve",
-   "cls": "M"
-  },
-  {
-   "beat": 6,
-   "t0": 65.1333,
-   "t1": 66.5333,
-   "dur": 1.4,
-   "word": "for",
-   "parent": "S041",
-   "burst": false,
-   "recipe": "photo",
-   "args": {
-    "img": "P24",
-    "dir": "in",
-    "zoom": "0.14",
-    "fx": "50.0",
-    "fy": "40.0"
-   },
-   "id": "S069",
-   "tr": "dip",
-   "cls": "M"
-  },
-  {
-   "beat": 6,
-   "t0": 66.5333,
-   "t1": 67.6333,
-   "dur": 1.1,
-   "word": "for",
-   "parent": "S041",
-   "burst": false,
-   "recipe": "photo",
-   "args": {
-    "img": "P24",
-    "dir": "l",
-    "zoom": "0.04",
-    "fx": "64.0",
-    "fy": "50.0"
-   },
-   "id": "S070",
+   "id": "S072",
    "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 6,
+   "t0": 65.0667,
+   "t1": 65.8,
+   "dur": 0.733,
+   "word": "for",
+   "parent": "S041",
+   "burst": false,
+   "recipe": "photo",
+   "args": {
+    "img": "P22",
+    "dir": "in",
+    "zoom": "0.14",
+    "fx": "50.0",
+    "fy": "40.0"
+   },
+   "id": "S073",
+   "tr": "hard",
+   "cls": "M"
+  },
+  {
+   "beat": 6,
+   "t0": 65.8,
+   "t1": 66.5333,
+   "dur": 0.733,
+   "word": "for",
+   "parent": "S041",
+   "burst": false,
+   "recipe": "photo",
+   "args": {
+    "img": "P20",
+    "dir": "l",
+    "zoom": "0.04",
+    "fx": "64.0",
+    "fy": "50.0"
+   },
+   "id": "S074",
+   "tr": "hard",
+   "cls": "M"
+  },
+  {
+   "beat": 6,
+   "t0": 66.5333,
+   "t1": 67.0,
+   "dur": 0.467,
+   "word": "for",
+   "parent": "S041",
+   "burst": false,
+   "recipe": "photo",
+   "args": {
+    "img": "V08",
+    "dir": "out",
+    "ss": "6.00",
+    "zoom": "0.12",
+    "fx": "62.0"
+   },
+   "id": "S075",
+   "tr": "zoom",
+   "cls": "L"
+  },
+  {
+   "beat": 6,
+   "t0": 67.0,
+   "t1": 67.6333,
+   "dur": 0.633,
+   "word": "for",
+   "parent": "S041",
+   "burst": false,
+   "recipe": "photo",
+   "args": {
+    "img": "V09",
+    "dir": "in",
+    "ss": "7.70",
+    "zoom": "0",
+    "fx": "42.0"
+   },
+   "id": "S076",
+   "tr": "hard",
+   "cls": "L"
+  },
+  {
+   "beat": 6,
    "t0": 67.6333,
-   "t1": 68.4,
-   "dur": 0.767,
+   "t1": 68.1333,
+   "dur": 0.5,
    "word": "The",
    "parent": "S042",
    "burst": false,
@@ -1439,55 +1574,95 @@
     "clip": "V12",
     "ss": "1"
    },
-   "id": "S071",
-   "tr": "flash",
+   "id": "S077",
+   "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 6,
-   "t0": 68.4,
-   "t1": 69.7667,
-   "dur": 1.367,
+   "t0": 68.1333,
+   "t1": 68.6,
+   "dur": 0.467,
    "word": "The",
    "parent": "S042",
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V12",
+    "clip": "V11",
     "ss": "3.60",
     "zoom": "0.12",
     "dir": "out",
     "fx": "62.0"
    },
-   "id": "S072",
-   "tr": "glitch",
+   "id": "S078",
+   "tr": "whip",
    "cls": "L"
   },
   {
    "beat": 6,
-   "t0": 69.7667,
-   "t1": 70.4,
+   "t0": 68.6,
+   "t1": 69.1667,
+   "dur": 0.567,
+   "word": "The",
+   "parent": "S042",
+   "burst": false,
+   "recipe": "footage",
+   "args": {
+    "clip": "V02",
+    "ss": "5.30",
+    "zoom": "0",
+    "dir": "in",
+    "fx": "42.0"
+   },
+   "id": "S079",
+   "tr": "zoom",
+   "cls": "L"
+  },
+  {
+   "beat": 6,
+   "t0": 69.1667,
+   "t1": 69.8,
    "dur": 0.633,
    "word": "The",
    "parent": "S042",
    "burst": false,
    "recipe": "footage",
    "args": {
+    "clip": "V01",
+    "ss": "7.00",
+    "zoom": "0.12",
+    "dir": "out",
+    "fx": "62.0"
+   },
+   "id": "S080",
+   "tr": "hard",
+   "cls": "L"
+  },
+  {
+   "beat": 6,
+   "t0": 69.8,
+   "t1": 70.4,
+   "dur": 0.6,
+   "word": "The",
+   "parent": "S042",
+   "burst": false,
+   "recipe": "footage",
+   "args": {
     "clip": "V12",
-    "ss": "5.30",
+    "ss": "8.70",
     "zoom": "0",
     "dir": "in",
     "fx": "42.0"
    },
-   "id": "S073",
-   "tr": "hard",
+   "id": "S081",
+   "tr": "glitch",
    "cls": "L"
   },
   {
    "beat": 7,
    "t0": 70.4,
-   "t1": 71.5,
-   "dur": 1.1,
+   "t1": 70.9,
+   "dur": 0.5,
    "word": "Two",
    "parent": "S043",
    "burst": false,
@@ -1499,9 +1674,33 @@
     "year": "2014",
     "kicker": "WHATSAPP DEAL ANNOUNCED"
    },
-   "id": "S074",
+   "span_t1": 71.5,
+   "id": "S082",
    "tr": "flash",
    "cls": "G"
+  },
+  {
+   "beat": 7,
+   "t0": 70.9,
+   "t1": 71.5,
+   "dur": 0.6,
+   "word": "Two",
+   "parent": "S043",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "P16",
+    "ss": "0",
+    "dir": "in",
+    "fx": "50.0",
+    "fy": "40.0",
+    "zoom": "0.14",
+    "dim": "0.55",
+    "lead": "S082"
+   },
+   "id": "S083",
+   "tr": "hard",
+   "cls": "L"
   },
   {
    "beat": 7,
@@ -1517,7 +1716,7 @@
     "dir": "in",
     "fy": "45"
    },
-   "id": "S075",
+   "id": "S084",
    "tr": "hard",
    "cls": "L"
   },
@@ -1540,31 +1739,54 @@
     "fmt": "i"
    },
    "span_t1": 74.5333,
-   "id": "S076",
-   "tr": "dissolve",
+   "id": "S085",
+   "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 7,
    "t0": 73.4,
-   "t1": 74.5333,
-   "dur": 1.133,
+   "t1": 73.8667,
+   "dur": 0.467,
    "word": "for",
    "parent": "S045",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V17",
+    "bg": "V05",
     "ss": "2.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.5",
-    "lead": "S076"
+    "lead": "S085"
    },
-   "id": "S077",
-   "tr": "flash",
+   "id": "S086",
+   "tr": "hard",
+   "cls": "M"
+  },
+  {
+   "beat": 7,
+   "t0": 73.8667,
+   "t1": 74.5333,
+   "dur": 0.667,
+   "word": "for",
+   "parent": "S045",
+   "burst": false,
+   "recipe": "cut",
+   "args": {
+    "bg": "V15",
+    "ss": "4.30",
+    "dir": "in",
+    "fx": "42.0",
+    "fy": "50",
+    "zoom": "0",
+    "dim": "0.5",
+    "lead": "S085"
+   },
+   "id": "S087",
+   "tr": "hard",
    "cls": "M"
   },
   {
@@ -1581,15 +1803,15 @@
     "hi": "not doing many more",
     "theme": "ink"
    },
-   "id": "S078",
+   "id": "S088",
    "tr": "hard",
    "cls": "G"
   },
   {
    "beat": 7,
    "t0": 76.8,
-   "t1": 77.8333,
-   "dur": 1.033,
+   "t1": 77.3333,
+   "dur": 0.533,
    "word": "And",
    "parent": "S047",
    "burst": false,
@@ -1598,15 +1820,35 @@
     "img": "P20",
     "dir": "l"
    },
-   "id": "S079",
+   "id": "S089",
    "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 7,
+   "t0": 77.3333,
+   "t1": 77.8333,
+   "dur": 0.5,
+   "word": "And",
+   "parent": "S047",
+   "burst": false,
+   "recipe": "photo",
+   "args": {
+    "img": "V08",
+    "dir": "out",
+    "ss": "2.60",
+    "zoom": "0.12",
+    "fx": "62.0"
+   },
+   "id": "S090",
+   "tr": "dissolve",
+   "cls": "L"
+  },
+  {
+   "beat": 7,
    "t0": 77.8333,
-   "t1": 78.1,
-   "dur": 0.267,
+   "t1": 78.0667,
+   "dur": 0.233,
    "word": "By",
    "parent": "S048",
    "burst": true,
@@ -1616,15 +1858,15 @@
     "dir": "r",
     "imgs": "P23,P21,P20,P24"
    },
-   "id": "S080",
+   "id": "S091",
    "tr": "whip",
    "cls": "M"
   },
   {
    "beat": 7,
-   "t0": 78.1,
-   "t1": 78.5,
-   "dur": 0.4,
+   "t0": 78.0667,
+   "t1": 78.5667,
+   "dur": 0.5,
    "word": "By",
    "parent": "S048",
    "burst": true,
@@ -1637,15 +1879,15 @@
     "fx": "50.0",
     "fy": "40.0"
    },
-   "id": "S081",
+   "id": "S092",
    "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 7,
-   "t0": 78.5,
+   "t0": 78.5667,
    "t1": 79.4333,
-   "dur": 0.933,
+   "dur": 0.867,
    "word": "By",
    "parent": "S048",
    "burst": true,
@@ -1658,15 +1900,15 @@
     "fx": "64.0",
     "fy": "50.0"
    },
-   "id": "S082",
+   "id": "S093",
    "tr": "hard",
    "cls": "M"
   },
   {
    "beat": 7,
    "t0": 79.4333,
-   "t1": 80.0333,
-   "dur": 0.6,
+   "t1": 80.1,
+   "dur": 0.667,
    "word": "it",
    "parent": "S049",
    "burst": false,
@@ -1681,32 +1923,32 @@
     "fmt": "i"
    },
    "span_t1": 81.6667,
-   "id": "S083",
-   "tr": "hard",
+   "id": "S094",
+   "tr": "dissolve",
    "cls": "G"
   },
   {
    "beat": 7,
-   "t0": 80.0333,
+   "t0": 80.1,
    "t1": 81.1333,
-   "dur": 1.1,
+   "dur": 1.033,
    "word": "it",
    "parent": "S049",
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V10",
+    "bg": "V21",
     "ss": "5.60",
     "dir": "out",
     "fx": "62.0",
     "fy": "50",
     "zoom": "0.12",
     "dim": "0.5",
-    "lead": "S083"
+    "lead": "S094"
    },
-   "id": "S084",
+   "id": "S095",
    "tr": "hard",
-   "cls": "M"
+   "cls": "L"
   },
   {
    "beat": 7,
@@ -1718,16 +1960,16 @@
    "burst": false,
    "recipe": "cut",
    "args": {
-    "bg": "V10",
-    "ss": "7.30",
-    "dir": "in",
-    "fx": "42.0",
-    "fy": "50",
-    "zoom": "0",
+    "bg": "P21",
+    "ss": "3",
+    "dir": "l",
+    "fx": "64.0",
+    "fy": "50.0",
+    "zoom": "0.04",
     "dim": "0.5",
-    "lead": "S083"
+    "lead": "S094"
    },
-   "id": "S085",
+   "id": "S096",
    "tr": "hard",
    "cls": "M"
   },
@@ -1748,15 +1990,15 @@
     "lb": "USERS, SIX YEARS LATER",
     "hold": "1"
    },
-   "id": "S086",
-   "tr": "hard",
+   "id": "S097",
+   "tr": "dissolve",
    "cls": "G"
   },
   {
    "beat": 8,
    "t0": 85.3,
-   "t1": 86.0333,
-   "dur": 0.733,
+   "t1": 85.8333,
+   "dur": 0.533,
    "word": "This",
    "parent": "S051",
    "burst": false,
@@ -1765,35 +2007,35 @@
     "clip": "V08",
     "ss": "1"
    },
-   "id": "S087",
+   "id": "S098",
    "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 8,
-   "t0": 86.0333,
+   "t0": 85.8333,
    "t1": 86.9,
-   "dur": 0.867,
+   "dur": 1.067,
    "word": "This",
    "parent": "S051",
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V08",
+    "clip": "V09",
     "ss": "3.60",
     "zoom": "0.12",
     "dir": "out",
     "fx": "62.0"
    },
-   "id": "S088",
-   "tr": "glitch",
+   "id": "S099",
+   "tr": "dissolve",
    "cls": "L"
   },
   {
    "beat": 8,
    "t0": 86.9,
-   "t1": 87.4667,
-   "dur": 0.567,
+   "t1": 87.5,
+   "dur": 0.6,
    "word": "Follow",
    "parent": "S052",
    "burst": false,
@@ -1802,29 +2044,29 @@
     "clip": "V09",
     "ss": "4"
    },
-   "id": "S089",
+   "id": "S100",
    "tr": "hard",
    "cls": "L"
   },
   {
    "beat": 8,
-   "t0": 87.4667,
+   "t0": 87.5,
    "t1": 88.1,
-   "dur": 0.633,
+   "dur": 0.6,
    "word": "Follow",
    "parent": "S052",
    "burst": false,
    "recipe": "footage",
    "args": {
-    "clip": "V09",
+    "clip": "V10",
     "ss": "6.60",
     "zoom": "0.12",
     "dir": "out",
     "fx": "62.0"
    },
-   "id": "S090",
-   "tr": "zoom",
-   "cls": "L"
+   "id": "S101",
+   "tr": "dissolve",
+   "cls": "M"
   },
   {
    "beat": 8,
@@ -1840,7 +2082,7 @@
     "handle": "@RemyBriefs",
     "line": "Startup stories, fast"
    },
-   "id": "S091",
+   "id": "S102",
    "tr": "dip",
    "cls": "G"
   }

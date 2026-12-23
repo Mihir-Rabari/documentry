@@ -24,7 +24,7 @@
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:#FFFFFF;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px rgba(12,16,22,0.65)}
 .ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 70%,rgba(12,16,22,0.86) 90%,rgba(12,16,22,0.86) 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 80%,rgba(12,16,22,0.8) 88%,rgba(12,16,22,0.8) 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:#FFFFFF;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
 .cp .kw{color:#5CB6FF;font-weight:500}
 #vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.45) 100%)}
@@ -55,10 +55,8 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s20" data-width="1920" data-height="1080" data-start="0" data-duration="2">
-<div class="mw" id="mw-S058" style="transform-origin:62% 50%"><div class="mx" id="mx-S058"><video class="mv clip" id="mv-S058" src="assets/media/V19.mp4" muted playsinline data-start="0" data-duration="0.667" data-media-start="5.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S058" class="clip shot tr" data-start="0" data-duration="0.667" data-track-index="1"></div>
-<div id="S059" class="clip shot" data-start="0.667" data-duration="0.833" data-track-index="2"><div class="mw" id="mw-S059" style="transform-origin:50% 50%"><div class="mx" id="mx-S059"><img class="mv" src="assets/media/P18.jpg" alt="" style="object-position:50% 50%"></div></div></div>
-<div id="S060" class="clip shot" data-start="1.233" data-duration="0.767" data-track-index="1"><div class="mw" id="mw-S060" style="transform-origin:50% 40%"><div class="mx" id="mx-S060"><img class="mv" src="assets/media/P18.jpg" alt="" style="object-position:50% 40%"></div></div></div>
+<div id="root" data-composition-id="s20" data-width="1920" data-height="1080" data-start="0" data-duration="1.167">
+<div id="S056" class="clip shot" data-start="0" data-duration="1.167" data-track-index="1"><div class="abs" style="left:0;top:0;width:1920px;height:1058px;background:#0C1016;display:flex;align-items:center"><div class="ln" style="margin-left:170px;width:1500px;color:#FFFFFF">The price <span style="position:relative;color:#8C86FF;white-space:nowrap">moved<svg class="ul" viewBox="0 0 100 10" preserveAspectRatio="none" style="position:absolute;left:0;bottom:-6px;width:100%;height:14px;overflow:visible"><path d="M0 6 C 25 2, 70 9, 100 4" fill="none" stroke="#8C86FF" stroke-width="1.8" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/></svg></span>.</div></div><div class="abs" style="left:0;top:1058px;width:1920px;height:22px;background:#0C1016"></div></div>
 </div>
 <script>
 
@@ -73,13 +71,8 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S058 */
-ft('#mw-S058',0,0.667,'scale:1.15;x:0','scale:1.12;x:0','none','');
-/* S059 */
-ft('#S059 .mw',0.667,0.566,'scale:1.06;x:0','scale:1.085;x:0','none','');
-/* S060 */
-ft('#S060 .mw',1.233,0.767,'scale:1.2;x:0','scale:1.235;x:0','none','');
-ft('#S060',1.233,0.267,'opacity:0','opacity:1','none','');
+/* S056 */
+ft('#S056 .ul path',0.267,0.267,'strokeDashoffset:1.1','strokeDashoffset:0','power2.out','');
 window.__timelines["s20"]=tl;
 </script>
 </template>

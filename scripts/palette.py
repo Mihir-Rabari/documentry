@@ -12,7 +12,7 @@ ALERT = "#8C86FF"      # rare cool violet-blue alert accent (the twist beat only
 ALERT_INK = "#4A43C8"  # alert tag on light cards (5.8:1 on PARCHMENT)
 PARCHMENT = "#E3E8EE"  # document plates (cool light card)
 
-SCRIM_ALPHA = 0.86     # peak of the soft bottom gradient under the captions (70% to 90% of the frame height), validated by scripts/contrast_check.py and caption_contrast.py
+SCRIM_ALPHA = 0.8     # peak of the soft bottom gradient under the captions (80% to 88% of the frame height), validated by scripts/contrast_check.py and caption_contrast.py
 
 
 def rgb(h):

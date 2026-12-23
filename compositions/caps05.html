@@ -24,7 +24,7 @@
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:#FFFFFF;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px rgba(12,16,22,0.65)}
 .ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 70%,rgba(12,16,22,0.86) 90%,rgba(12,16,22,0.86) 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 80%,rgba(12,16,22,0.8) 88%,rgba(12,16,22,0.8) 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:#FFFFFF;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
 .cp .kw{color:#5CB6FF;font-weight:500}
 #vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.45) 100%)}
@@ -57,7 +57,7 @@
 #root{background:transparent}</style>
 <div id="root" data-composition-id="caps05" data-width="1920" data-height="1080" data-start="0" data-duration="4.57">
 <div id="scrim" class="clip" data-start="0" data-duration="4.57" data-track-index="0" data-layout-allow-occlusion></div>
-<div id="caps" class="clip" data-start="0" data-duration="4.57" data-track-index="1"><div class="cp" id="cp0">Mark</div><div class="cp" id="cp1">Zuckerberg wrote</div><div class="cp" id="cp2">we don't plan</div><div class="cp" id="cp3">on doing many</div><div class="cp" id="cp4">more of these</div><div class="cp" id="cp5"><b class="kw">if</b> any</div><div class="cp" id="cp6"><b class="kw">at</b> all</div></div>
+<div id="caps" class="clip" data-start="0" data-duration="4.57" data-track-index="1"><div class="cp" id="cp0">Mark</div><div class="cp" id="cp1">Zuckerberg wrote</div></div>
 </div>
 <script>
 
@@ -74,12 +74,9 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
 
 /* captions */
 st('#cp0',0,'opacity:1');st('#cp0',0.373,'opacity:0');
-st('#cp1',0.373,'opacity:1');st('#cp1',1.373,'opacity:0');
-st('#cp2',1.373,'opacity:1');st('#cp2',2.24,'opacity:0');
-st('#cp3',2.24,'opacity:1');st('#cp3',2.84,'opacity:0');
-st('#cp4',2.84,'opacity:1');st('#cp4',3.673,'opacity:0');
-st('#cp5',3.673,'opacity:1');st('#cp5',4.007,'opacity:0');
-st('#cp6',4.007,'opacity:1');st('#cp6',4.873,'opacity:0');
+st('#cp1',0.373,'opacity:1');st('#cp1',1.34,'opacity:0');
+st('#scrim',1.34,'opacity:0');st('#scrim',3.64,'opacity:1');
+st('#scrim',3.64,'opacity:0');st('#scrim',4.57,'opacity:1');
 window.__timelines["caps05"]=tl;
 </script>
 </template>

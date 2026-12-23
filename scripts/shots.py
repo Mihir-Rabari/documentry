@@ -82,9 +82,9 @@ def build():
 FPS = 30
 TEXT_G = {"stat", "date", "doc", "quote", "split", "swap", "hero"}    # text over a background clip or photo: text overlay, picture cuts underneath
 HOLD = {"dots", "bars", "endplate", "linecard", "typed", "blocks", "typecard"}   # held graphic cards, never split
-RHYTHM = [1.3, 0.8, 1.6, 0.7, 1.1, 0.9, 1.9, 0.6, 1.2, 1.0, 0.8, 1.5]   # target piece lengths in seconds, cycled
+RHYTHM = [0.5, 0.6, 0.5, 2.2, 0.6, 0.5, 1.5, 0.6, 0.5, 0.7, 2.8, 0.5]   # target piece lengths in seconds, cycled
 JITTER = [1, 2, 1, 0, 2, 1]     # frames before the word onset
-MIN_PIECE, BURST_LEN = 0.5, 0.33
+MIN_PIECE, BURST_LEN = 0.44, 0.33
 LIT = {"P%02d" % i for i in list(range(1, 17)) + [30]} | {"V01", "V02", "V11", "V12", "V08", "V09", "V21"}   # people, the Facebook campus, the apps, money and the city when the line names them: the picture is the thing the words say
 
 
@@ -97,12 +97,28 @@ def clip_len():
     return {a["id"]: a["proxy"]["duration_s"] for a in m["assets"] if a["id"].startswith("V")}
 
 
+# Pictures of the same subject. A cut between two crops of one clip is nearly invisible (the real cut detector on the render
+# missed 33 of 99 designed cuts), so a later piece of a shot switches to another asset of the same pool: same meaning, new picture.
+POOLS = [["V03", "V14", "V17", "V05", "V15", "V04"], ["V06", "V18", "V19", "V07", "V20", "V13"], ["V01", "V12", "V11", "V02"],
+         ["V08", "V09", "V10", "V21", "P21", "P23", "P24", "P22", "P20"], ["P06", "P07", "P08", "P09", "P10", "P11"], ["P12", "P13", "P14", "P27"],
+         ["P15", "P16", "P28", "P29"], ["P17", "P18", "P19"], ["P04", "P05", "P30"], ["P02", "P03"], ["P25", "P26", "P27"]]
+
+
+def alt_media(mid, k):
+    for pool in POOLS:
+        if mid in pool:
+            i = pool.index(mid)
+            return pool[(i + k) % len(pool)]
+    return mid
+
+
 def variant(args, k, mkey, dur, clips):
-    """Arguments for piece k of a shot: a different crop, direction or clip position, so a jump cut shows a new picture."""
+    """Arguments for piece k of a shot: a different asset of the same subject (or a different crop), so a jump cut shows a new picture."""
     a = dict(args)
     mid = a.get(mkey, "")
     if k == 0 or not mid:
         return a
+    mid = a[mkey] = alt_media(mid, k)
     if mid.startswith("V"):
         ln = clips.get(mid, 10.0)
         ss = float(a.get("ss", 0)) + 1.7 * k + 0.9

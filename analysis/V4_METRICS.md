@@ -3,24 +3,24 @@
 | Item | Target (section 8) | v4 |
 |---|---|---|
 | Duration | 60 to 120 s | 91.7 s |
-| Shots / cuts | - | 91 shots, 90 cuts |
-| Cuts per minute | 55 to 65 | 58.9 |
-| ASL | 0.9 to 1.2 s | 1.01 s |
-| Median shot | 0.5 to 0.7 s (hold shots included) | 0.83 s |
-| Burst shots (<= 0.4 s) | bursts of 3 to 12 frames | 4 (min 0.27 s) |
-| Holds (>= 3 s) | 90 to 240 frames on thesis lines | 2: S086 3.6s, S091 3.6s |
-| Cuts within +-3 frames of a word onset | >= 55% | 98% (88 of 90) |
-| Cuts inside narration (J/L) | >= 80% | 99% (89 of 90) |
-| Transition mix hard/dissolve/whip+zoom/flash+dip/glitch | 50/20/15/10/5 | 54/17/14/10/4 |
-| B-roll L/M/G | 28/35/37 | 31/37/32 |
-| Caption words per card (mean) | 1.7 to 2.2 (range 1 to 3) | 2.27 (min 1, max 3) |
-| Caption swaps per second | 0.63 to 1.71 | 1.19 |
+| Shots / cuts | - | 102 shots, 101 cuts |
+| Cuts per minute | 55 to 65 | 66.1 |
+| ASL | 0.9 to 1.2 s | 0.90 s |
+| Median shot | 0.5 to 0.7 s (hold shots included) | 0.70 s |
+| Burst shots (<= 0.4 s) | bursts of 3 to 12 frames | 3 (min 0.23 s) |
+| Holds (>= 3 s) | 90 to 240 frames on thesis lines | 2: S097 3.6s, S102 3.6s |
+| Cuts within +-3 frames of a word onset | >= 55% | 98% (99 of 101) |
+| Cuts inside narration (J/L) | >= 80% | 99% (100 of 101) |
+| Transition mix hard/dissolve/whip+zoom/flash+dip/glitch | 50/20/15/10/5 | 57/15/13/10/5 |
+| B-roll L/M/G | 28/35/37 | 35/36/28 |
+| Caption words per card (mean) | 1.7 to 2.2 (range 1 to 3) | 2.07 (min 1, max 3) |
+| Caption swaps per second | 0.63 to 1.71 | 1.31 |
 | Caption offset to word onset | within +-3 frames | -30 ms (median), all cards -47 ms |
 | Caption entry / exit | 0 frames | 0 frames (tl.set opacity, no tween) |
 | Caption face / size / case | Poppins 500, 46 px, lowercase | Poppins 500, 46 px, text-transform lowercase |
 | Caption position | top 956 px (centre 91%) | top 956 px, line-height 1.1 (centre 91.1%), bottom margin 69 px |
 | Text systems used | >= 4 | 10: caption, hero keyword, glow counter, defocus hero, oblique numerals, line card, typewriter, caps block, lower third, doc annotations |
-| Text cards that keep text across a picture cut | >= 1 in every 4 text cards | 15 of 28 text cards (54%) |
+| Text cards that keep text across a picture cut | >= 1 in every 4 text cards | 16 of 28 text cards (57%) |
 
-Recipes: photo 25, footage 19, cut 18, stat 11, date 3, linecard 3, dots 2, hero 2, doc 2, swap 1, bars 1, typed 1, blocks 1, split 1, endplate 1
+Recipes: photo 28, cut 25, footage 20, stat 11, date 3, linecard 3, dots 2, hero 2, doc 2, swap 1, bars 1, typed 1, blocks 1, split 1, endplate 1
 Stat styles: glow 3, hero 4, oblique 2, defocus 2

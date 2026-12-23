@@ -24,7 +24,7 @@
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:#FFFFFF;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px rgba(12,16,22,0.65)}
 .ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 70%,rgba(12,16,22,0.86) 90%,rgba(12,16,22,0.86) 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 80%,rgba(12,16,22,0.8) 88%,rgba(12,16,22,0.8) 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:#FFFFFF;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
 .cp .kw{color:#5CB6FF;font-weight:500}
 #vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.45) 100%)}
@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s04" data-width="1920" data-height="1080" data-start="0" data-duration="2.3">
-<div class="mw" id="mw-S010" style="transform-origin:62% 50%"><div class="mx" id="mx-S010"><video class="mv clip" id="mv-S010" src="assets/media/V03.mp4" muted playsinline data-start="0" data-duration="0.867" data-media-start="3.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S010" class="clip shot tr" data-start="0" data-duration="0.867" data-track-index="1"></div>
-<div class="mw" id="mw-S011" style="transform-origin:42% 50%"><div class="mx" id="mx-S011"><video class="mv clip" id="mv-S011" src="assets/media/V03.mp4" muted playsinline data-start="0.867" data-duration="0.566" data-media-start="5.3" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S011" class="clip shot tr" data-start="0.867" data-duration="0.566" data-track-index="2"></div>
-<div class="mw" id="mw-S012" style="transform-origin:50% 50%"><div class="mx" id="mx-S012"><video class="mv clip" id="mv-S012" src="assets/media/V13.mp4" muted playsinline data-start="1.433" data-duration="0.867" data-media-start="2" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S012" class="clip shot tr" data-start="1.433" data-duration="0.867" data-track-index="1"></div>
+<div id="root" data-composition-id="s04" data-width="1920" data-height="1080" data-start="0" data-duration="2.967">
+<div class="mw" id="mw-S009" style="transform-origin:50% 50%"><div class="mx" id="mx-S009"><video class="mv clip" id="mv-S009" src="assets/media/V03.mp4" muted playsinline data-start="0" data-duration="1.834" data-media-start="1" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S009" class="clip shot tr" data-start="0" data-duration="1.834" data-track-index="1"></div>
+<div class="mw" id="mw-S010" style="transform-origin:62% 50%"><div class="mx" id="mx-S010"><video class="mv clip" id="mv-S010" src="assets/media/V14.mp4" muted playsinline data-start="1.567" data-duration="0.533" data-media-start="3.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S010" class="clip shot tr" data-start="1.567" data-duration="0.533" data-track-index="2"></div>
+<div class="mw" id="mw-S011" style="transform-origin:50% 50%"><div class="mx" id="mx-S011"><video class="mv clip" id="mv-S011" src="assets/media/V13.mp4" muted playsinline data-start="2.1" data-duration="0.867" data-media-start="2" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S011" class="clip shot tr" data-start="2.1" data-duration="0.867" data-track-index="1"></div>
 </div>
 <script>
 
@@ -73,12 +73,14 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
+/* S009 */
+ft('#mw-S009',0,1.567,'scale:1;x:0','scale:1.071;x:0','none','');
 /* S010 */
-ft('#mw-S010',0,0.867,'scale:1.159;x:0','scale:1.12;x:0','none','');
+ft('#mw-S010',1.567,0.533,'scale:1.144;x:0','scale:1.12;x:0','none','');
+ft('#S010',1.567,0.267,'opacity:0','opacity:1','none','');
+ft('#mw-S010',1.567,0.267,'opacity:0','opacity:1','none','');
 /* S011 */
-ft('#mw-S011',0.867,0.566,'scale:1;x:0','scale:1.025;x:0','none','');
-/* S012 */
-ft('#mw-S012',1.433,0.867,'scale:1;x:0','scale:1.039;x:0','none','');
+ft('#mw-S011',2.1,0.867,'scale:1;x:0','scale:1.039;x:0','none','');
 window.__timelines["s04"]=tl;
 </script>
 </template>

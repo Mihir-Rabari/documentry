@@ -52,12 +52,15 @@ def fetch(url):
 
 def main():
     if not SEC_UA:
-        sys.exit("set SEC_CONTACT to your name and email (SEC User-Agent policy) before running")
+        print("NOTE SEC_CONTACT is not set: sec.gov sources are SKIPPED (not verified). Set SEC_CONTACT to a real name and email to check them.")
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     OUT.mkdir(parents=True, exist_ok=True)
     bad = 0
     for key, ids, url, phrases in SOURCES:
         if only and key != only:
+            continue
+        if "sec.gov" in url and not SEC_UA:
+            print(f"SKIP {key:13s} sec.gov needs SEC_CONTACT {ids}")
             continue
         code, body = fetch(url)
         text = norm(body)

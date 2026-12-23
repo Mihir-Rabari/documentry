@@ -24,7 +24,7 @@
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:#FFFFFF;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px rgba(12,16,22,0.65)}
 .ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 70%,rgba(12,16,22,0.86) 90%,rgba(12,16,22,0.86) 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 80%,rgba(12,16,22,0.8) 88%,rgba(12,16,22,0.8) 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:#FFFFFF;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
 .cp .kw{color:#5CB6FF;font-weight:500}
 #vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.45) 100%)}
@@ -55,9 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s16" data-width="1920" data-height="1080" data-start="0" data-duration="1.3">
-<div id="S047" class="clip shot" data-start="0" data-duration="0.6" data-track-index="1"><div class="mw" id="mw-S047" style="transform-origin:59% 50%"><div class="mx" id="mx-S047"><img class="mv" src="assets/media/P08.jpg" alt="" style="object-position:59% 50%"></div></div></div>
-<div id="S048" class="clip shot" data-start="0.6" data-duration="0.7" data-track-index="2"><div class="mw" id="mw-S048" style="transform-origin:39% 40%"><div class="mx" id="mx-S048"><img class="mv" src="assets/media/P10.jpg" alt="" style="object-position:39% 40%"></div></div></div>
+<div id="root" data-composition-id="s16" data-width="1920" data-height="1080" data-start="0" data-duration="1.5">
+<div id="S045" class="clip shot" data-start="0" data-duration="0.7" data-track-index="1"><div class="mw" id="mw-S045" style="transform-origin:50% 50%"><div class="mx" id="mx-S045"><img class="mv" src="assets/media/P11.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="S046" class="clip shot" data-start="0.7" data-duration="0.467" data-track-index="2"><div class="mw" id="mw-S046" style="transform-origin:45% 50%"><div class="mx" id="mx-S046"><img class="mv" src="assets/media/P09.jpg" alt="" style="object-position:45% 50%"></div></div></div>
+<div id="S047" class="clip shot" data-start="1.167" data-duration="0.333" data-track-index="1"><div class="mw" id="mw-S047" style="transform-origin:45% 40%"><div class="mx" id="mx-S047"><img class="mv" src="assets/media/P06.jpg" alt="" style="object-position:45% 40%"></div></div></div>
 </div>
 <script>
 
@@ -72,10 +73,14 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
+/* S045 */
+ft('#S045 .mw',0,0.7,'scale:1.092;x:0','scale:1.06;x:0','none','');
+ft('#mx-S045',0.567,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
+/* S046 */
+ft('#S046 .mw',0.7,0.467,'scale:1.08;x:11','scale:1.08;x:-11','none','');
+ft('#mx-S046',0.7,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 /* S047 */
-ft('#S047 .mw',0,0.6,'scale:1.12;x:14','scale:1.12;x:-14','none','');
-/* S048 */
-ft('#S048 .mw',0.6,0.7,'scale:1.292;x:0','scale:1.26;x:0','none','');
+ft('#S047 .mw',1.167,0.333,'scale:1.2;x:0','scale:1.215;x:0','none','');
 window.__timelines["s16"]=tl;
 </script>
 </template>

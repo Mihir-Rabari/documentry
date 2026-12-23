@@ -180,14 +180,14 @@ class Shot:
         elif tr in ("whip", "zoom") and self.mx:
             x = "x:-260;" if tr == "whip" else ""
             sc = "1.2" if tr == "whip" else "1.35"
-            self.fg(mx, 0, WHIP, "scale:%s;%sfilter:blur(28px)" % (sc, x), "scale:1;x:0;filter:blur(0px)", "power3.out")
+            self.fg(mx, 0, WHIP, "scale:%s;%sfilter:blur(28px)" % (sc, x), "scale:1;x:0;filter:blur(0px)", "power1.out")
         elif tr == "glitch" and self.mx:
             for k, gx in enumerate(GLITCH_X):
                 self.st(mx, k * F, "x:%d" % gx, glob=True)
         if nxt in ("whip", "zoom") and self.mx and self.dur > 2 * WHIP + F:
             x = "x:260;" if nxt == "whip" else ""
             sc = "1.2" if nxt == "whip" else "1.35"
-            self.fg(mx, self.dur - WHIP, WHIP, "scale:1;x:0;filter:blur(0px)", "scale:%s;%sfilter:blur(28px)" % (sc, x), "power3.in")
+            self.fg(mx, self.dur - WHIP, WHIP, "scale:1;x:0;filter:blur(0px)", "scale:%s;%sfilter:blur(28px)" % (sc, x), "power1.in")
 
 
 # portrait photos (height > width) that get the blurred-backdrop treatment
@@ -247,7 +247,13 @@ class Scene:
         chunks = caption_chunks(ws)
         html, js = [], []
         on_t = [fr(c[0]["start"]) - F for c in chunks]
+        # Cards that carry the narration words themselves (hero keyword, line card, typed quote, blocks, headline) replace the
+        # caption while they are on screen, as in the references (Dgm3 and DgpS never show a caption under a composed card).
+        sj = json.loads((ROOT / "script/shots.json").read_text())["shots"]
+        quiet = [(x["t0"], max(x["t1"], x.get("span_t1", 0))) for x in sj if x["recipe"] in ("hero", "linecard", "typed", "blocks", "doc")]
         for k, c in enumerate(chunks):
+            if any(a - 0.001 <= on_t[k] + F < b - 0.001 for a, b in quiet):
+                continue
             used = False
             toks = []
             for w in c:
@@ -262,9 +268,15 @@ class Scene:
                 e0 = self.L(on_t[k + 1])              # hard swap: the next card replaces this one on the same frame
             else:
                 e0 = self.L(fr(c[-1]["end"] + 0.3))   # a pause: the card stays a moment, then goes
+            for a, b in quiet:
+                if on_t[k] < a < on_t[k] + 3:
+                    e0 = min(e0, self.L(a))
             js.append("st('#cp%d',%s,'opacity:1');st('#cp%d',%s,'opacity:0');" % (k, f3(s0), k, f3(max(e0, s0 + F))))
         self.parts.append('<div id="scrim" class="clip" data-start="0" data-duration="%s" data-track-index="0" data-layout-allow-occlusion></div>' % f3(self.t1 - self.t0))
         self.parts.append('<div id="caps" class="clip" data-start="0" data-duration="%s" data-track-index="1">%s</div>' % (f3(self.t1 - self.t0), "".join(html)))
+        for a, b in quiet:   # no bottom gradient under a composed card (it greys out paper cards)
+            if a < self.t1 and b > self.t0:
+                js.append("st('#scrim',%s,'opacity:0');st('#scrim',%s,'opacity:1');" % (f3(max(self.L(a), 0)), f3(min(self.L(b), self.t1 - self.t0))))
         self.js.append("/* captions */\n" + "\n".join(js))
         return len(chunks)
 
@@ -323,8 +335,8 @@ def caption_chunks(ws):
     out = []
     for ph in phrases:
         n = len(ph)
-        sizes = {1: [1], 2: [2], 3: [1, 2], 4: [2, 2], 5: [2, 3], 6: [2, 2, 2], 7: [2, 2, 3], 8: [2, 3, 3], 9: [3, 3, 3]}.get(n, [2] * (n // 2) + [n % 2] if n % 2 else [2] * (n // 2))
-        if n == 3 and ph[0]["text"].lower() not in FUNC_WORDS and len(" ".join(x["text"] for x in ph)) <= 18:
+        sizes = {1: [1], 2: [2], 3: [1, 2], 4: [2, 2], 5: [2, 3], 6: [2, 2, 2], 7: [2, 2, 3], 8: [2, 2, 2, 2], 9: [2, 2, 2, 3]}.get(n, [2] * (n // 2) + [n % 2] if n % 2 else [2] * (n // 2))
+        if n == 3 and ph[0]["text"].lower() not in FUNC_WORDS and len(" ".join(x["text"] for x in ph)) <= 13:
             sizes = [3]
         if n == 3 and ph[-1]["text"].lower() in FUNC_WORDS:
             sizes = [2, 1] if ph[1]["text"].lower() not in FUNC_WORDS else [1, 2]
@@ -361,7 +373,7 @@ CSS = (FONT_FACE + """
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:__CAP__;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px __INKS__}
 .ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:__ACCENT__;text-shadow:0 2px 14px __INKS__}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,__INK0__ 0,__INK0__ 70%,__SCR__ 90%,__SCR__ 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,__INK0__ 0,__INK0__ 80%,__SCR__ 88%,__SCR__ 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:__CAP__;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
 .cp .kw{color:__ACCENT__;font-weight:500}
 #vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,__INK0__ 55%,__VIG__ 100%)}

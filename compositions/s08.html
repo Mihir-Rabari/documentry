@@ -24,7 +24,7 @@
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:#FFFFFF;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px rgba(12,16,22,0.65)}
 .ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 70%,rgba(12,16,22,0.86) 90%,rgba(12,16,22,0.86) 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 80%,rgba(12,16,22,0.8) 88%,rgba(12,16,22,0.8) 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:#FFFFFF;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
 .cp .kw{color:#5CB6FF;font-weight:500}
 #vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.45) 100%)}
@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s08" data-width="1920" data-height="1080" data-start="0" data-duration="1.967">
-<div class="mw" id="mw-S023" style="transform-origin:50% 50%"><div class="mx" id="mx-S023"><video class="mv clip" id="mv-S023" src="assets/media/V14.mp4" muted playsinline data-start="0" data-duration="0.533" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S023" class="clip shot tr" data-start="0" data-duration="0.533" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.55)"></div></div>
-<div class="mw" id="mw-S024" style="transform-origin:62% 50%"><div class="mx" id="mx-S024"><video class="mv clip" id="mv-S024" src="assets/media/V14.mp4" muted playsinline data-start="0.533" data-duration="1.434" data-media-start="2.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S024" class="clip shot tr" data-start="0.533" data-duration="1.434" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.55)"></div></div>
-<div id="S023o" class="clip ov" data-start="0" data-duration="1.967" data-track-index="3"><div class="abs" style="left:190px;top:210px"><div class="lead ld o0" style="font-size:75px;font-weight:600">October 6</div><div class="obq ob" style="font-size:340px;margin-top:20px">2010</div><div class="kick kk o0" style="margin-top:44px">IT LAUNCHED</div></div></div>
+<div id="root" data-composition-id="s08" data-width="1920" data-height="1080" data-start="0" data-duration="2.367">
+<div class="mw" id="mw-S021" style="transform-origin:62% 50%"><div class="mx" id="mx-S021"><video class="mv clip" id="mv-S021" src="assets/media/V02.mp4" muted playsinline data-start="0" data-duration="0.5" data-media-start="6.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S021" class="clip shot tr" data-start="0" data-duration="0.5" data-track-index="1"></div>
+<div class="mw" id="mw-S022" style="transform-origin:50% 50%"><div class="mx" id="mx-S022"><video class="mv clip" id="mv-S022" src="assets/media/V12.mp4" muted playsinline data-start="0.5" data-duration="1.867" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S022" class="clip shot tr" data-start="0.5" data-duration="1.867" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div id="S022o" class="clip ov" data-start="0.5" data-duration="1.867" data-track-index="3"><div class="abs o0 hb" style="left:190px;top:292px;width:1500px"><div class="lead">seed money, march 2010</div><div class="key" style="margin-top:20px"><span>$</span><span class="nv">500,000</span><span></span></div></div><div class="src">Source: Wikipedia, citing TechCrunch</div></div>
 </div>
 <script>
 
@@ -73,15 +73,16 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S023 */
-ft('#mw-S023',0,0.533,'scale:1;x:0','scale:1.024;x:0','none','');
-/* S023o */
-st('#S023o .ld',0,'opacity:1');
-st('#S023o .kk',0.233,'opacity:1');
-ft('#S023o .ob',0,0.233,'opacity:.1;color:#8A93A0','opacity:1;color:#FFFFFF','power3.out','');
-ft('#S023o .ob',0,0.333,'scale:1.6','scale:1','power3.out','');
-/* S024 */
-ft('#mw-S024',0.533,1.434,'scale:1.185;x:0','scale:1.12;x:0','none','');
+/* S021 */
+ft('#mw-S021',0,0.5,'scale:1.143;x:0','scale:1.12;x:0','none','');
+ft('#mx-S021',0.367,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
+/* S022 */
+ft('#mw-S022',0.5,1.867,'scale:1;x:0','scale:1.084;x:0','none','');
+ft('#mx-S022',0.5,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
+/* S022o */
+st('#S022o .hb',0.5,'opacity:1');
+cnt('#S022o .nv',0,500000,0.55,0.8,'c','steps(8)');
+st('#S022o .src',0.8,'opacity:1');
 window.__timelines["s08"]=tl;
 </script>
 </template>

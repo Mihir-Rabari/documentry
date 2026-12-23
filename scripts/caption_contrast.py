@@ -13,7 +13,7 @@ from io import BytesIO
 from PIL import Image
 from common import ROOT
 from palette import INK, CAPTION as PAPER, ACCENT, SCRIM_ALPHA, rgb
-CAP_ALPHA = SCRIM_ALPHA * 0.92   # the bottom gradient is at about 92% of its peak at the top edge of the caption (y 956)
+CAP_ALPHA = SCRIM_ALPHA   # gradient 80% to 88% of the frame height: at its peak from the caption top edge (y 956, 88.5%)
 
 M = ROOT / "assets/media"
 DIM = {"stat": .55, "date": .58, "doc": .66, "quote": .62, "split": .62, "swap": .62, "endplate": .8}
