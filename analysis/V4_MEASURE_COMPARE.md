@@ -54,7 +54,7 @@ First render pass: the detector found 73 cuts (47.8 per minute, ASL 1.24 s, medi
 | Film | Intervals | p10 | median | p90 | Share <= 0.4 s | Share >= 1.5 s | Longest run of intervals <= 0.4 s | Runs of 5 or more | CV |
 |---|---|---|---|---|---|---|---|---|---|
 | v4 before review round 2 | 97 | 0.30 s | 0.70 s | 1.63 s | 11% | 13% | 4 | 0 | 0.72 |
-| v4 now | 98 | 0.10 s | 0.60 s | 2.30 s | 44% | 20% | 14 | 3 | 1.03 |
+| v4 now | 98 | 0.10 s | 0.60 s | 2.30 s | 44% | 20% | 14 | 3 (designed bursts); a second detector (ffmpeg scene, 0.12 and 0.2) also finds a fourth run near 69 s | 1.03 |
 | Reference range (11) | 25 to 162 | 0.05 to 0.27 s | 0.10 to 0.70 s | 1.04 to 7.04 s | 33 to 83% | 6 to 45% | 2 to 36 | 0 to 9 | 0.86 to 2.37 |
 
 (The earlier table counted runs at <= 0.5 s; this one counts <= 0.4 s, the burst definition.) Changes: three photo bursts of 9, 13 and 10 cuts every 4 to 8 frames, thesis holds across two lines, and J/L cuts 5 to 12 frames off the word. Designed values (`scripts/rhythm_plan.py`): CV 0.92, 33% <= 0.4 s, 3 runs of 5 or more, 71% near an onset. The detector reads a few more short intervals than designed because dissolves and whips can add a detected change. The film now sits inside the reference range on every row of this table.
@@ -62,7 +62,7 @@ First render pass: the detector found 73 cuts (47.8 per minute, ASL 1.24 s, medi
 ## Remaining gaps
 
 - Holds: the 90 to 240 frame target is met only up to 3.6 s (headline doc, `stock` hero, split card, end plate); other thesis lines are limited by the narration length.
-- Burst shots: 9, 13 and 10 cuts in a row; Dgm3 and Dgks reach 20 or more. Longer runs would need a longer list line in the narration, which is unchanged.
+- Burst shots: 9, 13 and 10 pieces in a row, every piece a different photo; Dgm3 and Dgks reach 20 or more. Longer runs would need a longer list line in the narration, which is unchanged.
 - Out-whip on the shot before a whip is missing on some photo shots, so only the incoming 3 to 4 blurred frames show (strip 10).
 - Reference whips also rotate and smear radially, which CSS blur plus scale does not reproduce.
 - Cut counts of the references are over-counted by the detector on effects and fast motion; the new film is measured with the same detector so the comparison is like for like, but both numbers should be read as ratios.

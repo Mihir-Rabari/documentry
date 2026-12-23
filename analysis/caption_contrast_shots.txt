@@ -3,13 +3,13 @@ S002 stat     paper 16.36 accent  7.47 OK mid-text paper  5.94 OK
 S003 photo    paper 13.60 accent  6.21 OK
 S004 photo    paper 16.89 accent  7.72 OK
 S005 photo    paper 14.93 accent  6.82 OK
-S006 photo    paper 14.83 accent  6.77 OK
-S007 photo    paper 13.82 accent  6.31 OK
-S008 photo    paper 16.89 accent  7.72 OK
-S009 photo    paper 14.83 accent  6.77 OK
-S010 photo    paper 14.93 accent  6.82 OK
-S011 photo    paper 16.89 accent  7.72 OK
-S012 photo    paper 14.93 accent  6.82 OK
+S006 photo    paper 13.82 accent  6.31 OK
+S007 photo    paper 13.72 accent  6.27 OK
+S008 photo    paper 14.83 accent  6.77 OK
+S009 photo    paper 13.91 accent  6.35 OK
+S010 photo    paper 11.20 accent  5.12 OK
+S011 photo    paper 11.34 accent  5.18 OK
+S012 photo    paper 13.48 accent  6.15 OK
 S013 date     paper 18.15 accent  8.29 OK mid-text paper  6.38 OK
 S014 cut      paper 12.34 accent  5.63 OK
 S015 cut      paper 13.39 accent  6.11 OK
@@ -42,17 +42,17 @@ S041 stat     paper 18.29 accent  8.35 OK mid-text paper 11.97 OK
 S042 photo    paper 15.04 accent  6.87 OK
 S043 photo    paper 13.72 accent  6.27 OK
 S044 photo    paper 12.60 accent  5.75 OK
-S045 photo    paper 13.00 accent  5.94 OK
-S046 photo    paper 13.60 accent  6.21 OK
-S047 photo    paper 15.15 accent  6.92 OK
-S048 photo    paper 15.04 accent  6.87 OK
-S049 photo    paper 14.12 accent  6.45 OK
-S050 photo    paper 13.00 accent  5.94 OK
-S051 photo    paper 12.60 accent  5.75 OK
-S052 photo    paper 13.60 accent  6.21 OK
-S053 photo    paper 13.72 accent  6.27 OK
-S054 photo    paper 12.60 accent  5.75 OK
-S055 photo    paper 13.00 accent  5.94 OK
+S045 photo    paper 13.58 accent  6.20 OK
+S046 photo    paper 13.00 accent  5.94 OK
+S047 photo    paper 14.12 accent  6.45 OK
+S048 photo    paper 13.60 accent  6.21 OK
+S049 photo    paper 12.06 accent  5.51 OK
+S050 photo    paper 15.15 accent  6.92 OK
+S051 photo    paper 13.25 accent  6.05 OK
+S052 photo    paper 15.04 accent  6.87 OK
+S053 photo    paper 13.42 accent  6.13 OK
+S054 photo    paper 14.93 accent  6.82 OK
+S055 photo    paper 12.08 accent  5.52 OK
 S056 stat     paper 16.36 accent  7.47 OK mid-text paper  5.15 OK
 S057 cut      paper 15.15 accent  6.92 OK
 S058 photo    paper 14.12 accent  6.45 OK
@@ -80,14 +80,14 @@ S079 linecard (flat card, no scrim needed)
 S080 photo    paper 15.46 accent  7.06 OK
 S081 photo    paper 16.53 accent  7.55 OK
 S082 photo    paper 12.58 accent  5.75 OK
-S083 photo    paper 15.46 accent  7.06 OK
-S084 photo    paper 13.51 accent  6.17 OK
-S085 photo    paper 14.37 accent  6.56 OK
-S086 photo    paper 14.85 accent  6.78 OK
-S087 photo    paper 12.58 accent  5.75 OK
-S088 photo    paper 16.53 accent  7.55 OK
-S089 photo    paper 16.53 accent  7.55 OK
-S090 photo    paper 12.58 accent  5.75 OK
+S083 photo    paper 13.51 accent  6.17 OK
+S084 photo    paper 14.37 accent  6.56 OK
+S085 photo    paper 14.85 accent  6.78 OK
+S086 photo    paper 16.65 accent  7.60 OK
+S087 photo    paper 12.34 accent  5.63 OK
+S088 photo    paper 13.48 accent  6.15 OK
+S089 photo    paper 13.39 accent  6.11 OK
+S090 photo    paper 11.20 accent  5.12 OK
 S091 stat     paper 16.76 accent  7.65 OK mid-text paper  5.59 OK
 S092 cut      paper 14.76 accent  6.74 OK
 S093 split    paper 16.82 accent  7.68 OK mid-text paper  6.61 OK
@@ -97,4 +97,4 @@ S096 footage  paper 13.84 accent  6.32 OK
 S097 footage  paper 13.37 accent  6.11 OK
 S098 endplate paper 18.27 accent  8.34 OK mid-text paper 12.34 OK
 worst mid-frame text 4.76:1 (large-text threshold 3.0)
-worst 5.18:1  PASS
+worst 5.12:1  PASS

@@ -21,8 +21,8 @@ add_css("""
 .hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:__ACCENT__;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
 .hl>svg{position:absolute;left:-26px;top:-20px;width:calc(100% + 52px);height:calc(100% + 40px);overflow:visible}
 .card{position:absolute;background:__PARCH__;color:__INK__;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:__ALERTINK__;text-transform:uppercase}
-.card .sr{font-family:'Inter',sans-serif;font-size:20px;color:__INK62__}
+.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:30px;font-weight:600;letter-spacing:.14em;color:__ALERTINK__;text-transform:uppercase}
+.card .sr{font-family:'Inter',sans-serif;font-weight:500;font-size:28px;color:__INK62__}
 .hd{position:absolute;width:12px;height:12px;background:__ACCENT__;opacity:0}
 .dot{position:absolute;border-radius:50%;background:__PAPER__}
 .col{position:absolute;transform-origin:50% 100%}
@@ -32,7 +32,7 @@ add_css("""
 .glow{font-family:'Poppins',sans-serif;font-weight:500;font-size:128px;line-height:1;color:__CAP__;white-space:pre;text-shadow:0 0 18px rgba(255,255,255,.55),0 0 4px #fff}
 .obq{font-family:'Inter',sans-serif;font-weight:800;font-style:oblique 10deg;line-height:.8;letter-spacing:-.04em;color:__CAP__;white-space:pre;transform-origin:0 60%}
 .hw{font-family:'Oswald',sans-serif;font-weight:700;font-size:160px;line-height:1;letter-spacing:-.01em;color:__CAP__;text-transform:uppercase;white-space:nowrap;text-shadow:0 2px 30px __INKS__}
-.aside{font-family:'Playfair Display',serif;font-weight:400;font-size:45px;line-height:1;color:__CAP__;text-transform:lowercase;white-space:nowrap}
+.aside{font-family:'Playfair Display',serif;font-weight:600;font-size:68px;text-shadow:0 2px 24px __INKS__;line-height:1;color:__CAP__;text-transform:lowercase;white-space:nowrap}
 .ln{font-family:'Inter',sans-serif;font-weight:600;font-size:90px;line-height:1.12;letter-spacing:-.04em}
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:__NAVY__}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:__NAVY__;opacity:0}
@@ -107,7 +107,7 @@ def stat(sh):
             sh.ft(".ob", 0, 7 * F, "opacity:.1;color:#8A93A0", "opacity:1;color:%s" % CAPTION, "power3.out")
             sh.ft(".ob", 0, 10 * F, "scale:1.6", "scale:1", "power3.out")
         elif sty == "defocus":   # S8: condensed caps hero word, serif aside, plate resolves from blur
-            sh.h('<div class="abs o0 hb" style="left:300px;top:400px;display:flex;align-items:baseline;gap:28px"><div class="aside">%s</div><div class="hw"><span>%s</span><span class="nv">%s</span><span>%s</span></div></div>'
+            sh.h('<div class="abs o0 hb" style="left:300px;top:340px;display:flex;flex-direction:column;align-items:flex-start;gap:18px"><div class="aside">%s</div><div class="hw"><span>%s</span><span class="nv">%s</span><span>%s</span></div></div>'
                  % (esc(kick.lower()), esc(pre), body, esc(suf)))
             sh.st(".hb", 0, "opacity:1")
             sh.cnt(".nv", 0, num, 0.05, min(0.6, max(0.3, sh.dur * 0.4)), fmt, "steps(6)")
@@ -195,7 +195,7 @@ def typed(sh):
          '<div class="mono">%s</div>'
          '<div style="position:absolute;inset:0;border-radius:6px;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 4px);opacity:.5"></div>'
          '<i class="hd" style="left:-6px;top:-6px"></i><i class="hd" style="right:-6px;top:-6px"></i><i class="hd" style="left:-6px;bottom:-6px"></i><i class="hd" style="right:-6px;bottom:-6px"></i></div>'
-         '<div class="kick" style="margin-top:34px;font-size:26px;color:%s">%s</div></div>' % (PALEPAPER, " ".join(out), STONE, esc(a.get("tag", ""))))
+         '<div class="kick" style="margin-top:34px;font-size:36px;font-weight:600;color:%s">%s</div></div>' % (PALEPAPER, " ".join(out), STONE, esc(a.get("tag", ""))))
     t0 = max(0.12, sh.vt(1, lo=0.1)[0])
     rate = 28.0
     n = k
@@ -220,7 +220,7 @@ def blocks(sh):
     sh.dim(0.5)
     sh.h('<div class="abs bk o0" style="left:154px;top:300px;background:%s;padding:30px 54px 40px"><div style="font-family:Inter,sans-serif;font-weight:700;font-size:190px;line-height:.9;letter-spacing:-.05em;color:%s;white-space:nowrap">%s</div></div>'
          '<div class="abs it o0" style="left:128px;top:206px;font-family:\'Playfair Display\',serif;font-style:italic;font-weight:500;font-size:112px;line-height:1;color:%s;transform:rotate(-12deg);transform-origin:0 100%%;white-space:nowrap">%s</div>'
-         '<div class="kick" style="position:absolute;left:154px;top:%dpx;font-size:26px;color:%s">%s</div>' % (INK, CAPTION, esc(a["b"]), ACCENT, esc(a["a"].lower()), 300 + 230 + 70, STONE, esc(a.get("tag", ""))))
+         '<div class="kick" style="position:absolute;left:154px;top:%dpx;font-size:36px;font-weight:600;color:%s">%s</div>' % (INK, CAPTION, esc(a["b"]), ACCENT, esc(a["a"].lower()), 300 + 230 + 70, STONE, esc(a.get("tag", ""))))
     ts = sh.vt(4, lo=0.05)
     sh.st(".it", ts[0], "opacity:1")
     sh.st(".bk", ts[min(2, len(ts) - 1)], "opacity:1")
@@ -246,7 +246,7 @@ def bars(sh):
         sh.h('<div class="col" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s;opacity:.16"></div>' % (x, base - hh, w, hh, col))
         sh.h('<div class="col b%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s"></div>' % (i, x, base - hh, w, hh, col))
         sh.h('<div class="abs num v%d" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-size:46px;color:%s">%s</div>' % (i, x, base - hh - 70, w, PAPER if i < len(ser) - 1 else ACCENT, txt))
-        sh.h('<div class="abs" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-family:Inter,sans-serif;font-weight:500;font-size:25px;letter-spacing:.08em;color:%s">%s</div>' % (x - 30, base + 20, w + 60, STONE, esc(lab)))
+        sh.h('<div class="abs" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-family:Inter,sans-serif;font-weight:600;font-size:34px;letter-spacing:.06em;color:%s">%s</div>' % (x - 30, base + 20, w + 60, STONE, esc(lab)))
         sh.ft(".b%d" % i, ts[i], 0.5, "scaleY:0.25", "scaleY:1", "power3.out")
         sh.ft(".v%d" % i, ts[i] + 0.15, 0.3, "opacity:.25;y:10", "opacity:1;y:0", "power3.out")
     sh.h('<i class="abs" style="left:%dpx;top:%dpx;width:%dpx;height:2px;background:%s;opacity:.35"></i>' % (x0 - 60, base, len(ser) * w + (len(ser) - 1) * gap + 120, PAPER))
@@ -300,7 +300,7 @@ def split(sh):
     with sh.over():
         for side, key, lab, cx in (("l", "a", "la", 480), ("r", "b", "lb", 1440)):
             sh.h('<div class="abs num s%s o0" style="left:%dpx;top:260px;width:800px;text-align:center;font-size:250px;text-shadow:0 0 18px rgba(255,255,255,.4)">%s</div>' % (side, cx - 400, esc(a[key])))
-            sh.h('<div class="abs kick k%s o0" style="left:%dpx;top:540px;width:800px;text-align:center;font-size:30px">%s</div>' % (side, cx - 400, esc(a[lab])))
+            sh.h('<div class="abs kick k%s o0" style="left:%dpx;top:540px;width:800px;text-align:center;font-size:42px">%s</div>' % (side, cx - 400, esc(a[lab])))
         sh.h('<i class="abs vr" style="left:959px;top:230px;width:3px;height:380px;background:%s;transform-origin:50%% 0"></i>' % ACCENT)
         ts = sh.vt(6, lo=0.1)
         sh.st(".sl", 0.05, "opacity:1")

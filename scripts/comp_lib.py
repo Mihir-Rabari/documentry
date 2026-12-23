@@ -251,9 +251,12 @@ class Scene:
         # caption while they are on screen, as in the references (Dgm3 and DgpS never show a caption under a composed card).
         sj = json.loads((ROOT / "script/shots.json").read_text())["shots"]
         quiet = [(x["t0"], max(x["t1"], x.get("span_t1", 0))) for x in sj if x["recipe"] in ("hero", "linecard", "typed", "blocks", "doc")]
+        echo = [(a, b, ws_) for a, b, ws_ in (_echo(x) for x in sj) if ws_]
         for k, c in enumerate(chunks):
             if any(a - 0.001 <= on_t[k] + F < b - 0.001 for a, b in quiet):
                 continue
+            if any(a - 0.001 <= on_t[k] + F < b - 0.001 and (set(_norm(w["text"]) for w in c) - STOPW) <= ws_ and (set(_norm(w["text"]) for w in c) & ws_) for a, b, ws_ in echo):
+                continue   # every word of the card is already on screen as a lower third, kicker or numeral
             used = False
             toks = []
             for w in c:
@@ -319,6 +322,31 @@ class Scene:
 FUNC_WORDS = {"a", "an", "the", "of", "to", "in", "on", "for", "and", "but", "so", "it", "its", "is", "was", "that", "with", "at", "by", "as", "their", "his", "her"}
 
 
+STOPW = {"a", "an", "and", "the", "of", "to", "in"}
+NUMW = {"1": "one", "2": "two", "10": "ten", "13": "thirteen", "16": "sixteen", "30": "thirty", "100": "hundred"}
+
+
+def _norm(t):
+    return re.sub(r"[^a-z0-9]", "", t.lower())
+
+
+def _echo(x):
+    """(start, end, words) of text a shot puts on screen that repeats narration: a lower third (name, role) or a numeral card
+    (prefix, number, suffix). Kicker words are not included, they are not narration."""
+    a, r = x["args"], x["recipe"]
+    ws = set()
+    if a.get("name") and r != "endplate":
+        ws |= {_norm(t) for t in (a["name"] + " " + a.get("role", "")).split()}
+        return x["t0"] + 2 * F, min(x["t0"] + 2 * F + 54 * F, x["t1"]), ws - {""}
+    if r == "stat" and a.get("num"):
+        n = str(int(float(a["num"])))
+        ws |= {NUMW.get(n, n)} | {{"m": "million", "b": "billion"}.get(_norm(t), _norm(t)) for t in (a.get("prefix", "") + " " + a.get("suffix", "")).split()}
+        if "$" in a.get("prefix", ""):
+            ws |= {"dollars"}
+        return x["t0"], max(x["t1"], x.get("span_t1", 0)), ws - {""}
+    return 0, 0, set()
+
+
 def caption_chunks(ws):
     """1 to 3 words per card at syntax boundaries: punctuation and pauses end a phrase, longer phrases split 2+2, 2+3, 2+2+2, 2+2+3.
     A function word is never left at the end of a card when it can start the next one."""
@@ -365,13 +393,13 @@ CSS = (FONT_FACE + """
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:500;font-size:35px;letter-spacing:.16em;text-transform:uppercase;color:__ACCENT__;text-shadow:0 2px 14px __INKS__}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:__ACCENT__;text-shadow:0 2px 14px __INKS__}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:__PAPER__;line-height:1;text-shadow:0 4px 30px __INKS__;white-space:nowrap}
 .rule{position:absolute;height:3px;background:__ACCENT__;transform-origin:0 50%}
-.src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:400;font-size:28px;letter-spacing:.02em;color:__STONE__;text-shadow:0 2px 14px __INKS__}
+.src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:__STONE__;text-shadow:0 2px 14px __INKS__}
 .lt{position:absolute;left:0;top:796px;opacity:0;padding:14px 220px 14px 104px;background:linear-gradient(90deg,__INK62__ 0,__INK62__ 65%,__INK0__ 100%)}
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:__CAP__;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px __INKS__}
-.ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:__ACCENT__;text-shadow:0 2px 14px __INKS__}
+.ltl{font-family:'Poppins',sans-serif;font-weight:600;font-size:42px;line-height:1.2;margin-top:2px;color:__CAP__;text-shadow:0 2px 14px __INKS__}
 .serif{font-family:'Playfair Display',serif}
 #scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,__INK0__ 0,__INK0__ 80%,__SCR__ 88%,__SCR__ 100%)}
 .cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:__CAP__;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}

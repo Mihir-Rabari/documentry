@@ -224,7 +224,9 @@ def refine(base, words, clips):
             else:
                 aa = variant(a, k, mkey, b0 - a0, clips)
                 if burst:
-                    aa["img"] = a["imgs"].split(",")[k % len(a["imgs"].split(","))]
+                    pool = a["imgs"].split(",")
+                    assert len(set(pool)) == len(pool) and k < len(pool), "burst %s: %d pieces need %d distinct images" % (s["id"], len(bounds) - 1, len(bounds) - 1)
+                    aa["img"] = pool[k]
                 if r in TEXT_G:   # text stays on screen (lead shot overlay), the picture underneath changes
                     d.update(recipe="cut", args=dict(bg=aa.get("bg"), ss=aa.get("ss", "0"), dir=aa.get("dir", "in"), fx=aa.get("fx", "50"), fy=aa.get("fy", "50"),
                                                      zoom=aa.get("zoom", "0"), dim=str(DIMS.get(r, 0.5)), lead=s["id"]))

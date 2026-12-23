@@ -1,5 +1,5 @@
 {
- "film": "remy-reel-v4.mp4",
+ "film": "raw.mp4",
  "cuts": {
   "n_cuts": 97,
   "cuts_per_min": 63.5,
@@ -110,12 +110,12 @@
   ]
  },
  "captions": {
-  "changes": 80,
-  "swaps_per_s": 0.87,
+  "changes": 76,
+  "swaps_per_s": 0.83,
   "median_offset_to_onset_ms": 3.0,
-  "bbox_h_px_median": 46,
+  "bbox_h_px_median": 49,
   "centre_y_pct_median": 91.1,
   "bottom_margin_px_median": 71,
-  "frames_with_caption_pct": 75.0
+  "frames_with_caption_pct": 66.0
  }
 }
