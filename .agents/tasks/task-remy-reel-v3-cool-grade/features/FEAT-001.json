@@ -1,0 +1,28 @@
+{
+ "id": "FEAT-001",
+ "type": "refactor",
+ "status": "completed",
+ "description": "New cool palette and neutral/cool grade, replacing all brass/gold/warm values. Chosen direction (from re-study of the 11 refs: most are neutral or monochrome with white geometric-sans captions and at most one clean accent; measured warm = mean R minus B is -5 to +8 for most refs, Df94xUysQpS is cool -34): near-black cool ink, near-white paper, cool grey secondary, ONE accent of clean azure/ice blue, no yellow/gold/amber/sepia, no orange/red.",
+ "steps": [
+  "Rewrite scripts/palette.py: INK #0C1016, PAPER #F4F6F8, ACCENT (rename BRASS) #5CB6FF (azure; adjust only if captions fall under 4.5:1), STONE #A9B3BF, ALERT (rename OXIDE, twist beat only) a cool violet-blue like #8C86FF (no red/orange), PARCHMENT -> cool light card #E3E8EE. Update every import and use (comp_lib.py, recipes.py, caption_contrast.py, make_thumbnail.py) and all tokens (__BRASS__ etc.). Replace hardcoded rgba(20,17,15,...) in comp_lib.py and recipes.py with values from palette INK; contrast_check.py must import palette instead of hardcoded hexes; recipes.py document-card text rgba too. Rewrite the .leak gradient in comp_lib.py with accent and paper (no warm). grep the repo (scripts, compositions, index.html) for 224,177,90 / E0B15A / 181,83,60 / B5533C / 20,17,15 / 14110F / F1ECE2 / E9E2D3 / B9B2A5 and remove all.",
+  "Replace the warm grade in scripts/grade_media.sh. Per-asset neutralisation so the old warm cast does not survive inside footage: for each proxy video and photo, sample frames (video: ~6 frames across, photo: the image) with ffmpeg or PIL/numpy, compute mean R,G,B, derive gains that remove about 75% of the gray-world cast (clamp gains 0.8..1.25) and apply with colorchannelmixer (or per-channel curves), then a cool filmic grade: lift blacks to ~6% with slightly blue shadows, highlights capped ~93% neutral, saturation ~0.85, contrast 1.04, colorbalance with cool shadows (bs positive, rs negative) and neutral highlights. Store the computed gains in assets/media/grade_gains.json (ignored) or script/grade_gains.json (committed, small). Goal: mean R minus B of every graded asset is between -12 and +2 (not warm), no clip tinted green/magenta.",
+  "Update scripts/apply_treatment.sh comment/spec only if it injects any warm tone (it only desaturates; keep). Update analysis/STYLE_ANALYSIS_V2.md? No: create analysis/STYLE_ANALYSIS_V3_PALETTE.md recording the re-study numbers (read _ref/an2/stats.json: warm and sat per reference, and caption colors seen in _ref/an2 contact sheets), the chosen palette with hex, why, the grade recipe, and caption contrast results.",
+  "Regrade: delete assets/media/V*.mp4 and P*.jpg, run scripts/grade_media.sh (keep grain.png). Videos: 21 clips, run with parallelism if helpful.",
+  "Run python3 scripts/caption_contrast.py and scripts/contrast_check.py; captions (paper and accent keyword) must be >= 4.5:1 on worst-case frames behind the scrim; save outputs to analysis/caption_contrast_shots.txt and analysis/contrast_check.txt. If accent fails, adjust accent or SCRIM_ALPHA.",
+  "Write scripts/color_balance.py: for the graded assets AND (later) rendered frames, report mean R, G, B, mean R-B, mean hue and share of pixels with hue in 20..70 degrees and sat>0.25 (yellow/orange/brass band). Run on v2 raw sources (before) vs v3 graded assets (after) and save the table to analysis/color_balance_assets.txt.",
+  "Commit in logical commits (palette, grade, analysis)."
+ ],
+ "acceptance_criteria": [
+  "grep for old brass/oxide/ink hex or rgba values across scripts/, compositions/, index.html, script/ returns nothing",
+  "every graded asset has mean R-B between -12 and +2",
+  "caption_contrast.py reports 0 failures at >= 4.5:1 for captions",
+  "analysis/color_balance_assets.txt shows before/after"
+ ],
+ "verification": [
+  "python3 scripts/caption_contrast.py",
+  "python3 scripts/color_balance.py",
+  "python3 scripts/build_comp.py && npx -y hyperframes@0.9.100 lint"
+ ],
+ "blocked_reason": null,
+ "findings": "Palette hexes unchanged (INK #0C1016, PAPER #F4F6F8, ACCENT #5CB6FF, STONE #A9B3BF, ALERT #8C86FF, PARCHMENT #E3E8EE). Tokens renamed BRASS->ACCENT, OXIDE->ALERT, shot theme oxide->alert. Gains: strength 0.9, clamp 0.5..2.0 with closed-loop refinement and G offset -4.4 (grade added green); gains in script/grade_gains.json (needs venv python/numpy, grade_media.sh uses $REF/venv/bin/python). All 51 assets R-B -10.3..-3.3. caption_contrast PASS worst 5.12:1. lint: 0 errors, 1 pre-existing warning (b05a duplicate img). Thumbnail not re-rendered, make_thumbnail.py only recoloured. Regrade takes ~5 min. .agents is untracked/not committed."
+}

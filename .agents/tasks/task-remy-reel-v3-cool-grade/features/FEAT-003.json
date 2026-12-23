@@ -1,0 +1,12 @@
+{"id":"FEAT-003","type":"chore","status":"completed",
+"description":"Render v3, thumbnail, loudness check, color-balance measurement on rendered frames, REVIEW.md, README and filename updates.",
+"steps":[
+"Rename outputs to v3: scripts/finalize.sh writes renders/remy-reel-v3.mp4; update README.md, titles 'v2' to 'v3' where they refer to the product.",
+"Regenerate thumbnail with scripts/make_thumbnail.py in the new palette (accent on '$1 BILLION', cool-graded real frame, no brass/yellow); view renders/thumbnail.jpg, 1280x720.",
+"Render: scripts/render_segments.sh 0 3 (one segment per tool call, each under 30 min; background jobs die when a call returns), concat with ffmpeg -f concat to renders/raw.mp4, scripts/finalize.sh. Duration must remain about 91.66 s; loudness about -14 LUFS (ebur128), true peak <= -1.5 dBTP.",
+"Verify colour: sample one frame every 1 s (ffmpeg fps=1) from the final mp4 (and the v2 mp4 at /projects/sandbox/remy-reel-v2/renders/remy-reel-v2.mp4 read only for before numbers), run scripts/color_balance.py, save analysis/color_balance_render.txt with before vs after mean R-B, mean hue, and warm-band pixel share. Make contact sheets (one frame every 2 s) into renders/qa/ and view them; also view caption close-ups, chart card, dots card, end plate. Fix anything yellow/brown seen.",
+"Write REVIEW.md for v3: measured results table (duration, codec, LUFS, peak, size, md5, thumbnail), palette chosen and why, colour balance before/after numbers, caption contrast numbers, what was fixed (chart, dots, 2 swaps and new assets), what was looked at, known gaps (carry over still-valid ones from the v2 REVIEW.md, mark fixed ones).",
+"Commit source and docs (no mp4, no media). Final report: mp4 path, duration, md5."],
+"acceptance_criteria":["renders/remy-reel-v3.mp4 exists, 1920x1080 30 fps, duration within 0.2 s of 91.66, -14 +-0.5 LUFS","analysis/color_balance_render.txt shows after mean R-B <= +2 and warm-band share well below v2","REVIEW.md complete; git status clean; git ls-files has no mp4/jpg media"],
+"verification":["ffprobe and ebur128 on renders/remy-reel-v3.mp4","python3 scripts/color_balance.py on sampled frames","git ls-files | grep -Ei 'mp4|wav' returns nothing"],
+"blocked_reason":null,"findings":""}

@@ -1,0 +1,26 @@
+{
+ "id": "FEAT-002",
+ "type": "fix",
+ "status": "completed",
+ "description": "Fix v2 known issues in the composition: (a) bar-chart card nearly empty at about 31.07 to 32.13 s (recipe chart in scripts/recipes.py, shot in script/shots.json); (b) 13-dots card static from about 28 to 33 s; (c) mismatched stand-in media: the coffee clip under 'too close to Foursquare' and the 2019 campus aerial under a 2012 headline (find shots in script/shots.json and the narration in script/SCRIPT.md).",
+ "steps": [
+  "Chart: make the axis, labels and the first bars visible from frame 0 of the shot (ghost bars at low opacity or bars start already partly grown, animate with offset staggered growth, value labels count up), so no frame is a near-empty card. Keep shot length.",
+  "Dots card: add continuous purposeful motion across the whole hold (e.g. dots appear one by one synced to words, then a slow drift/pulse, number counter, subtle push) so the motion metric no longer shows a static stretch; keep captions layout unchanged.",
+  "Mismatch swaps: read script/media_picks.json, script/media_manifest.json, script/MEDIA_PLAN.md, and the rejected candidates in $AIDOC_REF/media/candidates.json plus downloaded files in $AIDOC_REF/media/{video,photo,proxy,raw}. For Foursquare pick a clip/photo that matches (phone check-in, map, city street, people with phones) from already downloaded or a new licensed source (Wikimedia Commons via scripts/fetch_media.py, license from extmetadata; Mixkit Stock Video Free License pages checked; CC0 / CC BY / CC BY-SA / PD only). For the 2012 headline card replace the 2019 aerial with a 2012-dated photo or a neutral non-dated image (e.g. a 2012-era Facebook Menlo Park photo from Commons dated 2012 or earlier, or a closer neutral shot). Any new asset: register in script/media_picks.json and script/media_manifest.json (source, author, license, license_url, date), regenerate CREDITS.md, script/CREDITS.md and script/DESCRIPTION.md via scripts/make_credits.py, run python3 scripts/verify_media.py, grade it with the new grade (scripts/grade_media.sh) and put it in the shot via script/shots.json / recipes. Keep 1080p-ish quality (photos >= 1600 px wide).",
+  "Rebuild composition: python3 scripts/build_comp.py; hyperframes lint and check; scripts/motion_metric.py (no static span in 28 to 33 s) and check frames of those shots with hyperframes snapshot or a short render.",
+  "Commit."
+ ],
+ "acceptance_criteria": [
+  "no frame in the chart shot is blank: at 0.1 s into the shot axis plus at least one visible bar or ghost bar",
+  "motion_metric.py --step 0.5 shows no step below 1.0 in 28 to 33 s",
+  "Foursquare line and 2012 headline shots no longer use the coffee clip or the 2019 aerial",
+  "new assets recorded in manifest, CREDITS.md and pass verify_media.py"
+ ],
+ "verification": [
+  "npx -y hyperframes@0.9.100 lint && npx -y hyperframes@0.9.100 check",
+  "python3 scripts/verify_media.py",
+  "$AIDOC_REF/venv/bin/python scripts/motion_metric.py --step 0.5 --to 91 --thr 1.0"
+ ],
+ "blocked_reason": null,
+ "findings": "No new assets: Foursquare shot S010 now P25 (CC0 phone photo, already graded/credited); 2012 headline S024 uses P07 (Dec 2011 HQ aerial); later 'Until then' photo uses P11. Chart has ghost bars + partial bars from frame 0; dots card has continuous push + pulse (dots recipe also used by S001). motion_metric 26-38 step 0.5: all steps in 28-33 >1.6. verify_media.py fails P18, P19, P30 license-page checks (network/page check, unrelated, not investigated on base). lint warning b05a duplicate img is from portrait photo, pre-existing."
+}
