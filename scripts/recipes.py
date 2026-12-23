@@ -1,274 +1,240 @@
 #!/usr/bin/env python3
-"""Fast-reel shot recipes. Each takes a comp_lib.Shot and emits HTML + GSAP calls.
-Marker syntax in SCRIPT.md: [S recipe|key:value|...]. Common keys: text (use / for line breaks), theme (ink, paper, yellow, blue), n (variant).
-Layout: content lives in y 60..780 (the caption lane is y 850..990). All graphics are original: CSS shapes, gradients and type only."""
+"""Documentary shot recipes. Each takes a comp_lib.Shot and emits HTML + GSAP calls.
+Marker syntax in SCRIPT.md: [S recipe|key:value|...]. Real media first: footage, photo, then graphics laid over a
+graded clip or photo (stat, date, doc, quote, split, swap), and a few graphic-only plates (dots, bars, typecard, endplate).
+Layout: content lives in y 60..640 (the caption lane and its scrim start at y 640). Colours only from palette.py."""
 from comp_lib import *
+import comp_lib
+from palette import INK, PAPER, BRASS, STONE, OXIDE, PARCHMENT, rgba
 
-TOP, H = 60, 720          # content band
-CX = 960
+add_css("""
+.hl{position:relative;display:inline-block}.hl>b{position:relative;font-weight:inherit}
+.hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:__BRASS__;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
+.card{position:absolute;background:__PARCH__;color:__INK__;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:__OXIDE__;text-transform:uppercase}
+.card .sr{font-family:'Inter',sans-serif;font-size:20px;color:rgba(20,17,15,.62)}
+.qw{display:inline-block;opacity:0}
+.dot{position:absolute;border-radius:50%;background:__PAPER__}
+.col{position:absolute;transform-origin:50% 100%}
+""")
+
+TOP = 60
 
 
-def lines_of(sh, key="text"):
-    return [x.strip() for x in sh.args.get(key, "").split("/") if x.strip()]
+def media_of(sh, key="bg", default_move="in", **kw):
+    a = sh.args
+    sh.media(a[key], ss=float(a.get("ss", 0)), move=a.get("dir", default_move), fx=float(a.get("fx", 50)), fy=float(a.get("fy", 50)), **kw)
 
 
-def kicker(sh, text, y=64, at=0.12):
-    """Small uppercase label chip, accent colour."""
-    sh.h('<div class="abs kk" style="left:0;top:%dpx;width:1920px;text-align:center"><span style="display:inline-block;font-weight:800;font-size:40px;letter-spacing:.14em;'
-         'text-transform:uppercase;padding:10px 26px;border-radius:12px;background:%s;color:%s">%s</span></div>' % (y, sh.acc, "#fff" if sh.theme in ("paper", "yellow") else "#101014", esc(text)))
-    sh.ft(".kk", at, 0.26, "opacity:0;y:-24", "opacity:1;y:0", "back.out(2)")
+def footage(sh):
+    a = sh.args
+    sh.media(a["clip"], ss=float(a.get("ss", 0)), move=a.get("push", "in"), fx=float(a.get("fx", 50)), fy=float(a.get("fy", 50)))
+    sh.lower_third()
 
 
-def slam(sh):
-    """Giant 1 to 3 line headline filling the frame. Four entrance variants chosen by n."""
-    ls = lines_of(sh)
-    size = fit(ls, 1640, H - 40)
-    body = "".join('<div class="ln"><span class="big sl%d" style="font-size:%dpx;color:%s">%s</span></div>'
-                   % (i, size, sh.acc if (i == len(ls) - 1 and len(ls) > 1) else sh.fg, esc(x)) for i, x in enumerate(ls))
-    sh.h('<div class="ctr">%s</div>' % body)
-    v = sh.n % 4
-    for i in range(len(ls)):
-        sel = ".sl%d" % i
-        d = i * 0.07
-        first = sh.abs0 < 0.5
-        if v == 0:
-            sh.ft(sel, d, 0.26, "y:%d;rotate:3;opacity:0" % (size * 1.1), "y:0;rotate:0;opacity:1", "power4.out")
-        elif v == 1:
-            sh.ft(sel, d, 0.26, "x:%d;opacity:0" % ((-1 if i % 2 == 0 else 1) * 1500), "x:0;opacity:1", "power4.out")
-        elif v == 2:
-            sh.ft(sel, d, 0.3, "scale:%s;opacity:%d" % ("1.04" if first else "2.2", 1 if first else 0), "scale:1;opacity:1", "expo.out")
-        else:
-            sh.ft(sel, d, 0.34, "scale:.4;rotate:-6;opacity:0", "scale:1;rotate:0;opacity:1", "back.out(2.4)")
-    if len(ls) >= 1:
-        y = TOP + H // 2 + int(len(ls) * size * 0.49) + 14
-        sh.h('<i class="bar ub" style="left:%dpx;top:%dpx;width:%dpx;background:%s"></i>' % (CX - 160, min(y, 790), 320, sh.acc))
-        sh.ft(".ub", 0.2, 0.35, "scaleX:0", "scaleX:1", "power3.out")
-    sh.ft(".sl%d" % (len(ls) - 1), sh.dur * 0.55, 0.25, "y:0", "y:-6", "sine.inOut")
+def photo(sh):
+    a = sh.args
+    sh.media(a["img"], move=a.get("dir", "in"), fx=float(a.get("fx", 50)), fy=float(a.get("fy", 50)))
+    sh.lower_third()
 
 
 def stat(sh):
-    """Big count-up number with a label chip and a highlighter bar. args: num, prefix, suffix, kicker, fmt (i, c, b)."""
+    """Count-up number over a darkened clip or photo. args: bg, num, prefix, suffix, kicker, src, fmt (i, c)."""
     a = sh.args
+    media_of(sh)
+    sh.dim(0.55)
     num = int(float(a["num"]))
     pre, suf = a.get("prefix", ""), a.get("suffix", "")
-    fmt = "i" if a.get("fmt") == "i" else "c"
-    final = pre + (f"{num:,}" if fmt == "c" else str(num)) + suf
-    size = int(min(360, 1640 / (0.64 * len(final))))
-    y0 = 380 - size // 2
-    sh.h('<div class="abs big nm" style="left:0;top:%dpx;width:1920px;font-size:%dpx;color:%s">'
-         '<span>%s</span><span class="nv">%s</span><span>%s</span></div>' % (y0, size, sh.fg, esc(pre), final[len(pre):len(final) - len(suf)], esc(suf)))
-    bw = min(1500, int(len(final) * size * 0.6))
-    sh.h('<i class="bar hb" style="left:%dpx;top:%dpx;width:%dpx;background:%s;height:%dpx"></i>' % (CX - bw // 2, y0 + int(size * 1.02), bw, sh.acc, max(14, size // 16)))
-    if a.get("kicker"):
-        kicker(sh, a["kicker"], 80)
-    ct = min(0.7, max(0.35, sh.dur * 0.5))
-    sh.ft(".nm", 0, 0.22, "scale:1.35;opacity:0", "scale:1;opacity:1", "power4.out")
-    sh.cnt(".nv", 0, num, 0.05, ct, fmt, "power2.out")
-    sh.ft(".hb", 0.25, 0.4, "scaleX:0", "scaleX:1", "power3.out")
+    fmt = "c" if a.get("fmt") == "c" else "i"
+    body = f"{num:,}" if fmt == "c" else str(num)
+    final = pre + body + suf
+    size = int(min(140, 1500 / (0.66 * len(final))))
+    sh.h('<div class="c kick kk" style="top:300px">%s</div>' % esc(a.get("kicker", "")))
+    sh.h('<div class="c" style="top:360px"><div style="display:inline-block;position:relative"><div class="num" style="font-size:%dpx;visibility:hidden">%s</div>'
+         '<div class="num nm" style="position:absolute;left:0;top:0;font-size:%dpx"><span>%s</span><span class="nv">%s</span><span>%s</span></div></div></div>'
+         % (size, esc(final), size, esc(pre), body, esc(suf)))
+    rw = 120
+    sh.h('<i class="rule rl" style="left:%dpx;top:%dpx;width:%dpx"></i>' % (960 - rw // 2, 360 + size + 36, rw))
+    sh.source()
+    sh.ft(".kk", 0.02, 0.3, "opacity:0;y:12", "opacity:1;y:0", "power3.out")
+    sh.ft(".nm", 0.02, 0.3, "opacity:0;y:18;scale:.97", "opacity:1;y:0;scale:1", "power3.out")
+    sh.cnt(".nv", 0, num, 0.05, min(0.9, max(0.4, sh.dur * 0.55)), fmt, "power2.out")
+    sh.ft(".rl", 0.25, 0.4, "scaleX:0", "scaleX:1", "power3.out")
 
 
 def date(sh):
-    """Calendar card that flips in. args: day, month, year, kicker."""
+    """Date plate over a darkened clip or photo. args: bg, day, month, year, kicker."""
     a = sh.args
-    sh.h('<div class="card dc" style="left:610px;top:%dpx;width:700px;height:640px;overflow:hidden">'
-         '<div style="height:150px;background:%s;color:%s;font-weight:900;font-size:84px;letter-spacing:.12em;text-align:center;line-height:150px">%s</div>'
-         '<div class="big" style="font-size:%dpx;line-height:1;margin-top:10px;color:#101014">%s</div>'
-         '<div class="big" style="font-size:110px;line-height:1;margin-top:6px;color:#101014">%s</div></div>'
-         % (110 if a.get("kicker") else 80, "#E5362B" if sh.theme != "blue" else "#101014", "#fff", esc(a["month"]), 300 if len(a["day"]) < 3 else 230, esc(a["day"]), esc(a["year"])))
-    if a.get("kicker"):
-        kicker(sh, a["kicker"], 40)
-    sh.ft(".dc", 0, 0.34, "scaleY:.05;rotate:-8;y:60;opacity:0", "scaleY:1;rotate:0;y:0;opacity:1", "back.out(1.8)")
-    sh.ft(".dc", 0.4, max(0.3, sh.dur - 0.4), "rotate:0", "rotate:2", "sine.inOut")
+    media_of(sh)
+    sh.dim(0.58)
+    sh.h('<div class="c kick kk" style="top:230px">%s</div>' % esc(a.get("kicker", "")))
+    sh.h('<div class="c num dd" style="top:290px;font-size:230px">%s</div>' % esc(a["day"]))
+    sh.h('<div class="c dm" style="top:530px;font-family:Poppins,sans-serif;font-weight:500;font-size:52px;letter-spacing:.2em;color:%s">%s %s</div>' % (PAPER, esc(a["month"]), esc(a["year"])))
+    sh.h('<i class="rule rl" style="left:%dpx;top:515px;width:120px"></i>' % 900)
+    sh.ft(".kk", 0.02, 0.3, "opacity:0;y:12", "opacity:1;y:0", "power3.out")
+    sh.ft(".dd", 0.02, 0.4, "opacity:0;y:30", "opacity:1;y:0", "power3.out")
+    sh.ft(".dm", 0.18, 0.4, "opacity:0;y:14", "opacity:1;y:0", "power3.out")
+    sh.ft(".rl", 0.2, 0.4, "scaleX:0", "scaleX:1", "power3.out")
 
 
-PHOTOS = [("#FF9A3C", "#C2185B"), ("#2BD4C6", "#2447F5"), ("#FFD21F", "#FF5A36"), ("#9B5DE5", "#F15BB5"),
-          ("#00C896", "#0B6E99"), ("#FF6B6B", "#FFD93D"), ("#4D96FF", "#6BCB77"), ("#F72585", "#7209B7")]
+def hl_text(text, hi, cls="hl"):
+    t = esc(text)
+    if hi and hi in text:
+        return t.replace(esc(hi), '<span class="%s"><i></i><b>%s</b></span>' % (cls, esc(hi)), 1)
+    return t
 
 
-def photo_html(i, cls, extra=""):
-    c1, c2 = PHOTOS[i % len(PHOTOS)]
-    return ('<div class="%s" style="background:linear-gradient(160deg,%s,%s);position:relative;overflow:hidden;%s">'
-            '<i style="position:absolute;left:58%%;top:16%%;width:26%%;height:26%%;border-radius:50%%;background:rgba(255,255,255,.85)"></i>'
-            '<i style="position:absolute;left:-10%%;top:62%%;width:80%%;height:70%%;border-radius:50%%;background:rgba(0,0,0,.28)"></i>'
-            '<i style="position:absolute;left:34%%;top:70%%;width:90%%;height:80%%;border-radius:50%%;background:rgba(0,0,0,.4)"></i></div>' % (cls, c1, c2, extra))
+def doc(sh):
+    """Muted parchment document card (our own type, not a copy of any page) over a dimmed clip or photo, with a brass marker sweep."""
+    a = sh.args
+    media_of(sh)
+    sh.dim(0.66)
+    sh.h('<div class="abs" style="left:0;top:40px;width:1920px;height:600px;display:flex;align-items:center;justify-content:center"><div class="card dc" style="position:relative;width:1140px;padding:56px 64px 44px">'
+         '<div class="tg">%s</div><div style="height:2px;background:rgba(20,17,15,.25);margin:20px 0 26px"></div>'
+         '<div class="serif" style="font-weight:700;font-size:66px;line-height:1.15">%s</div>'
+         '<div class="sr" style="margin-top:28px">%s</div></div></div>' % (esc(a.get("tag", "")), hl_text(a["head"], a.get("hi")), esc(a.get("src", ""))))
+    d = sh.dur
+    sh.ft(".dc", 0, 0.4, "opacity:0;y:40;scale:1", "opacity:1;y:0;scale:1.02", "power3.out")
+    sh.ft(".dc", 0.4, max(d - 0.4, 0.2), "scale:1.02", "scale:1.07", "none")
+    sh.ft(".hl>i", 0.55, 0.4, "scaleX:0", "scaleX:1", "power2.out")
 
 
-def phone(sh):
-    """A phone with a square photo post, a filter sweep and a like counter. Original artwork."""
-    sh.h('<div class="abs big pt" style="left:120px;top:250px;width:900px;font-size:170px;text-align:left;line-height:.95;color:%s">ONE<br>THING</div>' % sh.fg)
-    sh.h('<div class="abs ph" style="left:1130px;top:30px;width:420px;height:790px;border-radius:64px;background:#17171C;border:12px solid #2c2c34;box-shadow:0 40px 90px rgba(0,0,0,.5);overflow:hidden">'
-         '<div style="height:96px;display:flex;align-items:center;padding:0 26px"><i style="width:56px;height:56px;border-radius:50%%;background:linear-gradient(135deg,#FFD21F,#E5362B)"></i>'
-         '<i style="margin-left:16px;width:140px;height:20px;border-radius:10px;background:#444"></i></div>'
-         '<div style="width:396px;height:396px">%s</div>'
-         '<div style="padding:22px 26px"><svg class="hr" width="64" height="58" viewBox="0 0 64 58"><path d="M32 56 C4 34 2 12 18 6 C26 3 31 9 32 13 C33 9 38 3 46 6 C62 12 60 34 32 56Z" fill="#E5362B"/></svg>'
-         '<i style="display:block;margin-top:20px;width:200px;height:20px;border-radius:10px;background:#555"></i><i style="display:block;margin-top:14px;width:300px;height:16px;border-radius:8px;background:#3a3a42"></i></div></div>'
-         % photo_html(0, "pimg", "width:100%;height:100%"))
-    sh.ft(".pt", 0, 0.28, "x:-400;opacity:0", "x:0;opacity:1", "power4.out")
-    sh.ft(".ph", 0, 0.4, "y:700;rotate:8", "y:0;rotate:-3", "back.out(1.4)")
-    sh.ft(".pimg", 0.3, 0.45, "filter:hue-rotate(0deg) saturate(1)", "filter:hue-rotate(60deg) saturate(1.6)", "sine.inOut")
-    sh.ft(".hr", 0.35, 0.3, "scale:0", "scale:1", "back.out(3)")
-    sh.ft(".ph", 0.45, max(0.3, sh.dur - 0.45), "rotate:-3;y:0", "rotate:-1;y:-14", "sine.inOut")
-
-
-def collage(sh):
-    """Grid of original gradient 'photos' popping in, then a slow drift."""
-    cols, rows, w, h, g = 5, 3, 320, 215, 18
-    x0, y0 = (1920 - (cols * w + (cols - 1) * g)) // 2, 80
-    tiles = "".join('<div class="abs tl" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;border-radius:18px;overflow:hidden">%s</div>'
-                    % (x0 + (i % cols) * (w + g), y0 + (i // cols) * (h + g), w, h, photo_html(i * 3 + sh.n, "pc", "width:100%;height:100%"))
-                    for i in range(cols * rows))
-    sh.h('<div class="abs cg" style="left:0;top:0;width:1920px;height:1080px">%s</div>' % tiles)
-    n = cols * rows
-    for i in range(n):
-        sh.ft(".tl:nth-child(%d)" % (i + 1), 0.04 * i, 0.22, "scale:0;rotate:%d" % (-12 if i % 2 else 12), "scale:1;rotate:0", "back.out(2)")
-    sh.ft(".cg", 0, sh.dur, "scale:1;x:0", "scale:1.07;x:-20", "sine.inOut")
-
-
-def swap(sh):
-    """Strike out the old name, drop in the new one. args: a, b."""
-    a, b = sh.args["a"], sh.args["b"]
-    size = fit([b], 1640, 400, cap=320)
-    sa = fit([a], 1640, 400, cap=320)
-    sh.h('<div class="abs big sa" style="left:0;top:%dpx;width:1920px;font-size:%dpx;color:%s">%s</div>' % (330 - sa // 2, sa, sh.fg, esc(a)))
-    sh.h('<i class="bar st" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:#E5362B"></i>' % (CX - int(len(a) * sa * 0.33), 330, int(len(a) * sa * 0.66), max(14, sa // 12)))
-    sh.h('<div class="abs big sb" style="left:0;top:%dpx;width:1920px;font-size:%dpx;color:%s">%s</div>' % (400 - size // 2, size, sh.acc, esc(b)))
-    sh.ft(".sa", 0, 0.2, "scale:1.3;opacity:0", "scale:1;opacity:1", "power4.out")
-    sh.ft(".st", 0.18, 0.2, "scaleX:0", "scaleX:1", "power3.out")
-    sh.ft(".sa,.st", 0.42, 0.22, "y:0;opacity:1", "y:-260;opacity:0", "power3.in")
-    sh.ft(".sb", 0.5, 0.35, "y:420;scale:.5;opacity:0", "y:0;scale:1;opacity:1", "back.out(2)")
-
-
-def dots(sh):
-    """A count-up and a crowd of person icons popping in one by one. args: n, label."""
-    n = int(sh.args.get("n", 13))
-    sh.h('<div class="abs big dn" style="left:0;top:20px;width:1920px;font-size:250px;color:%s"><span class="dv">0</span></div>' % sh.acc)
-    per = [7, n - 7]
-    icons = []
-    for r in range(2):
-        cnt_ = per[r]
-        x0 = CX - (cnt_ * 190) // 2
-        for c in range(cnt_):
-            icons.append('<div class="abs pp pp%d" style="left:%dpx;top:%dpx;width:120px;height:160px">'
-                         '<i style="position:absolute;left:30px;top:0;width:60px;height:60px;border-radius:50%%;background:%s"></i>'
-                         '<i style="position:absolute;left:0;top:70px;width:120px;height:90px;border-radius:60px 60px 14px 14px;background:%s"></i></div>'
-                         % (len(icons), x0 + c * 190 + 35, 330 + r * 205, sh.fg, sh.fg))
-    sh.h("".join(icons))
-    if sh.args.get("label"):
-        kicker(sh, sh.args["label"], 745)
-    ts = sh.vt(1)
-    sh.cnt(".dv", 0, n, 0.1, min(1.0, sh.dur * 0.7), "i", "none")
-    for i in range(n):
-        sh.ft(".pp%d" % i, 0.06 + i * min(0.07, (sh.dur * 0.6) / n), 0.2, "scale:0;y:30", "scale:1;y:0", "back.out(2.5)")
+def quote(sh):
+    """Quote over a darkened portrait, word-synced reveal, brass keyword phrase. args: bg, text, hi, tag."""
+    a = sh.args
+    big = len(a["text"]) < 20
+    right = a.get("side") == "r"   # text on the right when the face sits left of centre
+    sh.media(a["bg"], move="in", fx=60, fy=40, shift=-180 if right else 300, zoom=0.1)
+    sh.dim(0.62)
+    words = a["text"].split()
+    hi = a.get("hi", "")
+    hw = hi.split()
+    out = []
+    for i, w in enumerate(words):
+        c = ' style="color:%s"' % BRASS if hw and w in hw else ""
+        out.append('<span class="qw"%s>%s%s%s</span>' % (c, "&ldquo;" if i == 0 else "", esc(w), "&rdquo;" if i == len(words) - 1 else ""))
+    size = 120 if big else (64 if right else 74)
+    sh.h('<div class="abs" style="left:%dpx;top:150px;width:860px;height:420px;display:flex;flex-direction:column;justify-content:center">'
+         '<i class="rule rl" style="position:relative;display:block;width:96px;margin-bottom:34px"></i>'
+         '<div class="serif" style="font-weight:600;font-size:%dpx;line-height:1.18;color:%s;text-shadow:0 3px 24px %s">%s</div>'
+         '<div style="margin-top:34px;font-family:Poppins,sans-serif;font-weight:500;font-size:26px;letter-spacing:.16em;color:%s">%s</div></div>'
+         % (980 if right else 154, size, PAPER, rgba(INK, .7), " ".join(out), STONE, esc(a.get("tag", ""))))
+    ts = sh.vt(len(words), lo=0.15)
+    for i, t in enumerate(ts):
+        sh.ft(".qw:nth-child(%d)" % (i + 1), t - 0.05, 0.25, "opacity:0;y:12", "opacity:1;y:0", "power3.out")
+    sh.ft(".rl", 0.05, 0.4, "scaleX:0", "scaleX:1", "power3.out")
 
 
 def bars(sh):
-    """Three growing bars with labels. args: series (label:value|...), label."""
-    ser = [x.rsplit(":", 1) for x in sh.args["series"].split("|") if x]
-    vmax = max(float(v) for _, v in ser)
-    bw, gap = 330, 120
-    x0 = CX - (len(ser) * bw + (len(ser) - 1) * gap) // 2
-    base = 640
-    html = []
-    for i, (lab, v) in enumerate(ser):
-        v = float(v)
-        hh = max(14, int(430 * v / vmax))
-        x = x0 + i * (bw + gap)
-        val = ("$%gB" % (v / 1000)) if v >= 1000 else ("$%gM" % v)
-        col = sh.acc if i == len(ser) - 1 else sh.fg
-        html.append('<i class="abs br br%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s;transform-origin:50%% 100%%;border-radius:14px 14px 0 0"></i>' % (i, x, base - hh, bw, hh, col))
-        html.append('<div class="abs big bv bv%d" style="left:%dpx;top:%dpx;width:%dpx;font-size:76px;color:%s">%s</div>' % (i, x - 40, base - hh - 92, bw + 80, sh.fg, val))
-        html.append('<div class="abs big bl2 bl%d" style="left:%dpx;top:%dpx;width:%dpx;font-size:44px;color:%s">%s</div>' % (i, x - 40, base + 20, bw + 80, sh.fg, esc(lab)))
-    html.append('<i class="abs" style="left:%dpx;top:%dpx;width:%dpx;height:6px;background:%s"></i>' % (x0 - 60, base, len(ser) * bw + (len(ser) - 1) * gap + 120, sh.fg))
-    sh.h("".join(html))
-    if sh.args.get("label"):
-        kicker(sh, sh.args["label"], 40)
-    ts = sh.vt(len(ser), lo=0.15, hi=max(0.3, sh.dur - 0.9))
-    for i in range(len(ser)):
-        sh.ft(".br%d" % i, ts[i] * 0.8, 0.45, "scaleY:0", "scaleY:1", "power3.out")
-        sh.ft(".bv%d" % i, ts[i] * 0.8 + 0.3, 0.25, "opacity:0;y:20;scale:.7", "opacity:1;y:0;scale:1", "back.out(2)")
-        sh.ft(".bl%d" % i, ts[i] * 0.8, 0.25, "opacity:0;y:16", "opacity:1;y:0", "power3.out")
-
-
-def headline(sh):
-    """A news-style headline card with a highlighter on the key phrase. args: head, hi, tag."""
-    head, hi = sh.args["head"], sh.args.get("hi", "")
-    i = head.find(hi) if hi else -1
-    if i >= 0:
-        txt = esc(head[:i]) + '<span class="hl"><i class="hbar"></i><b>' + esc(hi) + "</b></span>" + esc(head[i + len(hi):])
-    else:
-        txt = esc(head)
-    sh.h('<div class="card hc" style="left:230px;top:150px;width:1460px;height:520px;padding:54px 70px">'
-         '<div style="font-weight:800;font-size:34px;letter-spacing:.14em;color:#E5362B;text-transform:uppercase">%s</div>'
-         '<i style="display:block;margin:20px 0 26px;height:6px;background:#101014;width:100%%"></i>'
-         '<div style="font-family:\'EB Garamond\',serif;font-weight:700;font-size:104px;line-height:1.05;letter-spacing:-.01em">%s</div></div>' % (esc(sh.args.get("tag", "")), txt))
-    sh.ft(".hc", 0, 0.34, "y:500;rotate:-6;opacity:0", "y:0;rotate:-1.5;opacity:1", "back.out(1.5)")
-    sh.ft(".hbar", 0.5, 0.45, "scaleX:0", "scaleX:1", "power3.out")
-    sh.ft(".hc", 0.4, max(0.3, sh.dur - 0.4), "rotate:-1.5;x:0", "rotate:-0.5;x:-24", "sine.inOut")
-
-
-def postcard(sh):
-    """A social post mock-up: initials avatar, name, quote typed word by word. args: name, text, hi, tag. No platform logos."""
+    """Valuation bars on ink, restrained: stone bars, brass for the deal. args: series 'LABEL:value|...', label, src."""
     a = sh.args
-    text, hi = a["text"], a.get("hi", "")
-    words = text.split()
-    hiw = hi.split()
-    pos = text.find(hi) if hi else -1
-    spans, k = [], 0
-    for w in words:
-        k += 1
-        spans.append('<span class="pwd" style="display:inline-block;margin-right:.28em">%s</span>' % esc(w))
-    body = " ".join(spans)
-    initials = "".join(x[0] for x in a["name"].split()[:2])
-    sh.h('<div class="card pc2" style="left:260px;top:150px;width:1400px;height:480px;padding:52px 64px">'
-         '<div style="display:flex;align-items:center"><i style="width:110px;height:110px;border-radius:50%%;background:linear-gradient(135deg,#2447F5,#9B5DE5);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;font-size:46px;font-style:normal">%s</i>'
-         '<div style="margin-left:28px"><div style="font-weight:800;font-size:50px">%s</div><div style="font-weight:600;font-size:30px;color:#666;letter-spacing:.08em">%s</div></div></div>'
-         '<div style="margin-top:36px;font-weight:800;font-size:66px;line-height:1.18;letter-spacing:-.01em">%s</div></div>' % (esc(initials), esc(a["name"]), esc(a.get("tag", "")), body))
-    sh.ft(".pc2", 0, 0.32, "y:600;scale:.9;opacity:0", "y:0;scale:1;opacity:1", "back.out(1.4)")
-    t = sh.vt(len(words), lo=0.3, hi=max(0.5, sh.dur - 0.3))
-    for i in range(len(words)):
-        sh.ft(".pwd:nth-of-type(%d)" % (i + 1), 0.25 + i * min(0.1, max(0.03, (sh.dur - 0.6) / len(words))), 0.18, "opacity:0;y:16", "opacity:1;y:0", "power3.out")
-    if hi:
-        # highlight the key phrase after it is shown: recolour its words
-        first = len(text[:pos].split())
-        for j in range(first, first + len(hiw)):
-            sh.ft(".pwd:nth-of-type(%d)" % (j + 1), sh.dur * 0.7, 0.2, "color:#101014;backgroundColor:rgba(255,210,31,0)", "color:#101014;backgroundColor:rgba(255,210,31,1)", "power2.out")
+    ser = [(x.split(":")[0], float(x.split(":")[1])) for x in a["series"].split("|")]
+    sh.h('<div class="abs bw" style="left:0;top:0;width:1920px;height:1080px;transform-origin:50% 55%">')
+    sh.h('<div class="c kick kk" style="top:110px">%s</div>' % esc(a.get("label", "")))
+    base, hmax, w, gap = 560, 330, 230, 150
+    x0 = 960 - (len(ser) * w + (len(ser) - 1) * gap) // 2
+    ts = sh.vt(len(ser), lo=0.25)
+    for i, (lab, v) in enumerate(ser):
+        hh = max(6, int(hmax * v / 1000))
+        x = x0 + i * (w + gap)
+        col = BRASS if i == len(ser) - 1 else STONE
+        txt = "$%dM" % v if v < 1000 else "$1B"
+        sh.h('<div class="col b%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s"></div>' % (i, x, base - hh, w, hh, col))
+        sh.h('<div class="abs num v%d" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-size:46px;color:%s">%s</div>' % (i, x, base - hh - 70, w, PAPER if i < len(ser) - 1 else BRASS, txt))
+        sh.h('<div class="abs" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-family:Inter,sans-serif;font-weight:500;font-size:25px;letter-spacing:.08em;color:%s">%s</div>' % (x - 30, base + 20, w + 60, STONE, esc(lab)))
+        sh.ft(".b%d" % i, ts[i], 0.5, "scaleY:0", "scaleY:1", "power3.out")
+        sh.ft(".v%d" % i, ts[i] + 0.2, 0.3, "opacity:0;y:10", "opacity:1;y:0", "power3.out")
+    sh.h('<i class="abs" style="left:%dpx;top:%dpx;width:%dpx;height:2px;background:%s;opacity:.35"></i>' % (x0 - 60, base, len(ser) * w + (len(ser) - 1) * gap + 120, PAPER))
+    sh.h('</div>')
+    sh.source()
+    sh.ft(".kk", 0.02, 0.3, "opacity:0;y:12", "opacity:1;y:0", "power3.out")
+    sh.ft(".bw", 0, sh.dur, "scale:1;x:0", "scale:1.1;x:-40", "none")
+
+
+def dots(sh):
+    """n people as dots with a counting numeral, on ink. args: n, label, src."""
+    a = sh.args
+    n = int(a["n"])
+    d, g = 74, 36
+    top, rows = 290, (7, n - 7)
+    sh.h('<div class="c num nm" style="top:70px;font-size:150px"><span class="nv">0</span></div>')
+    k = 0
+    for r, cnt_ in enumerate(rows):
+        x0 = 960 - (cnt_ * d + (cnt_ - 1) * g) // 2
+        for c in range(cnt_):
+            sh.h('<i class="dot p%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx"></i>' % (k, x0 + c * (d + g), top + r * (d + g), d, d))
+            k += 1
+    sh.h('<div class="c kick kk" style="top:%dpx">%s</div>' % (top + 2 * (d + g) + 6, esc(a.get("label", ""))))
+    sh.source()
+    ts = sh.vt(n, lo=0.1)
+    ts = [min(0.1 + i * min(0.07, (sh.dur - 0.5) / n), sh.dur - 0.3) for i in range(n)] if len(sh.sp) < 2 else ts
+    for i in range(n):
+        sh.ft(".p%d" % i, ts[i], 0.22, "opacity:0;scale:.2", "opacity:1;scale:1", "back.out(2)")
+    sh.cnt(".nv", 0, n, 0.1, min(0.9, sh.dur * 0.6), "i", "none")
+    sh.ft(".kk", 0.05, 0.3, "opacity:0;y:10", "opacity:1;y:0", "power3.out")
 
 
 def split(sh):
-    """Two big numbers side by side. args: a, b, la, lb."""
+    """13 against 1B over a dimmed city photo. args: bg, a, b, la, lb."""
     a = sh.args
-    sh.h('<div class="abs big sp1" style="left:60px;top:170px;width:880px;font-size:400px;color:%s"><span class="sv">0</span></div>'
-         '<div class="abs big sp2" style="left:980px;top:170px;width:880px;font-size:400px;color:%s">%s</div>'
-         '<i class="abs sd" style="left:958px;top:190px;width:6px;height:520px;background:%s;transform-origin:50%% 0"></i>'
-         '<div class="abs big sl1" style="left:60px;top:650px;width:880px;font-size:46px;color:%s">%s</div>'
-         '<div class="abs big sl2" style="left:980px;top:650px;width:880px;font-size:46px;color:%s">%s</div>'
-         % (sh.fg, sh.acc, esc(a["b"]), sh.fg, sh.fg, esc(a["la"]), sh.fg, esc(a["lb"])))
-    sh.ft(".sp1", 0, 0.25, "x:-500;opacity:0", "x:0;opacity:1", "power4.out")
-    sh.cnt(".sv", 0, int(a["a"]), 0.1, 0.5, "i", "power2.out")
-    sh.ft(".sd", 0.2, 0.3, "scaleY:0", "scaleY:1", "power3.out")
-    sh.ft(".sp2", 0.35, 0.3, "x:500;opacity:0;scale:1.2", "x:0;opacity:1;scale:1", "back.out(1.6)")
-    sh.ft(".sl1", 0.3, 0.25, "opacity:0;y:20", "opacity:1;y:0", "power3.out")
-    sh.ft(".sl2", 0.55, 0.25, "opacity:0;y:20", "opacity:1;y:0", "power3.out")
+    media_of(sh)
+    sh.dim(0.62)
+    for side, key, lab, cx in (("l", "a", "la", 480), ("r", "b", "lb", 1440)):
+        sh.h('<div class="abs num s%s" style="left:%dpx;top:260px;width:800px;text-align:center;font-size:250px">%s</div>' % (side, cx - 400, esc(a[key])))
+        sh.h('<div class="abs kick k%s" style="left:%dpx;top:540px;width:800px;text-align:center;font-size:30px">%s</div>' % (side, cx - 400, esc(a[lab])))
+    sh.h('<i class="abs vr" style="left:959px;top:230px;width:3px;height:380px;background:%s;transform-origin:50%% 0"></i>' % BRASS)
+    sh.ft(".sl", 0, 0.35, "opacity:0;y:24", "opacity:1;y:0", "power3.out")
+    sh.ft(".kl", 0.1, 0.3, "opacity:0", "opacity:1", "power2.out")
+    sh.ft(".vr", 0.15, 0.45, "scaleY:0", "scaleY:1", "power3.out")
+    t2 = min(0.55, max(sh.dur - 0.9, 0.35))
+    sh.ft(".sr", t2, 0.4, "opacity:0;y:24;scale:.96", "opacity:1;y:0;scale:1", "power3.out")
+    sh.ft(".kr", t2 + 0.1, 0.3, "opacity:0", "opacity:1", "power2.out")
+    sh.ft(".sr", t2 + 0.4, max(sh.dur - t2 - 0.4, 0.1), "color:%s" % PAPER, "color:%s" % BRASS, "none")
+
+
+def swap(sh):
+    """Burbn is struck through and replaced by Instagram. args: bg, a, b."""
+    a = sh.args
+    media_of(sh)
+    sh.dim(0.62)
+    sh.h('<div class="c num sa" style="top:200px;font-size:128px">%s</div><i class="rule st" style="left:%dpx;top:%dpx;width:%dpx;height:6px"></i>'
+         % (esc(a["a"]), 960 - int(len(a["a"]) * 128 * 0.66 / 2), 200 + 64, int(len(a["a"]) * 128 * 0.66)))
+    sh.h('<div class="c num sb" style="top:340px;font-size:128px">%s</div><i class="rule sbr" style="left:%dpx;top:%dpx;width:160px"></i>' % (esc(a["b"]), 880, 500))
+    sh.ft(".sa", 0, 0.3, "opacity:0;y:16", "opacity:1;y:0", "power3.out")
+    sh.ft(".st", 0.2, 0.3, "scaleX:0", "scaleX:1", "power3.out")
+    sh.ft(".sa", 0.45, 0.3, "opacity:1", "opacity:.35", "power2.out")
+    sh.ft(".sb", 0.4, 0.4, "opacity:0;y:30", "opacity:1;y:0", "power3.out")
+    sh.ft(".sbr", 0.6, 0.4, "scaleX:0", "scaleX:1", "power3.out")
+
+
+def typecard(sh):
+    """Restrained type plate on ink for moments with no footage. args: text, theme (oxide for the turn)."""
+    a = sh.args
+    col = OXIDE if a.get("theme") == "oxide" else BRASS
+    sh.h('<div class="abs" style="left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50%% 42%%,%s 0,%s 55%%)"></div>' % (rgba(col, .28), rgba(INK, 0)))
+    sh.h('<i class="abs tr" style="left:%dpx;top:230px;width:96px;height:3px;background:%s;transform-origin:0 50%%"></i>' % (960 - 48, col))
+    sh.h('<div class="c serif tx" style="top:290px;font-weight:600;font-size:140px;line-height:1.1;color:%s">%s</div>' % (PAPER, esc(a["text"])))
+    sh.ft(".tr", 0, 0.5, "scaleX:0", "scaleX:1", "power3.out")
+    sh.ft(".tx", 0.05, 0.6, "opacity:0;y:24;scale:1.03", "opacity:1;y:0;scale:1", "power3.out")
+    sh.ft(".tx", 0.65, max(sh.dur - 0.65, 0.2), "scale:1", "scale:1.03", "none")
 
 
 def endplate(sh):
-    """Brand end plate: pulsing rings, logo disc with an R, name, handle, follow pill. args: name, handle, line."""
+    """Brand end plate over a dimmed skyline. args: name, handle, line."""
     a = sh.args
-    sh.h('<i class="abs e1" style="left:660px;top:-20px;width:600px;height:600px;border-radius:50%%;border:6px solid %s"></i>'
-         '<i class="abs e2" style="left:660px;top:-20px;width:600px;height:600px;border-radius:50%%;border:6px solid %s"></i>'
-         '<div class="abs lg" style="left:760px;top:80px;width:400px;height:400px;border-radius:50%%;background:%s;display:flex;align-items:center;justify-content:center;'
-         'font-weight:900;font-size:300px;color:#101014;letter-spacing:-.04em">R</div>'
-         '<div class="abs big nm" style="left:0;top:520px;width:1920px;font-size:120px;color:%s">%s BRIEFS</div>'
-         '<div class="abs big hd" style="left:0;top:660px;width:1920px;font-size:64px;color:%s;letter-spacing:.02em;text-transform:none">%s</div>'
-         '<div class="abs big ln1" style="left:0;top:750px;width:1920px;font-size:34px;color:%s;letter-spacing:.2em;opacity:.7">%s</div>'
-         % (sh.acc, sh.acc, sh.acc, sh.fg, esc(a.get("name", "REMY")), sh.acc, esc(a.get("handle", "")), sh.fg, esc(a.get("line", ""))))
-    sh.ft(".lg", 0, 0.45, "scale:0;rotate:-90", "scale:1;rotate:0", "back.out(1.8)")
-    sh.ft(".nm", 0.25, 0.3, "y:60;opacity:0", "y:0;opacity:1", "power4.out")
-    sh.ft(".hd", 0.45, 0.3, "y:60;opacity:0", "y:0;opacity:1", "power4.out")
-    sh.ft(".ln1", 0.65, 0.3, "opacity:0", "opacity:.7", "power2.out")
-    sh.rep(".e1", 0.1, sh.dur - 0.1, "scale:.8;opacity:.9", "scale:2.6;opacity:0", 1.2, "power1.out")
-    sh.rep(".e2", 0.7, sh.dur - 0.7, "scale:.8;opacity:.9", "scale:2.6;opacity:0", 1.2, "power1.out")
-    sh.ft(".lg", 0.5, max(0.3, sh.dur - 0.5), "rotate:0;scale:1", "rotate:6;scale:1.06", "sine.inOut")
+    sh.media("P22", move="in", fx=50, fy=60)
+    sh.dim(0.7)
+    sh.h('<div class="abs ew" style="left:0;top:0;width:1920px;height:1080px;transform-origin:50% 50%">')
+    sh.h('<div class="c num en" style="top:300px;font-size:150px;letter-spacing:.32em;padding-left:.32em">%s</div>' % esc(a["name"]))
+    sh.h('<i class="rule er" style="left:%dpx;top:490px;width:140px"></i>' % 890)
+    sh.h('<div class="c eh" style="top:520px;font-family:Poppins,sans-serif;font-weight:500;font-size:48px;color:%s">%s</div>' % (BRASS, esc(a["handle"])))
+    sh.h('<div class="c el" style="top:595px;font-family:Inter,sans-serif;font-size:30px;letter-spacing:.06em;color:%s">%s</div>' % (STONE, esc(a.get("line", ""))))
+    sh.h('</div>')
+    sh.ft(".ew", 0, sh.dur, "scale:1", "scale:1.08", "none")
+    sh.ft(".en", 0.35, 0.6, "opacity:0;y:20", "opacity:1;y:0", "power3.out")
+    sh.ft(".er", 0.7, 0.5, "scaleX:0", "scaleX:1", "power3.out")
+    sh.ft(".eh", 0.9, 0.4, "opacity:0;y:12", "opacity:1;y:0", "power3.out")
+    sh.ft(".el", 1.1, 0.4, "opacity:0", "opacity:1", "power2.out")
 
 
-RECIPES = {f.__name__: f for f in [slam, stat, date, phone, collage, swap, dots, bars, headline, postcard, split, endplate]}
+RECIPES = {f.__name__: f for f in [footage, photo, stat, date, doc, quote, bars, dots, split, swap, typecard, endplate]}

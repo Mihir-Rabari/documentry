@@ -22,3 +22,5 @@ for f in $REF/media/photo/P*.jpg; do
   ffmpeg -loglevel error -y -i $f -vf "scale='min(2800,iw)':-2,$G" -q:v 3 $OUT/$b.jpg
   echo "graded $b"
 done
+# shared film grain tile (monochrome noise, blended with overlay at 10% in the fx composition)
+[ -s $OUT/grain.png ] || ffmpeg -loglevel error -y -f lavfi -i "color=c=gray:s=256x256,noise=alls=70:allf=u" -frames:v 1 $OUT/grain.png
