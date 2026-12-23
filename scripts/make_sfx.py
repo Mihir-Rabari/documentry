@@ -126,48 +126,43 @@ def main():
         put(buf, x, t, g, pan)
         ev.append(dict(t=round(t, 3), kind=kind))
 
+    prev_beat = None
     for k, s in enumerate(shots):
         a, r, t0, d = s["args"], s["recipe"], s["t0"], s["dur"]
-        pan = (-0.3, 0.0, 0.3)[k % 3]
-        rise = k % 2 == 0
-        if r != "endplate":
-            add("whoosh", t0 - 0.03, whoosh(0.26 if d > 0.8 else 0.18, 350 + 60 * (k % 5), 4500 + 300 * (k % 4), rise), 0.5, pan)
-        if r == "slam" and s["args"].get("theme") in ("yellow",) or r == "stat" and a.get("fmt") != "i" and d > 1:
-            add("impact", t0 + 0.04, impact(44 + 4 * (k % 4)), 0.7)
+        pan = (-0.25, 0.0, 0.25)[k % 3]
+        # documentary mix: quiet air whoosh on cuts (none into a dissolving photo or the end plate), thuds only at chapter starts
+        if r not in ("endplate",) and not (r == "photo" and k and shots[k - 1]["recipe"] == "photo" and shots[k - 1]["beat"] == s["beat"]):
+            add("whoosh", t0 - 0.03, whoosh(0.22 if d > 0.8 else 0.16, 300 + 40 * (k % 5), 3200 + 200 * (k % 4), k % 2 == 0), 0.2, pan)
+        if s["beat"] != prev_beat and s["beat"] in (3, 6, 7):
+            add("thud", t0 + 0.02, impact(42), 0.45)
+        prev_beat = s["beat"]
+        if r == "typecard":
+            add("thud", t0 + 0.05, impact(38), 0.55)
         if r == "stat":
-            ct = min(0.7, max(0.35, d * 0.5))
-            nt = int(ct / 0.045)
+            ct = min(0.9, max(0.4, d * 0.55))
+            nt = int(ct / 0.06)
             for j in range(nt):
-                add("tick", t0 + 0.05 + j * ct / nt * (0.6 + 0.4 * j / nt), tick(1500 + 40 * j), 0.28)
-            add("hit", t0 + 0.05 + ct, impact(70), 0.35)
-            if a.get("num") == "1000000000":
-                add("bell", t0 + 0.05 + ct, bell(), 0.5)
+                add("tick", t0 + 0.05 + j * ct / nt * (0.6 + 0.4 * j / nt), tick(1500 + 40 * j), 0.14)
+            if a.get("num") == "1" and a.get("prefix") == "$":
+                add("bell", t0 + 0.05 + ct, bell(), 0.3)
         if r == "dots":
             n = int(a.get("n", 13))
             step = min(0.07, d * 0.6 / n)
             for j in range(n):
-                add("pop", t0 + 0.06 + j * step, pop(420 + 30 * j), 0.45, -0.4 + 0.8 * j / n)
-        if r == "phone":
-            add("shutter", t0 + 0.35, shutter(), 0.7)
-        if r == "collage":
-            for j in range(15):
-                add("pop", t0 + 0.04 * j, pop(600 + 25 * j), 0.28, -0.5 + j / 15)
-        if r == "date":
-            add("paper", t0, paper(), 0.7)
-        if r == "postcard":
-            for j in range(14):
-                add("key", t0 + 0.3 + j * 0.09, tick(1100 + 90 * (j % 4)), 0.3)
+                add("pop", t0 + 0.06 + j * step, pop(420 + 30 * j), 0.3, -0.4 + 0.8 * j / n)
+        if r in ("date", "doc"):
+            add("paper", t0 + 0.02, paper(), 0.45)
+        if r == "quote":
+            add("paper", t0 + 0.02, paper(), 0.3)
         if r == "bars":
             for j in range(3):
-                add("sweep", t0 + 0.1 + j * d * 0.25, sweep(0.45, 250 * (1 + j * 0.4), 1400 * (1 + j * 0.5)), 0.5)
+                add("sweep", t0 + 0.1 + j * d * 0.25, sweep(0.45, 250 * (1 + j * 0.4), 1400 * (1 + j * 0.5)), 0.28)
         if r == "swap":
-            add("thunk", t0 + 0.18, tick(300), 0.7)
-            add("impact", t0 + 0.55, impact(52), 0.7)
+            add("click", t0 + 0.2, tick(300), 0.4)
         if r == "split":
-            add("impact", t0 + 0.35, impact(46), 0.7)
+            add("thud", t0 + 0.55, impact(46), 0.4)
         if r == "endplate":
-            add("chime", t0 + 0.15, chime(), 0.8)
-            add("impact", t0, impact(40), 0.8)
+            add("chime", t0 + 0.3, chime(), 0.5)
     sfx = buf[: int(total * SR)]
     STEM.mkdir(parents=True, exist_ok=True)
     sf.write(STEM / "sfx.wav", sfx.astype(np.float32), SR, subtype="PCM_24")
