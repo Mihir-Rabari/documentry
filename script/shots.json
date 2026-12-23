@@ -1,0 +1,789 @@
+{
+ "film": 91.66,
+ "shots": [
+  {
+   "id": "S001",
+   "beat": 1,
+   "t0": 0.0,
+   "recipe": "dots",
+   "args": {
+    "n": "13",
+    "label": "EMPLOYEES AT THE SALE"
+   },
+   "word": "Thirteen",
+   "t1": 1.15,
+   "dur": 1.15
+  },
+  {
+   "id": "S002",
+   "beat": 1,
+   "t0": 1.15,
+   "recipe": "stat",
+   "args": {
+    "bg": "V02",
+    "num": "1",
+    "suffix": " BILLION",
+    "prefix": "$",
+    "kicker": "THE PRICE TAG",
+    "fmt": "i"
+   },
+   "word": "One",
+   "t1": 2.68,
+   "dur": 1.53
+  },
+  {
+   "id": "S003",
+   "beat": 1,
+   "t0": 2.68,
+   "recipe": "photo",
+   "args": {
+    "img": "P10",
+    "dir": "in",
+    "fx": "55"
+   },
+   "word": "That",
+   "t1": 3.67,
+   "dur": 0.99
+  },
+  {
+   "id": "S004",
+   "beat": 1,
+   "t0": 3.67,
+   "recipe": "photo",
+   "args": {
+    "img": "P13",
+    "dir": "l"
+   },
+   "word": "paid",
+   "t1": 5.11,
+   "dur": 1.44
+  },
+  {
+   "id": "S005",
+   "beat": 1,
+   "t0": 5.11,
+   "recipe": "date",
+   "args": {
+    "bg": "P17",
+    "day": "9",
+    "month": "APRIL",
+    "year": "2012",
+    "kicker": "THE ANNOUNCEMENT"
+   },
+   "word": "on",
+   "t1": 7.252,
+   "dur": 2.142
+  },
+  {
+   "id": "S006",
+   "beat": 2,
+   "t0": 7.252,
+   "recipe": "footage",
+   "args": {
+    "clip": "V03",
+    "ss": "1"
+   },
+   "word": "It",
+   "t1": 9.38,
+   "dur": 2.128
+  },
+  {
+   "id": "S007",
+   "beat": 2,
+   "t0": 9.38,
+   "recipe": "footage",
+   "args": {
+    "clip": "V13",
+    "ss": "2"
+   },
+   "word": "A",
+   "t1": 10.23,
+   "dur": 0.85
+  },
+  {
+   "id": "S008",
+   "beat": 2,
+   "t0": 10.23,
+   "recipe": "photo",
+   "args": {
+    "img": "P01",
+    "dir": "in",
+    "fx": "50",
+    "fy": "35",
+    "name": "Kevin Systrom",
+    "role": "Co-founder"
+   },
+   "word": "built",
+   "t1": 11.65,
+   "dur": 1.42
+  },
+  {
+   "id": "S009",
+   "beat": 2,
+   "t0": 11.65,
+   "recipe": "photo",
+   "args": {
+    "img": "P02",
+    "dir": "in",
+    "fx": "50",
+    "fy": "35",
+    "name": "Mike Krieger",
+    "role": "Co-founder"
+   },
+   "word": "and",
+   "t1": 13.04,
+   "dur": 1.39
+  },
+  {
+   "id": "S010",
+   "beat": 2,
+   "t0": 13.04,
+   "recipe": "footage",
+   "args": {
+    "clip": "V06",
+    "ss": "0"
+   },
+   "word": "It",
+   "t1": 14.87,
+   "dur": 1.83
+  },
+  {
+   "id": "S011",
+   "beat": 2,
+   "t0": 14.87,
+   "recipe": "footage",
+   "args": {
+    "clip": "V04",
+    "ss": "3"
+   },
+   "word": "So",
+   "t1": 16.21,
+   "dur": 1.34
+  },
+  {
+   "id": "S012",
+   "beat": 2,
+   "t0": 16.21,
+   "recipe": "photo",
+   "args": {
+    "img": "P14",
+    "dir": "r"
+   },
+   "word": "the",
+   "t1": 16.94,
+   "dur": 0.73
+  },
+  {
+   "id": "S013",
+   "beat": 2,
+   "t0": 16.94,
+   "recipe": "swap",
+   "args": {
+    "bg": "P13",
+    "a": "BURBN",
+    "b": "INSTAGRAM"
+   },
+   "word": "and",
+   "t1": 18.55,
+   "dur": 1.61
+  },
+  {
+   "id": "S014",
+   "beat": 2,
+   "t0": 18.55,
+   "recipe": "footage",
+   "args": {
+    "clip": "V11",
+    "ss": "4"
+   },
+   "word": "They",
+   "t1": 19.84,
+   "dur": 1.29
+  },
+  {
+   "id": "S015",
+   "beat": 2,
+   "t0": 19.84,
+   "recipe": "stat",
+   "args": {
+    "bg": "V12",
+    "num": "500000",
+    "prefix": "$",
+    "kicker": "SEED MONEY, MARCH 2010",
+    "src": "Source: Wikipedia, citing TechCrunch",
+    "fmt": "c"
+   },
+   "word": "five",
+   "t1": 21.697,
+   "dur": 1.857
+  },
+  {
+   "id": "S016",
+   "beat": 3,
+   "t0": 21.697,
+   "recipe": "date",
+   "args": {
+    "bg": "V14",
+    "day": "6",
+    "month": "OCTOBER",
+    "year": "2010",
+    "kicker": "IT LAUNCHED"
+   },
+   "word": "It",
+   "t1": 23.68,
+   "dur": 1.983
+  },
+  {
+   "id": "S017",
+   "beat": 3,
+   "t0": 23.68,
+   "recipe": "stat",
+   "args": {
+    "bg": "V16",
+    "num": "1",
+    "suffix": " MILLION",
+    "kicker": "USERS IN TWO MONTHS",
+    "fmt": "i"
+   },
+   "word": "One",
+   "t1": 25.68,
+   "dur": 2.0
+  },
+  {
+   "id": "S018",
+   "beat": 3,
+   "t0": 25.68,
+   "recipe": "stat",
+   "args": {
+    "bg": "P28",
+    "num": "10",
+    "suffix": " MILLION",
+    "kicker": "USERS IN ONE YEAR",
+    "fmt": "i"
+   },
+   "word": "Ten",
+   "t1": 26.86,
+   "dur": 1.18
+  },
+  {
+   "id": "S019",
+   "beat": 3,
+   "t0": 26.86,
+   "recipe": "photo",
+   "args": {
+    "img": "P29",
+    "dir": "l"
+   },
+   "word": "And",
+   "t1": 28.09,
+   "dur": 1.23
+  },
+  {
+   "id": "S020",
+   "beat": 3,
+   "t0": 28.09,
+   "recipe": "dots",
+   "args": {
+    "n": "13",
+    "label": "EMPLOYEES, APRIL 2012",
+    "src": "Count per Business Insider"
+   },
+   "word": "was",
+   "t1": 29.724,
+   "dur": 1.634
+  },
+  {
+   "id": "S021",
+   "beat": 4,
+   "t0": 29.724,
+   "recipe": "footage",
+   "args": {
+    "clip": "V05",
+    "ss": "2"
+   },
+   "word": "Days",
+   "t1": 31.03,
+   "dur": 1.306
+  },
+  {
+   "id": "S022",
+   "beat": 4,
+   "t0": 31.03,
+   "recipe": "bars",
+   "args": {
+    "series": "FEB 2011:20|APR 2012:500|THE DEAL:1000",
+    "label": "VALUATION, $ MILLIONS",
+    "src": "Source: TechCrunch"
+   },
+   "word": "investors",
+   "t1": 33.86,
+   "dur": 2.83
+  },
+  {
+   "id": "S023",
+   "beat": 4,
+   "t0": 33.86,
+   "recipe": "stat",
+   "args": {
+    "bg": "P08",
+    "num": "2",
+    "suffix": "X",
+    "kicker": "IN A FEW DAYS",
+    "fmt": "i"
+   },
+   "word": "Then",
+   "t1": 35.37,
+   "dur": 1.51
+  },
+  {
+   "id": "S024",
+   "beat": 4,
+   "t0": 35.37,
+   "recipe": "doc",
+   "args": {
+    "bg": "P11",
+    "head": "Facebook buys Instagram for $1 billion",
+    "hi": "$1 billion",
+    "tag": "APRIL 9, 2012",
+    "src": "Recreated headline, our own type"
+   },
+   "word": "About",
+   "t1": 36.73,
+   "dur": 1.36
+  },
+  {
+   "id": "S025",
+   "beat": 4,
+   "t0": 36.73,
+   "recipe": "footage",
+   "args": {
+    "clip": "V12",
+    "ss": "5"
+   },
+   "word": "in",
+   "t1": 38.56,
+   "dur": 1.83
+  },
+  {
+   "id": "S026",
+   "beat": 4,
+   "t0": 38.56,
+   "recipe": "stat",
+   "args": {
+    "bg": "V15",
+    "num": "30",
+    "suffix": " MILLION",
+    "kicker": "INSTAGRAM USERS",
+    "fmt": "i"
+   },
+   "word": "Instagram",
+   "t1": 40.65,
+   "dur": 2.09
+  },
+  {
+   "id": "S027",
+   "beat": 4,
+   "t0": 40.65,
+   "recipe": "photo",
+   "args": {
+    "img": "P07",
+    "dir": "out"
+   },
+   "word": "Until",
+   "t1": 41.38,
+   "dur": 0.73
+  },
+  {
+   "id": "S028",
+   "beat": 4,
+   "t0": 41.38,
+   "recipe": "photo",
+   "args": {
+    "img": "P09",
+    "dir": "l",
+    "fx": "45"
+   },
+   "word": "nearly",
+   "t1": 43.43,
+   "dur": 2.05
+  },
+  {
+   "id": "S029",
+   "beat": 4,
+   "t0": 43.43,
+   "recipe": "stat",
+   "args": {
+    "bg": "P06",
+    "num": "100",
+    "prefix": "UNDER $",
+    "suffix": "M",
+    "kicker": "EARLIER FACEBOOK DEALS",
+    "src": "Per the New York Times",
+    "fmt": "i"
+   },
+   "word": "was",
+   "t1": 45.374,
+   "dur": 1.944
+  },
+  {
+   "id": "S030",
+   "beat": 5,
+   "t0": 45.374,
+   "recipe": "photo",
+   "args": {
+    "img": "P04",
+    "dir": "in",
+    "fx": "60",
+    "name": "Mark Zuckerberg",
+    "role": "Facebook CEO, April 2012"
+   },
+   "word": "Mark",
+   "t1": 46.7,
+   "dur": 1.326
+  },
+  {
+   "id": "S031",
+   "beat": 5,
+   "t0": 46.7,
+   "recipe": "quote",
+   "args": {
+    "bg": "P05",
+    "side": "r",
+    "text": "We don't plan on doing many more of these,",
+    "tag": "ZUCKERBERG, APRIL 9, 2012"
+   },
+   "word": "we",
+   "t1": 49.0,
+   "dur": 2.3
+  },
+  {
+   "id": "S032",
+   "beat": 5,
+   "t0": 49.0,
+   "recipe": "quote",
+   "args": {
+    "bg": "P04",
+    "text": "if any at all.",
+    "hi": "if any at all.",
+    "tag": "ZUCKERBERG, APRIL 9, 2012"
+   },
+   "word": "if",
+   "t1": 49.959,
+   "dur": 0.959
+  },
+  {
+   "id": "S033",
+   "beat": 6,
+   "t0": 49.959,
+   "recipe": "typecard",
+   "args": {
+    "text": "The price moved.",
+    "theme": "oxide"
+   },
+   "word": "But",
+   "t1": 51.12,
+   "dur": 1.161
+  },
+  {
+   "id": "S034",
+   "beat": 6,
+   "t0": 51.12,
+   "recipe": "footage",
+   "args": {
+    "clip": "V18",
+    "ss": "2"
+   },
+   "word": "Part",
+   "t1": 53.35,
+   "dur": 2.23
+  },
+  {
+   "id": "S035",
+   "beat": 6,
+   "t0": 53.35,
+   "recipe": "footage",
+   "args": {
+    "clip": "V19",
+    "ss": "3"
+   },
+   "word": "so",
+   "t1": 54.75,
+   "dur": 1.4
+  },
+  {
+   "id": "S036",
+   "beat": 6,
+   "t0": 54.75,
+   "recipe": "photo",
+   "args": {
+    "img": "P18",
+    "dir": "in"
+   },
+   "word": "When",
+   "t1": 56.08,
+   "dur": 1.33
+  },
+  {
+   "id": "S037",
+   "beat": 6,
+   "t0": 56.08,
+   "recipe": "doc",
+   "args": {
+    "bg": "V20",
+    "head": "Total purchase price: $521 million",
+    "hi": "$521 million",
+    "tag": "FORM 10-K, 2012",
+    "src": "Facebook annual report, paraphrased"
+   },
+   "word": "Facebook's",
+   "t1": 58.34,
+   "dur": 2.26
+  },
+  {
+   "id": "S038",
+   "beat": 6,
+   "t0": 58.34,
+   "recipe": "stat",
+   "args": {
+    "bg": "V07",
+    "num": "521",
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "PRICE AT CLOSING, PER THE 10-K",
+    "fmt": "i"
+   },
+   "word": "five",
+   "t1": 60.44,
+   "dur": 2.1
+  },
+  {
+   "id": "S039",
+   "beat": 6,
+   "t0": 60.44,
+   "recipe": "stat",
+   "args": {
+    "bg": "V06",
+    "num": "194",
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "UNVESTED SHARES, COUNTED AS PAY",
+    "fmt": "i"
+   },
+   "word": "Separately,",
+   "t1": 62.92,
+   "dur": 2.48
+  },
+  {
+   "id": "S040",
+   "beat": 6,
+   "t0": 62.92,
+   "recipe": "photo",
+   "args": {
+    "img": "P03",
+    "dir": "r",
+    "fx": "50"
+   },
+   "word": "in",
+   "t1": 64.43,
+   "dur": 1.51
+  },
+  {
+   "id": "S041",
+   "beat": 6,
+   "t0": 64.43,
+   "recipe": "photo",
+   "args": {
+    "img": "P24",
+    "dir": "in"
+   },
+   "word": "for",
+   "t1": 67.62,
+   "dur": 3.19
+  },
+  {
+   "id": "S042",
+   "beat": 6,
+   "t0": 67.62,
+   "recipe": "footage",
+   "args": {
+    "clip": "V12",
+    "ss": "1"
+   },
+   "word": "The",
+   "t1": 70.386,
+   "dur": 2.766
+  },
+  {
+   "id": "S043",
+   "beat": 7,
+   "t0": 70.386,
+   "recipe": "date",
+   "args": {
+    "bg": "P15",
+    "day": "19",
+    "month": "FEBRUARY",
+    "year": "2014",
+    "kicker": "WHATSAPP DEAL ANNOUNCED"
+   },
+   "word": "Two",
+   "t1": 71.51,
+   "dur": 1.124
+  },
+  {
+   "id": "S044",
+   "beat": 7,
+   "t0": 71.51,
+   "recipe": "photo",
+   "args": {
+    "img": "P16",
+    "dir": "in",
+    "fy": "45"
+   },
+   "word": "Facebook",
+   "t1": 72.71,
+   "dur": 1.2
+  },
+  {
+   "id": "S045",
+   "beat": 7,
+   "t0": 72.71,
+   "recipe": "stat",
+   "args": {
+    "bg": "V17",
+    "num": "16",
+    "prefix": "$",
+    "suffix": " BILLION",
+    "kicker": "ABOUT",
+    "fmt": "i"
+   },
+   "word": "for",
+   "t1": 74.55,
+   "dur": 1.84
+  },
+  {
+   "id": "S046",
+   "beat": 7,
+   "t0": 74.55,
+   "recipe": "footage",
+   "args": {
+    "clip": "V15",
+    "ss": "6"
+   },
+   "word": "So",
+   "t1": 76.8,
+   "dur": 2.25
+  },
+  {
+   "id": "S047",
+   "beat": 7,
+   "t0": 76.8,
+   "recipe": "photo",
+   "args": {
+    "img": "P20",
+    "dir": "l"
+   },
+   "word": "And",
+   "t1": 77.84,
+   "dur": 1.04
+  },
+  {
+   "id": "S048",
+   "beat": 7,
+   "t0": 77.84,
+   "recipe": "photo",
+   "args": {
+    "img": "P23",
+    "dir": "r"
+   },
+   "word": "By",
+   "t1": 79.44,
+   "dur": 1.6
+  },
+  {
+   "id": "S049",
+   "beat": 7,
+   "t0": 79.44,
+   "recipe": "stat",
+   "args": {
+    "bg": "V10",
+    "ss": "3",
+    "num": "1",
+    "suffix": " BILLION",
+    "kicker": "MONTHLY USERS, JUNE 2018",
+    "fmt": "i"
+   },
+   "word": "it",
+   "t1": 81.65,
+   "dur": 2.21
+  },
+  {
+   "id": "S050",
+   "beat": 7,
+   "t0": 81.65,
+   "recipe": "photo",
+   "args": {
+    "img": "P22",
+    "dir": "in"
+   },
+   "word": "Thirteen",
+   "t1": 83.55,
+   "dur": 1.9
+  },
+  {
+   "id": "S051",
+   "beat": 7,
+   "t0": 83.55,
+   "recipe": "split",
+   "args": {
+    "bg": "P21",
+    "a": "13",
+    "b": "1B",
+    "la": "EMPLOYEES AT THE SALE",
+    "lb": "USERS, SIX YEARS LATER"
+   },
+   "word": "One",
+   "t1": 85.288,
+   "dur": 1.738
+  },
+  {
+   "id": "S052",
+   "beat": 8,
+   "t0": 85.288,
+   "recipe": "footage",
+   "args": {
+    "clip": "V08",
+    "ss": "1"
+   },
+   "word": "This",
+   "t1": 86.9,
+   "dur": 1.612
+  },
+  {
+   "id": "S053",
+   "beat": 8,
+   "t0": 86.9,
+   "recipe": "footage",
+   "args": {
+    "clip": "V09",
+    "ss": "4"
+   },
+   "word": "Follow",
+   "t1": 88.1,
+   "dur": 1.2
+  },
+  {
+   "id": "S054",
+   "beat": 8,
+   "t0": 88.1,
+   "recipe": "endplate",
+   "args": {
+    "name": "REMY",
+    "handle": "@RemyBriefs",
+    "line": "Startup stories, fast"
+   },
+   "word": "one.",
+   "t1": 91.66,
+   "dur": 3.56
+  }
+ ]
+}

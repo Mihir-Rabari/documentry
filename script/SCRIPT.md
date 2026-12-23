@@ -1,0 +1,46 @@
+# SCRIPT: "13 People, 1 Billion Dollars"
+
+Channel: Remy @RemyBriefs. Format: 1920x1080 documentary-style reel, about 90 s (91.7 s as rendered; the earlier 80 s target was dropped when the shot list was slowed to real word timing). Facts checked on 2026-12-03, see `script/FACTS.md` (claim ids [Cnn]). The wording is unchanged from v1 (it was tightened and re-checked against FACTS.md: 13 employees is a secondary-source count, and the close is "when the deal closed", never a date).
+Topic assumption (swappable): Instagram sold to Facebook, announced 9 April 2012. To change topic, replace this file and `script/FACTS.md`, then run `scripts/build_assets.py`.
+
+## Rules for reading this file
+
+- Narration lines begin with `VO: `. Only those lines are spoken. Text in `[square brackets]` is never spoken.
+- `*word*` marks the key word: it is spoken normally and set in brass in the captions.
+- `[pause 0.3s]` adds a gap after the sentence before it. `[lead 0.1s]` at the start of a line adds silence before the beat.
+- `[S recipe|key:value|key:value]` starts a shot at the next spoken word; it ends where the next one starts. Recipes are in `scripts/recipes.py`.
+- Media ids (V01 to V21 footage, P01 to P30 photos) are in `script/media_manifest.json`. `bg:` puts a graphic over a real clip or photo.
+- Recipes: `footage` (clip, ss, push, name, role), `photo` (img, dir, fx, fy, name, role), `stat` (bg, num, prefix, suffix, kicker, src), `date` (bg, day, month, year, kicker), `doc` (bg, head, hi, tag, src), `quote` (bg, name, text, hi, tag), `bars`, `dots`, `split`, `swap`, `typecard`, `endplate`.
+- Rules: no shot over 3.5 s, at least 70% of shots sit on real footage or photos, never more than two graphic-only shots in a row.
+
+## Beat 1: Hook
+
+VO: [lead 0.1s][S dots|n:13|label:EMPLOYEES AT THE SALE]*Thirteen* people. [S stat|bg:V02|num:1|suffix: BILLION|prefix:$|kicker:THE PRICE TAG|fmt:i]One *billion* dollars. [pause 0.2s][S photo|img:P10|dir:in|fx:55]That is what Facebook [S photo|img:P13|dir:l]paid for Instagram, [S date|bg:P17|day:9|month:APRIL|year:2012|kicker:THE ANNOUNCEMENT]on April ninth, twenty twelve. [pause 0.1s]
+
+## Beat 2: Origin
+
+VO: [lead 0.1s][S footage|clip:V03|ss:1]It started as an app called Burbn. [S footage|clip:V13|ss:2]A check-in app, [S photo|img:P01|dir:in|fx:50|fy:35|name:Kevin Systrom|role:Co-founder]built by Kevin Systrom [S photo|img:P02|dir:in|fx:50|fy:35|name:Mike Krieger|role:Co-founder]and Mike Krieger. [S footage|clip:V06|ss:0]It looked too close to Foursquare. [S footage|clip:V04|ss:3]So they kept one thing, [S photo|img:P14|dir:r]the photos, [S swap|bg:P13|a:BURBN|b:INSTAGRAM]and renamed it *Instagram*. [S footage|clip:V11|ss:4]They had raised just [S stat|bg:V12|num:500000|prefix:$|kicker:SEED MONEY, MARCH 2010|src:Source: Wikipedia, citing TechCrunch|fmt:c]five hundred thousand dollars. [pause 0.1s]
+
+## Beat 3: Rise
+
+VO: [lead 0.1s][S date|bg:V14|day:6|month:OCTOBER|year:2010|kicker:IT LAUNCHED]It launched in October twenty ten. [S stat|bg:V16|num:1|suffix: MILLION|kicker:USERS IN TWO MONTHS|fmt:i]One *million* users in two months. [S stat|bg:P28|num:10|suffix: MILLION|kicker:USERS IN ONE YEAR|fmt:i]Ten million in a year. [S photo|img:P29|dir:l]And the whole company [S dots|n:13|label:EMPLOYEES, APRIL 2012|src:Count per Business Insider]was still *thirteen* people. [pause 0.1s]
+
+## Beat 4: The deal
+
+VO: [lead 0.1s][S footage|clip:V05|ss:2]Days before the deal, [S bars|series:FEB 2011:20|APR 2012:500|THE DEAL:1000|label:VALUATION, $ MILLIONS|src:Source: TechCrunch]investors valued it at five hundred million. [S stat|bg:P08|num:2|suffix:X|kicker:IN A FEW DAYS|fmt:i]Then Facebook paid *double*. [S doc|bg:P11|head:Facebook buys Instagram for $1 billion|hi:$1 billion|tag:APRIL 9, 2012|src:Recreated headline, our own type]About a billion dollars, [S footage|clip:V12|ss:5]in cash and Facebook shares. [S stat|bg:V15|num:30|suffix: MILLION|kicker:INSTAGRAM USERS|fmt:i]Instagram had thirty million users. [S photo|img:P07|dir:out]Until then, [S photo|img:P09|dir:l|fx:45]nearly every Facebook acquisition [S stat|bg:P06|num:100|prefix:UNDER $|suffix:M|kicker:EARLIER FACEBOOK DEALS|src:Per the New York Times|fmt:i]was under a hundred million. [pause 0.1s]
+
+## Beat 5: The promise
+
+VO: [lead 0.1s][S photo|img:P04|dir:in|fx:60|name:Mark Zuckerberg|role:Facebook CEO, April 2012]Mark Zuckerberg wrote: [S quote|bg:P05|side:r|text:We don't plan on doing many more of these,|tag:ZUCKERBERG, APRIL 9, 2012]we don't plan on doing many more of these, [S quote|bg:P04|text:if any at all.|hi:if any at all.|tag:ZUCKERBERG, APRIL 9, 2012]*if any at all.* [pause 0.1s]
+
+## Beat 6: The twist
+
+VO: [lead 0.1s][S typecard|text:The price moved.|theme:oxide]*But* the price moved. [S footage|clip:V18|ss:2]Part of the billion was Facebook stock, [S footage|clip:V19|ss:3]so its value floated. [S photo|img:P18|dir:in]When the deal closed, [S doc|bg:V20|head:Total purchase price: $521 million|hi:$521 million|tag:FORM 10-K, 2012|src:Facebook annual report, paraphrased]Facebook's annual report counted [S stat|bg:V07|num:521|prefix:$|suffix:M|kicker:PRICE AT CLOSING, PER THE 10-K|fmt:i]five hundred twenty-one million dollars, [S stat|bg:V06|num:194|prefix:$|suffix:M|kicker:UNVESTED SHARES, COUNTED AS PAY|fmt:i]Separately, one hundred ninety-four million [S photo|img:P03|dir:r|fx:50]in unvested shares [S photo|img:P24|dir:in]for Instagram's staff, counted as pay. [S footage|clip:V12|ss:1]The stock part was valued on closing day. [pause 0.1s]
+
+## Beat 7: Payoff
+
+VO: [lead 0.1s][S date|bg:P15|day:19|month:FEBRUARY|year:2014|kicker:WHATSAPP DEAL ANNOUNCED]Two years later, [S photo|img:P16|dir:in|fy:45]Facebook bought WhatsApp [S stat|bg:V17|num:16|prefix:$|suffix: BILLION|kicker:ABOUT|fmt:i]for about *sixteen* billion dollars. [S footage|clip:V15|ss:6]So much for not doing many more. [S photo|img:P20|dir:l]And Instagram? [S photo|img:P23|dir:r]By June twenty eighteen, [S stat|bg:V10|ss:3|num:1|suffix: BILLION|kicker:MONTHLY USERS, JUNE 2018|fmt:i]it had one *billion* monthly users. [S photo|img:P22|dir:in]Thirteen people at the sale. [S split|bg:P21|a:13|b:1B|la:EMPLOYEES AT THE SALE|lb:USERS, SIX YEARS LATER]One billion users later. [pause 0.2s]
+
+## Beat 8: Close
+
+VO: [lead 0.1s][S footage|clip:V08|ss:1]This is *Remy* Briefs. [S footage|clip:V09|ss:4]Follow for the next one. [S endplate|name:REMY|handle:@RemyBriefs|line:Startup stories, fast]
