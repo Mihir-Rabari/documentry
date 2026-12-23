@@ -1,0 +1,919 @@
+{
+ "film": 91.66,
+ "shots": [
+  {
+   "id": "S001",
+   "beat": 1,
+   "t0": 0.0,
+   "recipe": "slam",
+   "args": {
+    "text": "13 PEOPLE",
+    "theme": "yellow",
+    "n": "2"
+   },
+   "word": "Thirteen",
+   "t1": 1.15,
+   "dur": 1.15
+  },
+  {
+   "id": "S002",
+   "beat": 1,
+   "t0": 1.15,
+   "recipe": "stat",
+   "args": {
+    "num": "1000000000",
+    "prefix": "$",
+    "kicker": "THE PRICE TAG",
+    "theme": "ink",
+    "fmt": "b"
+   },
+   "word": "One",
+   "t1": 2.68,
+   "dur": 1.53
+  },
+  {
+   "id": "S003",
+   "beat": 1,
+   "t0": 2.68,
+   "recipe": "slam",
+   "args": {
+    "text": "FACEBOOK",
+    "theme": "blue",
+    "n": "1"
+   },
+   "word": "That",
+   "t1": 3.67,
+   "dur": 0.99
+  },
+  {
+   "id": "S004",
+   "beat": 1,
+   "t0": 3.67,
+   "recipe": "slam",
+   "args": {
+    "text": "INSTAGRAM",
+    "theme": "paper",
+    "n": "2"
+   },
+   "word": "paid",
+   "t1": 5.11,
+   "dur": 1.44
+  },
+  {
+   "id": "S005",
+   "beat": 1,
+   "t0": 5.11,
+   "recipe": "date",
+   "args": {
+    "day": "9",
+    "month": "APRIL",
+    "year": "2012",
+    "theme": "ink"
+   },
+   "word": "on",
+   "t1": 5.65,
+   "dur": 0.54
+  },
+  {
+   "id": "S006",
+   "beat": 1,
+   "t0": 5.65,
+   "recipe": "slam",
+   "args": {
+    "text": "2012",
+    "theme": "yellow",
+    "n": "3"
+   },
+   "word": "twenty",
+   "t1": 7.252,
+   "dur": 1.602
+  },
+  {
+   "id": "S007",
+   "beat": 2,
+   "t0": 7.252,
+   "recipe": "slam",
+   "args": {
+    "text": "IT STARTED/AS AN APP",
+    "theme": "ink",
+    "n": "4"
+   },
+   "word": "It",
+   "t1": 8.3,
+   "dur": 1.048
+  },
+  {
+   "id": "S008",
+   "beat": 2,
+   "t0": 8.3,
+   "recipe": "slam",
+   "args": {
+    "text": "BURBN",
+    "theme": "paper",
+    "n": "5"
+   },
+   "word": "called",
+   "t1": 9.38,
+   "dur": 1.08
+  },
+  {
+   "id": "S009",
+   "beat": 2,
+   "t0": 9.38,
+   "recipe": "slam",
+   "args": {
+    "text": "CHECK-IN APP",
+    "theme": "blue",
+    "n": "6"
+   },
+   "word": "A",
+   "t1": 10.23,
+   "dur": 0.85
+  },
+  {
+   "id": "S010",
+   "beat": 2,
+   "t0": 10.23,
+   "recipe": "slam",
+   "args": {
+    "text": "KEVIN/SYSTROM",
+    "theme": "yellow",
+    "n": "7"
+   },
+   "word": "built",
+   "t1": 11.65,
+   "dur": 1.42
+  },
+  {
+   "id": "S011",
+   "beat": 2,
+   "t0": 11.65,
+   "recipe": "slam",
+   "args": {
+    "text": "MIKE/KRIEGER",
+    "theme": "ink",
+    "n": "8"
+   },
+   "word": "and",
+   "t1": 13.04,
+   "dur": 1.39
+  },
+  {
+   "id": "S012",
+   "beat": 2,
+   "t0": 13.04,
+   "recipe": "slam",
+   "args": {
+    "text": "TOO CLOSE",
+    "theme": "paper",
+    "n": "9"
+   },
+   "word": "It",
+   "t1": 13.92,
+   "dur": 0.88
+  },
+  {
+   "id": "S013",
+   "beat": 2,
+   "t0": 13.92,
+   "recipe": "slam",
+   "args": {
+    "text": "FOURSQUARE",
+    "theme": "blue",
+    "n": "10"
+   },
+   "word": "to",
+   "t1": 14.87,
+   "dur": 0.95
+  },
+  {
+   "id": "S014",
+   "beat": 2,
+   "t0": 14.87,
+   "recipe": "phone",
+   "args": {
+    "theme": "ink"
+   },
+   "word": "So",
+   "t1": 16.21,
+   "dur": 1.34
+  },
+  {
+   "id": "S015",
+   "beat": 2,
+   "t0": 16.21,
+   "recipe": "collage",
+   "args": {
+    "theme": "paper"
+   },
+   "word": "the",
+   "t1": 16.94,
+   "dur": 0.73
+  },
+  {
+   "id": "S016",
+   "beat": 2,
+   "t0": 16.94,
+   "recipe": "swap",
+   "args": {
+    "a": "BURBN",
+    "b": "INSTAGRAM",
+    "theme": "yellow"
+   },
+   "word": "and",
+   "t1": 18.55,
+   "dur": 1.61
+  },
+  {
+   "id": "S017",
+   "beat": 2,
+   "t0": 18.55,
+   "recipe": "slam",
+   "args": {
+    "text": "THEY RAISED/JUST",
+    "theme": "ink",
+    "n": "11"
+   },
+   "word": "They",
+   "t1": 19.84,
+   "dur": 1.29
+  },
+  {
+   "id": "S018",
+   "beat": 2,
+   "t0": 19.84,
+   "recipe": "stat",
+   "args": {
+    "num": "500000",
+    "prefix": "$",
+    "kicker": "SEED MONEY, MARCH 2010",
+    "theme": "paper",
+    "fmt": "c"
+   },
+   "word": "five",
+   "t1": 21.697,
+   "dur": 1.857
+  },
+  {
+   "id": "S019",
+   "beat": 3,
+   "t0": 21.697,
+   "recipe": "date",
+   "args": {
+    "day": "6",
+    "month": "OCTOBER",
+    "year": "2010",
+    "theme": "ink",
+    "kicker": "IT LAUNCHED"
+   },
+   "word": "It",
+   "t1": 23.68,
+   "dur": 1.983
+  },
+  {
+   "id": "S020",
+   "beat": 3,
+   "t0": 23.68,
+   "recipe": "stat",
+   "args": {
+    "num": "1",
+    "suffix": " MILLION",
+    "kicker": "USERS",
+    "theme": "yellow",
+    "fmt": "i"
+   },
+   "word": "One",
+   "t1": 24.34,
+   "dur": 0.66
+  },
+  {
+   "id": "S021",
+   "beat": 3,
+   "t0": 24.34,
+   "recipe": "slam",
+   "args": {
+    "text": "IN 2 MONTHS",
+    "theme": "paper",
+    "n": "13"
+   },
+   "word": "users",
+   "t1": 25.68,
+   "dur": 1.34
+  },
+  {
+   "id": "S022",
+   "beat": 3,
+   "t0": 25.68,
+   "recipe": "stat",
+   "args": {
+    "num": "10",
+    "suffix": " MILLION",
+    "kicker": "USERS",
+    "theme": "ink",
+    "fmt": "i"
+   },
+   "word": "Ten",
+   "t1": 26.36,
+   "dur": 0.68
+  },
+  {
+   "id": "S023",
+   "beat": 3,
+   "t0": 26.36,
+   "recipe": "slam",
+   "args": {
+    "text": "IN 1 YEAR",
+    "theme": "blue",
+    "n": "14"
+   },
+   "word": "in",
+   "t1": 26.86,
+   "dur": 0.5
+  },
+  {
+   "id": "S024",
+   "beat": 3,
+   "t0": 26.86,
+   "recipe": "slam",
+   "args": {
+    "text": "THE WHOLE/COMPANY",
+    "theme": "paper",
+    "n": "15"
+   },
+   "word": "And",
+   "t1": 28.09,
+   "dur": 1.23
+  },
+  {
+   "id": "S025",
+   "beat": 3,
+   "t0": 28.09,
+   "recipe": "dots",
+   "args": {
+    "n": "13",
+    "label": "EMPLOYEES, APRIL 2012",
+    "theme": "ink"
+   },
+   "word": "was",
+   "t1": 29.724,
+   "dur": 1.634
+  },
+  {
+   "id": "S026",
+   "beat": 4,
+   "t0": 29.724,
+   "recipe": "slam",
+   "args": {
+    "text": "DAYS BEFORE/THE DEAL",
+    "theme": "yellow",
+    "n": "16"
+   },
+   "word": "Days",
+   "t1": 31.03,
+   "dur": 1.306
+  },
+  {
+   "id": "S027",
+   "beat": 4,
+   "t0": 31.03,
+   "recipe": "bars",
+   "args": {
+    "series": "FEB 2011:20|APR 2012:500|THE DEAL:1000",
+    "theme": "ink",
+    "label": "VALUATION, $ MILLIONS"
+   },
+   "word": "investors",
+   "t1": 33.86,
+   "dur": 2.83
+  },
+  {
+   "id": "S028",
+   "beat": 4,
+   "t0": 33.86,
+   "recipe": "slam",
+   "args": {
+    "text": "THEN/FACEBOOK",
+    "theme": "blue",
+    "n": "17"
+   },
+   "word": "Then",
+   "t1": 34.49,
+   "dur": 0.63
+  },
+  {
+   "id": "S029",
+   "beat": 4,
+   "t0": 34.49,
+   "recipe": "stat",
+   "args": {
+    "num": "2",
+    "suffix": "X",
+    "kicker": "IN A FEW DAYS",
+    "theme": "yellow",
+    "fmt": "i"
+   },
+   "word": "paid",
+   "t1": 35.37,
+   "dur": 0.88
+  },
+  {
+   "id": "S030",
+   "beat": 4,
+   "t0": 35.37,
+   "recipe": "headline",
+   "args": {
+    "head": "Facebook buys Instagram for $1 billion",
+    "hi": "$1 billion",
+    "tag": "APRIL 9, 2012",
+    "theme": "paper"
+   },
+   "word": "About",
+   "t1": 36.73,
+   "dur": 1.36
+  },
+  {
+   "id": "S031",
+   "beat": 4,
+   "t0": 36.73,
+   "recipe": "slam",
+   "args": {
+    "text": "CASH + SHARES",
+    "theme": "ink",
+    "n": "18"
+   },
+   "word": "in",
+   "t1": 38.56,
+   "dur": 1.83
+  },
+  {
+   "id": "S032",
+   "beat": 4,
+   "t0": 38.56,
+   "recipe": "slam",
+   "args": {
+    "text": "INSTAGRAM HAD",
+    "theme": "paper",
+    "n": "19"
+   },
+   "word": "Instagram",
+   "t1": 39.36,
+   "dur": 0.8
+  },
+  {
+   "id": "S033",
+   "beat": 4,
+   "t0": 39.36,
+   "recipe": "stat",
+   "args": {
+    "num": "30",
+    "suffix": " MILLION",
+    "kicker": "USERS",
+    "theme": "blue",
+    "fmt": "i"
+   },
+   "word": "thirty",
+   "t1": 40.65,
+   "dur": 1.29
+  },
+  {
+   "id": "S034",
+   "beat": 4,
+   "t0": 40.65,
+   "recipe": "slam",
+   "args": {
+    "text": "UNTIL THEN",
+    "theme": "yellow",
+    "n": "20"
+   },
+   "word": "Until",
+   "t1": 41.38,
+   "dur": 0.73
+  },
+  {
+   "id": "S035",
+   "beat": 4,
+   "t0": 41.38,
+   "recipe": "slam",
+   "args": {
+    "text": "NEARLY EVERY/FACEBOOK DEAL",
+    "theme": "ink",
+    "n": "21"
+   },
+   "word": "nearly",
+   "t1": 43.43,
+   "dur": 2.05
+  },
+  {
+   "id": "S036",
+   "beat": 4,
+   "t0": 43.43,
+   "recipe": "stat",
+   "args": {
+    "num": "100",
+    "prefix": "UNDER $",
+    "suffix": "M",
+    "kicker": "PER THE NEW YORK TIMES",
+    "theme": "paper",
+    "fmt": "i"
+   },
+   "word": "was",
+   "t1": 45.374,
+   "dur": 1.944
+  },
+  {
+   "id": "S037",
+   "beat": 5,
+   "t0": 45.374,
+   "recipe": "postcard",
+   "args": {
+    "name": "Mark Zuckerberg",
+    "text": "We don't plan on doing many more of these, if any at all.",
+    "hi": "if any at all",
+    "tag": "POSTED APRIL 9, 2012",
+    "theme": "paper"
+   },
+   "word": "Mark",
+   "t1": 46.7,
+   "dur": 1.326
+  },
+  {
+   "id": "S038",
+   "beat": 5,
+   "t0": 46.7,
+   "recipe": "slam",
+   "args": {
+    "text": "NOT MANY/MORE",
+    "theme": "ink",
+    "n": "22"
+   },
+   "word": "we",
+   "t1": 49.0,
+   "dur": 2.3
+  },
+  {
+   "id": "S039",
+   "beat": 5,
+   "t0": 49.0,
+   "recipe": "slam",
+   "args": {
+    "text": "IF ANY/AT ALL",
+    "theme": "yellow",
+    "n": "23"
+   },
+   "word": "if",
+   "t1": 49.959,
+   "dur": 0.959
+  },
+  {
+   "id": "S040",
+   "beat": 6,
+   "t0": 49.959,
+   "recipe": "slam",
+   "args": {
+    "text": "BUT THE/PRICE MOVED",
+    "theme": "yellow",
+    "n": "24"
+   },
+   "word": "But",
+   "t1": 51.12,
+   "dur": 1.161
+  },
+  {
+   "id": "S041",
+   "beat": 6,
+   "t0": 51.12,
+   "recipe": "slam",
+   "args": {
+    "text": "PART OF IT/WAS STOCK",
+    "theme": "blue",
+    "n": "36"
+   },
+   "word": "Part",
+   "t1": 53.35,
+   "dur": 2.23
+  },
+  {
+   "id": "S042",
+   "beat": 6,
+   "t0": 53.35,
+   "recipe": "slam",
+   "args": {
+    "text": "SO THE VALUE/FLOATED",
+    "theme": "yellow",
+    "n": "37"
+   },
+   "word": "so",
+   "t1": 54.75,
+   "dur": 1.4
+  },
+  {
+   "id": "S043",
+   "beat": 6,
+   "t0": 54.75,
+   "recipe": "slam",
+   "args": {
+    "text": "WHEN THE/DEAL CLOSED",
+    "theme": "blue",
+    "n": "38"
+   },
+   "word": "When",
+   "t1": 56.08,
+   "dur": 1.33
+  },
+  {
+   "id": "S044",
+   "beat": 6,
+   "t0": 56.08,
+   "recipe": "slam",
+   "args": {
+    "text": "ANNUAL/REPORT",
+    "theme": "paper",
+    "n": "26"
+   },
+   "word": "Facebook's",
+   "t1": 58.34,
+   "dur": 2.26
+  },
+  {
+   "id": "S045",
+   "beat": 6,
+   "t0": 58.34,
+   "recipe": "stat",
+   "args": {
+    "num": "521",
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "PRICE AT CLOSING, PER THE 10-K",
+    "theme": "ink",
+    "fmt": "i"
+   },
+   "word": "five",
+   "t1": 60.44,
+   "dur": 2.1
+  },
+  {
+   "id": "S046",
+   "beat": 6,
+   "t0": 60.44,
+   "recipe": "slam",
+   "args": {
+    "text": "SEPARATELY/FROM THAT",
+    "theme": "yellow",
+    "n": "39"
+   },
+   "word": "Separately,",
+   "t1": 61.32,
+   "dur": 0.88
+  },
+  {
+   "id": "S047",
+   "beat": 6,
+   "t0": 61.32,
+   "recipe": "stat",
+   "args": {
+    "num": "194",
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "UNVESTED SHARES, PAY FOR STAYING",
+    "theme": "blue",
+    "fmt": "i"
+   },
+   "word": "one",
+   "t1": 62.92,
+   "dur": 1.6
+  },
+  {
+   "id": "S048",
+   "beat": 6,
+   "t0": 62.92,
+   "recipe": "slam",
+   "args": {
+    "text": "SHARES FOR/THE STAFF",
+    "theme": "yellow",
+    "n": "27"
+   },
+   "word": "in",
+   "t1": 67.62,
+   "dur": 4.7
+  },
+  {
+   "id": "S049",
+   "beat": 6,
+   "t0": 67.62,
+   "recipe": "slam",
+   "args": {
+    "text": "STOCK VALUED",
+    "theme": "paper",
+    "n": "28"
+   },
+   "word": "The",
+   "t1": 69.08,
+   "dur": 1.46
+  },
+  {
+   "id": "S050",
+   "beat": 6,
+   "t0": 69.08,
+   "recipe": "slam",
+   "args": {
+    "text": "ON CLOSING DAY",
+    "theme": "ink",
+    "n": "29"
+   },
+   "word": "on",
+   "t1": 70.386,
+   "dur": 1.306
+  },
+  {
+   "id": "S051",
+   "beat": 7,
+   "t0": 70.386,
+   "recipe": "date",
+   "args": {
+    "day": "19",
+    "month": "FEBRUARY",
+    "year": "2014",
+    "theme": "ink"
+   },
+   "word": "Two",
+   "t1": 71.51,
+   "dur": 1.124
+  },
+  {
+   "id": "S052",
+   "beat": 7,
+   "t0": 71.51,
+   "recipe": "slam",
+   "args": {
+    "text": "WHATSAPP",
+    "theme": "blue",
+    "n": "30"
+   },
+   "word": "Facebook",
+   "t1": 72.71,
+   "dur": 1.2
+  },
+  {
+   "id": "S053",
+   "beat": 7,
+   "t0": 72.71,
+   "recipe": "stat",
+   "args": {
+    "num": "16",
+    "prefix": "$",
+    "suffix": " BILLION",
+    "kicker": "ABOUT",
+    "theme": "yellow",
+    "fmt": "i"
+   },
+   "word": "for",
+   "t1": 74.55,
+   "dur": 1.84
+  },
+  {
+   "id": "S054",
+   "beat": 7,
+   "t0": 74.55,
+   "recipe": "slam",
+   "args": {
+    "text": "SO MUCH FOR",
+    "theme": "paper",
+    "n": "31"
+   },
+   "word": "So",
+   "t1": 75.41,
+   "dur": 0.86
+  },
+  {
+   "id": "S055",
+   "beat": 7,
+   "t0": 75.41,
+   "recipe": "slam",
+   "args": {
+    "text": "NOT MANY/MORE",
+    "theme": "ink",
+    "n": "32"
+   },
+   "word": "not",
+   "t1": 76.8,
+   "dur": 1.39
+  },
+  {
+   "id": "S056",
+   "beat": 7,
+   "t0": 76.8,
+   "recipe": "slam",
+   "args": {
+    "text": "AND/INSTAGRAM?",
+    "theme": "blue",
+    "n": "33"
+   },
+   "word": "And",
+   "t1": 77.84,
+   "dur": 1.04
+  },
+  {
+   "id": "S057",
+   "beat": 7,
+   "t0": 77.84,
+   "recipe": "slam",
+   "args": {
+    "text": "JUNE 2018",
+    "theme": "paper",
+    "n": "34"
+   },
+   "word": "By",
+   "t1": 79.44,
+   "dur": 1.6
+  },
+  {
+   "id": "S058",
+   "beat": 7,
+   "t0": 79.44,
+   "recipe": "stat",
+   "args": {
+    "num": "1",
+    "suffix": " BILLION",
+    "kicker": "MONTHLY USERS",
+    "theme": "yellow",
+    "fmt": "i"
+   },
+   "word": "it",
+   "t1": 81.65,
+   "dur": 2.21
+  },
+  {
+   "id": "S059",
+   "beat": 7,
+   "t0": 81.65,
+   "recipe": "slam",
+   "args": {
+    "text": "13 PEOPLE/AT THE SALE",
+    "theme": "ink",
+    "n": "35"
+   },
+   "word": "Thirteen",
+   "t1": 83.55,
+   "dur": 1.9
+  },
+  {
+   "id": "S060",
+   "beat": 7,
+   "t0": 83.55,
+   "recipe": "split",
+   "args": {
+    "a": "13",
+    "b": "1B",
+    "la": "EMPLOYEES AT THE SALE",
+    "lb": "USERS, SIX YEARS LATER",
+    "theme": "paper"
+   },
+   "word": "One",
+   "t1": 85.288,
+   "dur": 1.738
+  },
+  {
+   "id": "S061",
+   "beat": 8,
+   "t0": 85.288,
+   "recipe": "slam",
+   "args": {
+    "text": "REMY/BRIEFS",
+    "theme": "ink",
+    "n": "37"
+   },
+   "word": "This",
+   "t1": 86.9,
+   "dur": 1.612
+  },
+  {
+   "id": "S062",
+   "beat": 8,
+   "t0": 86.9,
+   "recipe": "slam",
+   "args": {
+    "text": "FOLLOW/FOR THE NEXT ONE",
+    "theme": "yellow",
+    "n": "36"
+   },
+   "word": "Follow",
+   "t1": 88.1,
+   "dur": 1.2
+  },
+  {
+   "id": "S063",
+   "beat": 8,
+   "t0": 88.1,
+   "recipe": "endplate",
+   "args": {
+    "name": "REMY",
+    "handle": "@RemyBriefs",
+    "line": "STARTUP STORIES, FAST",
+    "theme": "ink"
+   },
+   "word": "one.",
+   "t1": 91.66,
+   "dur": 3.56
+  }
+ ]
+}
