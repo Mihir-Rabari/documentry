@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s26" data-width="1920" data-height="1080" data-start="0" data-duration="2.867">
-<div id="S071" class="clip shot" data-start="0" data-duration="1.5" data-track-index="1"><div class="mw" id="mw-S071" style="transform-origin:50% 50%"><div class="mx" id="mx-S071"><img class="mv" src="assets/media/P03.jpg" alt="" style="object-position:50% 50%"></div></div></div>
-<div id="S072" class="clip shot" data-start="1.5" data-duration="0.633" data-track-index="2"><div class="mw" id="mw-S072" style="transform-origin:50% 50%"><div class="mx" id="mx-S072"><img class="mv" src="assets/media/P24.jpg" alt="" style="object-position:50% 50%"></div></div></div>
-<div id="S073" class="clip shot" data-start="2.133" data-duration="0.734" data-track-index="1"><div class="mw" id="mw-S073" style="transform-origin:50% 40%"><div class="mx" id="mx-S073"><img class="mv" src="assets/media/P22.jpg" alt="" style="object-position:50% 40%"></div></div></div>
+<div id="root" data-composition-id="s26" data-width="1920" data-height="1080" data-start="0" data-duration="3.433">
+<div id="S079" class="clip shot" data-start="0" data-duration="2.534" data-track-index="1"><div class="abs" style="left:0;top:0;width:1920px;height:1058px;background:#0C1016;display:flex;align-items:center"><div class="ln" style="margin-left:170px;width:1500px;color:#FFFFFF">So much for <span style="position:relative;color:#5CB6FF;white-space:nowrap">not doing many more<svg class="ul" viewBox="0 0 100 10" preserveAspectRatio="none" style="position:absolute;left:0;bottom:-6px;width:100%;height:14px;overflow:visible"><path d="M0 6 C 25 2, 70 9, 100 4" fill="none" stroke="#5CB6FF" stroke-width="1.8" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/></svg></span>.</div></div><div class="abs" style="left:0;top:1058px;width:1920px;height:22px;background:#0C1016"></div></div>
+<div id="S080" class="clip shot" data-start="2.267" data-duration="1.033" data-track-index="2"><div class="mw" id="mw-S080" style="transform-origin:50% 50%"><div class="mx" id="mx-S080"><img class="mv" src="assets/media/P20.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="S081" class="clip shot" data-start="3.3" data-duration="0.133" data-track-index="1"><div class="mw" id="mw-S081" style="transform-origin:50% 50%"><div class="mx" id="mx-S081"><img class="mv" src="assets/media/P23.jpg" alt="" style="object-position:50% 50%"></div></div></div>
 </div>
 <script>
 
@@ -73,12 +73,15 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S071 */
-ft('#S071 .mw',0,1.5,'scale:1.08;x:-36','scale:1.08;x:36','none','');
-/* S072 */
-ft('#S072 .mw',1.5,0.633,'scale:1.06;x:0','scale:1.088;x:0','none','');
-/* S073 */
-ft('#S073 .mw',2.133,0.734,'scale:1.2;x:0','scale:1.233;x:0','none','');
+/* S079 */
+ft('#S079 .ul path',0.267,0.267,'strokeDashoffset:1.1','strokeDashoffset:0','power2.out','');
+/* S080 */
+ft('#S080 .mw',2.267,1.033,'scale:1.08;x:24','scale:1.08;x:-24','none','');
+ft('#S080',2.267,0.267,'opacity:0','opacity:1','none','');
+ft('#mx-S080',3.167,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
+/* S081 */
+ft('#S081 .mw',3.3,0.133,'scale:1.08;x:-3','scale:1.08;x:3','none','');
+ft('#mx-S081',3.3,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 window.__timelines["s26"]=tl;
 </script>
 </template>

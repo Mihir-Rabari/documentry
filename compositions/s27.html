@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s27" data-width="1920" data-height="1080" data-start="0" data-duration="1.833">
-<div id="S074" class="clip shot" data-start="0" data-duration="0.733" data-track-index="1"><div class="mw" id="mw-S074" style="transform-origin:64% 50%"><div class="mx" id="mx-S074"><img class="mv" src="assets/media/P20.jpg" alt="" style="object-position:64% 50%"></div></div></div>
-<div class="mw" id="mw-S075" style="transform-origin:62% 50%"><div class="mx" id="mx-S075"><video class="mv clip" id="mv-S075" src="assets/media/V08.mp4" muted playsinline data-start="0.733" data-duration="0.467" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S075" class="clip shot tr" data-start="0.733" data-duration="0.467" data-track-index="2"></div>
-<div class="mw" id="mw-S076" style="transform-origin:42% 50%"><div class="mx" id="mx-S076"><video class="mv clip" id="mv-S076" src="assets/media/V09.mp4" muted playsinline data-start="1.2" data-duration="0.633" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S076" class="clip shot tr" data-start="1.2" data-duration="0.633" data-track-index="1"></div>
+<div id="root" data-composition-id="s27" data-width="1920" data-height="1080" data-start="0" data-duration="0.5">
+<div id="S082" class="clip shot" data-start="0" data-duration="0.2" data-track-index="1"><div class="mw" id="mw-S082" style="transform-origin:50% 40%"><div class="mx" id="mx-S082"><img class="mv" src="assets/media/P21.jpg" alt="" style="object-position:50% 40%"></div></div></div>
+<div id="S083" class="clip shot" data-start="0.2" data-duration="0.133" data-track-index="2"><div class="mw" id="mw-S083" style="transform-origin:64% 50%"><div class="mx" id="mx-S083"><img class="mv" src="assets/media/P20.jpg" alt="" style="object-position:64% 50%"></div></div></div>
+<div id="S084" class="clip shot" data-start="0.333" data-duration="0.167" data-track-index="1"><div class="mw" id="mw-S084" style="transform-origin:44% 40%"><div class="mx" id="mx-S084"><img class="mv" src="assets/media/P24.jpg" alt="" style="object-position:44% 40%"></div></div></div>
 </div>
 <script>
 
@@ -73,14 +73,12 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S074 */
-ft('#S074 .mw',0,0.733,'scale:1.12;x:17','scale:1.12;x:-17','none','');
-ft('#mx-S074',0.6,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.35;filter:blur(28px)','power1.in','');
-/* S075 */
-ft('#mw-S075',0.733,0.467,'scale:1.141;x:0','scale:1.12;x:0','none','');
-ft('#mx-S075',0.733,0.133,'scale:1.35;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
-/* S076 */
-ft('#mw-S076',1.2,0.633,'scale:1;x:0','scale:1.028;x:0','none','');
+/* S082 */
+ft('#S082 .mw',0,0.2,'scale:1.2;x:0','scale:1.209;x:0','none','');
+/* S083 */
+ft('#S083 .mw',0.2,0.133,'scale:1.12;x:3','scale:1.12;x:-3','none','');
+/* S084 */
+ft('#S084 .mw',0.333,0.167,'scale:1.268;x:0','scale:1.26;x:0','none','');
 window.__timelines["s27"]=tl;
 </script>
 </template>

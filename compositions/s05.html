@@ -55,10 +55,11 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s05" data-width="1920" data-height="1080" data-start="0" data-duration="4.633">
-<div id="S012" class="clip shot" data-start="0" data-duration="1.433" data-track-index="1"><div class="mw" id="mw-S012" style="transform-origin:50% 35%"><div class="mx" id="mx-S012"><img class="mv" src="assets/media/P01.jpg" alt="" style="object-position:50% 35%"></div></div><div class="lt"><div class="ltn">Kevin Systrom</div><div class="ltl">Co-founder</div></div></div>
-<div id="S013" class="clip shot" data-start="1.433" data-duration="1.367" data-track-index="2"><div class="mw" id="mw-S013" style="transform-origin:50% 35%"><div class="mx" id="mx-S013"><div class="mv" style="background:url(assets/media/P02.jpg) center/cover;filter:blur(38px) brightness(.55);transform:scale(1.2)"></div><img class="mc" src="assets/media/P02.jpg" alt="" style="object-position:50% 35%"></div></div><div class="lt"><div class="ltn">Mike Krieger</div><div class="ltl">Co-founder</div></div></div>
-<div id="S014" class="clip shot" data-start="2.8" data-duration="1.833" data-track-index="1"><div class="abs" style="left:0;top:0;width:1920px;height:1058px;background:#FFFFFF;display:flex;align-items:center"><div class="ln" style="margin-left:170px;width:1500px;color:#0C1016">It looked too close to <span class="hl" style="white-space:nowrap"><i></i><b>Foursquare</b></span>.</div></div><div class="abs" style="left:0;top:1058px;width:1920px;height:22px;background:#FFFFFF"></div></div>
+<div id="root" data-composition-id="s05" data-width="1920" data-height="1080" data-start="0" data-duration="2.167">
+<div id="S013" class="clip shot" data-start="0" data-duration="0.867" data-track-index="1"><div class="mw" id="mw-S013" style="transform-origin:50% 50%"><div class="mx" id="mx-S013"><img class="mv" src="assets/media/P17.jpg" alt="" style="object-position:50% 50%"></div></div><div class="dim" style="background:rgba(12,16,22,0.55)"></div></div>
+<div id="S014" class="clip shot" data-start="0.6" data-duration="0.633" data-track-index="2"><div class="mw" id="mw-S014" style="transform-origin:50% 40%"><div class="mx" id="mx-S014"><img class="mv" src="assets/media/P18.jpg" alt="" style="object-position:50% 40%"></div></div><div class="dim" style="background:rgba(12,16,22,0.55)"></div></div>
+<div id="S015" class="clip shot" data-start="1.233" data-duration="0.934" data-track-index="1"><div class="mw" id="mw-S015" style="transform-origin:64% 50%"><div class="mx" id="mx-S015"><div class="mv" style="background:url(assets/media/P19.jpg) center/cover;filter:blur(38px) brightness(.55);transform:scale(1.2)"></div><img class="mc" src="assets/media/P19.jpg" alt="" style="object-position:64% 50%"></div></div><div class="dim" style="background:rgba(12,16,22,0.55)"></div></div>
+<div id="S013o" class="clip ov" data-start="0" data-duration="2.167" data-track-index="3"><div class="abs" style="left:190px;top:210px"><div class="lead ld o0" style="font-size:75px;font-weight:600">April 9</div><div class="obq ob" style="font-size:340px;margin-top:20px">2012</div><div class="kick kk o0" style="margin-top:44px">THE ANNOUNCEMENT</div></div></div>
 </div>
 <script>
 
@@ -73,28 +74,19 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S012 */
-ft('#S012 .mw',0,1.433,'scale:1.06;x:0','scale:1.124;x:0','none','');
-st('#S012 .lt',0.067,'opacity:1');
-st('#S012 .lt',1.333,'opacity:0');
-st('#mx-S012',0,'x:-14');
-st('#mx-S012',0.033,'x:12');
-st('#mx-S012',0.067,'x:-9');
-st('#mx-S012',0.1,'x:14');
-st('#mx-S012',0.133,'x:-6');
-st('#mx-S012',0.167,'x:0');
 /* S013 */
-ft('#S013 .mw',1.433,1.367,'scale:1.06;x:0','scale:1.122;x:0','none','');
-st('#S013 .lt',1.5,'opacity:1');
-st('#S013 .lt',2.7,'opacity:0');
-st('#mx-S013',1.433,'x:-14');
-st('#mx-S013',1.466,'x:12');
-st('#mx-S013',1.5,'x:-9');
-st('#mx-S013',1.533,'x:14');
-st('#mx-S013',1.566,'x:-6');
-st('#mx-S013',1.6,'x:0');
+ft('#S013 .mw',0,0.6,'scale:1.06;x:0','scale:1.087;x:0','none','');
+ft('#mx-S013',0,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
+/* S013o */
+st('#S013o .ld',0,'opacity:1');
+st('#S013o .kk',0.233,'opacity:1');
+ft('#S013o .ob',0,0.233,'opacity:.1;color:#8A93A0','opacity:1;color:#FFFFFF','power3.out','');
+ft('#S013o .ob',0,0.333,'scale:1.6','scale:1','power3.out','');
 /* S014 */
-ft('#S014 .hl>i',3,0.267,'scaleX:0','scaleX:1','power2.out','');
+ft('#S014 .mw',0.6,0.633,'scale:1.2;x:0','scale:1.228;x:0','none','');
+ft('#S014',0.6,0.267,'opacity:0','opacity:1','none','');
+/* S015 */
+ft('#S015 .mw',1.233,0.934,'scale:1.12;x:22','scale:1.12;x:-22','none','');
 window.__timelines["s05"]=tl;
 </script>
 </template>

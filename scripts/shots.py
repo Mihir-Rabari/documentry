@@ -82,9 +82,13 @@ def build():
 FPS = 30
 TEXT_G = {"stat", "date", "doc", "quote", "split", "swap", "hero"}    # text over a background clip or photo: text overlay, picture cuts underneath
 HOLD = {"dots", "bars", "endplate", "linecard", "typed", "blocks", "typecard"}   # held graphic cards, never split
-RHYTHM = [0.5, 0.6, 0.5, 2.2, 0.6, 0.5, 1.5, 0.6, 0.5, 0.7, 2.8, 0.5]   # target piece lengths in seconds, cycled
+RHYTHM = [0.5, 4.0, 0.6, 0.5, 3.2, 0.5, 0.6, 2.5]   # target piece lengths in seconds, cycled (holds of 2 to 3 s between the bursts)
 JITTER = [1, 2, 1, 0, 2, 1]     # frames before the word onset
-MIN_PIECE, BURST_LEN = 0.44, 0.33
+LOOSE = [-8, 6, -5, 10, -11, 5, -6, 8, -9, 12, 7, -7]   # J (negative, picture leads) and L (positive, picture follows) offsets in frames for cuts that do not sit on a word onset
+LOOSE_EVERY = 3     # every Nth piece cut is loosened
+MIN_PIECE = 0.55
+BURST_F = [5, 4, 6, 4, 4, 7, 4, 5, 4, 6, 4, 5]   # burst piece lengths in frames (4 to 8 frames, the references run 3 to 12), cycled; cuts sit on the frame grid, not on words
+NEAR = 4 / FPS     # a loosened cut keeps at least this distance from every word onset
 LIT = {"P%02d" % i for i in list(range(1, 17)) + [30]} | {"V01", "V02", "V11", "V12", "V08", "V09", "V21"}   # people, the Facebook campus, the apps, money and the city when the line names them: the picture is the thing the words say
 
 
@@ -135,26 +139,66 @@ def variant(args, k, mkey, dur, clips):
     return a
 
 
-def pieces(t0, t1, onsets, burst, rhythm_i):
-    """Cut times inside (t0, t1) at word onsets (minus 1 to 2 frames). Returns (cuts, next rhythm index)."""
+def burst_cuts(t0, t1, k0):
+    """Cuts every 4 to 8 frames on the frame grid through the window (a list line or photo run). Returns (cuts, next index)."""
+    n0, n1 = round(t0 * FPS), round(t1 * FPS)
+    pos, cuts, i = n0, [], k0
+    while True:
+        nxt = pos + BURST_F[i % len(BURST_F)]
+        if n1 - nxt < 4:
+            break
+        cuts.append(round(nxt / FPS, 4))
+        pos, i = nxt, i + 1
+    return cuts, i
+
+
+def pieces(t0, t1, onsets, all_onsets, rhythm_i):
+    """Cut times inside (t0, t1). Most sit 0 to 2 frames before a word onset; every LOOSE_EVERY-th is moved 5 to 12 frames
+    off the onset (J: the picture leads the word, L: the picture follows it) and kept clear of every other onset.
+    Returns (cuts, next rhythm index)."""
     cuts, cur, i = [], t0, rhythm_i
     while True:
-        tgt = BURST_LEN if burst else RHYTHM[i % len(RHYTHM)]
-        lo = cur + (0.22 if burst else MIN_PIECE)
-        cand = [o for o in onsets if lo <= o - 0.06 and o <= t1 - (0.22 if burst else MIN_PIECE)]
+        tgt = RHYTHM[i % len(RHYTHM)]
+        lo = cur + MIN_PIECE
+        cand = [o for o in onsets if lo <= o - 0.06 and o <= t1 - MIN_PIECE]
         if not cand:
             break
         o = min(cand, key=lambda x: abs(x - (cur + tgt)))
         c = fr(o - JITTER[(len(cuts) + i) % len(JITTER)] / FPS)
+        if i % LOOSE_EVERY == LOOSE_EVERY - 1:
+            for q in range(len(LOOSE)):
+                x = fr(o + LOOSE[(i + q) % len(LOOSE)] / FPS)
+                if lo <= x <= t1 - MIN_PIECE and min(abs(x - w) for w in all_onsets) >= NEAR:
+                    c = x
+                    break
         cuts.append(c)
         cur = c
         i += 1
     return cuts, i
 
 
+def loosen_starts(base, onsets):
+    """Move the start of every third picture shot (photo or footage, not first in its beat, no caption plate) 6 to 10 frames
+    off its word: the picture leads the voice (J) or follows it (L). The previous shot's end moves with it."""
+    n = 0
+    for i, s in enumerate(base):
+        if i == 0 or s["recipe"] not in ("photo", "footage") or s["args"].get("imgs") or s["args"].get("name") or base[i - 1]["beat"] != s["beat"]:
+            continue
+        n += 1
+        if n % 3:
+            continue
+        for q in range(len(LOOSE)):
+            x = fr(s["t0"] + LOOSE[(n + q) % len(LOOSE)] / FPS)
+            if min(abs(x - w) for w in onsets) >= NEAR and base[i - 1]["t0"] + 0.9 <= x <= s["t1"] - 0.9:
+                s["t0"] = base[i - 1]["t1"] = x
+                break
+    return base
+
+
 def refine(base, words, clips):
     onsets = [w["start"] for w in words]
-    out, ri = [], 0
+    base = loosen_starts(base, onsets)
+    out, ri, bi = [], 0, 0
     for s in base:
         r, a = s["recipe"], s["args"]
         t0, t1 = fr(s["t0"]), fr(s["t1"])
@@ -163,7 +207,10 @@ def refine(base, words, clips):
         if r in HOLD or a.get("hold") or a.get("name") or mkey is None:
             cuts = []
         else:
-            cuts, ri = pieces(t0, t1, [o for o in onsets if t0 < o < t1], burst, ri)
+            if burst:
+                cuts, bi = burst_cuts(t0, t1, bi)
+            else:
+                cuts, ri = pieces(t0, t1, [o for o in onsets if t0 < o < t1], onsets, ri)
         bounds = [t0] + cuts + [t1]
         for k in range(len(bounds) - 1):
             a0, b0 = bounds[k], bounds[k + 1]

@@ -10,8 +10,8 @@ Final file: `/projects/sandbox/remy-reel-v4/renders/remy-reel-v4.mp4`
 | Video | H.264, yuv420p, 1920x1080, 30 fps, crf 27 |
 | Audio | AAC 256 kb/s, 48 kHz stereo, custom Kokoro voice, music and SFX (`master.wav`) |
 | Loudness (ebur128 on the mp4) | -14.1 LUFS integrated, LRA 1.5 LU, peak -2.3 dBFS |
-| Size | 21,778,916 bytes |
-| md5 | `b3345bc647fd1a4e0bc4056922936f77` |
+| Size | 22,169,025 bytes |
+| md5 | `f3cc82bb96ad7fcc7ecc7cca283289de` |
 | Thumbnail | `renders/thumbnail.jpg` 1280x720, same hero style as the film: Poppins lead line, Oswald caps keyword `$1 BILLION`, azure rule and subtitle; viewed |
 
 Rendered with `scripts/render_segments.sh 0 3`, joined with `ffmpeg -f concat -c copy`, then `scripts/finalize.sh`. A contact sheet of 16 frames across the final mp4 was viewed.
@@ -20,7 +20,7 @@ Rendered with `scripts/render_segments.sh 0 3`, joined with `ffmpeg -f concat -c
 
 | Check | Result |
 |---|---|
-| `hyperframes lint` | 0 errors, 22 warnings (timeline_track_too_dense on sub-compositions, same kind as v3) |
+| `hyperframes lint` | 0 errors, 17 warnings (timeline_track_too_dense on sub-compositions, same kind as v3) |
 | `hyperframes check` | passes |
 | `scripts/motion_metric.py --to 91` (default step 1 s, threshold 0.3) | OK, no static 2 s window |
 | `scripts/motion_metric.py --step 0.5 --to 91 --thr 1.0` (stricter, README setting) | flags 14.0 s, 50.5 s and 75.5 to 76 s: the three held line cards (`It looked too close to Foursquare.`, `The price moved.`, `So much for not doing many more.`). They are static by design, as in DgpS. Not fixed. |
@@ -29,24 +29,28 @@ Rendered with `scripts/render_segments.sh 0 3`, joined with `ffmpeg -f concat -c
 | `scripts/verify_media.py` | 21 videos, 30 photos, 0 problems |
 | `scripts/verify_sources.py` | 7 of 8 sources OK (fb_news, nyt, tc_deal, bi, wiki, whatsapp, tc_1b). **sec10k (Facebook 10-K, claim C09) was NOT run:** sec.gov requires a real contact in the User-Agent (`SEC_CONTACT`), none is available and none was invented. The script now skips the SEC source with a visible `SKIP` line instead of aborting. The $521 million, $300 million cash and $194 million figures were last verified in v3 against the same URL and the script text is unchanged. |
 | Loudness | -14.1 LUFS, peak -2.3 dBFS |
-| Real cut detection on the mp4 | 64.1 cuts/min, ASL 0.93 s, median 0.70 s (`analysis/V4_MEASURE_COMPARE.md`) |
+| Real cut detection on the mp4 | 63.5 cuts/min, ASL 0.94 s, median 0.60 s, interval CV 1.03, 44% of intervals <= 0.4 s, 3 runs of 5 or more short cuts (longest 14), 66% of cuts within 3 frames of an onset (`analysis/V4_MEASURE_COMPARE.md`) |
 | Side-by-side comparison frames viewed | caption, hero keyword, display stack, line card, counter, typewriter, lower third, annotation, whip strip, cadence strips |
 | `git ls-files` | no mp4, wav or media tracked |
 
 ## Comparison results
-Full table in `analysis/V4_MEASURE_COMPARE.md`. Summary: caption 46 px Poppins 500, centre y 91.1%, bottom margin 71 px, 0 frames entry and exit, 2.07 words per card, offset +3 ms to word onset; cuts 64.1 per minute, ASL 0.93 s, median shot 0.70 s. The onset figures (95% of cuts within 3 frames, +3 ms caption offset) check the implementation against `words.json`, which the cuts and captions were built from; they are not a reference match, and 95% is above every reference (38 to 85%).
+Full table in `analysis/V4_MEASURE_COMPARE.md`. Summary: caption 46 px Poppins 500, centre y 91.1%, bottom margin 71 px, 0 frames entry and exit, 2.07 words per card, offset +3 ms to word onset; cuts 63.5 per minute, ASL 0.94 s, median shot 0.60 s, interval CV 1.03. The onset figures (66% of cuts within 3 frames on the render, 71% designed; +3 ms caption offset) check the implementation against `words.json`, which the cuts and captions were built from; they are not a reference match. The first render sat at 95%, above every reference (38 to 85%); cuts are now loosened to 66%, inside the 60 to 80% target.
 
-Differences found by comparing and fixed: duplicate caption under composed cards, bottom gradient that greyed the lower third and paper cards (max luma 185, now 255), same-clip cuts invisible to the detector (73 detected of 99 designed, now 95 of 99), words per card 2.27 (now 2.07), median shot 0.83 s (now 0.70 s), weak whip blur.
+Differences found by comparing and fixed: duplicate caption under composed cards, bottom gradient that greyed the lower third and paper cards (max luma 185, now 255), same-clip cuts invisible to the detector (73 detected of 99 designed, now 97 of 97), words per card 2.27 (now 2.07), weak whip blur. Review round 2: the regular cadence (CV 0.72, no bursts, 95% onset lock) was replaced by three photo bursts, merged thesis holds and loosened J/L cuts (see Edit rhythm below).
+
+## Edit rhythm (review round 2)
+- Bursts: three `imgs:` photo runs (`paid for Instagram` 9 cuts, `nearly every Facebook acquisition` 13, `By June twenty eighteen` 10), a cut every 4 to 8 frames on the frame grid, each cut with a pitched tick (`make_sfx.py`, kind `burst`, 32 ticks).
+- Holds: picture held across two lines at the Burbn intro, the headline doc, `stock` hero, the 10-K doc, the WhatsApp date card and the `$194M` and `30 million` stats (`hold:1` markers, narration and Whisper words unchanged).
+- Onset lock: every third mid-shot cut and every third photo or footage start is moved 5 to 12 frames before (J) or after (L) its word, kept at least 4 frames from any onset. Burst cuts are on the frame grid.
+- Result on the render: see `analysis/V4_MEASURE_COMPARE.md`. Plan numbers: `scripts/rhythm_plan.py`.
 
 ## Palette
 Kept ink `#0C1016`, paper `#F4F6F8`, azure `#5CB6FF`. The 11 references share no hue (monochrome, white and blue, amber, teal-orange), so nothing in the data pulls the film away from the cool neutral direction. What they share: white text (measured `#FCFCFC` to `#FFFFFF`), near-black text backgrounds and one accent on one word or object. Captions are therefore `#FFFFFF`, azure is the single accent. Details in `analysis/STYLE_ANALYSIS_V4.md` section 7.
 
 ## Known gaps
-- Cut shape: interval CV 0.72 against 0.86 to 2.37 in the references, 11% of shots <= 0.4 s against 33 to 83%, no run of 5 short cuts. Median and ASL match only in aggregate. Not fixed (needs re-timing, sfx and re-render, depends on open question 4); distribution in `analysis/V4_MEASURE_COMPARE.md`.
-- Cuts are tighter to word onsets than any reference; not loosened for the same reason.
+- Cut shape: fixed in review round 2 (CV 1.03, 44% of intervals <= 0.4 s, 3 runs of 5 or more). The longest reference runs (20 to 36 cuts) are still longer than the film's 14.
 - Device verdicts in the compare table are self-assessed by eye and rated "close", not "match".
-- Holds: two shots of 3 s or more (split card, end plate) against the 3 to 8 s target on thesis lines; other thesis lines are only 1.2 to 2.3 s long in the narration.
-- Bursts are 3 to 4 shots of about 0.3 s; references run 10 to 20 in a row.
+- Holds: the 3 to 8 s target is only met up to 3.6 s (4 designed shots of 3 s or more: headline doc, `stock` hero, split card, end plate; 7 intervals of 3 s or more on the detector); narration of other thesis lines is shorter.
 - Some photo shots lack the out-whip, and the whip does not rotate or smear like the Deppen one.
 - Three held line cards are static (motion metric at the strict setting).
 - Counters are captured mid-count in still frames (`10 MI`, `10 MIL`). Checked in the render: S029 at 26.5 s and 26.8 s reads `10 MILLION` (`renders/qa/s029_final.jpg`, git-ignored); the overlay outlasts the 0.57 s shot so the count completes over the next picture.

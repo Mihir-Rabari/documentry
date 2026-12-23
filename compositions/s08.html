@@ -55,10 +55,13 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s08" data-width="1920" data-height="1080" data-start="0" data-duration="2.367">
-<div class="mw" id="mw-S021" style="transform-origin:62% 50%"><div class="mx" id="mx-S021"><video class="mv clip" id="mv-S021" src="assets/media/V02.mp4" muted playsinline data-start="0" data-duration="0.5" data-media-start="6.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S021" class="clip shot tr" data-start="0" data-duration="0.5" data-track-index="1"></div>
-<div class="mw" id="mw-S022" style="transform-origin:50% 50%"><div class="mx" id="mx-S022"><video class="mv clip" id="mv-S022" src="assets/media/V12.mp4" muted playsinline data-start="0.5" data-duration="1.867" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S022" class="clip shot tr" data-start="0.5" data-duration="1.867" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div id="S022o" class="clip ov" data-start="0.5" data-duration="1.867" data-track-index="3"><div class="abs o0 hb" style="left:190px;top:292px;width:1500px"><div class="lead">seed money, march 2010</div><div class="key" style="margin-top:20px"><span>$</span><span class="nv">500,000</span><span></span></div></div><div class="src">Source: Wikipedia, citing TechCrunch</div></div>
+<div id="root" data-composition-id="s08" data-width="1920" data-height="1080" data-start="0" data-duration="4.767">
+<div id="S022" class="clip shot" data-start="0" data-duration="0.633" data-track-index="1"><div class="mw" id="mw-S022" style="transform-origin:50% 50%"><div class="mx" id="mx-S022"><img class="mv" src="assets/media/P13.jpg" alt="" style="object-position:50% 50%"></div></div><div class="dim" style="background:rgba(12,16,22,0.6)"></div></div>
+<div id="S023" class="clip shot" data-start="0.633" data-duration="0.967" data-track-index="2"><div class="mw" id="mw-S023" style="transform-origin:50% 40%"><div class="mx" id="mx-S023"><img class="mv" src="assets/media/P14.jpg" alt="" style="object-position:50% 40%"></div></div><div class="dim" style="background:rgba(12,16,22,0.6)"></div></div>
+<div class="mw" id="mw-S024" style="transform-origin:50% 50%"><div class="mx" id="mx-S024"><video class="mv clip" id="mv-S024" src="assets/media/V11.mp4" muted playsinline data-start="1.6" data-duration="1.567" data-media-start="4" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S024" class="clip shot tr" data-start="1.6" data-duration="1.567" data-track-index="1"></div>
+<div class="mw" id="mw-S025" style="transform-origin:50% 50%"><div class="mx" id="mx-S025"><video class="mv clip" id="mv-S025" src="assets/media/V12.mp4" muted playsinline data-start="2.9" data-duration="1.867" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S025" class="clip shot tr" data-start="2.9" data-duration="1.867" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div id="S022o" class="clip ov" data-start="0" data-duration="1.6" data-track-index="3"><div class="c num sa" style="top:200px;font-size:128px">BURBN</div><i class="rule st" style="left:749px;top:264px;width:422px;height:6px"></i><div class="c num sb o0" style="top:340px;font-size:128px">INSTAGRAM</div><i class="rule sbr" style="left:880px;top:500px;width:160px"></i></div>
+<div id="S025o" class="clip ov" data-start="2.9" data-duration="1.867" data-track-index="3"><div class="abs o0 hb" style="left:190px;top:292px;width:1500px"><div class="lead">seed money, march 2010</div><div class="key" style="margin-top:20px"><span>$</span><span class="nv">500,000</span><span></span></div></div><div class="src">Source: Wikipedia, citing TechCrunch</div></div>
 </div>
 <script>
 
@@ -73,16 +76,25 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S021 */
-ft('#mw-S021',0,0.5,'scale:1.143;x:0','scale:1.12;x:0','none','');
-ft('#mx-S021',0.367,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
 /* S022 */
-ft('#mw-S022',0.5,1.867,'scale:1;x:0','scale:1.084;x:0','none','');
-ft('#mx-S022',0.5,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
+ft('#S022 .mw',0,0.633,'scale:1.06;x:0','scale:1.088;x:0','none','');
 /* S022o */
-st('#S022o .hb',0.5,'opacity:1');
-cnt('#S022o .nv',0,500000,0.55,0.8,'c','steps(8)');
-st('#S022o .src',0.8,'opacity:1');
+ft('#S022o .st',0.2,0.2,'scaleX:0','scaleX:1','power3.out','');
+ft('#S022o .sa',0.45,0.2,'opacity:1','opacity:.35','power2.out','');
+st('#S022o .sb',0.45,'opacity:1');
+ft('#S022o .sbr',0.6,0.3,'scaleX:0','scaleX:1','power3.out','');
+/* S023 */
+ft('#S023 .mw',0.633,0.967,'scale:1.2;x:0','scale:1.244;x:0','none','');
+/* S024 */
+ft('#mw-S024',1.6,1.3,'scale:1;x:0','scale:1.058;x:0','none','');
+/* S025 */
+ft('#mw-S025',2.9,1.867,'scale:1;x:0','scale:1.084;x:0','none','');
+ft('#S025',2.9,0.267,'opacity:0','opacity:1','none','');
+ft('#mw-S025',2.9,0.267,'opacity:0','opacity:1','none','');
+/* S025o */
+st('#S025o .hb',2.9,'opacity:1');
+cnt('#S025o .nv',0,500000,2.95,0.8,'c','steps(8)');
+st('#S025o .src',3.2,'opacity:1');
 window.__timelines["s08"]=tl;
 </script>
 </template>

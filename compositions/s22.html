@@ -55,10 +55,13 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s22" data-width="1920" data-height="1080" data-start="0" data-duration="1.967">
-<div class="mw" id="mw-S060" style="transform-origin:50% 50%"><div class="mx" id="mx-S060"><video class="mv clip" id="mv-S060" src="assets/media/V19.mp4" muted playsinline data-start="0" data-duration="1" data-media-start="3" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S060" class="clip shot tr" data-start="0" data-duration="1" data-track-index="1"></div>
-<div class="mw" id="mw-S061" style="transform-origin:62% 50%"><div class="mx" id="mx-S061"><video class="mv clip" id="mv-S061" src="assets/media/V07.mp4" muted playsinline data-start="0.733" data-duration="0.667" data-media-start="5.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S061" class="clip shot tr" data-start="0.733" data-duration="0.667" data-track-index="2"></div>
-<div id="S062" class="clip shot" data-start="1.4" data-duration="0.567" data-track-index="1"><div class="mw" id="mw-S062" style="transform-origin:50% 50%"><div class="mx" id="mx-S062"><img class="mv" src="assets/media/P18.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="root" data-composition-id="s22" data-width="1920" data-height="1080" data-start="0" data-duration="5.567">
+<div class="mw" id="mw-S065" style="transform-origin:50% 50%"><div class="mx" id="mx-S065"><video class="mv clip" id="mv-S065" src="assets/media/V07.mp4" muted playsinline data-start="0" data-duration="1.2" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S065" class="clip shot tr" data-start="0" data-duration="1.2" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div class="mw" id="mw-S066" style="transform-origin:62% 50%"><div class="mx" id="mx-S066"><video class="mv clip" id="mv-S066" src="assets/media/V20.mp4" muted playsinline data-start="0.933" data-duration="1.167" data-media-start="2.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S066" class="clip shot tr" data-start="0.933" data-duration="1.167" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div class="mw" id="mw-S067" style="transform-origin:50% 50%"><div class="mx" id="mx-S067"><video class="mv clip" id="mv-S067" src="assets/media/V06.mp4" muted playsinline data-start="2.1" data-duration="2.767" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S067" class="clip shot tr" data-start="2.1" data-duration="2.767" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div id="S068" class="clip shot" data-start="4.6" data-duration="0.967" data-track-index="2"><div class="mw" id="mw-S068" style="transform-origin:50% 50%"><div class="mx" id="mx-S068"><img class="mv" src="assets/media/P03.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="S065o" class="clip ov" data-start="0" data-duration="2.1" data-track-index="3"><div class="abs" style="left:190px;top:230px"><div class="lead ld o0" style="font-size:75px;font-weight:600">price at closing, per the 10-k</div><div class="obq ob" style="font-size:330px;margin-top:16px">$521M</div></div></div>
+<div id="S067o" class="clip ov" data-start="2.1" data-duration="2.5" data-track-index="3"><div class="abs o0 hb" style="left:190px;top:292px;width:1500px"><div class="lead">unvested shares, counted as pay</div><div class="key" style="margin-top:20px"><span>$</span><span class="nv">194</span><span>M</span></div></div></div>
 </div>
 <script>
 
@@ -73,14 +76,24 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S060 */
-ft('#mw-S060',0,0.733,'scale:1;x:0','scale:1.033;x:0','none','');
-/* S061 */
-ft('#mw-S061',0.733,0.667,'scale:1.15;x:0','scale:1.12;x:0','none','');
-ft('#S061',0.733,0.267,'opacity:0','opacity:1','none','');
-ft('#mw-S061',0.733,0.267,'opacity:0','opacity:1','none','');
-/* S062 */
-ft('#S062 .mw',1.4,0.567,'scale:1.06;x:0','scale:1.086;x:0','none','');
+/* S065 */
+ft('#mw-S065',0,0.933,'scale:1;x:0','scale:1.042;x:0','none','');
+/* S065o */
+st('#S065o .ld',0,'opacity:1');
+ft('#S065o .ob',0,0.233,'opacity:.1;color:#8A93A0','opacity:1;color:#FFFFFF','power3.out','');
+ft('#S065o .ob',0,0.333,'scale:1.6','scale:1','power3.out','');
+/* S066 */
+ft('#mw-S066',0.933,1.167,'scale:1.173;x:0','scale:1.12;x:0','none','');
+ft('#S066',0.933,0.267,'opacity:0','opacity:1','none','');
+ft('#mw-S066',0.933,0.267,'opacity:0','opacity:1','none','');
+/* S067 */
+ft('#mw-S067',2.1,2.5,'scale:1;x:0','scale:1.113;x:0','none','');
+/* S067o */
+st('#S067o .hb',2.1,'opacity:1');
+cnt('#S067o .nv',0,194,2.15,0.8,'i','steps(8)');
+/* S068 */
+ft('#S068 .mw',4.6,0.967,'scale:1.08;x:-23','scale:1.08;x:23','none','');
+ft('#S068',4.6,0.267,'opacity:0','opacity:1','none','');
 window.__timelines["s22"]=tl;
 </script>
 </template>

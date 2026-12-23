@@ -55,11 +55,11 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s10" data-width="1920" data-height="1080" data-start="0" data-duration="2">
-<div class="mw" id="mw-S026" style="transform-origin:50% 50%"><div class="mx" id="mx-S026"><video class="mv clip" id="mv-S026" src="assets/media/V16.mp4" muted playsinline data-start="0" data-duration="0.767" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S026" class="clip shot tr" data-start="0" data-duration="0.767" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div class="mw" id="mw-S027" style="transform-origin:62% 50%"><div class="mx" id="mx-S027"><video class="mv clip" id="mv-S027" src="assets/media/V16.mp4" muted playsinline data-start="0.767" data-duration="0.633" data-media-start="2.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S027" class="clip shot tr" data-start="0.767" data-duration="0.633" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div class="mw" id="mw-S028" style="transform-origin:42% 50%"><div class="mx" id="mx-S028"><video class="mv clip" id="mv-S028" src="assets/media/V16.mp4" muted playsinline data-start="1.4" data-duration="0.6" data-media-start="4.3" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S028" class="clip shot tr" data-start="1.4" data-duration="0.6" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div id="S026o" class="clip ov" data-start="0" data-duration="2" data-track-index="3"><div class="abs o0 hb" style="left:190px;top:292px;width:1500px"><div class="lead">users in two months</div><div class="key" style="margin-top:20px"><span></span><span class="nv">1</span><span> million</span></div></div></div>
+<div id="root" data-composition-id="s10" data-width="1920" data-height="1080" data-start="0" data-duration="1.833">
+<div id="S030" class="clip shot" data-start="0" data-duration="0.834" data-track-index="1"><div class="mw" id="mw-S030" style="transform-origin:50% 50%"><div class="mx" id="mx-S030"><img class="mv" src="assets/media/P28.jpg" alt="" style="object-position:50% 50%"></div></div><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div id="S031" class="clip shot" data-start="0.567" data-duration="0.633" data-track-index="2"><div class="mw" id="mw-S031" style="transform-origin:50% 40%"><div class="mx" id="mx-S031"><img class="mv" src="assets/media/P29.jpg" alt="" style="object-position:50% 40%"></div></div><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
+<div id="S032" class="clip shot" data-start="1.2" data-duration="0.633" data-track-index="1"><div class="mw" id="mw-S032" style="transform-origin:50% 50%"><div class="mx" id="mx-S032"><img class="mv" src="assets/media/P29.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="S030o" class="clip ov" data-start="0" data-duration="1.2" data-track-index="3"><div class="c" style="top:300px"><div class="glow" style="font-size:128px"><span class="ch o0">1</span><span class="ch o0">0</span><span class="ch o0"> </span><span class="ch o0">M</span><span class="ch o0">I</span><span class="ch o0">L</span><span class="ch o0">L</span><span class="ch o0">I</span><span class="ch o0">O</span><span class="ch o0">N</span></div></div><div class="c kick kk o0" style="top:464px">USERS IN ONE YEAR</div></div>
 </div>
 <script>
 
@@ -74,17 +74,31 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S026 */
-ft('#mw-S026',0,0.767,'scale:1;x:0','scale:1.035;x:0','none','');
-ft('#mx-S026',0.634,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
-/* S026o */
-st('#S026o .hb',0,'opacity:1');
-cnt('#S026o .nv',0,1,0.05,0.8,'i','steps(8)');
-/* S027 */
-ft('#mw-S027',0.767,0.633,'scale:1.148;x:0','scale:1.12;x:0','none','');
-ft('#mx-S027',0.767,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
-/* S028 */
-ft('#mw-S028',1.4,0.6,'scale:1;x:0','scale:1.027;x:0','none','');
+/* S030 */
+ft('#S030 .mw',0,0.567,'scale:1.06;x:0','scale:1.086;x:0','none','');
+/* S030o */
+st('#S030o .ch:nth-child(1)',0.06,'opacity:1');
+st('#S030o .ch:nth-child(2)',0.13,'opacity:1');
+st('#S030o .ch:nth-child(3)',0.2,'opacity:1');
+st('#S030o .ch:nth-child(4)',0.27,'opacity:1');
+st('#S030o .ch:nth-child(5)',0.34,'opacity:1');
+st('#S030o .ch:nth-child(6)',0.41,'opacity:1');
+st('#S030o .ch:nth-child(7)',0.48,'opacity:1');
+st('#S030o .ch:nth-child(8)',0.55,'opacity:1');
+st('#S030o .ch:nth-child(9)',0.62,'opacity:1');
+st('#S030o .ch:nth-child(10)',0.69,'opacity:1');
+st('#S030o .kk',0.76,'opacity:1');
+/* S031 */
+ft('#S031 .mw',0.567,0.633,'scale:1.2;x:0','scale:1.228;x:0','none','');
+ft('#S031',0.567,0.267,'opacity:0','opacity:1','none','');
+/* S032 */
+ft('#S032 .mw',1.2,0.633,'scale:1.08;x:15','scale:1.08;x:-15','none','');
+st('#mx-S032',1.2,'x:-14');
+st('#mx-S032',1.233,'x:12');
+st('#mx-S032',1.267,'x:-9');
+st('#mx-S032',1.3,'x:14');
+st('#mx-S032',1.333,'x:-6');
+st('#mx-S032',1.367,'x:0');
 window.__timelines["s10"]=tl;
 </script>
 </template>

@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s06" data-width="1920" data-height="1080" data-start="0" data-duration="2.067">
-<div class="mw" id="mw-S015" style="transform-origin:50% 50%"><div class="mx" id="mx-S015"><video class="mv clip" id="mv-S015" src="assets/media/V04.mp4" muted playsinline data-start="0" data-duration="0.8" data-media-start="3" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S015" class="clip shot tr" data-start="0" data-duration="0.8" data-track-index="1"></div>
-<div class="mw" id="mw-S016" style="transform-origin:62% 50%"><div class="mx" id="mx-S016"><video class="mv clip" id="mv-S016" src="assets/media/V03.mp4" muted playsinline data-start="0.533" data-duration="0.8" data-media-start="5.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S016" class="clip shot tr" data-start="0.533" data-duration="0.8" data-track-index="2"></div>
-<div id="S017" class="clip shot" data-start="1.333" data-duration="0.734" data-track-index="1"><div class="mw" id="mw-S017" style="transform-origin:50% 50%"><div class="mx" id="mx-S017"><img class="mv" src="assets/media/P14.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="root" data-composition-id="s06" data-width="1920" data-height="1080" data-start="0" data-duration="5.767">
+<div class="mw" id="mw-S016" style="transform-origin:50% 50%"><div class="mx" id="mx-S016"><video class="mv clip" id="mv-S016" src="assets/media/V03.mp4" muted playsinline data-start="0" data-duration="3.234" data-media-start="1" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S016" class="clip shot tr" data-start="0" data-duration="3.234" data-track-index="1"></div>
+<div id="S017" class="clip shot" data-start="2.967" data-duration="1.433" data-track-index="2"><div class="mw" id="mw-S017" style="transform-origin:50% 35%"><div class="mx" id="mx-S017"><img class="mv" src="assets/media/P01.jpg" alt="" style="object-position:50% 35%"></div></div><div class="lt"><div class="ltn">Kevin Systrom</div><div class="ltl">Co-founder</div></div></div>
+<div id="S018" class="clip shot" data-start="4.4" data-duration="1.367" data-track-index="1"><div class="mw" id="mw-S018" style="transform-origin:50% 35%"><div class="mx" id="mx-S018"><div class="mv" style="background:url(assets/media/P02.jpg) center/cover;filter:blur(38px) brightness(.55);transform:scale(1.2)"></div><img class="mc" src="assets/media/P02.jpg" alt="" style="object-position:50% 35%"></div></div><div class="lt"><div class="ltn">Mike Krieger</div><div class="ltl">Co-founder</div></div></div>
 </div>
 <script>
 
@@ -73,14 +73,23 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S015 */
-ft('#mw-S015',0,0.533,'scale:1;x:0','scale:1.024;x:0','none','');
 /* S016 */
-ft('#mw-S016',0.533,0.8,'scale:1.156;x:0','scale:1.12;x:0','none','');
-ft('#S016',0.533,0.267,'opacity:0','opacity:1','none','');
-ft('#mw-S016',0.533,0.267,'opacity:0','opacity:1','none','');
+ft('#mw-S016',0,2.967,'scale:1;x:0','scale:1.134;x:0','none','');
+st('#mx-S016',0,'x:-14');
+st('#mx-S016',0.033,'x:12');
+st('#mx-S016',0.067,'x:-9');
+st('#mx-S016',0.1,'x:14');
+st('#mx-S016',0.133,'x:-6');
+st('#mx-S016',0.167,'x:0');
 /* S017 */
-ft('#S017 .mw',1.333,0.734,'scale:1.08;x:-17','scale:1.08;x:17','none','');
+ft('#S017 .mw',2.967,1.433,'scale:1.06;x:0','scale:1.124;x:0','none','');
+st('#S017 .lt',3.034,'opacity:1');
+st('#S017 .lt',4.3,'opacity:0');
+ft('#S017',2.967,0.267,'opacity:0','opacity:1','none','');
+/* S018 */
+ft('#S018 .mw',4.4,1.367,'scale:1.06;x:0','scale:1.122;x:0','none','');
+st('#S018 .lt',4.467,'opacity:1');
+st('#S018 .lt',5.667,'opacity:0');
 window.__timelines["s06"]=tl;
 </script>
 </template>

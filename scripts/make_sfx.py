@@ -127,7 +127,7 @@ def main():
         ev.append(dict(t=round(t, 3), kind=kind))
 
     # v4: sound follows the visible device. Whip and zoom get an air whoosh, flash a bright hit, dip a low thud, glitch a digital
-    # burst, dissolve a soft swell, hard cuts a very quiet tick (every second cut only). Typing and counters keep their clicks.
+    # burst, dissolve a soft swell, hard cuts a very quiet tick (every second cut only), photo bursts a pitched tick on every cut. Typing and counters keep their clicks.
     for k, s in enumerate(shots):
         a, r, t0, d, tr = s["args"], s["recipe"], s["t0"], s["dur"], s.get("tr", "hard")
         pan = (-0.25, 0.0, 0.25)[k % 3]
@@ -145,8 +145,13 @@ def main():
                 add("glitch", t0 + j * 0.033, tick(900 + 700 * ((j * 3) % 5)), 0.3, -0.3 + 0.15 * j)
         elif tr == "dissolve":
             add("swell", t0, paper(0.3), 0.2, pan)
-        elif tr == "hard" and k % 2 == 0:
+        elif tr == "hard" and k % 2 == 0 and not s.get("burst"):
             add("tick", t0, tick(1200 + 60 * (k % 4)), 0.1, pan)
+        if s.get("burst"):   # photo burst: one tick per cut, pitch climbing through the run and wrapping every 8 cuts
+            j = 0
+            while k - j > 0 and shots[k - j - 1].get("burst") and shots[k - j - 1]["parent"] == s["parent"]:
+                j += 1
+            add("burst", t0, tick(1500 + 110 * (j % 8)), 0.2, (-0.3, 0.3)[j % 2])
         if r == "linecard":
             add("thud", t0 + 0.02, impact(38), 0.4)
         if r == "stat":

@@ -55,11 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s31" data-width="1920" data-height="1080" data-start="0" data-duration="1.833">
-<div class="mw" id="mw-S085" style="transform-origin:50% 50%"><div class="mx" id="mx-S085"><video class="mv clip" id="mv-S085" src="assets/media/V17.mp4" muted playsinline data-start="0" data-duration="0.7" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S085" class="clip shot tr" data-start="0" data-duration="0.7" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div class="mw" id="mw-S086" style="transform-origin:62% 50%"><div class="mx" id="mx-S086"><video class="mv clip" id="mv-S086" src="assets/media/V05.mp4" muted playsinline data-start="0.7" data-duration="0.467" data-media-start="2.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S086" class="clip shot tr" data-start="0.7" data-duration="0.467" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div class="mw" id="mw-S087" style="transform-origin:42% 50%"><div class="mx" id="mx-S087"><video class="mv clip" id="mv-S087" src="assets/media/V15.mp4" muted playsinline data-start="1.167" data-duration="0.666" data-media-start="4.3" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S087" class="clip shot tr" data-start="1.167" data-duration="0.666" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div id="S085o" class="clip ov" data-start="0" data-duration="1.833" data-track-index="3"><div class="abs o0 hb" style="left:300px;top:400px;display:flex;align-items:baseline;gap:28px"><div class="aside">about</div><div class="hw"><span>$</span><span class="nv">16</span><span> BILLION</span></div></div></div>
+<div id="root" data-composition-id="s31" data-width="1920" data-height="1080" data-start="0" data-duration="1.967">
+<div class="mw" id="mw-S094" style="transform-origin:50% 50%"><div class="mx" id="mx-S094"><video class="mv clip" id="mv-S094" src="assets/media/V08.mp4" muted playsinline data-start="0" data-duration="1" data-media-start="1" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S094" class="clip shot tr" data-start="0" data-duration="1" data-track-index="1"></div>
+<div class="mw" id="mw-S095" style="transform-origin:62% 50%"><div class="mx" id="mx-S095"><video class="mv clip" id="mv-S095" src="assets/media/V09.mp4" muted playsinline data-start="0.733" data-duration="0.6" data-media-start="3.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S095" class="clip shot tr" data-start="0.733" data-duration="0.6" data-track-index="2"></div>
+<div class="mw" id="mw-S096" style="transform-origin:50% 50%"><div class="mx" id="mx-S096"><video class="mv clip" id="mv-S096" src="assets/media/V09.mp4" muted playsinline data-start="1.333" data-duration="0.634" data-media-start="4" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S096" class="clip shot tr" data-start="1.333" data-duration="0.634" data-track-index="1"></div>
 </div>
 <script>
 
@@ -74,16 +73,16 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S085 */
-ft('#mw-S085',0,0.7,'scale:1;x:0','scale:1.032;x:0','none','');
-ft('#mw-S085',0,0.4,'filter:blur(14px)','filter:blur(0px)','power2.out','');
-/* S085o */
-st('#S085o .hb',0,'opacity:1');
-cnt('#S085o .nv',0,16,0.05,0.6,'i','steps(6)');
-/* S086 */
-ft('#mw-S086',0.7,0.467,'scale:1.141;x:0','scale:1.12;x:0','none','');
-/* S087 */
-ft('#mw-S087',1.167,0.666,'scale:1;x:0','scale:1.03;x:0','none','');
+/* S094 */
+ft('#mw-S094',0,0.733,'scale:1;x:0','scale:1.033;x:0','none','');
+/* S095 */
+ft('#mw-S095',0.733,0.6,'scale:1.147;x:0','scale:1.12;x:0','none','');
+ft('#S095',0.733,0.267,'opacity:0','opacity:1','none','');
+ft('#mw-S095',0.733,0.267,'opacity:0','opacity:1','none','');
+ft('#mx-S095',1.2,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.35;filter:blur(28px)','power1.in','');
+/* S096 */
+ft('#mw-S096',1.333,0.634,'scale:1;x:0','scale:1.029;x:0','none','');
+ft('#mx-S096',1.333,0.133,'scale:1.35;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 window.__timelines["s31"]=tl;
 </script>
 </template>

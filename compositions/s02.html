@@ -55,9 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s02" data-width="1920" data-height="1080" data-start="0" data-duration="1.433">
-<div id="S004" class="clip shot" data-start="0" data-duration="0.3" data-track-index="1"><div class="mw" id="mw-S004" style="transform-origin:50% 50%"><div class="mx" id="mx-S004"><img class="mv" src="assets/media/P13.jpg" alt="" style="object-position:50% 50%"></div></div></div>
-<div id="S005" class="clip shot" data-start="0.3" data-duration="1.133" data-track-index="2"><div class="mw" id="mw-S005" style="transform-origin:50% 40%"><div class="mx" id="mx-S005"><img class="mv" src="assets/media/P12.jpg" alt="" style="object-position:50% 40%"></div></div></div>
+<div id="root" data-composition-id="s02" data-width="1920" data-height="1080" data-start="0" data-duration="0.5">
+<div id="S004" class="clip shot" data-start="0" data-duration="0.167" data-track-index="1"><div class="mw" id="mw-S004" style="transform-origin:50% 50%"><div class="mx" id="mx-S004"><img class="mv" src="assets/media/P13.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="S005" class="clip shot" data-start="0.167" data-duration="0.133" data-track-index="2"><div class="mw" id="mw-S005" style="transform-origin:50% 40%"><div class="mx" id="mx-S005"><img class="mv" src="assets/media/P12.jpg" alt="" style="object-position:50% 40%"></div></div></div>
+<div id="S006" class="clip shot" data-start="0.3" data-duration="0.2" data-track-index="1"><div class="mw" id="mw-S006" style="transform-origin:64% 50%"><div class="mx" id="mx-S006"><img class="mv" src="assets/media/P14.jpg" alt="" style="object-position:64% 50%"></div></div></div>
 </div>
 <script>
 
@@ -73,10 +74,12 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* S004 */
-ft('#S004 .mw',0,0.3,'scale:1.08;x:7','scale:1.08;x:-7','none','');
+ft('#S004 .mw',0,0.167,'scale:1.08;x:4','scale:1.08;x:-4','none','');
 ft('#mx-S004',0,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 /* S005 */
-ft('#S005 .mw',0.3,1.133,'scale:1.2;x:0','scale:1.251;x:0','none','');
+ft('#S005 .mw',0.167,0.133,'scale:1.2;x:0','scale:1.206;x:0','none','');
+/* S006 */
+ft('#S006 .mw',0.3,0.2,'scale:1.12;x:4','scale:1.12;x:-4','none','');
 window.__timelines["s02"]=tl;
 </script>
 </template>

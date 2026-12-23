@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s16" data-width="1920" data-height="1080" data-start="0" data-duration="1.5">
-<div id="S045" class="clip shot" data-start="0" data-duration="0.7" data-track-index="1"><div class="mw" id="mw-S045" style="transform-origin:50% 50%"><div class="mx" id="mx-S045"><img class="mv" src="assets/media/P11.jpg" alt="" style="object-position:50% 50%"></div></div></div>
-<div id="S046" class="clip shot" data-start="0.7" data-duration="0.467" data-track-index="2"><div class="mw" id="mw-S046" style="transform-origin:45% 50%"><div class="mx" id="mx-S046"><img class="mv" src="assets/media/P09.jpg" alt="" style="object-position:45% 50%"></div></div></div>
-<div id="S047" class="clip shot" data-start="1.167" data-duration="0.333" data-track-index="1"><div class="mw" id="mw-S047" style="transform-origin:45% 40%"><div class="mx" id="mx-S047"><img class="mv" src="assets/media/P06.jpg" alt="" style="object-position:45% 40%"></div></div></div>
+<div id="root" data-composition-id="s16" data-width="1920" data-height="1080" data-start="0" data-duration="0.5">
+<div id="S047" class="clip shot" data-start="0" data-duration="0.167" data-track-index="1"><div class="mw" id="mw-S047" style="transform-origin:45% 50%"><div class="mx" id="mx-S047"><img class="mv" src="assets/media/P07.jpg" alt="" style="object-position:45% 50%"></div></div></div>
+<div id="S048" class="clip shot" data-start="0.167" data-duration="0.133" data-track-index="2"><div class="mw" id="mw-S048" style="transform-origin:45% 40%"><div class="mx" id="mx-S048"><img class="mv" src="assets/media/P11.jpg" alt="" style="object-position:45% 40%"></div></div></div>
+<div id="S049" class="clip shot" data-start="0.3" data-duration="0.2" data-track-index="1"><div class="mw" id="mw-S049" style="transform-origin:31% 50%"><div class="mx" id="mx-S049"><img class="mv" src="assets/media/P04.jpg" alt="" style="object-position:31% 50%"></div></div></div>
 </div>
 <script>
 
@@ -73,14 +73,12 @@ function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S045 */
-ft('#S045 .mw',0,0.7,'scale:1.092;x:0','scale:1.06;x:0','none','');
-ft('#mx-S045',0.567,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
-/* S046 */
-ft('#S046 .mw',0.7,0.467,'scale:1.08;x:11','scale:1.08;x:-11','none','');
-ft('#mx-S046',0.7,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 /* S047 */
-ft('#S047 .mw',1.167,0.333,'scale:1.2;x:0','scale:1.215;x:0','none','');
+ft('#S047 .mw',0,0.167,'scale:1.06;x:0','scale:1.068;x:0','none','');
+/* S048 */
+ft('#S048 .mw',0.167,0.133,'scale:1.2;x:0','scale:1.206;x:0','none','');
+/* S049 */
+ft('#S049 .mw',0.3,0.2,'scale:1.12;x:-4','scale:1.12;x:4','none','');
 window.__timelines["s16"]=tl;
 </script>
 </template>
