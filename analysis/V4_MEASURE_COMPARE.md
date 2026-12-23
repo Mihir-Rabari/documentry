@@ -7,10 +7,10 @@ Generated from `scripts/measure_new.py` (real detectors run on the rendered mp4,
 | Item | Reference (11 files) | Target | New, detector on mp4 | New, designed in shots.json | Status |
 |---|---|---|---|---|---|
 | Cuts per minute | median 58.5, pooled 65.0 (19 to 129) | 55 to 65 | 63.5 | 63.5 | in range |
-| ASL | median 1.0 s | 0.9 to 1.2 s | 0.94 s | 0.94 s | in range |
+| ASL | median 1.0 s | 0.9 to 1.2 s | 0.94 s | 0.92 s | in range |
 | Median shot | median 0.58 s | 0.5 to 0.7 s | 0.60 s | 0.68 s | in range |
 | Holds >= 3 s | thesis lines | 90 to 240 frames | 7 intervals (headline doc, `stock` hero, split card, end plate and others) | 4 shots | partly met, see below |
-| Cuts within +-3 frames of a word onset | 54 to 85% | 60 to 80% | 66% | 71% | in range after loosening (was 95% / 98%). Still an implementation check against the `words.json` the film was built from, not a reference match |
+| Cuts within +-3 frames of a word onset | 54 to 85% | 60 to 80% | 66% | 67% | in range after loosening (was 95% / 98%). Still an implementation check against the `words.json` the film was built from, not a reference match |
 | Cuts inside narration | 84% | >= 80% | 97% (designed) | 97% | implementation check only (same data the cuts were placed from) |
 
 First render pass: the detector found 73 cuts (47.8 per minute, ASL 1.24 s, median 1.15 s) while shots.json designed 99. 33 designed cuts were between two crops of the same clip or photo and were invisible. Fix: `shots.py` now switches later pieces of a shot to another asset of the same subject pool (`POOLS`, for example Facebook campus photos, texting clips, money clips), and the rhythm table was made bimodal (0.5 s runs with 1.5 to 2.8 s holds). Detector result after the fix: 95 cuts, 62 per minute, then 64.1 with the final render.
@@ -66,3 +66,7 @@ First render pass: the detector found 73 cuts (47.8 per minute, ASL 1.24 s, medi
 - Out-whip on the shot before a whip is missing on some photo shots, so only the incoming 3 to 4 blurred frames show (strip 10).
 - Reference whips also rotate and smear radially, which CSS blur plus scale does not reproduce.
 - Cut counts of the references are over-counted by the detector on effects and fast motion; the new film is measured with the same detector so the comparison is like for like, but both numbers should be read as ratios.
+
+
+## Review round 4 re-measure (render md5 `206377f1…`)
+Detector on `renders/raw.mp4`: 99 cuts, 64.8 per minute, ASL 0.92 s, median 0.63 s, 5 holds of 3 s or more, 67% of cuts within 3 frames of an onset. Captions: 45 changes, 33% of frames carry a caption (composed numeral, date, split and counter cards now suppress the caption for their whole life). The "until then" photo and the facebook-acquisition burst are now one 3 s burst of 17 distinct pieces (pool of 17 images), so the 41 s run has no single-image hold.

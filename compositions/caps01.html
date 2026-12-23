@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -57,7 +57,7 @@
 #root{background:transparent}</style>
 <div id="root" data-composition-id="caps01" data-width="1920" data-height="1080" data-start="0" data-duration="7.195">
 <div id="scrim" class="clip" data-start="0" data-duration="7.195" data-track-index="0" data-layout-allow-occlusion></div>
-<div id="caps" class="clip" data-start="0" data-duration="7.195" data-track-index="1"><div class="cp" id="cp0"><b class="kw">Thirteen</b> people</div><div class="cp" id="cp3">That is</div><div class="cp" id="cp4">what Facebook</div><div class="cp" id="cp5">paid for Instagram</div><div class="cp" id="cp6">on</div><div class="cp" id="cp7">April ninth</div><div class="cp" id="cp8">twenty twelve</div></div>
+<div id="caps" class="clip" data-start="0" data-duration="7.195" data-track-index="1"><div class="cp" id="cp3">That is</div><div class="cp" id="cp4">what Facebook</div><div class="cp" id="cp5">paid for Instagram</div></div>
 </div>
 <script>
 
@@ -73,13 +73,12 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* captions */
-st('#cp0',0.133,'opacity:1');st('#cp0',1.2,'opacity:0');
 st('#cp3',2.733,'opacity:1');st('#cp3',2.933,'opacity:0');
 st('#cp4',2.933,'opacity:1');st('#cp4',3.7,'opacity:0');
-st('#cp5',3.7,'opacity:1');st('#cp5',5.167,'opacity:0');
-st('#cp6',5.167,'opacity:1');st('#cp6',5.2,'opacity:0');
-st('#cp7',5.2,'opacity:1');st('#cp7',5.867,'opacity:0');
-st('#cp8',5.867,'opacity:1');st('#cp8',7.333,'opacity:0');
+st('#cp5',3.7,'opacity:1');st('#cp5',5.1,'opacity:0');
+st('#scrim',0,'opacity:0');st('#scrim',1.133,'opacity:1');
+st('#scrim',1.133,'opacity:0');st('#scrim',2.667,'opacity:1');
+st('#scrim',5.1,'opacity:0');st('#scrim',7.195,'opacity:1');
 window.__timelines["caps01"]=tl;
 </script>
 </template>

@@ -48,6 +48,14 @@ Differences found by comparing and fixed: duplicate caption under composed cards
 - Onset lock: every third mid-shot cut and every third photo or footage start is moved 5 to 12 frames before (J) or after (L) its word, kept at least 4 frames from any onset. Burst cuts are on the frame grid.
 - Result on the render: see `analysis/V4_MEASURE_COMPARE.md`. Plan numbers: `scripts/rhythm_plan.py`.
 
+## Review round 5 fixes (v3 review 2026-12-23-165313)
+- Caption echo: `comp_lib` now silences captions for the whole life of any date, split, dots, bars or numeral (`stat` with `num`) card, not only when the words match. "april ninth", "twenty twelve", "users later" and the "five hundred" tail no longer sit under their written forms. Cost: 33% of frames carry a caption.
+- Sub-labels: `.kick` is white (was azure); date kickers are 64 px weight 700, split labels 48 px weight 700, other kickers stay 46 px. Checked on frames of the final mp4 at 5.5 s and 72.2 s.
+- 41 s run: the single-photo "until then" shot is merged into the burst that follows (17 distinct pieces, pool extended with P14, P13, P17, P18). Checked on a 6 fps sheet of the final mp4, 40.2 to 43.8 s.
+- Credit "Per the New York Times" removed from the $100M card (`src` dropped in `SCRIPT.md`). The claim stays in `script/FACTS.md` and the description.
+- SEC check: not run. No legitimate SEC contact is available in the environment (`SEC_CONTACT` unset) and none was invented. $521M and $121M stay labelled unverified against sec.gov.
+- Known: the 0.07 s "two" caption and the 0.47 s counter kicker at 81 s are check warnings (`line_unread`), not errors.
+
 ## Palette
 Kept ink `#0C1016`, paper `#F4F6F8`, azure `#5CB6FF`. The 11 references share no hue (monochrome, white and blue, amber, teal-orange), so nothing in the data pulls the film away from the cool neutral direction. What they share: white text (measured `#FCFCFC` to `#FFFFFF`), near-black text backgrounds and one accent on one word or object. Captions are therefore `#FFFFFF`, azure is the single accent. Details in `analysis/STYLE_ANALYSIS_V4.md` section 7.
 

@@ -250,7 +250,9 @@ class Scene:
         # Cards that carry the narration words themselves (hero keyword, line card, typed quote, blocks, headline) replace the
         # caption while they are on screen, as in the references (Dgm3 and DgpS never show a caption under a composed card).
         sj = json.loads((ROOT / "script/shots.json").read_text())["shots"]
-        quiet = [(x["t0"], max(x["t1"], x.get("span_t1", 0))) for x in sj if x["recipe"] in ("hero", "linecard", "typed", "blocks", "doc")]
+        quiet = [(x["t0"], max(x["t1"], x.get("span_t1", 0))) for x in sj if x["recipe"] in ("hero", "linecard", "typed", "blocks", "doc", "date", "split", "dots", "bars") or (x["recipe"] == "stat" and x["args"].get("num"))]
+        # Cards with a numeral or date replace the caption for their whole life: the spoken form ("april ninth", "five hundred",
+        # "users later") never stacks under the written one ("April 9", "$62,500", "1B USERS").
         echo = [(a, b, ws_) for a, b, ws_ in (_echo(x) for x in sj) if ws_]
         for k, c in enumerate(chunks):
             if any(a - 0.001 <= on_t[k] + F < b - 0.001 for a, b in quiet):
@@ -393,7 +395,7 @@ CSS = (FONT_FACE + """
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:__ACCENT__;text-shadow:0 2px 14px __INKS__}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:__CAP__;text-shadow:0 2px 14px __INKS__,0 0 3px __INKS__}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:__PAPER__;line-height:1;text-shadow:0 4px 30px __INKS__;white-space:nowrap}
 .rule{position:absolute;height:3px;background:__ACCENT__;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:__STONE__;text-shadow:0 2px 14px __INKS__}

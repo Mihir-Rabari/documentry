@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -77,22 +77,22 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
 
 /* S038 */
 ft('#S038 .mw',0,0.933,'scale:1.06;x:0','scale:1.102;x:0','none','');
+ft('#mx-S038',0.8,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.35;filter:blur(28px)','power1.in','');
 /* S038o */
 st('#S038o .ld',0,'opacity:1');
 ft('#S038o .ob',0,0.233,'opacity:.1;color:#8A93A0','opacity:1;color:#FFFFFF','power3.out','');
 ft('#S038o .ob',0,0.333,'scale:1.6','scale:1','power3.out','');
 /* S039 */
 ft('#S039 .mw',0.933,0.567,'scale:1.2;x:0','scale:1.226;x:0','none','');
-st('#mx-S039',0.933,'x:-14');
-st('#mx-S039',0.966,'x:12');
-st('#mx-S039',1,'x:-9');
-st('#mx-S039',1.033,'x:14');
-st('#mx-S039',1.066,'x:-6');
-st('#mx-S039',1.1,'x:0');
-ft('#mx-S039',1.367,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
+ft('#mx-S039',0.933,0.133,'scale:1.35;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 /* S040 */
 ft('#S040 .mw',1.5,3.2,'scale:1.06;x:0','scale:1.204;x:0','none','');
-ft('#mx-S040',1.5,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
+st('#mx-S040',1.5,'x:-14');
+st('#mx-S040',1.533,'x:12');
+st('#mx-S040',1.567,'x:-9');
+st('#mx-S040',1.6,'x:14');
+st('#mx-S040',1.633,'x:-6');
+st('#mx-S040',1.667,'x:0');
 /* S040o */
 ft('#S040o .dc',1.5,3.2,'scale:1','scale:1.05','none','');
 st('#S040o .hd',1.7,'opacity:1');

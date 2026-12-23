@@ -138,7 +138,7 @@ def date(sh):
     with sh.over():
         sh.h('<div class="abs" style="left:190px;top:210px"><div class="lead ld o0" style="font-size:75px;font-weight:600">%s %s</div>'
              '<div class="obq ob" style="font-size:340px;margin-top:20px">%s</div>'
-             '<div class="kick kk o0" style="margin-top:44px">%s</div></div>' % (esc(a["month"].title()), esc(a["day"]), esc(a["year"]), esc(a.get("kicker", ""))))
+             '<div class="kick kk o0" style="margin-top:44px;font-size:64px;font-weight:700">%s</div></div>' % (esc(a["month"].title()), esc(a["day"]), esc(a["year"]), esc(a.get("kicker", ""))))
         sh.st(".ld", 0, "opacity:1")
         sh.st(".kk", 7 * F, "opacity:1")
         sh.ft(".ob", 0, 7 * F, "opacity:.1;color:#8A93A0", "opacity:1;color:%s" % CAPTION, "power3.out")
@@ -300,7 +300,7 @@ def split(sh):
     with sh.over():
         for side, key, lab, cx in (("l", "a", "la", 480), ("r", "b", "lb", 1440)):
             sh.h('<div class="abs num s%s o0" style="left:%dpx;top:260px;width:800px;text-align:center;font-size:250px;text-shadow:0 0 18px rgba(255,255,255,.4)">%s</div>' % (side, cx - 400, esc(a[key])))
-            sh.h('<div class="abs kick k%s o0" style="left:%dpx;top:540px;width:800px;text-align:center;font-size:42px">%s</div>' % (side, cx - 400, esc(a[lab])))
+            sh.h('<div class="abs kick k%s o0" style="left:%dpx;top:540px;width:800px;text-align:center;font-size:48px;font-weight:700;letter-spacing:.1em">%s</div>' % (side, cx - 400, esc(a[lab])))
         sh.h('<i class="abs vr" style="left:959px;top:230px;width:3px;height:380px;background:%s;transform-origin:50%% 0"></i>' % ACCENT)
         ts = sh.vt(6, lo=0.1)
         sh.st(".sl", 0.05, "opacity:1")

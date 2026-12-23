@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s16" data-width="1920" data-height="1080" data-start="0" data-duration="0.5">
-<div id="S047" class="clip shot" data-start="0" data-duration="0.167" data-track-index="1"><div class="mw" id="mw-S047" style="transform-origin:45% 50%"><div class="mx" id="mx-S047"><img class="mv" src="assets/media/P04.jpg" alt="" style="object-position:45% 50%"></div></div></div>
-<div id="S048" class="clip shot" data-start="0.167" data-duration="0.133" data-track-index="2"><div class="mw" id="mw-S048" style="transform-origin:45% 40%"><div class="mx" id="mx-S048"><img class="mv" src="assets/media/P10.jpg" alt="" style="object-position:45% 40%"></div></div></div>
-<div id="S049" class="clip shot" data-start="0.3" data-duration="0.2" data-track-index="1"><div class="mw" id="mw-S049" style="transform-origin:31% 50%"><div class="mx" id="mx-S049"><img class="mv" src="assets/media/P05.jpg" alt="" style="object-position:31% 50%"></div></div></div>
+<div id="root" data-composition-id="s16" data-width="1920" data-height="1080" data-start="0" data-duration="0.467">
+<div id="S047" class="clip shot" data-start="0" data-duration="0.133" data-track-index="1"><div class="mw" id="mw-S047" style="transform-origin:45% 40%"><div class="mx" id="mx-S047"><img class="mv" src="assets/media/P10.jpg" alt="" style="object-position:45% 40%"></div></div></div>
+<div id="S048" class="clip shot" data-start="0.133" data-duration="0.2" data-track-index="2"><div class="mw" id="mw-S048" style="transform-origin:31% 50%"><div class="mx" id="mx-S048"><img class="mv" src="assets/media/P05.jpg" alt="" style="object-position:31% 50%"></div></div></div>
+<div id="S049" class="clip shot" data-start="0.333" data-duration="0.134" data-track-index="1"><div class="mw" id="mw-S049" style="transform-origin:39% 40%"><div class="mx" id="mx-S049"><img class="mv" src="assets/media/P07.jpg" alt="" style="object-position:39% 40%"></div></div></div>
 </div>
 <script>
 
@@ -74,11 +74,11 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* S047 */
-ft('#S047 .mw',0,0.167,'scale:1.06;x:0','scale:1.068;x:0','none','');
+ft('#S047 .mw',0,0.133,'scale:1.2;x:0','scale:1.206;x:0','none','');
 /* S048 */
-ft('#S048 .mw',0.167,0.133,'scale:1.2;x:0','scale:1.206;x:0','none','');
+ft('#S048 .mw',0.133,0.2,'scale:1.12;x:-4','scale:1.12;x:4','none','');
 /* S049 */
-ft('#S049 .mw',0.3,0.2,'scale:1.12;x:-4','scale:1.12;x:4','none','');
+ft('#S049 .mw',0.333,0.134,'scale:1.266;x:0','scale:1.26;x:0','none','');
 window.__timelines["s16"]=tl;
 </script>
 </template>

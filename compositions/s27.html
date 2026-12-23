@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -55,10 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s27" data-width="1920" data-height="1080" data-start="0" data-duration="0.5">
-<div id="S082" class="clip shot" data-start="0" data-duration="0.2" data-track-index="1"><div class="mw" id="mw-S082" style="transform-origin:50% 40%"><div class="mx" id="mx-S082"><img class="mv" src="assets/media/P21.jpg" alt="" style="object-position:50% 40%"></div></div></div>
-<div id="S083" class="clip shot" data-start="0.2" data-duration="0.133" data-track-index="2"><div class="mw" id="mw-S083" style="transform-origin:64% 50%"><div class="mx" id="mx-S083"><img class="mv" src="assets/media/P24.jpg" alt="" style="object-position:64% 50%"></div></div></div>
-<div id="S084" class="clip shot" data-start="0.333" data-duration="0.167" data-track-index="1"><div class="mw" id="mw-S084" style="transform-origin:44% 40%"><div class="mx" id="mx-S084"><img class="mv" src="assets/media/P22.jpg" alt="" style="object-position:44% 40%"></div></div></div>
+<div id="root" data-composition-id="s27" data-width="1920" data-height="1080" data-start="0" data-duration="3.467">
+<div id="S082" class="clip shot" data-start="0" data-duration="2.267" data-track-index="1"><div class="abs" style="left:0;top:0;width:1920px;height:1058px;background:#0C1016;display:flex;align-items:center"><div class="ln" style="margin-left:170px;width:1500px;color:#FFFFFF">So much for <span style="position:relative;color:#5CB6FF;white-space:nowrap">not doing many more<svg class="ul" viewBox="0 0 100 10" preserveAspectRatio="none" style="position:absolute;left:0;bottom:-6px;width:100%;height:14px;overflow:visible"><path d="M0 6 C 25 2, 70 9, 100 4" fill="none" stroke="#5CB6FF" stroke-width="1.8" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1.2" stroke-dashoffset="1.1"/></svg></span>.</div></div><div class="abs" style="left:0;top:1058px;width:1920px;height:22px;background:#0C1016"></div></div>
+<div id="S083" class="clip shot" data-start="2.267" data-duration="1.033" data-track-index="2"><div class="mw" id="mw-S083" style="transform-origin:50% 50%"><div class="mx" id="mx-S083"><img class="mv" src="assets/media/P20.jpg" alt="" style="object-position:50% 50%"></div></div></div>
+<div id="S084" class="clip shot" data-start="3.3" data-duration="0.167" data-track-index="1"><div class="mw" id="mw-S084" style="transform-origin:50% 50%"><div class="mx" id="mx-S084"><img class="mv" src="assets/media/P23.jpg" alt="" style="object-position:50% 50%"></div></div></div>
 </div>
 <script>
 
@@ -74,11 +74,14 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* S082 */
-ft('#S082 .mw',0,0.2,'scale:1.2;x:0','scale:1.209;x:0','none','');
+ft('#S082 .ul path',0.267,0.267,'strokeDashoffset:1.1','strokeDashoffset:0','power2.out','');
 /* S083 */
-ft('#S083 .mw',0.2,0.133,'scale:1.12;x:3','scale:1.12;x:-3','none','');
+ft('#S083 .mw',2.267,1.033,'scale:1.08;x:24','scale:1.08;x:-24','none','');
+ft('#mx-S083',2.267,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
+ft('#mx-S083',3.167,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.2;x:260;filter:blur(28px)','power1.in','');
 /* S084 */
-ft('#S084 .mw',0.333,0.167,'scale:1.268;x:0','scale:1.26;x:0','none','');
+ft('#S084 .mw',3.3,0.167,'scale:1.08;x:-4','scale:1.08;x:4','none','');
+ft('#mx-S084',3.3,0.133,'scale:1.2;x:-260;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
 window.__timelines["s27"]=tl;
 </script>
 </template>

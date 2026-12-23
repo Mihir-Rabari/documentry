@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -57,7 +57,7 @@
 #root{background:transparent}</style>
 <div id="root" data-composition-id="caps07" data-width="1920" data-height="1080" data-start="0" data-duration="14.875">
 <div id="scrim" class="clip" data-start="0" data-duration="14.875" data-track-index="0" data-layout-allow-occlusion></div>
-<div id="caps" class="clip" data-start="0" data-duration="14.875" data-track-index="1"><div class="cp" id="cp0">Two</div><div class="cp" id="cp1">years later</div><div class="cp" id="cp2">Facebook bought</div><div class="cp" id="cp3">WhatsApp for</div><div class="cp" id="cp4">about <b class="kw">sixteen</b></div><div class="cp" id="cp9">And Instagram</div><div class="cp" id="cp10">By June</div><div class="cp" id="cp11">twenty eighteen</div><div class="cp" id="cp12">it had</div><div class="cp" id="cp14">monthly users</div><div class="cp" id="cp15">Thirteen people</div><div class="cp" id="cp16">at the sale</div><div class="cp" id="cp17">One billion</div><div class="cp" id="cp18">users later</div></div>
+<div id="caps" class="clip" data-start="0" data-duration="14.875" data-track-index="1"><div class="cp" id="cp0">Two</div><div class="cp" id="cp9">And Instagram</div><div class="cp" id="cp10">By June</div><div class="cp" id="cp11">twenty eighteen</div></div>
 </div>
 <script>
 
@@ -73,21 +73,15 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* captions */
-st('#cp0',0,'opacity:1');st('#cp0',0.18,'opacity:0');
-st('#cp1',0.18,'opacity:1');st('#cp1',1.247,'opacity:0');
-st('#cp2',1.247,'opacity:1');st('#cp2',1.98,'opacity:0');
-st('#cp3',1.98,'opacity:1');st('#cp3',2.68,'opacity:0');
-st('#cp4',2.68,'opacity:1');st('#cp4',3.547,'opacity:0');
+st('#cp0',0,'opacity:1');st('#cp0',0.08,'opacity:0');
 st('#cp9',6.513,'opacity:1');st('#cp9',7.58,'opacity:0');
 st('#cp10',7.58,'opacity:1');st('#cp10',8.213,'opacity:0');
-st('#cp11',8.213,'opacity:1');st('#cp11',9.18,'opacity:0');
-st('#cp12',9.18,'opacity:1');st('#cp12',9.547,'opacity:0');
-st('#cp14',10.48,'opacity:1');st('#cp14',11.38,'opacity:0');
-st('#cp15',11.38,'opacity:1');st('#cp15',12.28,'opacity:0');
-st('#cp16',12.28,'opacity:1');st('#cp16',13.28,'opacity:0');
-st('#cp17',13.28,'opacity:1');st('#cp17',14.047,'opacity:0');
-st('#cp18',14.047,'opacity:1');st('#cp18',15.18,'opacity:0');
+st('#cp11',8.213,'opacity:1');st('#cp11',9.113,'opacity:0');
+st('#scrim',0.08,'opacity:0');st('#scrim',2.38,'opacity:1');
+st('#scrim',2.38,'opacity:0');st('#scrim',4.213,'opacity:1');
 st('#scrim',4.213,'opacity:0');st('#scrim',6.48,'opacity:1');
+st('#scrim',9.113,'opacity:0');st('#scrim',11.347,'opacity:1');
+st('#scrim',11.347,'opacity:0');st('#scrim',14.875,'opacity:1');
 window.__timelines["caps07"]=tl;
 </script>
 </template>

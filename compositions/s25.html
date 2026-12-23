@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -55,12 +55,10 @@
 .mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
-<div id="root" data-composition-id="s25" data-width="1920" data-height="1080" data-start="0" data-duration="4.133">
-<div id="S076" class="clip shot" data-start="0" data-duration="2.3" data-track-index="1"><div class="mw" id="mw-S076" style="transform-origin:50% 50%"><div class="mx" id="mx-S076"><img class="mv" src="assets/media/P15.jpg" alt="" style="object-position:50% 50%"></div></div><div class="dim" style="background:rgba(12,16,22,0.55)"></div></div>
-<div class="mw" id="mw-S077" style="transform-origin:50% 50%"><div class="mx" id="mx-S077"><video class="mv clip" id="mv-S077" src="assets/media/V17.mp4" muted playsinline data-start="2.3" data-duration="0.7" data-media-start="0" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S077" class="clip shot tr" data-start="2.3" data-duration="0.7" data-track-index="2"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div class="mw" id="mw-S078" style="transform-origin:62% 50%"><div class="mx" id="mx-S078"><video class="mv clip" id="mv-S078" src="assets/media/V05.mp4" muted playsinline data-start="3" data-duration="1.133" data-media-start="2.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S078" class="clip shot tr" data-start="3" data-duration="1.133" data-track-index="1"><div class="dim" style="background:rgba(12,16,22,0.5)"></div></div>
-<div id="S076o" class="clip ov" data-start="0" data-duration="2.3" data-track-index="3"><div class="abs" style="left:190px;top:210px"><div class="lead ld o0" style="font-size:75px;font-weight:600">February 19</div><div class="obq ob" style="font-size:340px;margin-top:20px">2014</div><div class="kick kk o0" style="margin-top:44px">WHATSAPP DEAL ANNOUNCED</div></div></div>
-<div id="S077o" class="clip ov" data-start="2.3" data-duration="1.833" data-track-index="3"><div class="abs o0 hb" style="left:300px;top:340px;display:flex;flex-direction:column;align-items:flex-start;gap:18px"><div class="aside">about</div><div class="hw"><span>$</span><span class="nv">16</span><span> BILLION</span></div></div></div>
+<div id="root" data-composition-id="s25" data-width="1920" data-height="1080" data-start="0" data-duration="2.3">
+<div class="mw" id="mw-S076" style="transform-origin:62% 50%"><div class="mx" id="mx-S076"><video class="mv clip" id="mv-S076" src="assets/media/V11.mp4" muted playsinline data-start="0" data-duration="0.9" data-media-start="3.6" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S076" class="clip shot tr" data-start="0" data-duration="0.9" data-track-index="1"></div>
+<div class="mw" id="mw-S077" style="transform-origin:42% 50%"><div class="mx" id="mx-S077"><video class="mv clip" id="mv-S077" src="assets/media/V02.mp4" muted playsinline data-start="0.9" data-duration="0.8" data-media-start="5.3" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S077" class="clip shot tr" data-start="0.9" data-duration="0.8" data-track-index="2"></div>
+<div class="mw" id="mw-S078" style="transform-origin:62% 50%"><div class="mx" id="mx-S078"><video class="mv clip" id="mv-S078" src="assets/media/V01.mp4" muted playsinline data-start="1.7" data-duration="0.6" data-media-start="7" data-hf-media-start-basis="local" data-track-index="0"></video></div></div><div id="S078" class="clip shot tr" data-start="1.7" data-duration="0.6" data-track-index="1"></div>
 </div>
 <script>
 
@@ -76,22 +74,17 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* S076 */
-ft('#S076 .mw',0,2.3,'scale:1.06;x:0','scale:1.163;x:0','none','');
-/* S076o */
-st('#S076o .ld',0,'opacity:1');
-st('#S076o .kk',0.233,'opacity:1');
-ft('#S076o .ob',0,0.233,'opacity:.1;color:#8A93A0','opacity:1;color:#FFFFFF','power3.out','');
-ft('#S076o .ob',0,0.333,'scale:1.6','scale:1','power3.out','');
+ft('#mw-S076',0,0.9,'scale:1.161;x:0','scale:1.12;x:0','none','');
+st('#mx-S076',0,'x:-14');
+st('#mx-S076',0.033,'x:12');
+st('#mx-S076',0.067,'x:-9');
+st('#mx-S076',0.1,'x:14');
+st('#mx-S076',0.133,'x:-6');
+st('#mx-S076',0.167,'x:0');
 /* S077 */
-ft('#mw-S077',2.3,0.7,'scale:1;x:0','scale:1.032;x:0','none','');
-ft('#mw-S077',2.3,0.4,'filter:blur(14px)','filter:blur(0px)','power2.out','');
-ft('#mx-S077',2.867,0.133,'scale:1;x:0;filter:blur(0px)','scale:1.35;filter:blur(28px)','power1.in','');
-/* S077o */
-st('#S077o .hb',2.3,'opacity:1');
-cnt('#S077o .nv',0,16,2.35,0.6,'i','steps(6)');
+ft('#mw-S077',0.9,0.8,'scale:1;x:0','scale:1.036;x:0','none','');
 /* S078 */
-ft('#mw-S078',3,1.133,'scale:1.171;x:0','scale:1.12;x:0','none','');
-ft('#mx-S078',3,0.133,'scale:1.35;filter:blur(28px)','scale:1;x:0;filter:blur(0px)','power1.out','');
+ft('#mw-S078',1.7,0.6,'scale:1.147;x:0','scale:1.12;x:0','none','');
 window.__timelines["s25"]=tl;
 </script>
 </template>

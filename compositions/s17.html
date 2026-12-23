@@ -16,7 +16,7 @@
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.kick{font-family:'Poppins',sans-serif;font-weight:600;font-size:46px;letter-spacing:.16em;text-transform:uppercase;color:#FFFFFF;text-shadow:0 2px 14px rgba(12,16,22,0.65),0 0 3px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
 .src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:500;font-size:34px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
@@ -56,9 +56,9 @@
 .mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 </style>
 <div id="root" data-composition-id="s17" data-width="1920" data-height="1080" data-start="0" data-duration="0.5">
-<div id="S050" class="clip shot" data-start="0" data-duration="0.133" data-track-index="1"><div class="mw" id="mw-S050" style="transform-origin:39% 40%"><div class="mx" id="mx-S050"><img class="mv" src="assets/media/P07.jpg" alt="" style="object-position:39% 40%"></div></div></div>
-<div id="S051" class="clip shot" data-start="0.133" data-duration="0.134" data-track-index="2"><div class="mw" id="mw-S051" style="transform-origin:45% 50%"><div class="mx" id="mx-S051"><img class="mv" src="assets/media/P01.jpg" alt="" style="object-position:45% 50%"></div></div></div>
-<div id="S052" class="clip shot" data-start="0.267" data-duration="0.233" data-track-index="1"><div class="mw" id="mw-S052" style="transform-origin:45% 40%"><div class="mx" id="mx-S052"><img class="mv" src="assets/media/P11.jpg" alt="" style="object-position:45% 40%"></div></div></div>
+<div id="S050" class="clip shot" data-start="0" data-duration="0.133" data-track-index="1"><div class="mw" id="mw-S050" style="transform-origin:45% 50%"><div class="mx" id="mx-S050"><img class="mv" src="assets/media/P01.jpg" alt="" style="object-position:45% 50%"></div></div></div>
+<div id="S051" class="clip shot" data-start="0.133" data-duration="0.234" data-track-index="2"><div class="mw" id="mw-S051" style="transform-origin:45% 40%"><div class="mx" id="mx-S051"><img class="mv" src="assets/media/P11.jpg" alt="" style="object-position:45% 40%"></div></div></div>
+<div id="S052" class="clip shot" data-start="0.367" data-duration="0.133" data-track-index="1"><div class="mw" id="mw-S052" style="transform-origin:59% 50%"><div class="mx" id="mx-S052"><div class="mv" style="background:url(assets/media/P02.jpg) center/cover;filter:blur(38px) brightness(.55);transform:scale(1.2)"></div><img class="mc" src="assets/media/P02.jpg" alt="" style="object-position:59% 50%"></div></div></div>
 </div>
 <script>
 
@@ -74,11 +74,11 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* S050 */
-ft('#S050 .mw',0,0.133,'scale:1.266;x:0','scale:1.26;x:0','none','');
+ft('#S050 .mw',0,0.133,'scale:1.06;x:0','scale:1.066;x:0','none','');
 /* S051 */
-ft('#S051 .mw',0.133,0.134,'scale:1.06;x:0','scale:1.066;x:0','none','');
+ft('#S051 .mw',0.133,0.234,'scale:1.2;x:0','scale:1.211;x:0','none','');
 /* S052 */
-ft('#S052 .mw',0.267,0.233,'scale:1.2;x:0','scale:1.21;x:0','none','');
+ft('#S052 .mw',0.367,0.133,'scale:1.12;x:3','scale:1.12;x:-3','none','');
 window.__timelines["s17"]=tl;
 </script>
 </template>

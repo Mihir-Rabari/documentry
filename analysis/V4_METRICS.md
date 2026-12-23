@@ -3,17 +3,17 @@
 | Item | Target (section 8) | v4 |
 |---|---|---|
 | Duration | 60 to 120 s | 91.7 s |
-| Shots / cuts | - | 98 shots, 97 cuts |
-| Cuts per minute | 55 to 65 | 63.5 |
-| ASL | 0.9 to 1.2 s | 0.94 s |
-| Median shot | 0.5 to 0.7 s (hold shots included) | 0.68 s |
-| Burst shots (<= 0.4 s) | bursts of 3 to 12 frames | 32 (min 0.13 s) |
-| Photo bursts (designed, one image per piece) | distinct image in every piece | 3 bursts: S004 at 3.7 s: 9 pieces, 9 distinct images; S026 at 41.4 s: 13 pieces, 13 distinct images; S044 at 77.8 s: 10 pieces, 10 distinct images |
-| Holds (>= 3 s) | 90 to 240 frames on thesis lines | 4: S040 3.2s, S062 3.6s, S093 3.6s, S098 3.6s |
-| Cuts within +-3 frames of a word onset | >= 55% | 71% (69 of 97) |
-| Cuts inside narration (J/L) | >= 80% | 97% (94 of 97) |
-| Transition mix hard/dissolve/whip+zoom/flash+dip/glitch | 50/20/15/10/5 | 62/15/9/8/5 |
-| B-roll L/M/G | 28/35/37 | 41/30/30 |
+| Shots / cuts | - | 101 shots, 100 cuts |
+| Cuts per minute | 55 to 65 | 65.5 |
+| ASL | 0.9 to 1.2 s | 0.91 s |
+| Median shot | 0.5 to 0.7 s (hold shots included) | 0.67 s |
+| Burst shots (<= 0.4 s) | bursts of 3 to 12 frames | 36 (min 0.13 s) |
+| Photo bursts (designed, one image per piece) | distinct image in every piece | 3 bursts: S004 at 3.7 s: 9 pieces, 9 distinct images; S025 at 40.7 s: 17 pieces, 17 distinct images; S043 at 77.8 s: 10 pieces, 10 distinct images |
+| Holds (>= 3 s) | 90 to 240 frames on thesis lines | 4: S040 3.2s, S065 3.4s, S096 3.6s, S101 3.6s |
+| Cuts within +-3 frames of a word onset | >= 55% | 71% (71 of 100) |
+| Cuts inside narration (J/L) | >= 80% | 98% (98 of 100) |
+| Transition mix hard/dissolve/whip+zoom/flash+dip/glitch | 50/20/15/10/5 | 63/14/10/8/5 |
+| B-roll L/M/G | 28/35/37 | 40/32/29 |
 | Caption words per card (mean) | 1.7 to 2.2 (range 1 to 3) | 2.07 (min 1, max 3) |
 | Caption swaps per second | 0.63 to 1.71 | 1.31 |
 | Caption offset to word onset | within +-3 frames | -30 ms (median), all cards -47 ms |
@@ -23,7 +23,7 @@
 | Text systems used | >= 4 | 10: caption, hero keyword, glow counter, defocus hero, oblique numerals, line card, typewriter, caps block, lower third, doc annotations |
 | Text cards that keep text across a picture cut | >= 1 in every 4 text cards | 11 of 28 text cards (39%) |
 
-Recipes: photo 46, cut 12, stat 11, footage 11, date 3, linecard 3, dots 2, hero 2, doc 2, swap 1, bars 1, typed 1, blocks 1, split 1, endplate 1
+Recipes: photo 49, cut 12, stat 11, footage 11, date 3, linecard 3, dots 2, hero 2, doc 2, swap 1, bars 1, typed 1, blocks 1, split 1, endplate 1
 Stat styles: glow 3, hero 4, oblique 2, defocus 2
 
-Render: `renders/remy-reel-v4.mp4` md5 `30ecef50469b6a4dbc73b3dd496cfa68`, film duration 91.660 s (plan).
+Render: `renders/remy-reel-v4.mp4` md5 `206377f17682f19094659c8688322b5b`, film duration 91.660 s (plan).
