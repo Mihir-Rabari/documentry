@@ -58,6 +58,11 @@ def check_license_page(a):
     if a["license_url"]:
         key = re.sub(r"^https?://", "", a["license_url"]).rstrip("/").lower()
         if key not in html.lower().replace("https://", "").replace("http://", ""):
+            # Commons shows the PD status in its "Licensing" section without always linking the PDM URL.
+            # Accept that documented statement, but only for items whose manifest license is Public Domain.
+            if re.match(r"public domain", a["license"], re.I) and re.search(
+                    r"(licensing|permission) (\[ ?edit ?\] |\( ?reusing this file ?\) )?public domain", low):
+                return True, f"file page Licensing/Permission section states 'Public domain' (PD template; {a['license_url']} not linked)"
             return False, "license URL not linked from file page"
         return True, f"file page links {a['license_url']} and shows '{a['license']}'"
     if "public domain" in low or "cc0" in low or "no known copyright" in low:
