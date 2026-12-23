@@ -52,4 +52,6 @@ Stock video from Mixkit (17 clips) under the Mixkit Stock Video Free License: ht
 - PhonesWhilstWalking by Rawpixel Ltd, CC BY 2.0, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:PhonesWhilstWalking.jpg
 - Facebook CEO Zuckerberg Gives Secretary Kerry a Tour of Facebook's New Headquarters in Menlo Park (27828388466) by U.S. Department of State from United States, Public domain, via Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Facebook_CEO_Zuckerberg_Gives_Secretary_Kerry_a_Tour_of_Facebook%27s_New_Headquarters_in_Menlo_Park_(27828388466).jpg
 
+Illustrative imagery: no free-license footage of Instagram in 2012 exists. Stock clips and photos are stand-ins and some are later than the event they accompany (for example the 2019 Facebook campus aerial and 2018 portraits). The film is a collection that includes CC BY-SA items (each credited above); those items keep their own licenses.
+
 Instagram, Facebook and WhatsApp are trademarks of their owners, named here only to describe the story. This video is not affiliated with them.

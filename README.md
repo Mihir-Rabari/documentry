@@ -28,3 +28,7 @@ bash scripts/make_thumbnail.sh                                      # renders/th
 python3 scripts/verify_media.py                                     # re-checks every license page (needs network)
 ```
 Use `scripts/render_segments.sh` in segments of 30 s or less; a single long render can exceed a tool timeout. mp4, wav and downloaded media are git-ignored.
+
+## Licensing notes
+Twelve assets are CC BY-SA. The film is treated as a collection that credits each item with its license link (see `CREDITS.md`, `script/DESCRIPTION.md`). Stock b-roll and later-dated photos are stand-ins and are labeled illustrative in the description.
+`scripts/caption_contrast.py` checks both the caption strip and mid-frame graphic text.

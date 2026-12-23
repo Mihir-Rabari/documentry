@@ -1,6 +1,6 @@
 # SCRIPT: "13 People, 1 Billion Dollars"
 
-Channel: Remy @RemyBriefs. Format: 1920x1080 documentary-style reel, about 80 s. Facts checked on 2026-12-03, see `script/FACTS.md` (claim ids [Cnn]). The wording is unchanged from v1 (it was tightened and re-checked against FACTS.md: 13 employees is a secondary-source count, and the close is "when the deal closed", never a date).
+Channel: Remy @RemyBriefs. Format: 1920x1080 documentary-style reel, about 90 s (91.7 s as rendered; the earlier 80 s target was dropped when the shot list was slowed to real word timing). Facts checked on 2026-12-03, see `script/FACTS.md` (claim ids [Cnn]). The wording is unchanged from v1 (it was tightened and re-checked against FACTS.md: 13 employees is a secondary-source count, and the close is "when the deal closed", never a date).
 Topic assumption (swappable): Instagram sold to Facebook, announced 9 April 2012. To change topic, replace this file and `script/FACTS.md`, then run `scripts/build_assets.py`.
 
 ## Rules for reading this file

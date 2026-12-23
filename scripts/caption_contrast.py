@@ -2,6 +2,7 @@
 """Per-shot caption contrast. For every shot, sample the graded source frame (clip at its trim point or photo, with the
 shot's own dim overlay, Ken Burns ignored) under the caption band (y 800..960), take the 98th-percentile luminance as the
 worst case, put the 80% ink scrim over it and compute WCAG contrast of caption paper and brass keyword against it.
+Also tests mid-frame graphic text (y 280..640, large text, 3:1) over the dimmed media for shots with a dim overlay.
 Writes analysis/caption_contrast_shots.txt; exit 1 if any sample is below 4.5:1.
 Run after scripts/grade_media.sh and scripts/shots.py."""
 import json
@@ -46,7 +47,7 @@ def ratio(fg, bg_l):
     return (max(a, b) + .05) / (min(a, b) + .05)
 
 
-rows, fail, worst = [], 0, 99
+rows, fail, worst, worst_mid = [], 0, 99, 99
 for s in json.loads((ROOT / "script/shots.json").read_text())["shots"]:
     f = frame(s)
     d = DIM.get(s["recipe"], 0)
@@ -62,7 +63,16 @@ for s in json.loads((ROOT / "script/shots.json").read_text())["shots"]:
     ok = min(rp, rb) >= 4.5
     fail += not ok
     worst = min(worst, rp, rb)
-    rows.append("%s %-8s paper %5.2f brass %5.2f %s" % (s["id"], s["recipe"], rp, rb, "OK" if ok else "FAIL"))
+    extra = ""
+    if d:  # graphic text (kicker, number, quote) sits mid-frame over the dimmed media, with no scrim: test it too
+        pm = np.percentile(f[280:640].reshape(-1, 3), 98, axis=0)
+        rm = ratio(rgb(PAPER), lum(pm))
+        okm = rm >= 3.0  # large display text (WCAG 1.4.3 large-text threshold)
+        fail += not okm
+        worst_mid = min(worst_mid, rm)
+        extra = " mid-text paper %5.2f %s" % (rm, "OK" if okm else "FAIL")
+    rows.append("%s %-8s paper %5.2f brass %5.2f %s%s" % (s["id"], s["recipe"], rp, rb, "OK" if ok else "FAIL", extra))
+rows.append("worst mid-frame text %.2f:1 (large-text threshold 3.0)" % worst_mid)
 rows.append("worst %.2f:1  %s" % (worst, "PASS" if not fail else "%d FAIL" % fail))
 (ROOT / "analysis/caption_contrast_shots.txt").write_text("\n".join(rows) + "\n")
 print("\n".join(rows[-6:]))

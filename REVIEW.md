@@ -41,5 +41,15 @@ Rendered with `scripts/render_segments.sh 0 3` (30, 30, 30 and 1.7 s), joined wi
 - Several photos are Wikimedia CC BY or CC BY-SA; credits are in `CREDITS.md` and `script/DESCRIPTION.md`, to be pasted into the video description.
 - 16:9 only; a vertical cut would need a layout pass.
 
+## Review follow-up (2026-12-24 review)
+No visuals or media changed, so the mp4 was not re-rendered: `renders/remy-reel-v2.mp4` is unchanged (91.655 s, same md5 as above).
+- Fixed: CC BY-SA position is now declared in `CREDITS.md` and `script/DESCRIPTION.md` (film treated as a collection; the 12 BY-SA items V10, V21, P11, P12, P14, P15, P16, P20 to P24 keep their own license and are credited with links).
+- Fixed: P18, P19, P30 now have `license_url` (Public Domain Mark); author was already present. `CREDITS.md` regenerated.
+- Fixed: `scripts/caption_contrast.py` also tests mid-frame kicker, number and quote text over the dimmed media (3:1 large-text threshold). Worst case 3.90:1, 0 failures (`analysis/caption_contrast_shots.txt`).
+- Fixed: `script/SCRIPT.md` target length changed from about 80 s to about 90 s (the film runs 91.7 s).
+- Disclosed instead of replaced: the stand-in b-roll and the post-2012 photos (2019 campus aerial, 2018 portraits) are labeled as illustrative in the description and `CREDITS.md`. No free-license 2012 footage exists, and re-picking clips would need new licensing checks and a full re-render.
+- Not fixed, stat counter: the "$0M" frame seen in the review is mid-count. The counter reaches its final value within 0.9 s (`scripts/recipes.py`, `sh.cnt`), and the settled number then holds for the rest of the shot (at least 0.6 s on the shortest stat shot).
+- Not fixed, dead frames: the near-empty chart (about 1 s) and static dots card (28 to 33 s) remain as listed in Known gaps; fixing them means re-rendering segments for a cosmetic gain.
+
 ## Topic assumption
 No topic was given. Instagram's sale to Facebook was assumed because it fits the reference genre. To swap, see README.
