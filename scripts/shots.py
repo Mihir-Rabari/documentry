@@ -14,7 +14,7 @@ from collections import Counter
 from common import ROOT
 
 LEAD = 0.08
-MIN_S, MAX_S = 0.5, 4.5
+MIN_S, MAX_S = 0.5, 3.5
 
 
 def load():
@@ -80,10 +80,12 @@ def main():
     d = [s["dur"] for s in shots]
     print(f"{len(shots)} shots, film {film}s, mean {sum(d)/len(d):.2f}s, min {min(d)}, max {max(d)}")
     for s in shots:
-        flag = "SHORT" if s["dur"] < MIN_S else ("LONG" if s["dur"] > MAX_S else "")
+        flag = "SHORT" if s["dur"] < MIN_S else ("LONG" if s["dur"] > MAX_S and s["recipe"] != "endplate" else "")
         if flag:
             print(f"  {flag} {s['id']} beat {s['beat']} {s['t0']}-{s['t1']} ({s['dur']}s) {s['recipe']} {s['args'].get('text', '')[:40]}")
     print("recipes:", dict(Counter(s["recipe"] for s in shots)))
+    real = sum(1 for s in shots if any(k in s["args"] for k in ("clip", "img", "bg")))
+    print(f"real footage/photo shots: {real}/{len(shots)} = {100 * real // len(shots)}%")
     imgs = Counter(i for s in shots for i in s["args"].get("img", "").split(",") if i)
     print(f"{len(imgs)} distinct photos used; most repeated:", imgs.most_common(5))
     # STORYBOARD.md
