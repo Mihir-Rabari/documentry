@@ -1,0 +1,359 @@
+[
+ {
+  "id": "V01",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "man-counting-a-wad-of-bills-seen-very-closely-18296",
+  "beat": "hook_price"
+ },
+ {
+  "id": "V02",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "100-dollar-bills-on-a-rotating-surface-18249",
+  "beat": "hook_price"
+ },
+ {
+  "id": "V03",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "hands-of-a-person-typing-on-a-cell-phone-4915",
+  "beat": "origin_app"
+ },
+ {
+  "id": "V04",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "person-on-social-media-while-serving-coffee-4919",
+  "beat": "origin_app"
+ },
+ {
+  "id": "V05",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "young-man-sitting-scrolling-on-his-cell-phone-4801",
+  "beat": "origin_app"
+ },
+ {
+  "id": "V06",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "a-software-developer-working-and-drinking-coffee-1749",
+  "beat": "startup_work"
+ },
+ {
+  "id": "V07",
+  "kind": "video",
+  "source": "mixkit",
+  "key": "typing-on-a-laptop-close-up-1781",
+  "beat": "startup_work"
+ },
+ {
+  "id": "V08",
+  "kind": "video",
+  "source": "commons",
+  "key": "File:San Francisco Bay Bridge.webm",
+  "beat": "sf_office"
+ },
+ {
+  "id": "V09",
+  "kind": "video",
+  "source": "commons",
+  "key": "File:San Francisco Townhouses.webm",
+  "beat": "sf_office"
+ },
+ {
+  "id": "V10",
+  "kind": "video",
+  "source": "commons",
+  "key": "File:San Francisco vue aerienne.ogv",
+  "beat": "sf_office"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "man-searching-for-a-banknote-in-his-wallet-close-up-18297",
+  "beat": "hook_price",
+  "id": "V11"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "hands-flipping-through-a-wad-of-dollars-seen-very-close-18304",
+  "beat": "hook_price",
+  "id": "V12"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "programmer-using-his-cell-phone-while-working-at-his-desk-41638",
+  "beat": "origin_app",
+  "id": "V13"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "hands-shown-texting-on-a-smartphone-144",
+  "beat": "origin_app",
+  "id": "V14"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "black-phone-on-laptop-247",
+  "beat": "origin_app",
+  "id": "V15"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "happy-girl-lying-down-sending-messages-at-night-39782",
+  "beat": "origin_app",
+  "id": "V16"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "a-guy-texting-on-his-smartphone-269",
+  "beat": "origin_app",
+  "id": "V17"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "software-developer-working-on-code-screen-close-up-1728",
+  "beat": "startup_work",
+  "id": "V18"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "software-developer-working-while-drinks-coffee-1730",
+  "beat": "startup_work",
+  "id": "V19"
+ },
+ {
+  "kind": "video",
+  "source": "mixkit",
+  "key": "typing-on-a-laptop-242",
+  "beat": "startup_work",
+  "id": "V20"
+ },
+ {
+  "kind": "video",
+  "source": "commons",
+  "key": "File:San Francisco 2016 le cable car.ogv",
+  "beat": "sf_office",
+  "id": "V21"
+ },
+ {
+  "id": "P01",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Kevin Systrom 2018 (40980041741).jpg",
+  "beat": "founders"
+ },
+ {
+  "id": "P02",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Mike Krieger (22167263063).jpg",
+  "beat": "founders"
+ },
+ {
+  "id": "P03",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Mike Krieger (30802571247).jpg",
+  "beat": "founders"
+ },
+ {
+  "id": "P04",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Mark Zuckerberg TechCrunch 2012.jpg",
+  "beat": "founders"
+ },
+ {
+  "id": "P05",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Mark Zuckerberg (7985186041).jpg",
+  "beat": "founders"
+ },
+ {
+  "id": "P06",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Facebook Headquarters, Menlo Park (7254478874).jpg",
+  "beat": "facebook_hq"
+ },
+ {
+  "id": "P07",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Facebook Headquarters, Menlo Park (7254480922).jpg",
+  "beat": "facebook_hq"
+ },
+ {
+  "id": "P08",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Facebook Headquarters Menlo Park.jpg",
+  "beat": "facebook_hq"
+ },
+ {
+  "id": "P09",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Facebook Headquarters 1 Hacker Way Menlo Park.jpg",
+  "beat": "facebook_hq"
+ },
+ {
+  "id": "P10",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Facebook Offices Menlo Park California (34183281176).jpg",
+  "beat": "facebook_hq"
+ },
+ {
+  "id": "P11",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Aerial view of Facebook campus in Menlo Park, September 2019.JPG",
+  "beat": "facebook_hq"
+ },
+ {
+  "id": "P12",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Instagram app on smartphone.jpg",
+  "beat": "billion_users"
+ },
+ {
+  "id": "P13",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Instagram app icon on smartphone screen (perspective render) (49897226292).jpg",
+  "beat": "billion_users"
+ },
+ {
+  "id": "P14",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Instagram app on smartphone (grass background).jpg",
+  "beat": "billion_users"
+ },
+ {
+  "id": "P15",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Whatsapp texting.jpg",
+  "beat": "whatsapp"
+ },
+ {
+  "id": "P16",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:WhatsApp chatting.jpg",
+  "beat": "whatsapp"
+ },
+ {
+  "id": "P17",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:NASDAQ Market Site 201506.jpg",
+  "beat": "ipo_2012"
+ },
+ {
+  "id": "P18",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:NY stock exchange traders floor LC-U9-10548-6.jpg",
+  "beat": "deal_money"
+ },
+ {
+  "id": "P19",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Trading floor, New York Stock Exchange, New York, New York LCCN2011630168.tif",
+  "beat": "deal_money"
+ },
+ {
+  "id": "P20",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:San Francisco at Sunset.jpg",
+  "beat": "sf_office"
+ },
+ {
+  "id": "P21",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:San Francisco from Twin Peaks September 2013 panorama 5 edit.jpg",
+  "beat": "sf_office"
+ },
+ {
+  "id": "P22",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:San Francisco Skyline at night.jpg",
+  "beat": "sf_office"
+ },
+ {
+  "id": "P23",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Painted Ladies San Francisco January 2013 panorama 2.jpg",
+  "beat": "sf_office"
+ },
+ {
+  "id": "P24",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:SOMA, San Francisco, CA.JPG",
+  "beat": "sf_office"
+ },
+ {
+  "id": "P25",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Holding iPhone Taking Picture in Paris' Park (Unsplash).jpg",
+  "beat": "photo_sharing"
+ },
+ {
+  "id": "P26",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Taking An iPhone Picture (Unsplash).jpg",
+  "beat": "photo_sharing"
+ },
+ {
+  "id": "P27",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Black smartphone in hand (Unsplash).jpg",
+  "beat": "origin_app"
+ },
+ {
+  "id": "P28",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Crowd of people with phones.jpg",
+  "beat": "growth_users"
+ },
+ {
+  "id": "P29",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:PhonesWhilstWalking.jpg",
+  "beat": "growth_users"
+ },
+ {
+  "id": "P30",
+  "kind": "photo",
+  "source": "commons",
+  "key": "File:Facebook CEO Zuckerberg Gives Secretary Kerry a Tour of Facebook's New Headquarters in Menlo Park (27828388466).jpg",
+  "beat": "facebook_hq"
+ }
+]

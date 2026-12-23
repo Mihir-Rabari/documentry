@@ -1,6 +1,6 @@
 # CREDITS
 
-No third-party images, video, audio or fonts are redistributed in this film. Every visual is original CSS and type drawn by `scripts/recipes.py`: gradient "photos", person icons, calendar cards, bars, a phone outline, a post card with initials in place of an avatar. No platform logos or screenshots appear. Company and product names appear as nominative text only (they are the subject of the story).
+Photos and video clips are listed with source, author, license and license-page check in [`CREDITS.md`](../CREDITS.md) (generated from `script/media_manifest.json`). Graphic cards are original CSS and type from `scripts/recipes.py`. Company and product names appear as nominative text only.
 
 | Asset | Origin | Licence |
 |---|---|---|
