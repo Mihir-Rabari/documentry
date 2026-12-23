@@ -7,7 +7,7 @@ Outputs (assets/audio/vo/, gitignored except words.json and vo_timing.json):
   words.json      word-level timestamps on the film timeline (whisper.cpp via hyperframes transcribe)
   vo_timing.json  per-beat start/end/duration, speech rate, voice and speed used
 
-Usage: make_vo.py [--voice bm_george] [--speed 1.05] [--no-transcribe]
+Usage: make_vo.py [--voice am_michael] [--speed 1.1] [--no-transcribe]
 """
 import argparse
 import difflib
@@ -18,22 +18,21 @@ import sys
 import numpy as np
 import soundfile as sf
 from scipy.signal import resample_poly
-from common import ROOT, MODELS, SR, MIX_SR, FILM_S, BEAT_WINDOWS, parse_beats, run
+from common import ROOT, MODELS, SR, MIX_SR, END_CARD_S, parse_beats, spoken_tokens, run
 
 OUT = ROOT / "assets" / "audio" / "vo"
 
 # Pronunciation fixes, applied to the TTS input only (script text is never changed).
 PRON = [
-    (r"\bBinance's\b", "Bye nanss's"), (r"\bBinance\b", "Bye nanss"),
-    (r"\bTraderTraitor\b", "Trader Traitor"), (r"\bTRM\b", "T R M"),
-    (r"\bElliptic\b", "Ee liptic"), (r"\bChainalysis\b", "Chain analysis"),
-    (r"\bXRP\b", "X R P"), (r"\bUSDC\b", "U S D C"), (r"\bSAFU\b", "safe you"),
-    (r"\bEIP\b", "E I P"), (r"\bAI\b", "A I"), (r"\bFBI\b", "F B I"),
-    (r"\bTron\b", "Tron"), (r"\bSolana\b", "So lana"),
+    (r"\bInstagram's\b", "Instagram's"), (r"\bBurbn\b", "Burbon"),
+    (r"\bSystrom\b", "Sis trum"), (r"\bKrieger\b", "Kree ger"),
+    (r"\bFoursquare\b", "Four square"), (r"\bWhatsApp\b", "Whats App"),
+    (r"\bZuckerberg\b", "Zuckerberg"), (r"\bRemy\b", "Remy"),
 ]
 
 
 def fix(text):
+    text = text.replace("*", "")
     for pat, rep in PRON:
         text = re.sub(pat, rep, text)
     return text
@@ -49,12 +48,12 @@ def segments(vo):
             if out:
                 out[-1][1] = max(out[-1][1], float(m.group(1)))
             continue
-        p = re.sub(r"\[[^\]]*\]", " ", p).strip()
+        p = re.sub(r"\[[^\]]*\]", " ", p).replace("*", "").strip()
         if not p:
             continue
         sents = re.split(r"(?<=[.!?])\s+", p)
         for s in sents:
-            gap = 0.32 if s.endswith(".") else 0.2
+            gap = 0.18 if s.endswith(".") else 0.1
             out.append([s, gap])
     return out
 
@@ -71,9 +70,7 @@ CACHE = ROOT / "assets" / "_raw" / "vo_cache"
 
 
 def lang_for(text):
-    """bm_george with en-us phonemes says "hot" as "heart" (found in the FEAT-004 ASR check).
-    Sentences with "hot wallet" use en-gb phonemes, which say it correctly."""
-    return "en-gb" if re.search(r"\bhot wallet\b", text) else "en-us"
+    return "en-us"
 
 
 def synth_sentence(k, text, voice, speed):
@@ -108,8 +105,8 @@ def synth_beat(k, vo, voice, speed, gap_scale=1.0):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--voice", default="bm_george")
-    ap.add_argument("--speed", type=float, default=0.97)
+    ap.add_argument("--voice", default="am_michael")
+    ap.add_argument("--speed", type=float, default=1.1)
     ap.add_argument("--gap-scale", type=float, default=1.0, help="scale all pauses (default 0.75)")
     ap.add_argument("--no-transcribe", action="store_true")
     a = ap.parse_args()
@@ -136,7 +133,7 @@ def main():
     print(f"input {j['input_i']} LUFS -> gain {gain_db:+.2f} dB")
     g = 10 ** (gain_db / 20)
     # place beats on the film timeline
-    film = np.zeros(int(FILM_S * MIX_SR) + MIX_SR * 30, dtype=np.float32)
+    film = np.zeros(MIX_SR * 400, dtype=np.float32)
     timing, cursor = {}, 0.0
     for n in sorted(beats):
         x, sr = sf.read(OUT / f"_m-{n:02d}.wav", dtype="float32")
@@ -144,19 +141,19 @@ def main():
         sf.write(OUT / f"beat-{n:02d}.wav", x, sr)
         (OUT / f"_m-{n:02d}.wav").unlink()
         m = re.search(r"\[lead\s+([\d.]+)s\]", beats[n])
-        lead = float(m.group(1)) if m else 0.5
+        lead = float(m.group(1)) if m else 0.1
         win0 = cursor
         start = cursor + lead
         dur = len(x) / sr
         i0 = int(start * sr)
         film[i0:i0 + len(x)] += x
-        cursor = start + dur + 0.25
+        cursor = start + dur + 0.05
         timing[n] = dict(start=round(start, 3), end=round(start + dur, 3), dur=round(dur, 3),
                          window=[round(win0, 3), round(start + dur, 3)],
-                         words=len(re.sub(r"\[[^\]]*\]", " ", beats[n]).split()), fits=True)
+                         words=len(spoken_tokens(beats[n])), fits=True)
     (OUT / "_cat.wav").unlink()
     end = max(t["end"] for t in timing.values())
-    film = film[: int((end + 10.0) * MIX_SR)]  # film ends 10 s after the last word (end card)
+    film = film[: int((end + END_CARD_S) * MIX_SR)]  # film ends after the brand end plate
     sf.write(OUT / "narration.wav", film, MIX_SR, subtype="PCM_24")
     total_words = sum(t["words"] for t in timing.values())
     spoken = sum(t["dur"] for t in timing.values())
@@ -164,7 +161,7 @@ def main():
                 total_words=total_words, speech_seconds=round(spoken, 2),
                 words_per_second=round(total_words / spoken, 3), last_word_end=round(end, 2),
                 narration_duration=round(len(film) / MIX_SR, 2),
-                film_duration=round(end + 10.0, 2))
+                film_duration=round(end + END_CARD_S, 2))
     (OUT / "vo_timing.json").write_text(json.dumps(meta, indent=2))
     print(json.dumps({k2: v for k2, v in meta.items() if k2 != "beats"}, indent=2))
     for n, t in timing.items():
@@ -186,8 +183,11 @@ def transcribe(wav):
     data = json.loads(tj.read_text())
     words = data if isinstance(data, list) else data.get("words", data)
     asr = [dict(text=w.get("text") or w.get("word"), start=float(w["start"]), end=float(w["end"])) for w in words]
-    script = [t for n, vo in sorted(parse_beats().items()) for t in re.sub(r"\[[^\]]*\]", " ", vo).split()]
+    toks = [x for n, vo in sorted(parse_beats().items()) for x in spoken_tokens(vo)]
+    script = [t for t, _ in toks]
     out = align_script(script, asr)
+    for w, (_, em) in zip(out, toks):
+        w["emph"] = bool(em)
     (wav.parent / "words.json").write_text(json.dumps(out, indent=1))
     n_direct = sum(1 for w in out if w["matched"])
     print(f"words.json: {len(out)} script words, {n_direct} matched directly to ASR, last ends {out[-1]['end']}s")

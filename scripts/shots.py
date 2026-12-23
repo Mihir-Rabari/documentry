@@ -14,7 +14,7 @@ from collections import Counter
 from common import ROOT
 
 LEAD = 0.08
-MIN_S, MAX_S = 3.0, 16.5
+MIN_S, MAX_S = 0.5, 4.5
 
 
 def load():

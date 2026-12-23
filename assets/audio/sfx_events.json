@@ -1,0 +1,1118 @@
+[
+{
+"t": 0.04,
+"kind": "impact"
+},
+{
+"t": 1.12,
+"kind": "whoosh"
+},
+{
+"t": 1.19,
+"kind": "impact"
+},
+{
+"t": 1.2,
+"kind": "tick"
+},
+{
+"t": 1.229,
+"kind": "tick"
+},
+{
+"t": 1.261,
+"kind": "tick"
+},
+{
+"t": 1.295,
+"kind": "tick"
+},
+{
+"t": 1.332,
+"kind": "tick"
+},
+{
+"t": 1.371,
+"kind": "tick"
+},
+{
+"t": 1.413,
+"kind": "tick"
+},
+{
+"t": 1.457,
+"kind": "tick"
+},
+{
+"t": 1.504,
+"kind": "tick"
+},
+{
+"t": 1.553,
+"kind": "tick"
+},
+{
+"t": 1.604,
+"kind": "tick"
+},
+{
+"t": 1.659,
+"kind": "tick"
+},
+{
+"t": 1.715,
+"kind": "tick"
+},
+{
+"t": 1.774,
+"kind": "tick"
+},
+{
+"t": 1.836,
+"kind": "tick"
+},
+{
+"t": 1.9,
+"kind": "hit"
+},
+{
+"t": 1.9,
+"kind": "bell"
+},
+{
+"t": 2.65,
+"kind": "whoosh"
+},
+{
+"t": 3.64,
+"kind": "whoosh"
+},
+{
+"t": 5.08,
+"kind": "whoosh"
+},
+{
+"t": 5.11,
+"kind": "paper"
+},
+{
+"t": 5.62,
+"kind": "whoosh"
+},
+{
+"t": 5.69,
+"kind": "impact"
+},
+{
+"t": 7.222,
+"kind": "whoosh"
+},
+{
+"t": 8.27,
+"kind": "whoosh"
+},
+{
+"t": 9.39,
+"kind": "whoosh"
+},
+{
+"t": 10.26,
+"kind": "whoosh"
+},
+{
+"t": 10.33,
+"kind": "impact"
+},
+{
+"t": 11.67,
+"kind": "whoosh"
+},
+{
+"t": 13.01,
+"kind": "whoosh"
+},
+{
+"t": 13.89,
+"kind": "whoosh"
+},
+{
+"t": 14.84,
+"kind": "whoosh"
+},
+{
+"t": 15.22,
+"kind": "shutter"
+},
+{
+"t": 16.18,
+"kind": "whoosh"
+},
+{
+"t": 16.21,
+"kind": "pop"
+},
+{
+"t": 16.25,
+"kind": "pop"
+},
+{
+"t": 16.29,
+"kind": "pop"
+},
+{
+"t": 16.33,
+"kind": "pop"
+},
+{
+"t": 16.37,
+"kind": "pop"
+},
+{
+"t": 16.41,
+"kind": "pop"
+},
+{
+"t": 16.45,
+"kind": "pop"
+},
+{
+"t": 16.49,
+"kind": "pop"
+},
+{
+"t": 16.53,
+"kind": "pop"
+},
+{
+"t": 16.57,
+"kind": "pop"
+},
+{
+"t": 16.61,
+"kind": "pop"
+},
+{
+"t": 16.65,
+"kind": "pop"
+},
+{
+"t": 16.69,
+"kind": "pop"
+},
+{
+"t": 16.73,
+"kind": "pop"
+},
+{
+"t": 16.77,
+"kind": "pop"
+},
+{
+"t": 16.91,
+"kind": "whoosh"
+},
+{
+"t": 17.12,
+"kind": "thunk"
+},
+{
+"t": 17.49,
+"kind": "impact"
+},
+{
+"t": 18.52,
+"kind": "whoosh"
+},
+{
+"t": 19.81,
+"kind": "whoosh"
+},
+{
+"t": 19.88,
+"kind": "impact"
+},
+{
+"t": 19.89,
+"kind": "tick"
+},
+{
+"t": 19.919,
+"kind": "tick"
+},
+{
+"t": 19.951,
+"kind": "tick"
+},
+{
+"t": 19.985,
+"kind": "tick"
+},
+{
+"t": 20.022,
+"kind": "tick"
+},
+{
+"t": 20.061,
+"kind": "tick"
+},
+{
+"t": 20.103,
+"kind": "tick"
+},
+{
+"t": 20.147,
+"kind": "tick"
+},
+{
+"t": 20.194,
+"kind": "tick"
+},
+{
+"t": 20.243,
+"kind": "tick"
+},
+{
+"t": 20.294,
+"kind": "tick"
+},
+{
+"t": 20.349,
+"kind": "tick"
+},
+{
+"t": 20.405,
+"kind": "tick"
+},
+{
+"t": 20.464,
+"kind": "tick"
+},
+{
+"t": 20.526,
+"kind": "tick"
+},
+{
+"t": 20.59,
+"kind": "hit"
+},
+{
+"t": 21.667,
+"kind": "whoosh"
+},
+{
+"t": 21.697,
+"kind": "paper"
+},
+{
+"t": 23.65,
+"kind": "whoosh"
+},
+{
+"t": 23.73,
+"kind": "tick"
+},
+{
+"t": 23.763,
+"kind": "tick"
+},
+{
+"t": 23.801,
+"kind": "tick"
+},
+{
+"t": 23.846,
+"kind": "tick"
+},
+{
+"t": 23.896,
+"kind": "tick"
+},
+{
+"t": 23.951,
+"kind": "tick"
+},
+{
+"t": 24.013,
+"kind": "tick"
+},
+{
+"t": 24.08,
+"kind": "hit"
+},
+{
+"t": 24.31,
+"kind": "whoosh"
+},
+{
+"t": 25.65,
+"kind": "whoosh"
+},
+{
+"t": 25.73,
+"kind": "tick"
+},
+{
+"t": 25.763,
+"kind": "tick"
+},
+{
+"t": 25.801,
+"kind": "tick"
+},
+{
+"t": 25.846,
+"kind": "tick"
+},
+{
+"t": 25.896,
+"kind": "tick"
+},
+{
+"t": 25.951,
+"kind": "tick"
+},
+{
+"t": 26.013,
+"kind": "tick"
+},
+{
+"t": 26.08,
+"kind": "hit"
+},
+{
+"t": 26.33,
+"kind": "whoosh"
+},
+{
+"t": 26.83,
+"kind": "whoosh"
+},
+{
+"t": 28.06,
+"kind": "whoosh"
+},
+{
+"t": 28.15,
+"kind": "pop"
+},
+{
+"t": 28.22,
+"kind": "pop"
+},
+{
+"t": 28.29,
+"kind": "pop"
+},
+{
+"t": 28.36,
+"kind": "pop"
+},
+{
+"t": 28.43,
+"kind": "pop"
+},
+{
+"t": 28.5,
+"kind": "pop"
+},
+{
+"t": 28.57,
+"kind": "pop"
+},
+{
+"t": 28.64,
+"kind": "pop"
+},
+{
+"t": 28.71,
+"kind": "pop"
+},
+{
+"t": 28.78,
+"kind": "pop"
+},
+{
+"t": 28.85,
+"kind": "pop"
+},
+{
+"t": 28.92,
+"kind": "pop"
+},
+{
+"t": 28.99,
+"kind": "pop"
+},
+{
+"t": 29.694,
+"kind": "whoosh"
+},
+{
+"t": 29.764,
+"kind": "impact"
+},
+{
+"t": 31.0,
+"kind": "whoosh"
+},
+{
+"t": 31.13,
+"kind": "sweep"
+},
+{
+"t": 31.838,
+"kind": "sweep"
+},
+{
+"t": 32.545,
+"kind": "sweep"
+},
+{
+"t": 33.83,
+"kind": "whoosh"
+},
+{
+"t": 34.52,
+"kind": "whoosh"
+},
+{
+"t": 34.6,
+"kind": "tick"
+},
+{
+"t": 34.63,
+"kind": "tick"
+},
+{
+"t": 34.663,
+"kind": "tick"
+},
+{
+"t": 34.7,
+"kind": "tick"
+},
+{
+"t": 34.741,
+"kind": "tick"
+},
+{
+"t": 34.786,
+"kind": "tick"
+},
+{
+"t": 34.834,
+"kind": "tick"
+},
+{
+"t": 34.886,
+"kind": "tick"
+},
+{
+"t": 34.942,
+"kind": "tick"
+},
+{
+"t": 35.002,
+"kind": "tick"
+},
+{
+"t": 35.065,
+"kind": "hit"
+},
+{
+"t": 35.45,
+"kind": "whoosh"
+},
+{
+"t": 36.59,
+"kind": "whoosh"
+},
+{
+"t": 38.53,
+"kind": "whoosh"
+},
+{
+"t": 39.32,
+"kind": "whoosh"
+},
+{
+"t": 39.4,
+"kind": "tick"
+},
+{
+"t": 39.428,
+"kind": "tick"
+},
+{
+"t": 39.459,
+"kind": "tick"
+},
+{
+"t": 39.492,
+"kind": "tick"
+},
+{
+"t": 39.527,
+"kind": "tick"
+},
+{
+"t": 39.565,
+"kind": "tick"
+},
+{
+"t": 39.605,
+"kind": "tick"
+},
+{
+"t": 39.648,
+"kind": "tick"
+},
+{
+"t": 39.693,
+"kind": "tick"
+},
+{
+"t": 39.74,
+"kind": "tick"
+},
+{
+"t": 39.79,
+"kind": "tick"
+},
+{
+"t": 39.842,
+"kind": "tick"
+},
+{
+"t": 39.897,
+"kind": "tick"
+},
+{
+"t": 39.954,
+"kind": "tick"
+},
+{
+"t": 40.013,
+"kind": "tick"
+},
+{
+"t": 40.075,
+"kind": "hit"
+},
+{
+"t": 40.67,
+"kind": "whoosh"
+},
+{
+"t": 40.74,
+"kind": "impact"
+},
+{
+"t": 41.43,
+"kind": "whoosh"
+},
+{
+"t": 43.04,
+"kind": "whoosh"
+},
+{
+"t": 43.12,
+"kind": "tick"
+},
+{
+"t": 43.149,
+"kind": "tick"
+},
+{
+"t": 43.181,
+"kind": "tick"
+},
+{
+"t": 43.215,
+"kind": "tick"
+},
+{
+"t": 43.252,
+"kind": "tick"
+},
+{
+"t": 43.291,
+"kind": "tick"
+},
+{
+"t": 43.333,
+"kind": "tick"
+},
+{
+"t": 43.377,
+"kind": "tick"
+},
+{
+"t": 43.424,
+"kind": "tick"
+},
+{
+"t": 43.473,
+"kind": "tick"
+},
+{
+"t": 43.524,
+"kind": "tick"
+},
+{
+"t": 43.579,
+"kind": "tick"
+},
+{
+"t": 43.635,
+"kind": "tick"
+},
+{
+"t": 43.694,
+"kind": "tick"
+},
+{
+"t": 43.756,
+"kind": "tick"
+},
+{
+"t": 43.82,
+"kind": "hit"
+},
+{
+"t": 44.88,
+"kind": "whoosh"
+},
+{
+"t": 45.21,
+"kind": "key"
+},
+{
+"t": 45.3,
+"kind": "key"
+},
+{
+"t": 45.39,
+"kind": "key"
+},
+{
+"t": 45.48,
+"kind": "key"
+},
+{
+"t": 45.57,
+"kind": "key"
+},
+{
+"t": 45.66,
+"kind": "key"
+},
+{
+"t": 45.75,
+"kind": "key"
+},
+{
+"t": 45.84,
+"kind": "key"
+},
+{
+"t": 45.93,
+"kind": "key"
+},
+{
+"t": 46.02,
+"kind": "key"
+},
+{
+"t": 46.11,
+"kind": "key"
+},
+{
+"t": 46.2,
+"kind": "key"
+},
+{
+"t": 46.29,
+"kind": "key"
+},
+{
+"t": 46.29,
+"kind": "whoosh"
+},
+{
+"t": 46.38,
+"kind": "key"
+},
+{
+"t": 48.45,
+"kind": "whoosh"
+},
+{
+"t": 48.52,
+"kind": "impact"
+},
+{
+"t": 49.465,
+"kind": "whoosh"
+},
+{
+"t": 49.535,
+"kind": "impact"
+},
+{
+"t": 50.61,
+"kind": "whoosh"
+},
+{
+"t": 52.31,
+"kind": "whoosh"
+},
+{
+"t": 54.59,
+"kind": "whoosh"
+},
+{
+"t": 54.67,
+"kind": "tick"
+},
+{
+"t": 54.699,
+"kind": "tick"
+},
+{
+"t": 54.731,
+"kind": "tick"
+},
+{
+"t": 54.765,
+"kind": "tick"
+},
+{
+"t": 54.802,
+"kind": "tick"
+},
+{
+"t": 54.841,
+"kind": "tick"
+},
+{
+"t": 54.883,
+"kind": "tick"
+},
+{
+"t": 54.927,
+"kind": "tick"
+},
+{
+"t": 54.974,
+"kind": "tick"
+},
+{
+"t": 55.023,
+"kind": "tick"
+},
+{
+"t": 55.074,
+"kind": "tick"
+},
+{
+"t": 55.129,
+"kind": "tick"
+},
+{
+"t": 55.185,
+"kind": "tick"
+},
+{
+"t": 55.244,
+"kind": "tick"
+},
+{
+"t": 55.306,
+"kind": "tick"
+},
+{
+"t": 55.37,
+"kind": "hit"
+},
+{
+"t": 56.59,
+"kind": "whoosh"
+},
+{
+"t": 56.67,
+"kind": "tick"
+},
+{
+"t": 56.699,
+"kind": "tick"
+},
+{
+"t": 56.731,
+"kind": "tick"
+},
+{
+"t": 56.765,
+"kind": "tick"
+},
+{
+"t": 56.802,
+"kind": "tick"
+},
+{
+"t": 56.841,
+"kind": "tick"
+},
+{
+"t": 56.883,
+"kind": "tick"
+},
+{
+"t": 56.927,
+"kind": "tick"
+},
+{
+"t": 56.974,
+"kind": "tick"
+},
+{
+"t": 57.023,
+"kind": "tick"
+},
+{
+"t": 57.074,
+"kind": "tick"
+},
+{
+"t": 57.129,
+"kind": "tick"
+},
+{
+"t": 57.185,
+"kind": "tick"
+},
+{
+"t": 57.244,
+"kind": "tick"
+},
+{
+"t": 57.306,
+"kind": "tick"
+},
+{
+"t": 57.37,
+"kind": "hit"
+},
+{
+"t": 58.57,
+"kind": "whoosh"
+},
+{
+"t": 58.64,
+"kind": "impact"
+},
+{
+"t": 60.95,
+"kind": "whoosh"
+},
+{
+"t": 62.35,
+"kind": "whoosh"
+},
+{
+"t": 63.629,
+"kind": "whoosh"
+},
+{
+"t": 63.659,
+"kind": "paper"
+},
+{
+"t": 64.53,
+"kind": "whoosh"
+},
+{
+"t": 65.99,
+"kind": "whoosh"
+},
+{
+"t": 66.07,
+"kind": "tick"
+},
+{
+"t": 66.099,
+"kind": "tick"
+},
+{
+"t": 66.131,
+"kind": "tick"
+},
+{
+"t": 66.165,
+"kind": "tick"
+},
+{
+"t": 66.202,
+"kind": "tick"
+},
+{
+"t": 66.241,
+"kind": "tick"
+},
+{
+"t": 66.283,
+"kind": "tick"
+},
+{
+"t": 66.327,
+"kind": "tick"
+},
+{
+"t": 66.374,
+"kind": "tick"
+},
+{
+"t": 66.423,
+"kind": "tick"
+},
+{
+"t": 66.474,
+"kind": "tick"
+},
+{
+"t": 66.529,
+"kind": "tick"
+},
+{
+"t": 66.585,
+"kind": "tick"
+},
+{
+"t": 66.644,
+"kind": "tick"
+},
+{
+"t": 66.706,
+"kind": "tick"
+},
+{
+"t": 66.77,
+"kind": "hit"
+},
+{
+"t": 67.73,
+"kind": "whoosh"
+},
+{
+"t": 68.57,
+"kind": "whoosh"
+},
+{
+"t": 69.97,
+"kind": "whoosh"
+},
+{
+"t": 71.09,
+"kind": "whoosh"
+},
+{
+"t": 72.69,
+"kind": "whoosh"
+},
+{
+"t": 72.77,
+"kind": "tick"
+},
+{
+"t": 72.799,
+"kind": "tick"
+},
+{
+"t": 72.831,
+"kind": "tick"
+},
+{
+"t": 72.865,
+"kind": "tick"
+},
+{
+"t": 72.902,
+"kind": "tick"
+},
+{
+"t": 72.941,
+"kind": "tick"
+},
+{
+"t": 72.983,
+"kind": "tick"
+},
+{
+"t": 73.027,
+"kind": "tick"
+},
+{
+"t": 73.074,
+"kind": "tick"
+},
+{
+"t": 73.123,
+"kind": "tick"
+},
+{
+"t": 73.174,
+"kind": "tick"
+},
+{
+"t": 73.229,
+"kind": "tick"
+},
+{
+"t": 73.285,
+"kind": "tick"
+},
+{
+"t": 73.344,
+"kind": "tick"
+},
+{
+"t": 73.406,
+"kind": "tick"
+},
+{
+"t": 73.47,
+"kind": "hit"
+},
+{
+"t": 74.9,
+"kind": "whoosh"
+},
+{
+"t": 76.8,
+"kind": "whoosh"
+},
+{
+"t": 77.18,
+"kind": "impact"
+},
+{
+"t": 78.531,
+"kind": "whoosh"
+},
+{
+"t": 80.62,
+"kind": "whoosh"
+},
+{
+"t": 80.69,
+"kind": "impact"
+},
+{
+"t": 83.36,
+"kind": "impact"
+},
+{
+"t": 83.51,
+"kind": "chime"
+}
+]

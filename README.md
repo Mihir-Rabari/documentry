@@ -1,7 +1,24 @@
-# remy-reel
+# Remy Reel: "13 People, 1 Billion Dollars" (Remy @RemyBriefs)
 
-HyperFrames reel for Remy (@RemyBriefs). 1920x1080, 30 fps, 60 to 100 s. Style study: `analysis/STYLE_ANALYSIS.md`.
+Fast-cut explainer reel in the style measured from the 11 reference posts (`analysis/STYLE_ANALYSIS.md`): 1920x1080, 30 fps, 85 s, 60 shots (median about 1.3 s), always-on lowercase word captions with highlighted key words, stat and headline cards, brand end plate, -14 LUFS.
 
-Assumed topic (swappable): Instagram's $1B sale to Facebook. Pipeline is copied from `remy-binance-heist`; see `AGENTS.md`.
+**Topic assumption (swappable):** Instagram sold to Facebook for about $1 billion with 13 employees (9 April 2012). To change it, replace `script/SCRIPT.md` and `script/FACTS.md`, then rebuild.
 
-Tools live outside the repo in `/projects/sandbox/_ref` (`bin`, `venv`, `models`, `refs`). Reference media is never committed.
+**Status:** script, facts, voice, music, sfx, mix, compositions and captions are done; lint, check and the motion metric pass. Video render is the next feature (not run here).
+
+## Files
+- `script/SCRIPT.md` narration with `[S recipe|k:v]` shot markers and `*key words*`; `script/FACTS.md` fact table with sources; `script/CREDITS.md`; `script/STORYBOARD.md`, `script/shots.json`, `script/captions.srt` (generated).
+- `scripts/recipes.py` shot recipes (slam, stat, date, phone, collage, swap, dots, bars, headline, postcard, split, endplate), `scripts/comp_lib.py` motion kit and captions, `scripts/build_comp.py`.
+- `scripts/make_vo.py` (Kokoro), `make_music.py` (original 112 BPM bed), `make_sfx.py` (custom cues on every cut), `mix.py` (-14 LUFS).
+
+## Rebuild
+```
+export PATH=/projects/sandbox/_ref/bin:$PATH HF_HOME=/projects/sandbox/_ref/hf MPLCONFIGDIR=/projects/sandbox/_ref/mpl
+/projects/sandbox/_ref/venv/bin/python scripts/build_assets.py   # voice, shots, music, sfx, mix (about 2 min)
+(cd scripts && python3 make_srt.py)
+python3 scripts/build_comp.py
+npx -y hyperframes@0.9.100 lint && npx -y hyperframes@0.9.100 check
+/projects/sandbox/_ref/venv/bin/python scripts/motion_metric.py --step 0.5 --to 84.5 --thr 1.0
+python3 scripts/verify_sources.py
+```
+Render with `scripts/render_segments.sh` then `scripts/finalize.sh`. The mp4 and wav files are git-ignored.

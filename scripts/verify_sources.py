@@ -2,7 +2,7 @@
 """Re-open every source URL the film relies on and check that the key phrases are still on the page.
 Writes script/_research/verify/<n>.txt (git-ignored) and prints one line per source: status, phrases found.
 usage: python3 scripts/verify_sources.py [--only KEY]
-The Guardian returns 403 to curl; it was re-read with a browser-like fetcher (see REVIEW.md).
+sec.gov needs a contact User-Agent.
 Text comparison is case-insensitive, ignores punctuation differences in quotes and dashes, and collapses whitespace."""
 import html, re, subprocess, sys
 from pathlib import Path
@@ -13,50 +13,23 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 # key, claim ids, url, phrases that must appear
 SOURCES = [
-    ("trm1", "C01 C03 C04 C06 C07 C08 C09 C10 C18 C19 C20",
-     "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
-     ["6.36 billion", "20:05", "ten blockchains", "single attacker", "50 authorizations", "process customer withdrawals",
-      "potential security issue", "36 hours", "2.7 billion", "more than 10%"]),
-    ("trm2", "C19 C21 C22",
-     "https://www.trmlabs.com/resources/blog/binance-hack-update-north-korea-launders-proceeds-through-self-minted-tokens-and-chained-bridges",
-     ["2.7 billion", "self-minted", "november 3"]),
-    ("elliptic", "C01 C03 C06 C07 C08 C18 C20 C33 C34 C44 C45",
-     "https://www.elliptic.co/insights/binance-largest-hack-in-history/",
-     ["20:05", "20:24", "tornado cash", "no evidence of a private key leak", "sign transactions on their behalf", "2.85 billion"]),
-    ("wired", "C04", "https://www.wired.com/story/the-dollar63-billion-binance-hack-was-pulled-off-in-just-20-minutes/", ["20 minutes"]),
-    ("npr", "C04 C05", "https://www.npr.org/2026/10/31/nx-s1-6024426/binance-crypto-heist-cyber-criminals-north-korea", ["20 minutes", "thursday"]),
-    ("pbs", "C05 C25 C33", "https://www.pbs.org/newshour/world/fbi-says-north-korea-was-behind-6-3-billion-binance-heist-the-biggest-crypto-hack-in-history",
-     ["thursday", "90%", "north korea"]),
-    ("cnbc_1029", "C10", "https://www.cnbc.com/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html", ["binance", "withdrawals"]),
-    ("cnbc_teng", "C02 C12 C36 C37 C46", "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html",
-     ["june", "ai coding tool", "did not attribute", "independent expert"]),
-    ("cnbc_90", "C25 C26 C38", "https://www.cnbc.com/2026/10/31/binance-hack-asset-coverage-withdrawals.html",
-     ["90%", "secure asset fund for users", "insurance fund", "treasury", "recovered"]),
-    ("guardian", "C11 C13 C14 C16 C34 C35 C46", "https://www.theguardian.com/business/2026/nov/03/hackers-63bn-binance-heist-malware-bogus-job-interviews-cryptocurrency",
-     ["this should not have happened", "june", "2.85bn", "absurd rhetoric"]),
-    ("fortune", "C12 C13 C14 C17 C24 C42", "https://fortune.com/2026/11/03/binance-hack-details-linkedin/",
-     ["project director", "fictitious company", "container deployment permission token", "linkedin"]),
-    ("nbc", "C11 C14 C15 C16 C37", "https://www.nbcnews.com/business/markets/binance-hack-fake-job-interview-heist-rcna607238",
-     ["initial report", "this should not have happened", "oct. 20"]),
-    ("bleep_report", "C08 C13 C15 C34 C42", "https://www.bleepingcomputer.com/news/security/binance-says-fake-job-interview-led-to-63-billion-crypto-heist/",
-     ["wallet signing service", "eip-7702", "2.85"]),
-    ("bleep_fbi", "C22 C33", "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/",
-     ["tradertraitor", "was responsible for the theft", "628"]),
-    ("nextgov", "C33", "https://www.nextgov.com/cybersecurity/2026/10/fbi-involved-response-63-billion-binance-hack-linked-north-korea/416946/", ["north korea", "fbi"]),
-    ("bbc_out", "C21 C26 C27 C29", "https://www.bbc.com/news/articles/cwj34gdmnly4o",
-     ["4.649 billion", "1.01 billion", "3.64 billion", "just over 2%", "171bn"]),
-    ("bbc_nk", "C35", "https://www.bbc.com/news/articles/c6rey4v53exgo", ["absurd rhetoric"]),
-    ("fox", "C32", "https://www.foxbusiness.com/fox-news-tech/binance-names-new-cfo-days-cryptocurrency-hack", ["nine days", "six months"]),
-    ("btcmag_lift", "C01 C24 C30 C31 C38", "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
-     ["6.34 billion", "fully lifted", "coverage is not the same as recovery"]),
-    ("btcmag_doj", "C22 C23", "https://bitcoinmagazine.com/news/doj-forfeit-usdc-binance-hack", ["1.1 billion", "36 addresses", "2.9 billion"]),
-    ("insbiz", "C23 C41", "https://www.insurancebusinessmag.com/us/news/cyber/binance-fallout-exposes-the-insurance-question-behind-a-crypto-theft-598598.aspx",
-     ["authenticated doesn't mean authorized", "2.9 billion"]),
-    ("gbf_reuters", "C39 C40", "https://www.globalbankingandfinance.com/binance-6-3-billion-heist-prompt-closer-scrutiny-insurers/",
-     ["scrutinize", "no available crypto insurance could cover", "state-backed"]),
-    ("yahoo", "C30", "https://finance.yahoo.com/markets/crypto/articles/binance-restores-6-3-billion-183425539.html", ["6.3 billion", "november 12"]),
-    ("hackernoon", "C43", "https://hackernoon.com/the-$63-billion-binance-hack-exposes-a-deeper-problem-with-privileged-access", ["privileged access"]),
+    ("fb_news", "C01 C02 C03 C10 C11", "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/",
+     ["approximately $1 billion", "cash and shares of facebook", "april 9, 2012", "first time we've ever acquired a product and company with so many users",
+      "we don't plan on doing many more of these, if any at all"]),
+    ("nyt", "C02 C06 C07", "https://archive.nytimes.com/dealbook.nytimes.com/2012/04/09/facebook-buys-instagram-for-1-billion/",
+     ["about $1 billion in cash and stock", "some 30 million users", "less than $100 million", "founded two years ago"]),
+    ("tc_deal", "C05 C08", "https://techcrunch.com/2012/04/09/facebook-to-acquire-instagram-for-1-billion/",
+     ["$500 million valuation", "kevin systrom", "mike krieger"]),
+    ("bi", "C04", "http://www.businessinsider.com/instagram-employees-and-investors-2012-4", ["13 lucky employees"]),
+    ("wiki", "C12 C13 C14 C15 C16", "https://en.wikipedia.org/w/index.php?title=Instagram&action=raw",
+     ["burbn", "mike krieger", "too similar to", "photo-sharing", "$500,000", "1{{nbsp}}million registered users in two months", "10 million in a year",
+      "$50 million", "october 6, 2010", "valued instagram at around $20 million"]),
+    ("sec10k", "C09", "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+     ["total purchase price of $521 million", "$300 million in cash", "$194 million", "fair value of our common stock on the closing date"]),
+    ("whatsapp", "C17", "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/", ["february 19, 2014", "approximately $16 billion"]),
+    ("tc_1b", "C18", "https://techcrunch.com/2018/06/20/instagram-1-billion-users/", ["1 billion monthly active users", "june 20, 2018"]),
 ]
+SEC_UA = "Remy Briefs research contact@example.com"
 
 
 def norm(s):
@@ -70,7 +43,7 @@ def norm(s):
 
 
 def fetch(url):
-    r = subprocess.run(["curl", "-sL", "--compressed", "-m", "40", "-A", UA, "-w", "\n%{http_code}", url], capture_output=True)
+    r = subprocess.run(["curl", "-sL", "--compressed", "-m", "40", "-A", SEC_UA if "sec.gov" in url else UA, "-w", "\n%{http_code}", url], capture_output=True)
     body = r.stdout.decode("utf-8", "replace")
     body, _, code = body.rpartition("\n")
     return code.strip(), body

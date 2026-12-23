@@ -3,7 +3,7 @@
 
  - music is ducked under the voice (fast attack, slow release) and by the engineered silences in cues.json
  - room tones, spot sfx and the heartbeat motif are ducked only by the engineered silences
- - master is loudnormed to -15 LUFS integrated with true peak <= -1.5 dBTP (two-pass, linear)
+ - master is loudnormed to -14 LUFS integrated with true peak <= -1.5 dBTP (two-pass, linear)
  - stems (vo.wav, music.wav, sfx.wav) carry the same final gain, so vo + music + sfx == master
  - QA: ebur128, astats clipping, long-silence scan, per-chapter voice-to-music ratio, spectrogram PNGs
 """
@@ -16,7 +16,7 @@ from common import ROOT, MIX_SR as SR, run
 
 AUD = ROOT / "assets" / "audio"
 MIXD = AUD / "mix"
-TARGET_LUFS = -15.0
+TARGET_LUFS = -14.0
 
 
 def mono_to_st(x):
@@ -89,13 +89,13 @@ def main():
     room = load(AUD / "stems" / "room.wav")
     sfx = load(AUD / "stems" / "sfx.wav")
 
-    vad = env_follow(voice)
+    vad = env_follow(voice, attack=0.05, release=0.25)
     # music: base level then -9 dB under voice; sits roughly 0.14 of the voice level while it speaks
-    music_g = 10 ** (1.5 / 20) * (1 - vad * (1 - 10 ** (-10.5 / 20)))
+    music_g = 10 ** (5.0 / 20) * (1 - vad * (1 - 10 ** (-6.5 / 20)))
     music *= (music_g * duck_curve(n, duck, "music"))[:, None]
     room *= duck_curve(n, duck, "room")[:, None]
     sfx *= duck_curve(n, duck, "sfx")[:, None]
-    sfx_all = sfx * 1.5 + room * 1.0
+    sfx_all = sfx * 0.75 + room * 1.0
     vo = mono_to_st(voice)
     pre = vo + music + sfx_all
     sf.write(MIXD / "_pre.wav", pre.astype(np.float32), SR, subtype="PCM_24")

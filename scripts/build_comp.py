@@ -38,7 +38,7 @@ for n, b in enumerate(keys):
 for old in (ROOT / "compositions").glob("*.html"):
     old.unlink()
 hosts = ""
-CAPTIONS = "--captions" in sys.argv   # burned-in subtitles are off by default (Fern style); captions.srt ships separately
+CAPTIONS = "--no-captions" not in sys.argv   # always-on word captions are part of the style
 for S, tr in [(x, 1) for x in scenes] + ([(x, 5) for x in caps] if CAPTIONS else []):
     (ROOT / "compositions" / ("%s.html" % S.sid)).write_text(S.render())
     hosts += ('    <div id="%s" data-composition-id="%s" data-composition-src="compositions/%s.html" data-start="%s" data-duration="%s" '
@@ -50,10 +50,9 @@ html = f'''<!doctype html>
     <meta name="viewport" content="width=1920, height=1080" />
     <title>Remy (@RemyBriefs) reel</title>
     <script src="assets/vendor/gsap.min.js"></script>
-    <script src="assets/vendor/three.min.js"></script>
     <style>
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
-      html, body {{ margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0E0E0F; }}
+      html, body {{ margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #0B0B10; }}
     </style>
   </head>
   <body>

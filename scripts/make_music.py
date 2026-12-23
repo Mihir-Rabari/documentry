@@ -1,105 +1,166 @@
 #!/usr/bin/env python3
-"""Music bed for "Twenty Minutes": original, sparse, composed in code with numpy (no models, no samples).
+"""Original music bed for the reel, composed in code with numpy (no models, no samples).
 
-A low drone (A1 with a fifth and a soft octave, slowly breathing) and a slow sub pulse (one soft thump every
-2.4 s). Tension builds only through the middle chapters: the pulse enters in beat 4, a high thin tone joins in beats
-5 to 7 and the drone opens its filter, then everything relaxes. There is no melody. The bed is faded to nothing
-under the key lines (common.silence_windows) and under the opening, so silence is part of the score.
-
-  make_music.py   writes assets/audio/music/music_bed.wav (mono, 48 kHz) on the film timeline
+112 BPM, A minor. Drums (kick, clap, hats), a sub bass line, a plucked arpeggio and a soft pad. Intensity follows the
+story beats (build in beats 2 to 4, hold, a riser into the turn at "But", full drive in beat 7, soft tail on the end
+plate). The designed drop right before the turn (common.silence_windows) is ducked by mix.py.
+Output: assets/audio/music/music_bed.wav (mono, 48 kHz) on the film timeline.
 """
 import json
 import numpy as np
 import soundfile as sf
 from scipy.signal import butter, sosfilt
-from common import ROOT, MIX_SR as SR, run, silence_windows
+from common import ROOT, MIX_SR as SR, run, _find
 
 OUT = ROOT / "assets" / "audio" / "music"
-RNG = np.random.default_rng(20261202)
+RNG = np.random.default_rng(20261203)
+BPM = 112
+SPB = 60.0 / BPM
 HZ = lambda m: 440.0 * 2 ** ((m - 69) / 12)
-PULSE = 2.4
-# drone level and pulse level per beat id (0..1): tension in the middle only
-DRONE = {1: 0.0, 2: 0.55, 3: 0.6, 4: 0.7, 5: 0.9, 6: 0.95, 7: 1.0, 8: 0.7, 9: 0.5}
-PULSE_LVL = {1: 0, 2: 0, 3: 0, 4: 0.45, 5: 0.8, 6: 0.9, 7: 1.0, 8: 0.5, 9: 0}
-HIGH = {1: 0, 2: 0, 3: 0, 4: 0, 5: 0.5, 6: 0.8, 7: 1.0, 8: 0, 9: 0}
+# per story beat: (drums, bass, arp, pad) levels 0..1
+LV = {1: (0.5, 0.6, 0.0, 0.5), 2: (0.8, 0.8, 0.5, 0.5), 3: (0.9, 0.9, 0.7, 0.5), 4: (1.0, 1.0, 0.8, 0.5),
+      5: (0.4, 0.8, 0.0, 0.8), 6: (1.0, 1.0, 0.9, 0.6), 7: (1.0, 1.0, 1.0, 0.7), 8: (0.7, 0.7, 0.6, 0.8)}
 
 
-def lp(x, f, order=2):
-    return sosfilt(butter(order, f, btype="low", fs=SR, output="sos"), x)
+def bp(x, a, b):
+    return sosfilt(butter(2, [a, min(b, SR / 2 - 200)], btype="band", fs=SR, output="sos"), x)
 
 
-def curve(beats, table, total, smooth=6.0):
-    """Piecewise per-beat level, smoothed so chapters blend over several seconds."""
-    n = int(total * SR)
-    c = np.zeros(n)
-    for b in beats:
-        c[int(b["window"][0] * SR): int(b["window"][1] * SR)] = table[b["id"]]
-    c[int(beats[-1]["window"][1] * SR):] = table[beats[-1]["id"]]
-    k = int(smooth * SR)
-    ker = np.hanning(k)
-    ker /= ker.sum()
-    return np.convolve(np.pad(c, (k, k), mode="edge"), ker, mode="same")[k:-k]
+def lp(x, f):
+    return sosfilt(butter(2, f, btype="low", fs=SR, output="sos"), x)
 
 
-def silence_gain(total, wins, fade=1.8):
-    n = int(total * SR)
-    g = np.ones(n)
-    for a, b, _ in wins:
-        i, j = int(max(a, 0) * SR), int(min(b, total) * SR)
-        f = int(fade * SR)
-        g[i:j] = 0
-        lo = max(i - f, 0)
-        g[lo:i] = np.minimum(g[lo:i], np.linspace(1, 0, i - lo))
-        hi = min(j + f, n)
-        g[j:hi] = np.minimum(g[j:hi], np.linspace(0, 1, hi - j))
-    return g
+def hp(x, f):
+    return sosfilt(butter(2, f, btype="high", fs=SR, output="sos"), x)
+
+
+def put(buf, x, t, g=1.0):
+    i = int(t * SR)
+    if i < 0 or i >= len(buf):
+        return
+    m = min(len(x), len(buf) - i)
+    buf[i:i + m] += x[:m] * g
+
+
+def kick():
+    t = np.arange(int(0.35 * SR)) / SR
+    return np.sin(2 * np.pi * (45 + 110 * np.exp(-t * 28)) * t) * np.exp(-t * 9)
+
+
+def clap():
+    t = np.arange(int(0.22 * SR)) / SR
+    n = bp(RNG.standard_normal(len(t)), 1200, 5200)
+    return n * (np.exp(-t * 22) + 0.6 * np.exp(-((t - 0.012) ** 2) * 9000)) * 0.9
+
+
+def hat(open_=False):
+    d = 0.16 if open_ else 0.045
+    t = np.arange(int(d * SR)) / SR
+    return hp(RNG.standard_normal(len(t)), 7000) * np.exp(-t * (30 if open_ else 110)) * 0.5
+
+
+def pluck(m, d=0.32):
+    t = np.arange(int(d * SR)) / SR
+    y = sum(np.sin(2 * np.pi * HZ(m) * k * t) / k ** 1.3 for k in (1, 2, 3, 4))
+    return lp(y, 3500) * np.exp(-t * 9) * np.minimum(1, t / 0.004)
+
+
+def bass(m, d):
+    t = np.arange(int(d * SR)) / SR
+    y = np.sin(2 * np.pi * HZ(m) * t) + 0.35 * np.sin(2 * np.pi * HZ(m) * 2 * t)
+    return np.tanh(y * 1.4) * np.exp(-t * 3.0) * np.minimum(1, t / 0.006)
+
+
+def riser(d):
+    t = np.arange(int(d * SR)) / SR
+    n = RNG.standard_normal(len(t))
+    out = np.zeros(len(t))
+    for k in range(8):  # swept band-pass layers
+        f0 = 300 + 5000 * (t / d) ** 2
+        out += np.sin(2 * np.pi * np.cumsum(f0 * (1 + 0.01 * k)) / SR) * 0.1
+    return (hp(n, 1500) * 0.35 + out) * (t / d) ** 1.8
 
 
 def main():
     tm = json.loads((ROOT / "assets/audio/vo/vo_timing.json").read_text())
+    words = json.loads((ROOT / "assets/audio/vo/words.json").read_text())
     total = tm["film_duration"]
-    beats = [dict(v, id=int(k)) for k, v in tm["beats"].items()]
     n = int(total * SR)
-    t = np.arange(n) / SR
-    dr, pl, hg = (curve(beats, tb, total) for tb in (DRONE, PULSE_LVL, HIGH))
-    # drone: A1, E2 and A2, slightly detuned pairs, slow amplitude breathing, brightness follows tension
-    y = np.zeros(n)
-    for m, g in ((33, 1.0), (40, 0.45), (45, 0.5), (52, 0.18)):
-        for det in (-0.0025, 0.0025):
-            y += g * np.sin(2 * np.pi * HZ(m) * (1 + det) * t + RNG.uniform(0, 6.28))
-    y *= 0.8 + 0.2 * np.sin(2 * np.pi * t / 17.0)
-    dark, bright = lp(y, 180), lp(y, 700)
-    mix = (dark * (1 - 0.6 * dr) + bright * 0.6 * dr) * dr
-    # slow pulse: soft low thump every 2.4 s
-    th = np.arange(int(1.6 * SR)) / SR
-    thump = np.sin(2 * np.pi * (41 + 20 * np.exp(-th * 9)) * th) * np.exp(-th * 3.2) * np.minimum(1, th / 0.02)
-    p = np.zeros(n)
-    k = 0
-    while k * PULSE * SR < n:
-        i = int(k * PULSE * SR)
-        seg = thump[: n - i]
-        p[i:i + len(seg)] += seg * (0.35 if k % 2 else 0.55)
-        k += 1
-    mix += p * pl * 1.3
-    # thin high tone (E5 pair), very quiet, only while tension is high
-    hi = (np.sin(2 * np.pi * HZ(76) * t) + np.sin(2 * np.pi * HZ(76) * 1.004 * t)) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 9.0))
-    mix += hi * hg * hg * 0.05
-    # end card: the drone returns very softly after the last word and fades out
+    beats = {int(k): v for k, v in tm["beats"].items()}
+
+    def lvl(t, idx):
+        for b, v in beats.items():
+            if v["window"][0] <= t < (beats[b + 1]["window"][0] if b + 1 in beats else 1e9):
+                return LV[b][idx]
+        return 0.0
+
+    drums, bs, arp, pad = (np.zeros(n) for _ in range(4))
+    prog = [33, 33, 36, 31]            # A1 A1 C2 G1 (bar roots), one bar = 4 beats
+    arp_notes = [57, 60, 64, 60, 69, 64, 60, 64]
+    nb = int(total / SPB) + 1
+    K, C, H, HO = kick(), clap(), hat(), hat(True)
+    for i in range(nb):
+        t = i * SPB
+        bar, beat = divmod(i, 4)
+        d_ = lvl(t, 0)
+        if d_ > 0:
+            if beat in (0, 1, 2, 3) and d_ >= 0.6:
+                put(drums, K, t, 0.9 * d_)
+            if beat in (1, 3) and d_ >= 0.8:
+                put(drums, C, t, 0.55 * d_)
+            put(drums, H, t + SPB / 2, 0.5 * d_)
+            if d_ >= 0.8:
+                put(drums, H, t + SPB / 4, 0.25 * d_)
+                put(drums, H, t + 3 * SPB / 4, 0.25 * d_)
+            if beat == 3 and d_ >= 0.8:
+                put(drums, HO, t + SPB / 2, 0.4 * d_)
+        b_ = lvl(t, 1)
+        if b_ > 0:
+            root = prog[bar % 4]
+            put(bs, bass(root, SPB * 0.9), t, 0.8 * b_)
+            put(bs, bass(root + (12 if beat % 2 else 0), SPB * 0.45), t + SPB / 2, 0.5 * b_)
+        a_ = lvl(t, 2)
+        if a_ > 0:
+            for k in range(2):
+                m = arp_notes[(i * 2 + k) % 8] + (prog[bar % 4] - 33)
+                put(arp, pluck(m), t + k * SPB / 2, 0.5 * a_)
+    # pad: slow chord per bar
+    tt = np.arange(n) / SR
+    padc = np.zeros(n)
+    chords = [(45, 52, 57, 60), (45, 52, 57, 60), (48, 55, 60, 64), (43, 50, 55, 59)]
+    bar_len = 4 * SPB
+    for bi in range(int(total / bar_len) + 1):
+        a0, a1 = int(bi * bar_len * SR), min(int((bi + 1) * bar_len * SR), n)
+        if a0 >= n:
+            break
+        seg = tt[a0:a1]
+        y = sum(np.sin(2 * np.pi * HZ(m) * seg) + np.sin(2 * np.pi * HZ(m) * 1.004 * seg) for m in chords[bi % 4]) / 8
+        env = np.minimum(1, (seg - seg[0]) / 0.4) * np.minimum(1, (seg[-1] - seg) / 0.4)
+        padc[a0:a1] = y * env
+    padlv = np.interp(tt, [v["window"][0] for _, v in sorted(beats.items())], [LV[b][3] for b in sorted(beats)])
+    pad = lp(padc, 1800) * padlv * 0.6
+    # riser into the turn, impact on "But"
+    tb = words[_find(words, "But the price moved")]["start"]
+    put(drums, riser(2.2), tb - 2.4, 0.5)
+    imp = kick() * 1.4 + lp(RNG.standard_normal(int(0.8 * SR)), 300)[:len(kick())] * 0.0
+    put(drums, imp, tb, 1.0)
+    # end plate: soft tail
     last = tm["last_word_end"]
-    tail = np.clip((t - (last + 0.8)) / 3.0, 0, 1) * np.clip((total - t) / 4.0, 0, 1)
-    mix += lp(y, 160) * tail * 0.5
-    wins = silence_windows()
-    mix *= silence_gain(total, wins)
-    mix[: int(1.0 * SR)] *= np.linspace(0, 1, int(1.0 * SR))
-    # level: about -30 dBFS RMS where present (mix.py puts it a further 9 dB under the voice)
+    tail = np.clip((tt - last) / 0.3, 0, 1) * np.clip((total - tt) / 1.8, 0, 1)
+    # sidechain-like pump on the pad and arp from the kick grid
+    pump = 1 - 0.5 * np.exp(-((tt % SPB) / 0.18))
+    mix = drums * 0.9 + bs * 0.9 + arp * 0.55 + pad * pump * 0.9
+    mix *= 1 - 0.6 * (tt > last) * tail ** 0  # thin out after the last word
+    mix[: int(0.15 * SR)] *= np.linspace(0, 1, int(0.15 * SR))
+    mix[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR))
     rms = np.sqrt(np.mean(mix[mix != 0] ** 2)) + 1e-9
-    mix = mix / rms * 10 ** (-30 / 20)
+    mix = mix / rms * 10 ** (-27 / 20)
     OUT.mkdir(parents=True, exist_ok=True)
     tmp = OUT / "_raw_bed.wav"
     sf.write(tmp, np.clip(mix, -0.9, 0.9).astype(np.float32), SR, subtype="PCM_24")
-    run(["ffmpeg", "-y", "-i", str(tmp), "-af", "highpass=f=28,lowpass=f=6000,aecho=0.8:0.6:700|1300:0.25|0.15", "-ar", str(SR), "-ac", "1", str(OUT / "music_bed.wav")])
+    run(["ffmpeg", "-y", "-i", str(tmp), "-af", "highpass=f=30,lowpass=f=12000", "-ar", str(SR), "-ac", "1", str(OUT / "music_bed.wav")])
     tmp.unlink()
-    print("music_bed.wav %.1f s, silences %s" % (total, [(a, b) for a, b, _ in wins]))
+    print("music_bed.wav %.1f s at %d BPM" % (total, BPM))
 
 
 if __name__ == "__main__":

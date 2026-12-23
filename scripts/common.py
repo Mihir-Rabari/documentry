@@ -9,15 +9,7 @@ REF = Path(os.environ.get("AIDOC_REF", "/projects/sandbox/_ref"))
 MODELS = REF / "models"
 SR = 24000          # Kokoro native rate
 MIX_SR = 48000      # film audio rate
-FILM_S = 445.0      # about 435 s of narration and silence plus the 10 s end card (see scripts/wordcount.py)
-
-# Estimated beat windows on the film (from script/SCRIPT.md at 2.33 words/s plus designed pauses).
-# make_vo.py measures the real windows and writes them to assets/audio/vo/vo_timing.json.
-BEAT_WINDOWS = {
-    1: (0.0, 19.0), 2: (19.0, 27.0), 3: (27.0, 77.0),
-    4: (77.0, 161.0), 5: (162.0, 226.0), 6: (227.0, 296.0),
-    7: (297.0, 352.0), 8: (353.0, 401.0), 9: (401.0, 437.0),
-}
+END_CARD_S = 3.5   # brand end plate after the last spoken word
 
 
 def ensure_path():
@@ -49,6 +41,25 @@ def parse_beats(path=None):
     return beats
 
 
+def clean(vo):
+    """Spoken text of a VO line: drop [bracket] directions and *emphasis* marks."""
+    return re.sub(r"\*", "", re.sub(r"\[[^\]]*\]", " ", vo))
+
+
+def spoken_tokens(vo):
+    """[(token, emphasised)] in spoken order. *a b* emphasises every word between the asterisks."""
+    out, on = [], False
+    for tok in re.sub(r"\[[^\]]*\]", " ", vo).split():
+        starts, ends = tok.startswith("*"), tok.rstrip(".,;:!?").endswith("*") or tok.endswith("*")
+        if starts:
+            on = True
+        t = tok.replace("*", "")
+        out.append((t, on))
+        if ends:
+            on = False
+    return out
+
+
 def _find(words, phrase):
     """Index of the first word of `phrase` (space separated, punctuation ignored) in words.json."""
     toks = [re.sub(r"[^a-z0-9$]", "", t.lower()) for t in phrase.split()]
@@ -60,24 +71,10 @@ def _find(words, phrase):
 
 
 def silence_windows():
-    """Designed silences (no music, room tone or sfx) under the key lines, from the real word times.
-    Returns [(t0, t1, label)]. The cold open is silent until the title."""
+    """Designed silences (no music, room tone or sfx) in a fast reel: one short drop right before the turn.
+    Returns [(t0, t1, label)] from the real word times."""
     import json
     words = json.loads((ROOT / "assets/audio/vo/words.json").read_text())
-    tm = json.loads((ROOT / "assets/audio/vo/vo_timing.json").read_text())
-
-    def span(first, last, pad0=0.3, pad1=0.8):
-        a, b = _find(words, first), _find(words, last)
-        return words[a]["start"] - pad0, words[b]["end"] + pad1
-
-    out = [(0.0, tm["beats"]["2"]["start"] - 0.6, "cold open: voice alone")]
-    for first, last, label in [
-        ("Binance said in the report", "apologised", "this should not have happened"),
-        ("Who did it", "Who did it", "who did it"),
-        ("As of November third", "intercepted", "frozen or intercepted"),
-        ("One insurance broker put", "authorized", "authenticated is not authorized"),
-    ]:
-        a, b = span(first, last, pad1=1.6 if label == "who did it" else 0.8)
-        out.append((round(a, 2), round(b, 2), label))
-    out.append((round(words[_find(words, "The twenty minutes were")]["start"] - 0.3, 2), round(words[-1]["end"] + 0.8, 2), "closing line"))
-    return out
+    a = _find(words, "But the price moved")
+    t = words[a]["start"]
+    return [(round(t - 0.45, 2), round(t - 0.02, 2), "drop before the turn")]
