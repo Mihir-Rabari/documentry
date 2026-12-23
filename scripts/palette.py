@@ -5,6 +5,7 @@ PAPER = "#F4F6F8"      # caption text, light cards
 ACCENT = "#5CB6FF"     # the single accent (azure): keyword, rules, highlight bar
 STONE = "#A9B3BF"      # secondary text
 ALERT = "#8C86FF"      # rare cool violet-blue alert accent (the twist beat only)
+ALERT_INK = "#4A43C8"  # alert tag on light cards (5.8:1 on PARCHMENT)
 PARCHMENT = "#E3E8EE"  # document plates (cool light card)
 
 SCRIM_ALPHA = 0.80     # caption scrim, validated by scripts/contrast_check.py

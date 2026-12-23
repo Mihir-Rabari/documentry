@@ -3,7 +3,7 @@
 Backgrounds are composited under the caption scrim (rgba ink) as in the design spec."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from palette import PAPER, INK, ACCENT, STONE as MUTED, SCRIM_ALPHA  # scrim: INK at SCRIM_ALPHA at the gradient peak
+from palette import PAPER, INK, ACCENT, STONE as MUTED, SCRIM_ALPHA, ALERT_INK, PARCHMENT  # scrim: INK at SCRIM_ALPHA at the gradient peak
 
 def rgb(h): h = h.lstrip("#"); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
 def lin(c): c /= 255; return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
@@ -21,5 +21,10 @@ for tname, t in (("paper", PAPER), ("accent", ACCENT), ("muted", MUTED)):
         need = 4.5 if tname != "muted" else 3.0   # muted = secondary labels only, large text
         ok = sc >= need; fail += not ok
         print(f"{tname:8} {bname:34} {raw:9.2f} {sc:10.2f} {'OK' if ok else 'FAIL (needs >= %.1f)' % need}")
+# text on the light document cards (tag, body ink); no scrim, the card is opaque
+print()
+for tname, t in (("card tag", ALERT_INK), ("card ink", INK)):
+    c = cr(rgb(t), rgb(PARCHMENT)); ok = c >= 4.5; fail += not ok
+    print(f"{tname:8} on parchment {c:6.2f} {'OK' if ok else 'FAIL (needs >= 4.5)'}")
 print("PASS" if not fail else f"{fail} FAIL")
 sys.exit(1 if fail else 0)

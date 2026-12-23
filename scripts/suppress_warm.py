@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Hue-selective desaturation of gold/yellow/olive/amber (hue 30..75 deg) in graded assets, in place.
 Skin tones (hue < 28 deg) and all blues/greens/reds are left alone; the gold band is pulled to ~15% of its saturation.
-usage: suppress_warm.py ID... (e.g. V12 P24); IDs already listed in assets/media/.warm_done are skipped.
+usage: suppress_warm.py [--force] ID... (e.g. V12 P24). grade_media.sh calls it with --force on every freshly graded asset.
+Without --force, IDs already listed in assets/media/.warm_done are skipped (guards against applying it twice by hand).
 Videos are decoded and re-encoded with the same x264 settings as grade_media.sh."""
 import subprocess
 import sys
@@ -63,10 +64,10 @@ def video(p):
     tmp.replace(p)
 
 
-def main(ids):
+def main(ids, force=False):
     done = set(DONE.read_text().split()) if DONE.exists() else set()
     for i in ids:
-        if i in done:
+        if i in done and not force:
             print("skip", i)
             continue
         p = MEDIA / (i + (".mp4" if i.startswith("V") else ".jpg"))
@@ -77,4 +78,5 @@ def main(ids):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    args = sys.argv[1:]
+    main([a for a in args if a != "--force"], "--force" in args)

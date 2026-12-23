@@ -13,13 +13,13 @@ The v2 film was graded gold/brass/amber (mean R-B +9.7, 41% of saturated pixels 
 | Video | H.264, yuv420p, 1920x1080, 30 fps, crf 27 |
 | Audio | AAC 256 kb/s, 48 kHz stereo, from the unchanged `master.wav` |
 | Loudness (ebur128 on the mp4) | -14.1 LUFS integrated, peak -2.3 dBFS |
-| Size | 18,117,883 bytes |
-| md5 | `0de4f3c3f57cb5c4976389da2dbe7ee3` |
-| Thumbnail | `renders/thumbnail.jpg` 1280x720, graded banknote frame, "$1 BILLION." in azure; viewed |
+| Size | 18,120,205 bytes |
+| md5 | `04918a466573fe437d528dfe47c2515e` |
+| Thumbnail | `renders/thumbnail.jpg` 1280x720, graded banknote frame, "$1 BILLION." in azure, base frame passed through the gold/orange suppression so the "JULY 4" print on the banknote is grey; R-B -14.8, warm band 0%; viewed |
 | `hyperframes lint` / `check` | 0 errors, 1 known warning (duplicate img discovery on b05a) / passes |
 | `verify_media.py` | 21 videos, 30 photos, 0 problems |
-| Caption contrast (`caption_contrast.py`) | worst caption 5.12:1, worst mid-frame text 4.40:1 (3:1 large-text threshold), PASS |
-| `contrast_check.py` | PASS |
+| Caption contrast (`caption_contrast.py`) | worst caption 5.12:1, worst mid-frame text 4.40:1 (deliberate large-text exception, WCAG 3:1 for text of 60 px and up; these are the big stat and title words, not captions), PASS |
+| `contrast_check.py` | PASS, now also covers card text: tag `#4A43C8` on parchment 5.8:1 (was `#8C86FF`, 2.45:1) |
 
 Rendered with `scripts/render_segments.sh 0 3` (default quality), joined with `ffmpeg -f concat -c copy`, then `scripts/finalize.sh`.
 
@@ -37,7 +37,7 @@ Source: `analysis/color_balance_render.txt` (`scripts/color_balance.py` statisti
 Swapped-in assets (`analysis/color_balance_swaps.txt`): P25 R-B -8.5, band 0.6%; P07 R-B -9.4, band 0.1%.
 
 ## Warm-tint fixes found by looking at frames
-After the first v3 render the media grade still left gold in some footage (night skyline lights, sunlit towers, olive banknote clip, orange sunset skyline, mean band 2.1%, worst frame 19%). Added `scripts/suppress_warm.py`: hue-selective desaturation of hue 30..75 deg (gold, yellow, olive) on all 51 graded assets, skin tones left alone; the sunset skyline P20 also loses its orange and pink. Re-rendered, then viewed contact sheets (one frame every 1 s, 3 sheets), the P20 and banknote frames at full size, and the thumbnail. A little gold survives only as a few pixels of "JULY 4" print on the banknote in the thumbnail.
+After the first v3 render the media grade still left gold in some footage (night skyline lights, sunlit towers, olive banknote clip, orange sunset skyline, mean band 2.1%, worst frame 19%). Added `scripts/suppress_warm.py`: hue-selective desaturation of hue 30..75 deg (gold, yellow, olive) on all 51 graded assets (30 photos, 21 clips), skin tones left alone; the sunset skyline P20 also loses its orange and pink. Re-rendered, then viewed contact sheets (one frame every 1 s, 3 sheets), the P20 and banknote frames at full size, and the thumbnail. The thumbnail base frame gets the same suppression with the low edge widened (no skin in that frame), so the "JULY 4" print is grey.
 
 ## What changed from v2
 - Palette, card CSS, chart bar, highlight, thumbnail: cool (azure/ink/paper).
@@ -54,5 +54,7 @@ After the first v3 render the media grade still left gold in some footage (night
 - Banknote and money clips are green-grey (dollar bills are green); they are not warm but are the most saturated non-blue footage.
 - Skin tones were kept as is, so hands and faces retain a natural, slightly warm-neutral hue; they are outside the suppressed band by design.
 - Speed ramps not implemented. 16:9 only.
-- `suppress_warm.py` takes about 40 min over all clips and is run once after `grade_media.sh` (README).
+- `grade_media.sh` now calls `suppress_warm.py --force` on each asset right after grading it, so the grade reproduces from one script (about 40 min). Editing the script regrades every asset on the next run.
+- Asset-level warm band (`analysis/color_balance_assets.txt`): max 33.0% for P15 (R-B -3.3, a neutral grey-green foliage/bank photo, no gold visible), then P02 20.9% and P22 19.1% (both blue-grey, R-B -8.8 and -9.1). Mean 5.5%. The band counts any saturated pixel of hue 20..70 deg, so low-saturation olive and skin count; the rendered film measures 0.4%.
+- The alert violet `#8C86FF` is now used only for the twist typecard glow on ink; text on parchment cards uses `#4A43C8`.
 - Still-valid v2 items: stat counter shows a mid-count value like "$0M" briefly while counting; CC BY-SA items credited with links.

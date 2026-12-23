@@ -10,7 +10,7 @@ import json
 import random
 import re
 from pathlib import Path
-from palette import INK, PAPER, ACCENT, STONE, ALERT, PARCHMENT, SCRIM_ALPHA, rgba, FONT_FACE
+from palette import INK, PAPER, ACCENT, STONE, ALERT, ALERT_INK, PARCHMENT, SCRIM_ALPHA, rgba, FONT_FACE
 
 ROOT = Path(__file__).resolve().parent.parent
 WORDS = json.loads((ROOT / "assets/audio/vo/words.json").read_text())
@@ -291,7 +291,7 @@ CSS = (FONT_FACE + """
 .flash{position:absolute;left:0;top:0;width:1920px;height:1080px;background:__PAPER__;opacity:0}
 .leak{position:absolute;left:-200px;top:0;width:2300px;height:1080px;opacity:0;background:linear-gradient(100deg,__ACC0__ 20%,__ACC55__ 45%,__PAP35__ 60%,__PAP0__ 80%);mix-blend-mode:screen}
 """)
-TOKENS = {"__INKS__": rgba(INK, .65), "__INK__": INK, "__PAPER__": PAPER, "__ACCENT__": ACCENT, "__STONE__": STONE, "__ALERT__": ALERT,
+TOKENS = {"__INKS__": rgba(INK, .65), "__INK__": INK, "__PAPER__": PAPER, "__ACCENT__": ACCENT, "__STONE__": STONE, "__ALERT__": ALERT, "__ALERTINK__": ALERT_INK,
           "__PARCH__": PARCHMENT, "__ACCENT45__": rgba(ACCENT, .45), "__ALERT25__": rgba(ALERT, .28), "__INK62__": rgba(INK, .62), "__INK0__": rgba(INK, 0), "__ACC0__": rgba(ACCENT, 0), "__ACC55__": rgba(ACCENT, .55), "__PAP35__": rgba(PAPER, .35), "__PAP0__": rgba(PAPER, 0), "__INK55__": rgba(INK, .55),
           "__SCR35__": rgba(INK, SCRIM_ALPHA * .5), "__SCR__": rgba(INK, SCRIM_ALPHA), "__VIG__": rgba(INK, .5)}
 def _tokens(x):

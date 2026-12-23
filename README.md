@@ -9,14 +9,13 @@ Documentary-style explainer: 1920x1080, 30 fps, 91.66 s, 54 shots (`script/shots
 ## Files
 - `script/SCRIPT.md` narration with shot markers, `script/FACTS.md` fact table, `script/shots.json`, `STORYBOARD.md`, `captions.srt` (generated), `script/media_manifest.json` (source, author, license of every asset), `script/DESCRIPTION.md` (video description with credits).
 - `scripts/recipes.py` shot recipes, `scripts/comp_lib.py` motion kit and captions, `scripts/build_comp.py`, `scripts/palette.py`.
-- `scripts/fetch_media.py`, `grade_media.sh` + `suppress_warm.py` (media), `make_vo.py`, `make_music.py`, `make_sfx.py`, `mix.py` (audio), `verify_media.py` (license check).
+- `scripts/fetch_media.py`, `grade_media.sh` (media, calls `suppress_warm.py`), `make_vo.py`, `make_music.py`, `make_sfx.py`, `mix.py` (audio), `verify_media.py` (license check).
 
 ## Rebuild
 Paths come from the environment: `AIDOC_REF` (default `../_ref`, holds `bin/` with ffmpeg, `venv/`, `models/`, `hf/`), optional `AIDOC_PY`.
 ```
 export AIDOC_REF=$(cd ../_ref && pwd); export PATH=$AIDOC_REF/bin:$PATH HF_HOME=$AIDOC_REF/hf MPLCONFIGDIR=$AIDOC_REF/mpl
-python3 scripts/fetch_media.py && bash scripts/grade_media.sh      # only if assets/media is missing
-$AIDOC_REF/venv/bin/python scripts/suppress_warm.py $(printf "P%02d " $(seq 1 30)) $(printf "V%02d " $(seq 1 21))   # gold/amber hue suppression, run once after grade_media.sh (about 40 min, tracked in assets/media/.warm_done)
+python3 scripts/fetch_media.py && bash scripts/grade_media.sh      # only if assets/media is missing (grades, then gold-suppresses each asset; about 40 min)
 $AIDOC_REF/venv/bin/python scripts/build_assets.py                 # voice, shots, music, sfx, mix (about 2 min)
 python3 scripts/build_comp.py
 npx -y hyperframes@0.9.100 lint && npx -y hyperframes@0.9.100 check

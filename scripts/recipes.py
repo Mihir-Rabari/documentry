@@ -11,7 +11,7 @@ add_css("""
 .hl{position:relative;display:inline-block}.hl>b{position:relative;font-weight:inherit}
 .hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:__ACCENT__;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
 .card{position:absolute;background:__PARCH__;color:__INK__;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:__ALERT__;text-transform:uppercase}
+.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:__ALERTINK__;text-transform:uppercase}
 .card .sr{font-family:'Inter',sans-serif;font-size:20px;color:__INK62__}
 .qw{display:inline-block;opacity:0}
 .dot{position:absolute;border-radius:50%;background:__PAPER__}
@@ -85,7 +85,7 @@ def hl_text(text, hi, cls="hl"):
 
 
 def doc(sh):
-    """Muted parchment document card (our own type, not a copy of any page) over a dimmed clip or photo, with a accent marker sweep."""
+    """Muted parchment document card (our own type, not a copy of any page) over a dimmed clip or photo, with an accent marker sweep."""
     a = sh.args
     media_of(sh)
     sh.dim(0.66)

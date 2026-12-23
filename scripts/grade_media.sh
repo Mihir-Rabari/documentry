@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One cool/neutral grade for all real media (analysis/STYLE_ANALYSIS_V3_PALETTE.md).
-# Step 1 removes ~75% of each asset's own colour cast (scripts/grade_gains.py -> script/grade_gains.json), step 2 is the shared cool filmic grade.
+# Step 1 removes ~90% of each asset's own colour cast (scripts/grade_gains.py -> script/grade_gains.json), step 2 is the shared cool filmic grade, step 3 (suppress_warm.py, run on each freshly graded asset) pulls the gold/amber hue band out.
 # Reads proxies/photos from $AIDOC_REF/media, writes graded copies to assets/media/ (gitignored).
 # Vignette and the shared film grain are CSS overlays in the composition so cards sit in the same world;
 # 720p-upscaled clips also get temporal noise baked in to hide the upscale.
@@ -19,12 +19,14 @@ for f in $REF/media/proxy/V*.mp4; do
   [ -s $OUT/$b.mp4 ] && [ $OUT/$b.mp4 -nt $0 ] && continue
   ffmpeg -loglevel error -y -i $f -t 14 -vf "$(gfilter $b),$G2,noise=alls=6:allf=t,fps=30,format=yuv420p" -an \
     -c:v libx264 -preset veryfast -crf 21 -g 6 -movflags +faststart $OUT/$b.mp4
+  ${PY:-$REF/venv/bin/python} scripts/suppress_warm.py --force $b
   echo "graded $b"
 done
 for f in $REF/media/photo/P*.jpg; do
   b=$(basename $f .jpg)
   [ -s $OUT/$b.jpg ] && [ $OUT/$b.jpg -nt $0 ] && continue
   ffmpeg -loglevel error -y -i $f -vf "scale='min(2800,iw)':-2,$(gfilter $b),$G2" -q:v 3 $OUT/$b.jpg
+  ${PY:-$REF/venv/bin/python} scripts/suppress_warm.py --force $b
   echo "graded $b"
 done
 # shared film grain tile (monochrome noise, blended with overlay at 10% in the fx composition)
