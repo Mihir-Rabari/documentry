@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """WCAG 2.x contrast check for caption/text colors against worst-case backgrounds.
 Backgrounds are composited under the caption scrim (rgba ink) as in the design spec."""
-import sys
-PAPER, INK, ACCENT, MUTED = "#F1ECE2", "#14110F", "#E0B15A", "#B9B2A5"
-SCRIM_ALPHA = 0.80  # caption scrim: INK at 80% at the gradient peak behind the text line
+import sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from palette import PAPER, INK, ACCENT, STONE as MUTED, SCRIM_ALPHA  # scrim: INK at SCRIM_ALPHA at the gradient peak
 
 def rgb(h): h = h.lstrip("#"); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
 def lin(c): c /= 255; return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
@@ -12,7 +12,7 @@ def cr(a, b): la, lb = sorted((lum(a), lum(b)), reverse=True); return (la + 0.05
 def over(fg, bg, a): return tuple(round(f * a + b * (1 - a)) for f, b in zip(fg, bg))
 
 BACKS = {"pure white (sky/snow/paper scan)": (255, 255, 255), "bright sky #CFE0F0": (207, 224, 240),
-         "sunlit sand #E8D9B5": (232, 217, 181), "mid gray #808080": (128, 128, 128), "black": (0, 0, 0)}
+         "warm sand #E8D9B5": (232, 217, 181), "mid gray #808080": (128, 128, 128), "black": (0, 0, 0)}
 fail = 0
 print(f"{'text':8} {'background':34} {'no scrim':>9} {'scrim 80%':>10}")
 for tname, t in (("paper", PAPER), ("accent", ACCENT), ("muted", MUTED)):

@@ -478,7 +478,7 @@
    "recipe": "typecard",
    "args": {
     "text": "The price moved.",
-    "theme": "oxide"
+    "theme": "alert"
    },
    "word": "But",
    "t1": 51.12,

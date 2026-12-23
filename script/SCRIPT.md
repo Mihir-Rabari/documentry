@@ -6,7 +6,7 @@ Topic assumption (swappable): Instagram sold to Facebook, announced 9 April 2012
 ## Rules for reading this file
 
 - Narration lines begin with `VO: `. Only those lines are spoken. Text in `[square brackets]` is never spoken.
-- `*word*` marks the key word: it is spoken normally and set in brass in the captions.
+- `*word*` marks the key word: it is spoken normally and set in accent in the captions.
 - `[pause 0.3s]` adds a gap after the sentence before it. `[lead 0.1s]` at the start of a line adds silence before the beat.
 - `[S recipe|key:value|key:value]` starts a shot at the next spoken word; it ends where the next one starts. Recipes are in `scripts/recipes.py`.
 - Media ids (V01 to V21 footage, P01 to P30 photos) are in `script/media_manifest.json`. `bg:` puts a graphic over a real clip or photo.
@@ -35,7 +35,7 @@ VO: [lead 0.1s][S photo|img:P04|dir:in|fx:60|name:Mark Zuckerberg|role:Facebook 
 
 ## Beat 6: The twist
 
-VO: [lead 0.1s][S typecard|text:The price moved.|theme:oxide]*But* the price moved. [S footage|clip:V18|ss:2]Part of the billion was Facebook stock, [S footage|clip:V19|ss:3]so its value floated. [S photo|img:P18|dir:in]When the deal closed, [S doc|bg:V20|head:Total purchase price: $521 million|hi:$521 million|tag:FORM 10-K, 2012|src:Facebook annual report, paraphrased]Facebook's annual report counted [S stat|bg:V07|num:521|prefix:$|suffix:M|kicker:PRICE AT CLOSING, PER THE 10-K|fmt:i]five hundred twenty-one million dollars, [S stat|bg:V06|num:194|prefix:$|suffix:M|kicker:UNVESTED SHARES, COUNTED AS PAY|fmt:i]Separately, one hundred ninety-four million [S photo|img:P03|dir:r|fx:50]in unvested shares [S photo|img:P24|dir:in]for Instagram's staff, counted as pay. [S footage|clip:V12|ss:1]The stock part was valued on closing day. [pause 0.1s]
+VO: [lead 0.1s][S typecard|text:The price moved.|theme:alert]*But* the price moved. [S footage|clip:V18|ss:2]Part of the billion was Facebook stock, [S footage|clip:V19|ss:3]so its value floated. [S photo|img:P18|dir:in]When the deal closed, [S doc|bg:V20|head:Total purchase price: $521 million|hi:$521 million|tag:FORM 10-K, 2012|src:Facebook annual report, paraphrased]Facebook's annual report counted [S stat|bg:V07|num:521|prefix:$|suffix:M|kicker:PRICE AT CLOSING, PER THE 10-K|fmt:i]five hundred twenty-one million dollars, [S stat|bg:V06|num:194|prefix:$|suffix:M|kicker:UNVESTED SHARES, COUNTED AS PAY|fmt:i]Separately, one hundred ninety-four million [S photo|img:P03|dir:r|fx:50]in unvested shares [S photo|img:P24|dir:in]for Instagram's staff, counted as pay. [S footage|clip:V12|ss:1]The stock part was valued on closing day. [pause 0.1s]
 
 ## Beat 7: Payoff
 

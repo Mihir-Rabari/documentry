@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""The one palette (analysis/STYLE_ANALYSIS_V2.md DESIGN SPEC). Every colour in generated HTML/CSS comes from here."""
-INK = "#14110F"        # shadows, cards, scrims
-PAPER = "#F1ECE2"      # caption text, light cards
-BRASS = "#E0B15A"      # the single accent: keyword, rules, highlight bar
-STONE = "#B9B2A5"      # secondary text
-OXIDE = "#B5533C"      # rare warning accent (the twist beat only)
-PARCHMENT = "#E9E2D3"  # document plates
+"""The one palette (analysis/STYLE_ANALYSIS_V3_PALETTE.md). Every colour in generated HTML/CSS comes from here."""
+INK = "#0C1016"        # shadows, cards, scrims
+PAPER = "#F4F6F8"      # caption text, light cards
+ACCENT = "#5CB6FF"     # the single accent (azure): keyword, rules, highlight bar
+STONE = "#A9B3BF"      # secondary text
+ALERT = "#8C86FF"      # rare cool violet-blue alert accent (the twist beat only)
+PARCHMENT = "#E3E8EE"  # document plates (cool light card)
 
 SCRIM_ALPHA = 0.80     # caption scrim, validated by scripts/contrast_check.py
 

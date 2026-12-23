@@ -5,14 +5,14 @@ graded clip or photo (stat, date, doc, quote, split, swap), and a few graphic-on
 Layout: content lives in y 60..640 (the caption lane and its scrim start at y 640). Colours only from palette.py."""
 from comp_lib import *
 import comp_lib
-from palette import INK, PAPER, BRASS, STONE, OXIDE, PARCHMENT, rgba
+from palette import INK, PAPER, ACCENT, STONE, ALERT, PARCHMENT, rgba
 
 add_css("""
 .hl{position:relative;display:inline-block}.hl>b{position:relative;font-weight:inherit}
-.hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:__BRASS__;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
+.hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:__ACCENT__;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
 .card{position:absolute;background:__PARCH__;color:__INK__;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:__OXIDE__;text-transform:uppercase}
-.card .sr{font-family:'Inter',sans-serif;font-size:20px;color:rgba(20,17,15,.62)}
+.card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:__ALERT__;text-transform:uppercase}
+.card .sr{font-family:'Inter',sans-serif;font-size:20px;color:__INK62__}
 .qw{display:inline-block;opacity:0}
 .dot{position:absolute;border-radius:50%;background:__PAPER__}
 .col{position:absolute;transform-origin:50% 100%}
@@ -85,14 +85,14 @@ def hl_text(text, hi, cls="hl"):
 
 
 def doc(sh):
-    """Muted parchment document card (our own type, not a copy of any page) over a dimmed clip or photo, with a brass marker sweep."""
+    """Muted parchment document card (our own type, not a copy of any page) over a dimmed clip or photo, with a accent marker sweep."""
     a = sh.args
     media_of(sh)
     sh.dim(0.66)
     sh.h('<div class="abs" style="left:0;top:40px;width:1920px;height:600px;display:flex;align-items:center;justify-content:center"><div class="card dc" style="position:relative;width:1140px;padding:56px 64px 44px">'
-         '<div class="tg">%s</div><div style="height:2px;background:rgba(20,17,15,.25);margin:20px 0 26px"></div>'
+         '<div class="tg">%s</div><div style="height:2px;background:%s;margin:20px 0 26px"></div>'
          '<div class="serif" style="font-weight:700;font-size:66px;line-height:1.15">%s</div>'
-         '<div class="sr" style="margin-top:28px">%s</div></div></div>' % (esc(a.get("tag", "")), hl_text(a["head"], a.get("hi")), esc(a.get("src", ""))))
+         '<div class="sr" style="margin-top:28px">%s</div></div></div>' % (esc(a.get("tag", "")), rgba(INK, .25), hl_text(a["head"], a.get("hi")), esc(a.get("src", ""))))
     d = sh.dur
     sh.ft(".dc", 0, 0.4, "opacity:0;y:40;scale:1", "opacity:1;y:0;scale:1.02", "power3.out")
     sh.ft(".dc", 0.4, max(d - 0.4, 0.2), "scale:1.02", "scale:1.07", "none")
@@ -100,7 +100,7 @@ def doc(sh):
 
 
 def quote(sh):
-    """Quote over a darkened portrait, word-synced reveal, brass keyword phrase. args: bg, text, hi, tag."""
+    """Quote over a darkened portrait, word-synced reveal, accent keyword phrase. args: bg, text, hi, tag."""
     a = sh.args
     big = len(a["text"]) < 20
     right = a.get("side") == "r"   # text on the right when the face sits left of centre
@@ -111,7 +111,7 @@ def quote(sh):
     hw = hi.split()
     out = []
     for i, w in enumerate(words):
-        c = ' style="color:%s"' % BRASS if hw and w in hw else ""
+        c = ' style="color:%s"' % ACCENT if hw and w in hw else ""
         out.append('<span class="qw"%s>%s%s%s</span>' % (c, "&ldquo;" if i == 0 else "", esc(w), "&rdquo;" if i == len(words) - 1 else ""))
     size = 120 if big else (64 if right else 74)
     sh.h('<div class="abs" style="left:%dpx;top:150px;width:860px;height:420px;display:flex;flex-direction:column;justify-content:center">'
@@ -126,7 +126,7 @@ def quote(sh):
 
 
 def bars(sh):
-    """Valuation bars on ink, restrained: stone bars, brass for the deal. args: series 'LABEL:value|...', label, src."""
+    """Valuation bars on ink, restrained: stone bars, accent for the deal. args: series 'LABEL:value|...', label, src."""
     a = sh.args
     ser = [(x.split(":")[0], float(x.split(":")[1])) for x in a["series"].split("|")]
     sh.h('<div class="abs bw" style="left:0;top:0;width:1920px;height:1080px;transform-origin:50% 55%">')
@@ -137,10 +137,10 @@ def bars(sh):
     for i, (lab, v) in enumerate(ser):
         hh = max(6, int(hmax * v / 1000))
         x = x0 + i * (w + gap)
-        col = BRASS if i == len(ser) - 1 else STONE
+        col = ACCENT if i == len(ser) - 1 else STONE
         txt = "$%dM" % v if v < 1000 else "$1B"
         sh.h('<div class="col b%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s"></div>' % (i, x, base - hh, w, hh, col))
-        sh.h('<div class="abs num v%d" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-size:46px;color:%s">%s</div>' % (i, x, base - hh - 70, w, PAPER if i < len(ser) - 1 else BRASS, txt))
+        sh.h('<div class="abs num v%d" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-size:46px;color:%s">%s</div>' % (i, x, base - hh - 70, w, PAPER if i < len(ser) - 1 else ACCENT, txt))
         sh.h('<div class="abs" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-family:Inter,sans-serif;font-weight:500;font-size:25px;letter-spacing:.08em;color:%s">%s</div>' % (x - 30, base + 20, w + 60, STONE, esc(lab)))
         sh.ft(".b%d" % i, ts[i], 0.5, "scaleY:0", "scaleY:1", "power3.out")
         sh.ft(".v%d" % i, ts[i] + 0.2, 0.3, "opacity:0;y:10", "opacity:1;y:0", "power3.out")
@@ -182,14 +182,14 @@ def split(sh):
     for side, key, lab, cx in (("l", "a", "la", 480), ("r", "b", "lb", 1440)):
         sh.h('<div class="abs num s%s" style="left:%dpx;top:260px;width:800px;text-align:center;font-size:250px">%s</div>' % (side, cx - 400, esc(a[key])))
         sh.h('<div class="abs kick k%s" style="left:%dpx;top:540px;width:800px;text-align:center;font-size:30px">%s</div>' % (side, cx - 400, esc(a[lab])))
-    sh.h('<i class="abs vr" style="left:959px;top:230px;width:3px;height:380px;background:%s;transform-origin:50%% 0"></i>' % BRASS)
+    sh.h('<i class="abs vr" style="left:959px;top:230px;width:3px;height:380px;background:%s;transform-origin:50%% 0"></i>' % ACCENT)
     sh.ft(".sl", 0, 0.35, "opacity:0;y:24", "opacity:1;y:0", "power3.out")
     sh.ft(".kl", 0.1, 0.3, "opacity:0", "opacity:1", "power2.out")
     sh.ft(".vr", 0.15, 0.45, "scaleY:0", "scaleY:1", "power3.out")
     t2 = min(0.55, max(sh.dur - 0.9, 0.35))
     sh.ft(".sr", t2, 0.4, "opacity:0;y:24;scale:.96", "opacity:1;y:0;scale:1", "power3.out")
     sh.ft(".kr", t2 + 0.1, 0.3, "opacity:0", "opacity:1", "power2.out")
-    sh.ft(".sr", t2 + 0.4, max(sh.dur - t2 - 0.4, 0.1), "color:%s" % PAPER, "color:%s" % BRASS, "none")
+    sh.ft(".sr", t2 + 0.4, max(sh.dur - t2 - 0.4, 0.1), "color:%s" % PAPER, "color:%s" % ACCENT, "none")
 
 
 def swap(sh):
@@ -208,9 +208,9 @@ def swap(sh):
 
 
 def typecard(sh):
-    """Restrained type plate on ink for moments with no footage. args: text, theme (oxide for the turn)."""
+    """Restrained type plate on ink for moments with no footage. args: text, theme (alert for the turn)."""
     a = sh.args
-    col = OXIDE if a.get("theme") == "oxide" else BRASS
+    col = ALERT if a.get("theme") == "alert" else ACCENT
     sh.h('<div class="abs" style="left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50%% 42%%,%s 0,%s 55%%)"></div>' % (rgba(col, .28), rgba(INK, 0)))
     sh.h('<i class="abs tr" style="left:%dpx;top:230px;width:96px;height:3px;background:%s;transform-origin:0 50%%"></i>' % (960 - 48, col))
     sh.h('<div class="c serif tx" style="top:290px;font-weight:600;font-size:140px;line-height:1.1;color:%s">%s</div>' % (PAPER, esc(a["text"])))
@@ -227,7 +227,7 @@ def endplate(sh):
     sh.h('<div class="abs ew" style="left:0;top:0;width:1920px;height:1080px;transform-origin:50% 50%">')
     sh.h('<div class="c num en" style="top:300px;font-size:150px;letter-spacing:.32em;padding-left:.32em">%s</div>' % esc(a["name"]))
     sh.h('<i class="rule er" style="left:%dpx;top:490px;width:140px"></i>' % 890)
-    sh.h('<div class="c eh" style="top:520px;font-family:Poppins,sans-serif;font-weight:500;font-size:48px;color:%s">%s</div>' % (BRASS, esc(a["handle"])))
+    sh.h('<div class="c eh" style="top:520px;font-family:Poppins,sans-serif;font-weight:500;font-size:48px;color:%s">%s</div>' % (ACCENT, esc(a["handle"])))
     sh.h('<div class="c el" style="top:595px;font-family:Inter,sans-serif;font-size:30px;letter-spacing:.06em;color:%s">%s</div>' % (STONE, esc(a.get("line", ""))))
     sh.h('</div>')
     sh.ft(".ew", 0, sh.dur, "scale:1", "scale:1.08", "none")

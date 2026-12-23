@@ -4,7 +4,7 @@ film's palette and fonts. Usage: python3 scripts/make_thumbnail.py"""
 import subprocess
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from common import ROOT
-from palette import INK, PAPER, BRASS, STONE, rgb
+from palette import INK, PAPER, ACCENT, STONE, rgb
 
 frame = ROOT / "renders" / "_thumb_frame.png"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2", "-i", str(ROOT / "assets/media/V02.mp4"), "-frames:v", "1",
@@ -17,8 +17,8 @@ im = Image.composite(shade, im, mask)
 d = ImageDraw.Draw(im)
 f = lambda n, s: ImageFont.truetype(str(ROOT / "assets/fonts" / n), s)
 d.text((70, 120), "13 PEOPLE.", font=f("Poppins-SemiBold.ttf", 118), fill=rgb(PAPER))
-d.text((70, 262), "$1 BILLION.", font=f("Poppins-SemiBold.ttf", 118), fill=rgb(BRASS))
-d.rectangle((74, 420, 274, 424), fill=rgb(BRASS))
+d.text((70, 262), "$1 BILLION.", font=f("Poppins-SemiBold.ttf", 118), fill=rgb(ACCENT))
+d.rectangle((74, 420, 274, 424), fill=rgb(ACCENT))
 d.text((74, 450), "How Instagram was sold to Facebook", font=f("Poppins-Medium.ttf", 40), fill=rgb(PAPER))
 d.text((74, 640), "REMY  |  @RemyBriefs", font=f("Poppins-Medium.ttf", 28), fill=rgb(STONE))
 im.save(ROOT / "renders" / "thumbnail.jpg", quality=92)

@@ -10,7 +10,7 @@ import json
 import random
 import re
 from pathlib import Path
-from palette import INK, PAPER, BRASS, STONE, OXIDE, PARCHMENT, SCRIM_ALPHA, rgba, FONT_FACE
+from palette import INK, PAPER, ACCENT, STONE, ALERT, PARCHMENT, SCRIM_ALPHA, rgba, FONT_FACE
 
 ROOT = Path(__file__).resolve().parent.parent
 WORDS = json.loads((ROOT / "assets/audio/vo/words.json").read_text())
@@ -169,7 +169,7 @@ class Scene:
     # --- captions --------------------------------------------------------------------------------
     def captions(self):
         """Always-on documentary captions: sentence case, at most 3 words and 22 characters per card (one line),
-        bottom-third safe area, one brass keyword (the narration's *emphasis*, only on cards of 2+ words),
+        bottom-third safe area, one accent keyword (the narration's *emphasis*, only on cards of 2+ words),
         gentle rise and fade synced to the words. Shifted up while a lower third is on screen."""
         ws = [dict(w) for w in WORDS]
         # Words the aligner could not time (matched false, under 0.1 s long) are stretched over the span of the
@@ -273,26 +273,26 @@ CSS = (FONT_FACE + """
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .abs{position:absolute}
 .c{position:absolute;left:0;width:1920px;text-align:center}
-.kick{font-family:'Poppins',sans-serif;font-weight:500;font-size:35px;letter-spacing:.16em;text-transform:uppercase;color:__BRASS__;text-shadow:0 2px 14px __INKS__}
+.kick{font-family:'Poppins',sans-serif;font-weight:500;font-size:35px;letter-spacing:.16em;text-transform:uppercase;color:__ACCENT__;text-shadow:0 2px 14px __INKS__}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:__PAPER__;line-height:1;text-shadow:0 4px 30px __INKS__;white-space:nowrap}
-.rule{position:absolute;height:3px;background:__BRASS__;transform-origin:0 50%}
+.rule{position:absolute;height:3px;background:__ACCENT__;transform-origin:0 50%}
 .src{position:absolute;left:154px;top:1004px;font-family:'Inter',sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;color:__STONE__}
-.lt{position:absolute;left:128px;top:586px;padding:20px 120px 18px 26px;background:linear-gradient(90deg,__INK55__ 0,__INK55__ 60%,rgba(20,17,15,0) 100%)}
-.ltr{display:block;width:72px;height:3px;background:__BRASS__;transform-origin:0 50%;margin-bottom:14px}
+.lt{position:absolute;left:128px;top:586px;padding:20px 120px 18px 26px;background:linear-gradient(90deg,__INK55__ 0,__INK55__ 60%,__INK0__ 100%)}
+.ltr{display:block;width:72px;height:3px;background:__ACCENT__;transform-origin:0 50%;margin-bottom:14px}
 .ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:41px;line-height:1.1;color:__PAPER__;text-shadow:0 2px 14px __INKS__}
 .ltl{font-family:'Inter',sans-serif;font-weight:400;font-size:26px;margin-top:6px;color:__STONE__;text-shadow:0 2px 12px __INKS__}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(20,17,15,0) 0,rgba(20,17,15,0) 59%,__SCR35__ 66%,__SCR__ 72%,__SCR__ 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,__INK0__ 0,__INK0__ 59%,__SCR35__ 66%,__SCR__ 72%,__SCR__ 100%)}
 .cp{position:absolute;left:154px;width:1612px;bottom:173px;text-align:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:54px;line-height:1.2;color:__PAPER__;opacity:0;white-space:nowrap;text-shadow:0 2px 14px __INKS__}
 .cp.up{bottom:240px}
-.cp .kw{color:__BRASS__;font-size:73px;line-height:1;font-weight:600}
-#vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(20,17,15,0) 55%,__VIG__ 100%)}
+.cp .kw{color:__ACCENT__;font-size:73px;line-height:1;font-weight:600}
+#vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,__INK0__ 55%,__VIG__ 100%)}
 #grain{position:absolute;left:0;top:0;width:2400px;height:1400px;background:url('assets/media/grain.png');background-size:256px 256px;opacity:.10;mix-blend-mode:overlay}
 .flash{position:absolute;left:0;top:0;width:1920px;height:1080px;background:__PAPER__;opacity:0}
-.leak{position:absolute;left:-200px;top:0;width:2300px;height:1080px;opacity:0;background:linear-gradient(100deg,rgba(224,177,90,0) 20%,rgba(224,177,90,.55) 45%,rgba(181,83,60,.35) 60%,rgba(181,83,60,0) 80%);mix-blend-mode:screen}
+.leak{position:absolute;left:-200px;top:0;width:2300px;height:1080px;opacity:0;background:linear-gradient(100deg,__ACC0__ 20%,__ACC55__ 45%,__PAP35__ 60%,__PAP0__ 80%);mix-blend-mode:screen}
 """)
-TOKENS = {"__INKS__": rgba(INK, .65), "__INK__": INK, "__PAPER__": PAPER, "__BRASS__": BRASS, "__STONE__": STONE, "__OXIDE__": OXIDE,
-          "__PARCH__": PARCHMENT, "__BRASS45__": rgba(BRASS, .45), "__OXIDE25__": rgba(OXIDE, .28), "__INK55__": rgba(INK, .55),
+TOKENS = {"__INKS__": rgba(INK, .65), "__INK__": INK, "__PAPER__": PAPER, "__ACCENT__": ACCENT, "__STONE__": STONE, "__ALERT__": ALERT,
+          "__PARCH__": PARCHMENT, "__ACCENT45__": rgba(ACCENT, .45), "__ALERT25__": rgba(ALERT, .28), "__INK62__": rgba(INK, .62), "__INK0__": rgba(INK, 0), "__ACC0__": rgba(ACCENT, 0), "__ACC55__": rgba(ACCENT, .55), "__PAP35__": rgba(PAPER, .35), "__PAP0__": rgba(PAPER, 0), "__INK55__": rgba(INK, .55),
           "__SCR35__": rgba(INK, SCRIM_ALPHA * .5), "__SCR__": rgba(INK, SCRIM_ALPHA), "__VIG__": rgba(INK, .5)}
 def _tokens(x):
     for k, v in TOKENS.items():
