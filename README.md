@@ -4,7 +4,7 @@ Fast-cut explainer reel in the style measured from the 11 reference posts (`anal
 
 **Topic assumption (swappable):** Instagram sold to Facebook for about $1 billion with 13 employees (9 April 2012). To change it, replace `script/SCRIPT.md` and `script/FACTS.md`, then rebuild.
 
-**Status:** script, facts, voice, music, sfx, mix, compositions and captions are done; lint, check and the motion metric pass. Video render is the next feature (not run here).
+**Status:** script, facts, voice, music, sfx, mix, compositions and captions are done; lint, check and the motion metric pass. Rendered and verified: `renders/remy-reel.mp4`, 84.9 s, 1920x1080, 30 fps, -14.1 LUFS. See `REVIEW.md`.
 
 ## Files
 - `script/SCRIPT.md` narration with `[S recipe|k:v]` shot markers and `*key words*`; `script/FACTS.md` fact table with sources; `script/CREDITS.md`; `script/STORYBOARD.md`, `script/shots.json`, `script/captions.srt` (generated).
