@@ -9,6 +9,7 @@ assets/audio/vo/words.json and vo_timing.json, so a new voice take retimes every
 Usage: python3 scripts/shots.py            (writes the files, prints a duration report)
 """
 import json
+import random
 import re
 from collections import Counter
 from common import ROOT
@@ -74,28 +75,185 @@ def build():
     return shots, film
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# v4 edit grammar (analysis/STYLE_ANALYSIS_V4.md sections 2 and 8): the markers give the story beats, this pass cuts them
+# to the measured rhythm. Cuts land 1 to 2 frames before a word onset, inside the narration (J/L: the voice runs across
+# the picture change), bursts of 0.33 s carry lists and long holds carry the thesis lines.
+FPS = 30
+TEXT_G = {"stat", "date", "doc", "quote", "split", "swap", "hero"}    # text over a background clip or photo: text overlay, picture cuts underneath
+HOLD = {"dots", "bars", "endplate", "linecard", "typed", "blocks", "typecard"}   # held graphic cards, never split
+RHYTHM = [1.3, 0.8, 1.6, 0.7, 1.1, 0.9, 1.9, 0.6, 1.2, 1.0, 0.8, 1.5]   # target piece lengths in seconds, cycled
+JITTER = [1, 2, 1, 0, 2, 1]     # frames before the word onset
+MIN_PIECE, BURST_LEN = 0.5, 0.33
+LIT = {"P%02d" % i for i in list(range(1, 17)) + [30]} | {"V01", "V02", "V11", "V12", "V08", "V09", "V21"}   # people, the Facebook campus, the apps, money and the city when the line names them: the picture is the thing the words say
+
+
+def fr(t):
+    return round(round(t * FPS) / FPS, 4)
+
+
+def clip_len():
+    m = json.loads((ROOT / "script" / "media_manifest.json").read_text())
+    return {a["id"]: a["proxy"]["duration_s"] for a in m["assets"] if a["id"].startswith("V")}
+
+
+def variant(args, k, mkey, dur, clips):
+    """Arguments for piece k of a shot: a different crop, direction or clip position, so a jump cut shows a new picture."""
+    a = dict(args)
+    mid = a.get(mkey, "")
+    if k == 0 or not mid:
+        return a
+    if mid.startswith("V"):
+        ln = clips.get(mid, 10.0)
+        ss = float(a.get("ss", 0)) + 1.7 * k + 0.9
+        a["ss"] = "%.2f" % (ss % max(ln - dur - 0.3, 0.1))
+        a["zoom"] = "0.12" if k % 2 else "0"
+        a["dir"] = "out" if k % 2 else "in"
+        a["fx"] = str(float(a.get("fx", 50)) + (12 if k % 2 else -8))
+    else:
+        j = k % 4
+        a["zoom"] = ["0", "0.14", "0.04", "0.2"][j]
+        a["dir"] = ["in", "in", "l" if k % 8 < 4 else "r", "out"][j]
+        a["fx"] = str(min(max(float(a.get("fx", 50)) + [0, 0, 14 if k % 8 < 4 else -14, -6][j], 5), 95))
+        a["fy"] = str(float(a.get("fy", 40)) if j in (1, 3) else float(a.get("fy", 50)))
+    return a
+
+
+def pieces(t0, t1, onsets, burst, rhythm_i):
+    """Cut times inside (t0, t1) at word onsets (minus 1 to 2 frames). Returns (cuts, next rhythm index)."""
+    cuts, cur, i = [], t0, rhythm_i
+    while True:
+        tgt = BURST_LEN if burst else RHYTHM[i % len(RHYTHM)]
+        lo = cur + (0.22 if burst else MIN_PIECE)
+        cand = [o for o in onsets if lo <= o - 0.06 and o <= t1 - (0.22 if burst else MIN_PIECE)]
+        if not cand:
+            break
+        o = min(cand, key=lambda x: abs(x - (cur + tgt)))
+        c = fr(o - JITTER[(len(cuts) + i) % len(JITTER)] / FPS)
+        cuts.append(c)
+        cur = c
+        i += 1
+    return cuts, i
+
+
+def refine(base, words, clips):
+    onsets = [w["start"] for w in words]
+    out, ri = [], 0
+    for s in base:
+        r, a = s["recipe"], s["args"]
+        t0, t1 = fr(s["t0"]), fr(s["t1"])
+        mkey = "clip" if r == "footage" else ("img" if r == "photo" else ("bg" if r in TEXT_G else None))
+        burst = bool(a.get("imgs")) and r == "photo"
+        if r in HOLD or a.get("hold") or a.get("name") or mkey is None:
+            cuts = []
+        else:
+            cuts, ri = pieces(t0, t1, [o for o in onsets if t0 < o < t1], burst, ri)
+        bounds = [t0] + cuts + [t1]
+        for k in range(len(bounds) - 1):
+            a0, b0 = bounds[k], bounds[k + 1]
+            d = dict(beat=s["beat"], t0=a0, t1=b0, dur=round(b0 - a0, 3), word=s["word"], parent=s["id"], burst=burst)
+            if k == 0:
+                d.update(recipe=r, args=dict(a))
+                if burst:
+                    d["args"]["img"] = a["imgs"].split(",")[0]
+                if r in TEXT_G and len(bounds) > 2:
+                    d["span_t1"] = t1
+            else:
+                aa = variant(a, k, mkey, b0 - a0, clips)
+                if burst:
+                    aa["img"] = a["imgs"].split(",")[k % len(a["imgs"].split(","))]
+                if r in TEXT_G:   # text stays on screen (lead shot overlay), the picture underneath changes
+                    d.update(recipe="cut", args=dict(bg=aa.get("bg"), ss=aa.get("ss", "0"), dir=aa.get("dir", "in"), fx=aa.get("fx", "50"), fy=aa.get("fy", "50"),
+                                                     zoom=aa.get("zoom", "0"), dim=str(DIMS.get(r, 0.5)), lead=s["id"]))
+                else:
+                    d.update(recipe=r, args=aa)
+            out.append(d)
+    for i, s in enumerate(out):
+        s["id"] = "S%03d" % (i + 1)
+    lead_of = {}
+    for s in out:
+        if s["recipe"] != "cut":
+            lead_of[s["parent"]] = s["id"]
+    for s in out:
+        if s["recipe"] == "cut":
+            s["args"]["lead"] = lead_of[s["parent"]]
+    return out
+
+
+DIMS = {"stat": .5, "date": .55, "doc": .66, "quote": .55, "split": .6, "swap": .6, "hero": .45}
+
+
+def classify(s):
+    r, a = s["recipe"], s["args"]
+    if r in TEXT_G or r in HOLD:
+        return "G"
+    mid = a.get("clip") or a.get("img") or a.get("bg") or ""   # a cut piece under a persisting text card counts by its picture
+    return "L" if mid in LIT else "M"
+
+
+def plan_transitions(shots):
+    """Transition INTO each shot, target mix over the film: hard 50, dissolve 20, whip/zoom 15, flash/dip 10, glitch 5."""
+    rng = random.Random(2012)
+    n = len(shots) - 1
+    want = {"dissolve": .20, "whip": .09, "zoom": .06, "flash": .06, "dip": .04, "glitch": .05}
+    quota = {k: round(v * n) for k, v in want.items()}
+    forced = {}
+    for i, s in enumerate(shots):
+        if i == 0:
+            forced[i] = "open"
+        elif s["recipe"] == "endplate":
+            forced[i] = "dip"
+        elif s["burst"] and shots[i - 1]["parent"] == s["parent"]:
+            forced[i] = "hard"
+        elif s["burst"]:
+            forced[i] = "whip"
+        elif s["beat"] != shots[i - 1]["beat"] and s["beat"] in (3, 6, 7):
+            forced[i] = "flash"
+        elif s["recipe"] in ("linecard", "typecard", "typed", "dots", "bars"):
+            forced[i] = "hard"
+    for i, k in forced.items():
+        shots[i]["tr"] = k
+    for k in forced.values():
+        if k in quota:
+            quota[k] = max(quota[k] - 1, 0)
+    pool = [k for k, q in quota.items() for _ in range(q)]
+    free = [i for i in range(1, len(shots)) if i not in forced]
+    pool += ["hard"] * max(len(free) - len(pool), 0)
+    rng.shuffle(pool)
+    for i in free:
+        k = pool.pop() if pool else "hard"
+        # never two dissolves or three non-hard cuts in a row
+        prev = [shots[j].get("tr") for j in (i - 1, i - 2) if j >= 0]
+        if (k == "dissolve" and prev[:1] == ["dissolve"]) or (k != "hard" and all(p not in (None, "hard") for p in prev) and len(prev) == 2):
+            k = "hard"
+        # a glitch belongs on a phone or screen clip, a dissolve never lands on a burst piece
+        forced[i] = k
+        shots[i]["tr"] = k
+    for i, k in forced.items():
+        shots[i]["tr"] = k
+    return shots
+
+
 def main():
-    shots, film = build()
+    base, film = build()
+    words, _ = load()
+    shots = refine(base, words, clip_len())
+    shots = plan_transitions(shots)
+    for s in shots:
+        s["cls"] = classify(s)
     (ROOT / "script" / "shots.json").write_text(json.dumps(dict(film=film, shots=shots), indent=1))
     d = [s["dur"] for s in shots]
-    print(f"{len(shots)} shots, film {film}s, mean {sum(d)/len(d):.2f}s, min {min(d)}, max {max(d)}")
-    for s in shots:
-        flag = "SHORT" if s["dur"] < MIN_S else ("LONG" if s["dur"] > MAX_S and s["recipe"] != "endplate" else "")
-        if flag:
-            print(f"  {flag} {s['id']} beat {s['beat']} {s['t0']}-{s['t1']} ({s['dur']}s) {s['recipe']} {s['args'].get('text', '')[:40]}")
+    print(f"{len(shots)} shots, film {film}s, mean {sum(d)/len(d):.2f}s, min {min(d)}, max {max(d)}, cuts/min {(len(shots) - 1) / film * 60:.1f}")
     print("recipes:", dict(Counter(s["recipe"] for s in shots)))
-    real = sum(1 for s in shots if any(k in s["args"] for k in ("clip", "img", "bg")))
-    print(f"real footage/photo shots: {real}/{len(shots)} = {100 * real // len(shots)}%")
-    imgs = Counter(i for s in shots for i in s["args"].get("img", "").split(",") if i)
-    print(f"{len(imgs)} distinct photos used; most repeated:", imgs.most_common(5))
-    # STORYBOARD.md
+    print("transitions:", dict(Counter(s["tr"] for s in shots)))
+    print("classes:", dict(Counter(s["cls"] for s in shots)))
     lines = ["# STORYBOARD", "", f"Generated by `scripts/shots.py` from the markers in `SCRIPT.md` ({len(shots)} shots, {film:.1f} s). Times are film seconds from the real word timestamps.",
-             "Every shot is a named recipe (see `STYLE.md`). No shot is a held still: each carries one slow continuous camera or layer move. Sound design is sparse and deliberate (`scripts/make_sfx.py`).", "",
-             "| # | Time | Dur | Beat | Recipe | On screen | Photo(s) | At word |", "|---|---|---|---|---|---|---|---|"]
+             "Cuts sit 0 to 2 frames before a word onset. `Tr` is the transition into the shot, `Cls` is L (literal), M (metaphor or associative) or G (graphic or text card).", "",
+             "| # | Time | Dur | Beat | Recipe | Tr | Cls | On screen | Media | At word |", "|---|---|---|---|---|---|---|---|---|---|"]
     for s in shots:
         a = s["args"]
-        txt = " / ".join(x for x in [a.get("kicker"), a.get("num") and (a["num"] + " " + a.get("unit", "")), a.get("text"), a.get("title"), a.get("label")] if x)
-        lines.append(f"| {s['id']} | {s['t0']:.2f} to {s['t1']:.2f} | {s['dur']:.1f} | {s['beat']} | {s['recipe']} | {txt} | {a.get('img', '')} | {s['word']} |")
+        txt = " / ".join(x for x in [a.get("kicker"), a.get("lead"), a.get("key"), a.get("num") and (a["num"] + " " + a.get("unit", "")), a.get("text"), a.get("title"), a.get("label")] if x and not str(x).startswith("S0"))
+        lines.append(f"| {s['id']} | {s['t0']:.2f} to {s['t1']:.2f} | {s['dur']:.2f} | {s['beat']} | {s['recipe']} | {s['tr']} | {s['cls']} | {txt} | {a.get('img') or a.get('clip') or a.get('bg') or ''} | {s['word']} |")
     (ROOT / "script" / "STORYBOARD.md").write_text("\n".join(lines) + "\n")
 
 

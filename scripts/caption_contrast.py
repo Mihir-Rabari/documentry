@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Per-shot caption contrast. For every shot, sample the graded source frame (clip at its trim point or photo, with the
-shot's own dim overlay, Ken Burns ignored) under the caption band (y 800..960), take the 98th-percentile luminance as the
+shot's own dim overlay, Ken Burns ignored) under the caption band (y 940..1020), take the 98th-percentile luminance as the
 worst case, put the 80% ink scrim over it and compute WCAG contrast of caption paper and accent keyword against it.
 Also tests mid-frame graphic text (y 280..640, large text, 3:1) over the dimmed media for shots with a dim overlay.
 Writes analysis/caption_contrast_shots.txt; exit 1 if any sample is below 4.5:1.
@@ -12,7 +12,8 @@ import numpy as np
 from io import BytesIO
 from PIL import Image
 from common import ROOT
-from palette import INK, PAPER, ACCENT, SCRIM_ALPHA, rgb
+from palette import INK, CAPTION as PAPER, ACCENT, SCRIM_ALPHA, rgb
+CAP_ALPHA = SCRIM_ALPHA * 0.92   # the bottom gradient is at about 92% of its peak at the top edge of the caption (y 956)
 
 M = ROOT / "assets/media"
 DIM = {"stat": .55, "date": .58, "doc": .66, "quote": .62, "split": .62, "swap": .62, "endplate": .8}
@@ -51,13 +52,15 @@ rows, fail, worst, worst_mid = [], 0, 99, 99
 for s in json.loads((ROOT / "script/shots.json").read_text())["shots"]:
     f = frame(s)
     d = DIM.get(s["recipe"], 0)
+    if s["recipe"] == "linecard":
+        rows.append("%s linecard (flat card, no scrim needed)" % s["id"]); continue
     f = f * (1 - d) + np.array(rgb(INK)) * d
-    band = lum(f[800:960])
+    band = lum(f[940:1020])
     p = np.percentile(band, 98)
     # luminance of the composited pixel: scrim over the sampled pixel, in linear light
     scr = np.array(rgb(INK), float)
-    px = np.percentile(f[800:960].reshape(-1, 3), 98, axis=0)
-    comp = px * (1 - SCRIM_ALPHA) + scr * SCRIM_ALPHA
+    px = np.percentile(f[940:1020].reshape(-1, 3), 98, axis=0)
+    comp = px * (1 - CAP_ALPHA) + scr * CAP_ALPHA
     bl = lum(comp)
     rp, rb = ratio(rgb(PAPER), bl), ratio(rgb(ACCENT), bl)
     ok = min(rp, rb) >= 4.5

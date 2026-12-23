@@ -3,11 +3,14 @@
 @font-face{font-family:'Poppins';font-weight:500;src:url('assets/fonts/Poppins-Medium.ttf')}
 @font-face{font-family:'Inter';font-weight:100 900;src:url('assets/fonts/Inter-Variable.ttf')}
 @font-face{font-family:'Playfair Display';font-weight:400 900;src:url('assets/fonts/PlayfairDisplay-Variable.ttf')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400 900;src:url('assets/fonts/PlayfairDisplay-Variable.ttf')}
+@font-face{font-family:'Oswald';font-weight:200 700;src:url('assets/fonts/Oswald-Variable.ttf')}
+@font-face{font-family:'JetBrains Mono';font-weight:100 800;src:url('assets/fonts/JetBrainsMono-Variable.ttf')}
 #root{position:absolute;inset:0;background:#0C1016;overflow:hidden;font-family:'Inter',sans-serif;color:#F4F6F8}
 #root *{box-sizing:border-box}
 .shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#0C1016}
 .shot.tr{background:transparent}
-.mw{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.mw,.mx{position:absolute;left:0;top:0;width:1920px;height:1080px}
 .mv,.mc{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
 .mc{object-fit:contain}
 .dim{position:absolute;left:0;top:0;width:1920px;height:1080px}
@@ -16,33 +19,45 @@
 .kick{font-family:'Poppins',sans-serif;font-weight:500;font-size:35px;letter-spacing:.16em;text-transform:uppercase;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .num{font-family:'Poppins',sans-serif;font-weight:600;color:#F4F6F8;line-height:1;text-shadow:0 4px 30px rgba(12,16,22,0.65);white-space:nowrap}
 .rule{position:absolute;height:3px;background:#5CB6FF;transform-origin:0 50%}
-.src{position:absolute;left:154px;top:1004px;font-family:'Inter',sans-serif;font-weight:400;font-size:24px;letter-spacing:.02em;color:#A9B3BF}
-.lt{position:absolute;left:128px;top:586px;padding:20px 120px 18px 26px;background:linear-gradient(90deg,rgba(12,16,22,0.55) 0,rgba(12,16,22,0.55) 60%,rgba(12,16,22,0) 100%)}
-.ltr{display:block;width:72px;height:3px;background:#5CB6FF;transform-origin:0 50%;margin-bottom:14px}
-.ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:41px;line-height:1.1;color:#F4F6F8;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
-.ltl{font-family:'Inter',sans-serif;font-weight:400;font-size:26px;margin-top:6px;color:#A9B3BF;text-shadow:0 2px 12px rgba(12,16,22,0.65)}
+.src{position:absolute;left:104px;top:896px;opacity:0;font-family:'Inter',sans-serif;font-weight:400;font-size:28px;letter-spacing:.02em;color:#A9B3BF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
+.lt{position:absolute;left:0;top:796px;opacity:0;padding:14px 220px 14px 104px;background:linear-gradient(90deg,rgba(12,16,22,0.62) 0,rgba(12,16,22,0.62) 65%,rgba(12,16,22,0) 100%)}
+.ltn{font-family:'Poppins',sans-serif;font-weight:600;font-size:60px;line-height:1.1;color:#FFFFFF;text-shadow:0 0 18px rgba(255,255,255,.28),0 2px 14px rgba(12,16,22,0.65)}
+.ltl{font-family:'Poppins',sans-serif;font-weight:500;font-size:40px;line-height:1.2;margin-top:2px;color:#5CB6FF;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
 .serif{font-family:'Playfair Display',serif}
-#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 59%,rgba(12,16,22,0.4) 66%,rgba(12,16,22,0.8) 72%,rgba(12,16,22,0.8) 100%)}
-.cp{position:absolute;left:154px;width:1612px;bottom:173px;text-align:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:54px;line-height:1.2;color:#F4F6F8;opacity:0;white-space:nowrap;text-shadow:0 2px 14px rgba(12,16,22,0.65)}
-.cp.up{bottom:240px}
-.cp .kw{color:#5CB6FF;font-size:73px;line-height:1;font-weight:600}
-#vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.5) 100%)}
+#scrim{position:absolute;left:0;top:0;width:1920px;height:1080px;background:linear-gradient(to bottom,rgba(12,16,22,0) 0,rgba(12,16,22,0) 70%,rgba(12,16,22,0.86) 90%,rgba(12,16,22,0.86) 100%)}
+.cp{position:absolute;left:0;top:956px;width:1920px;text-align:center;font-family:'Poppins',sans-serif;font-weight:500;font-size:46px;line-height:1.1;letter-spacing:-.01em;text-transform:lowercase;color:#FFFFFF;opacity:0;white-space:nowrap;text-shadow:0 2px 24px rgba(12,16,22,.35)}
+.cp .kw{color:#5CB6FF;font-weight:500}
+#vig{position:absolute;left:0;top:0;width:1920px;height:1080px;background:radial-gradient(ellipse at 50% 45%,rgba(12,16,22,0) 55%,rgba(12,16,22,0.45) 100%)}
 #grain{position:absolute;left:0;top:0;width:2400px;height:1400px;background:url('assets/media/grain.png');background-size:256px 256px;opacity:.10;mix-blend-mode:overlay}
-.flash{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#F4F6F8;opacity:0}
-.leak{position:absolute;left:-200px;top:0;width:2300px;height:1080px;opacity:0;background:linear-gradient(100deg,rgba(92,182,255,0) 20%,rgba(92,182,255,0.55) 45%,rgba(244,246,248,0.35) 60%,rgba(244,246,248,0) 80%);mix-blend-mode:screen}
+#flash,#dip{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0}
+#flash{background:#F4F6F8}
+#dip{background:#0C1016}
+.gl{position:absolute;left:0;top:0;width:1920px;height:40px;opacity:0;background:rgba(92,182,255,0.8);mix-blend-mode:screen}
+#gl1{background:rgba(244,246,248,0.5)}#gl2{background:rgba(140,134,255,0.7)}
 
 .hl{position:relative;display:inline-block}.hl>b{position:relative;font-weight:inherit}
 .hl>i{position:absolute;left:-8px;right:-8px;top:52%;bottom:4%;background:#5CB6FF;opacity:.45;mix-blend-mode:multiply;transform-origin:0 50%}
+.hl>svg{position:absolute;left:-26px;top:-20px;width:calc(100% + 52px);height:calc(100% + 40px);overflow:visible}
 .card{position:absolute;background:#E3E8EE;color:#0C1016;border-radius:10px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .card .tg{font-family:'Poppins',sans-serif;font-weight:500;font-size:22px;letter-spacing:.16em;color:#4A43C8;text-transform:uppercase}
 .card .sr{font-family:'Inter',sans-serif;font-size:20px;color:rgba(12,16,22,0.62)}
-.qw{display:inline-block;opacity:0}
+.hd{position:absolute;width:12px;height:12px;background:#5CB6FF;opacity:0}
 .dot{position:absolute;border-radius:50%;background:#F4F6F8}
 .col{position:absolute;transform-origin:50% 100%}
+.o0{opacity:0}
+.lead{font-family:'Inter',sans-serif;font-weight:400;font-size:62px;line-height:1.1;letter-spacing:-.02em;color:#FFFFFF;text-shadow:0 2px 24px rgba(12,16,22,0.65)}
+.key{font-family:'Inter',sans-serif;font-weight:500;font-size:165px;line-height:.85;letter-spacing:-.045em;color:#FFFFFF;white-space:pre;text-shadow:0 2px 30px rgba(12,16,22,0.65)}
+.glow{font-family:'Poppins',sans-serif;font-weight:500;font-size:128px;line-height:1;color:#FFFFFF;white-space:pre;text-shadow:0 0 18px rgba(255,255,255,.55),0 0 4px #fff}
+.obq{font-family:'Inter',sans-serif;font-weight:800;font-style:oblique 10deg;line-height:.8;letter-spacing:-.04em;color:#FFFFFF;white-space:pre;transform-origin:0 60%}
+.hw{font-family:'Oswald',sans-serif;font-weight:700;font-size:160px;line-height:1;letter-spacing:-.01em;color:#FFFFFF;text-transform:uppercase;white-space:nowrap;text-shadow:0 2px 30px rgba(12,16,22,0.65)}
+.aside{font-family:'Playfair Display',serif;font-weight:400;font-size:45px;line-height:1;color:#FFFFFF;text-transform:lowercase;white-space:nowrap}
+.ln{font-family:'Inter',sans-serif;font-weight:600;font-size:90px;line-height:1.12;letter-spacing:-.04em}
+.mono{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:38px;line-height:1.5;color:#1B2A55}
+.mono .ch{position:relative;opacity:0}.mono .cr{position:absolute;right:-4px;top:4px;width:3px;height:38px;background:#1B2A55;opacity:0}
 #root{background:transparent}</style>
 <div id="root" data-composition-id="caps06" data-width="1920" data-height="1080" data-start="0" data-duration="20.39">
 <div id="scrim" class="clip" data-start="0" data-duration="20.39" data-track-index="0" data-layout-allow-occlusion></div>
-<div id="caps" class="clip" data-start="0" data-duration="20.39" data-track-index="1"><div class="cp" id="cp0"><b class="kw">But</b> the price</div><div class="cp" id="cp1">moved</div><div class="cp" id="cp2">Part of the</div><div class="cp" id="cp3">billion was Facebook</div><div class="cp" id="cp4">stock</div><div class="cp" id="cp5">so its value</div><div class="cp" id="cp6">floated</div><div class="cp" id="cp7">When the deal</div><div class="cp" id="cp8">closed</div><div class="cp" id="cp9">Facebook's annual</div><div class="cp" id="cp10">report counted five</div><div class="cp" id="cp11">hundred twenty-one</div><div class="cp" id="cp12">million dollars</div><div class="cp" id="cp13">Separately</div><div class="cp" id="cp14">one hundred</div><div class="cp" id="cp15">ninety-four million in</div><div class="cp" id="cp16">unvested shares for</div><div class="cp" id="cp17">Instagram's staff</div><div class="cp" id="cp18">counted as pay</div><div class="cp" id="cp19">The stock part</div><div class="cp" id="cp20">was valued on</div><div class="cp" id="cp21">closing day</div></div>
+<div id="caps" class="clip" data-start="0" data-duration="20.39" data-track-index="1"><div class="cp" id="cp0"><b class="kw">But</b> the</div><div class="cp" id="cp1">price moved</div><div class="cp" id="cp2">Part of</div><div class="cp" id="cp3">the billion</div><div class="cp" id="cp4">was Facebook stock</div><div class="cp" id="cp5">so its</div><div class="cp" id="cp6">value floated</div><div class="cp" id="cp7">When the</div><div class="cp" id="cp8">deal closed</div><div class="cp" id="cp9">Facebook's annual report</div><div class="cp" id="cp10">counted five hundred</div><div class="cp" id="cp11">twenty-one million dollars</div><div class="cp" id="cp12">Separately</div><div class="cp" id="cp13">one hundred</div><div class="cp" id="cp14">ninety-four million in</div><div class="cp" id="cp15">unvested shares for</div><div class="cp" id="cp16">Instagram's staff</div><div class="cp" id="cp17">counted as pay</div><div class="cp" id="cp18">The stock</div><div class="cp" id="cp19">part was valued</div><div class="cp" id="cp20">on closing day</div></div>
 </div>
 <script>
 
@@ -53,54 +68,32 @@ const T=sel=>typeof sel==='string'?gsap.utils.toArray(sel):sel;
 function ft(sel,t,d,a,b,ease,ex){const f=P(a),o=P(b),e=P(ex);const els=T(sel);els.forEach(el=>{let m=seen.get(el);if(!m){m=new Set();seen.set(el,m);}const nf={};Object.keys(f).forEach(k=>{if(!m.has(k)){m.add(k);nf[k]=f[k];}});if(Object.keys(nf).length)tl.set(el,nf,0);});
   return tl.fromTo(els,f,Object.assign({duration:d,ease:ease||'power3.out',immediateRender:false},o,e),t);}
 const fm={i:v=>String(Math.round(v)),c:v=>Math.round(v).toLocaleString('en-US')};
+function st(sel,t,p){tl.set(T(sel),P(p),t);}
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* captions */
-ft('#cp0',0,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp0',0.57,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp1',0.69,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp1',1.11,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp2',1.23,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp2',1.77,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp3',1.89,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp3',2.86,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp4',3.01,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp4',3.34,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp5',3.46,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp5',4.04,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp6',4.16,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp6',4.74,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp7',4.86,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp7',5.51,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp8',5.63,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp8',6.07,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp9',6.19,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp9',7.19,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp10',7.31,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp10',8.507,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp11',8.627,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp11',9.26,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp12',9.38,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp12',10.43,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp13',10.55,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp13',11.31,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp14',11.43,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp14',11.758,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp15',11.878,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp15',13.1,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp16',13.22,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp16',14.86,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp17',15.17,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp17',16.49,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp18',16.61,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp18',17.59,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp19',17.73,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp19',18.36,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp20',18.48,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp20',19.2,.12,'opacity:1','opacity:0','power1.in');
-ft('#cp21',19.32,.18,'opacity:0;y:14','opacity:1;y:0','power3.out');
-ft('#cp21',20.47,.12,'opacity:1','opacity:0','power1.in');
+st('#cp0',0,'opacity:1');st('#cp0',0.37,'opacity:0');
+st('#cp1',0.37,'opacity:1');st('#cp1',1.237,'opacity:0');
+st('#cp2',1.237,'opacity:1');st('#cp2',1.637,'opacity:0');
+st('#cp3',1.637,'opacity:1');st('#cp3',2.203,'opacity:0');
+st('#cp4',2.203,'opacity:1');st('#cp4',3.47,'opacity:0');
+st('#cp5',3.47,'opacity:1');st('#cp5',3.803,'opacity:0');
+st('#cp6',3.803,'opacity:1');st('#cp6',4.87,'opacity:0');
+st('#cp7',4.87,'opacity:1');st('#cp7',5.37,'opacity:0');
+st('#cp8',5.37,'opacity:1');st('#cp8',6.203,'opacity:0');
+st('#cp9',6.203,'opacity:1');st('#cp9',7.97,'opacity:0');
+st('#cp10',7.97,'opacity:1');st('#cp10',8.937,'opacity:0');
+st('#cp11',8.937,'opacity:1');st('#cp11',10.57,'opacity:0');
+st('#cp12',10.57,'opacity:1');st('#cp12',11.437,'opacity:0');
+st('#cp13',11.437,'opacity:1');st('#cp13',11.87,'opacity:0');
+st('#cp14',11.87,'opacity:1');st('#cp14',13.237,'opacity:0');
+st('#cp15',13.237,'opacity:1');st('#cp15',15.17,'opacity:0');
+st('#cp16',15.17,'opacity:1');st('#cp16',16.603,'opacity:0');
+st('#cp17',16.603,'opacity:1');st('#cp17',17.737,'opacity:0');
+st('#cp18',17.737,'opacity:1');st('#cp18',18.203,'opacity:0');
+st('#cp19',18.203,'opacity:1');st('#cp19',19.203,'opacity:0');
+st('#cp20',19.203,'opacity:1');st('#cp20',20.703,'opacity:0');
 window.__timelines["caps06"]=tl;
 </script>
 </template>

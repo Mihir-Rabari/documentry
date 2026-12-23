@@ -126,41 +126,55 @@ def main():
         put(buf, x, t, g, pan)
         ev.append(dict(t=round(t, 3), kind=kind))
 
-    prev_beat = None
+    # v4: sound follows the visible device. Whip and zoom get an air whoosh, flash a bright hit, dip a low thud, glitch a digital
+    # burst, dissolve a soft swell, hard cuts a very quiet tick (every second cut only). Typing and counters keep their clicks.
     for k, s in enumerate(shots):
-        a, r, t0, d = s["args"], s["recipe"], s["t0"], s["dur"]
+        a, r, t0, d, tr = s["args"], s["recipe"], s["t0"], s["dur"], s.get("tr", "hard")
         pan = (-0.25, 0.0, 0.25)[k % 3]
-        # documentary mix: quiet air whoosh on cuts (none into a dissolving photo or the end plate), thuds only at chapter starts
-        if r not in ("endplate",) and not (r == "photo" and k and shots[k - 1]["recipe"] == "photo" and shots[k - 1]["beat"] == s["beat"]):
-            add("whoosh", t0 - 0.03, whoosh(0.22 if d > 0.8 else 0.16, 300 + 40 * (k % 5), 3200 + 200 * (k % 4), k % 2 == 0), 0.2, pan)
-        if s["beat"] != prev_beat and s["beat"] in (3, 6, 7):
-            add("thud", t0 + 0.02, impact(42), 0.45)
-        prev_beat = s["beat"]
-        if r == "typecard":
-            add("thud", t0 + 0.05, impact(38), 0.55)
+        if tr == "whip":
+            add("whoosh", t0 - 0.12, whoosh(0.26, 300 + 40 * (k % 5), 3600, k % 2 == 0), 0.28, pan)
+        elif tr == "zoom":
+            add("whoosh", t0 - 0.13, whoosh(0.3, 200, 2600, True), 0.26)
+        elif tr == "flash":
+            add("hit", t0 - 0.03, impact(60), 0.4)
+            add("whoosh", t0 - 0.1, whoosh(0.16, 2000, 7000, True), 0.16)
+        elif tr == "dip" and r != "endplate":
+            add("thud", t0 - 0.05, impact(40), 0.42)
+        elif tr == "glitch":
+            for j in range(5):
+                add("glitch", t0 + j * 0.033, tick(900 + 700 * ((j * 3) % 5)), 0.3, -0.3 + 0.15 * j)
+        elif tr == "dissolve":
+            add("swell", t0, paper(0.3), 0.2, pan)
+        elif tr == "hard" and k % 2 == 0:
+            add("tick", t0, tick(1200 + 60 * (k % 4)), 0.1, pan)
+        if r == "linecard":
+            add("thud", t0 + 0.02, impact(38), 0.4)
         if r == "stat":
-            ct = min(0.9, max(0.4, d * 0.55))
-            nt = int(ct / 0.06)
-            for j in range(nt):
-                add("tick", t0 + 0.05 + j * ct / nt * (0.6 + 0.4 * j / nt), tick(1500 + 40 * j), 0.14)
+            sty = a.get("sty")
+            n = 8 if sty == "glow" else 4
+            for j in range(n):
+                add("tick", t0 + 0.06 + j * (10 / 30 if sty == "glow" else 0.06), tick(1500 + 40 * j), 0.14)
             if a.get("num") == "1" and a.get("prefix") == "$":
-                add("bell", t0 + 0.05 + ct, bell(), 0.3)
+                add("bell", t0 + 0.8, bell(), 0.3)
+        if r == "typed":
+            for j in range(43):
+                add("key", t0 + 0.2 + j / 28, tick(600 + 90 * (j % 4)), 0.12, -0.2)
         if r == "dots":
             n = int(a.get("n", 13))
             step = min(0.07, d * 0.6 / n)
             for j in range(n):
                 add("pop", t0 + 0.06 + j * step, pop(420 + 30 * j), 0.3, -0.4 + 0.8 * j / n)
         if r in ("date", "doc"):
-            add("paper", t0 + 0.02, paper(), 0.45)
-        if r == "quote":
-            add("paper", t0 + 0.02, paper(), 0.3)
+            add("paper", t0 + 0.02, paper(), 0.4)
+        if r == "blocks":
+            add("thud", t0 + 0.9, impact(46), 0.4)
         if r == "bars":
             for j in range(3):
                 add("sweep", t0 + 0.1 + j * d * 0.25, sweep(0.45, 250 * (1 + j * 0.4), 1400 * (1 + j * 0.5)), 0.28)
         if r == "swap":
             add("click", t0 + 0.2, tick(300), 0.4)
         if r == "split":
-            add("thud", t0 + 0.55, impact(46), 0.4)
+            add("thud", t0 + 1.6, impact(46), 0.4)
         if r == "endplate":
             add("chime", t0 + 0.3, chime(), 0.5)
     sfx = buf[: int(total * SR)]

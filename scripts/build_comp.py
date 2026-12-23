@@ -21,32 +21,45 @@ beats = {}
 for s in SHOTS:
     beats.setdefault(s["beat"], []).append(s)
 keys = sorted(beats)
-MAXN = 3  # shots per composition: keeps heavy-overlay elements per file low (hyperframes lint)
+MAXN = 3  # shots per composition (a text card with its cut pieces is never split, a dissolve never crosses a composition)
+
+# Scenes: groups of consecutive shots. A text card and the picture pieces under it stay together; the boundary between two
+# scenes is never a dissolve (the outgoing shot has to stay under the incoming one inside one composition).
+units, i = [], 0
+while i < len(SHOTS):
+    j = i + 1
+    while j < len(SHOTS) and SHOTS[j]["recipe"] == "cut":
+        j += 1
+    units.append(SHOTS[i:j])
+    i = j
+groups, cur = [], []
+for u in units:
+    if cur and len(cur) + len(u) > MAXN and u[0].get("tr") != "dissolve":
+        groups.append(cur)
+        cur = []
+    cur += u
+groups.append(cur)
 scenes, caps = [], []
+for n, grp in enumerate(groups):
+    t0 = grp[0]["t0"]
+    t1 = groups[n + 1][0]["t0"] if n + 1 < len(groups) else FILM
+    S = Scene("s%02d" % (n + 1), t0, t1)
+    for k, spec in enumerate(grp):
+        nxt = grp[k + 1] if k + 1 < len(grp) else (groups[n + 1][0] if n + 1 < len(groups) else None)
+        nxt_t0 = nxt["t0"] if nxt else t1
+        gi = SHOTS.index(spec)
+        prev = SHOTS[gi - 1] if gi > 0 else None
+        sh = S.shot(spec, nxt_t0, prev, grp[k + 1] if k + 1 < len(grp) else None)
+        RECIPES[spec["recipe"]](sh)
+        S.seal(sh)
+    scenes.append(S)
 for n, b in enumerate(keys):
-    bt0 = beats[b][0]["t0"]
-    bt1 = beats[keys[n + 1]][0]["t0"] if n + 1 < len(keys) else FILM
-    shots = beats[b]
-    nchunk = -(-len(shots) // MAXN)
-    per = -(-len(shots) // nchunk)
-    for c in range(nchunk):
-        grp = shots[c * per:(c + 1) * per]
-        t0 = grp[0]["t0"]
-        t1 = shots[(c + 1) * per]["t0"] if (c + 1) * per < len(shots) else bt1
-        S = Scene("b%02d%s" % (b, "abcdefgh"[c]), t0, t1)
-        for k, spec in enumerate(grp):
-            nxt = grp[k + 1]["t0"] if k + 1 < len(grp) else t1
-            prev = SHOTS[SHOTS.index(spec) - 1] if SHOTS.index(spec) > 0 else None
-            sh = S.shot(spec, nxt, prev)
-            RECIPES[spec["recipe"]](sh)
-            S.seal(sh)
-        scenes.append(S)
     C = Scene("caps%02d" % b, cap_edge(b), cap_edge(keys[n + 1]) if n + 1 < len(keys) else FILM)
     C.captions()
     caps.append(C)
 
 FX = Scene("fx", 0, FILM)
-FX.overlays([beats[b][0]["t0"] for b in keys if b in CHAPTER_STARTS])
+FX.overlays(SHOTS)
 (ROOT / "compositions").mkdir(exist_ok=True)
 for old in (ROOT / "compositions").glob("*.html"):
     old.unlink()

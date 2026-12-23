@@ -3,7 +3,7 @@
 Backgrounds are composited under the caption scrim (rgba ink) as in the design spec."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from palette import PAPER, INK, ACCENT, STONE as MUTED, SCRIM_ALPHA, ALERT_INK, PARCHMENT  # scrim: INK at SCRIM_ALPHA at the gradient peak
+from palette import CAPTION as PAPER, INK, ACCENT, STONE as MUTED, SCRIM_ALPHA, ALERT_INK, PARCHMENT  # scrim: INK at SCRIM_ALPHA at the gradient peak
 
 def rgb(h): h = h.lstrip("#"); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
 def lin(c): c /= 255; return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
