@@ -34,7 +34,7 @@ Rendered with `scripts/render_segments.sh 0 3`, joined with `ffmpeg -f concat -c
 | `git ls-files` | no mp4, wav or media tracked |
 
 ## Comparison results
-Full table in `analysis/V4_MEASURE_COMPARE.md`. Summary: caption 46 px Poppins 500, centre y 91.1%, bottom margin 71 px, 0 frames entry and exit, 2.07 words per card, offset +3 ms to word onset; cuts 64.1 per minute, ASL 0.93 s, median shot 0.70 s, 95% of cuts within 3 frames of a word onset.
+Full table in `analysis/V4_MEASURE_COMPARE.md`. Summary: caption 46 px Poppins 500, centre y 91.1%, bottom margin 71 px, 0 frames entry and exit, 2.07 words per card, offset +3 ms to word onset; cuts 64.1 per minute, ASL 0.93 s, median shot 0.70 s. The onset figures (95% of cuts within 3 frames, +3 ms caption offset) check the implementation against `words.json`, which the cuts and captions were built from; they are not a reference match, and 95% is above every reference (38 to 85%).
 
 Differences found by comparing and fixed: duplicate caption under composed cards, bottom gradient that greyed the lower third and paper cards (max luma 185, now 255), same-clip cuts invisible to the detector (73 detected of 99 designed, now 95 of 99), words per card 2.27 (now 2.07), median shot 0.83 s (now 0.70 s), weak whip blur.
 
@@ -42,11 +42,14 @@ Differences found by comparing and fixed: duplicate caption under composed cards
 Kept ink `#0C1016`, paper `#F4F6F8`, azure `#5CB6FF`. The 11 references share no hue (monochrome, white and blue, amber, teal-orange), so nothing in the data pulls the film away from the cool neutral direction. What they share: white text (measured `#FCFCFC` to `#FFFFFF`), near-black text backgrounds and one accent on one word or object. Captions are therefore `#FFFFFF`, azure is the single accent. Details in `analysis/STYLE_ANALYSIS_V4.md` section 7.
 
 ## Known gaps
+- Cut shape: interval CV 0.72 against 0.86 to 2.37 in the references, 11% of shots <= 0.4 s against 33 to 83%, no run of 5 short cuts. Median and ASL match only in aggregate. Not fixed (needs re-timing, sfx and re-render, depends on open question 4); distribution in `analysis/V4_MEASURE_COMPARE.md`.
+- Cuts are tighter to word onsets than any reference; not loosened for the same reason.
+- Device verdicts in the compare table are self-assessed by eye and rated "close", not "match".
 - Holds: two shots of 3 s or more (split card, end plate) against the 3 to 8 s target on thesis lines; other thesis lines are only 1.2 to 2.3 s long in the narration.
 - Bursts are 3 to 4 shots of about 0.3 s; references run 10 to 20 in a row.
 - Some photo shots lack the out-whip, and the whip does not rotate or smear like the Deppen one.
 - Three held line cards are static (motion metric at the strict setting).
-- Counters are captured mid-count in still frames (`10 MI`, `UNDER $0M`); this is the animation, not an error.
+- Counters are captured mid-count in still frames (`10 MI`, `10 MIL`). Checked in the render: S029 at 26.5 s and 26.8 s reads `10 MILLION` (`renders/qa/s029_final.jpg`, git-ignored); the overlay outlasts the 0.57 s shot so the count completes over the next picture.
 - No SEC verification (see above).
 - No human has listened to the film; voice and music taste are unjudged. 17 of 21 clips are upscaled from 720p. No free-license footage of the 2012 announcement exists; stand-ins are labelled in `CREDITS.md`. "13 employees" rests on secondary sourcing and the closing date is ambiguous. Speed ramps are not implemented. 16:9 only.
 
