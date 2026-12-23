@@ -133,21 +133,23 @@ def bars(sh):
     sh.h('<div class="c kick kk" style="top:110px">%s</div>' % esc(a.get("label", "")))
     base, hmax, w, gap = 560, 330, 230, 150
     x0 = 960 - (len(ser) * w + (len(ser) - 1) * gap) // 2
-    ts = sh.vt(len(ser), lo=0.25)
+    ts = sh.vt(len(ser), lo=0.0)
+    ts = [min(max(t, 0.05 + 0.18 * i), max(sh.dur - 0.7, 0.05)) for i, t in enumerate(ts)]
     for i, (lab, v) in enumerate(ser):
         hh = max(6, int(hmax * v / 1000))
         x = x0 + i * (w + gap)
         col = ACCENT if i == len(ser) - 1 else STONE
         txt = "$%dM" % v if v < 1000 else "$1B"
+        sh.h('<div class="col" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s;opacity:.16"></div>' % (x, base - hh, w, hh, col))   # ghost bar, visible from frame 0
         sh.h('<div class="col b%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx;background:%s"></div>' % (i, x, base - hh, w, hh, col))
         sh.h('<div class="abs num v%d" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-size:46px;color:%s">%s</div>' % (i, x, base - hh - 70, w, PAPER if i < len(ser) - 1 else ACCENT, txt))
         sh.h('<div class="abs" style="left:%dpx;top:%dpx;width:%dpx;text-align:center;font-family:Inter,sans-serif;font-weight:500;font-size:25px;letter-spacing:.08em;color:%s">%s</div>' % (x - 30, base + 20, w + 60, STONE, esc(lab)))
-        sh.ft(".b%d" % i, ts[i], 0.5, "scaleY:0", "scaleY:1", "power3.out")
-        sh.ft(".v%d" % i, ts[i] + 0.2, 0.3, "opacity:0;y:10", "opacity:1;y:0", "power3.out")
+        sh.ft(".b%d" % i, ts[i], 0.5, "scaleY:0.25", "scaleY:1", "power3.out")
+        sh.ft(".v%d" % i, ts[i] + 0.15, 0.3, "opacity:.25;y:10", "opacity:1;y:0", "power3.out")
     sh.h('<i class="abs" style="left:%dpx;top:%dpx;width:%dpx;height:2px;background:%s;opacity:.35"></i>' % (x0 - 60, base, len(ser) * w + (len(ser) - 1) * gap + 120, PAPER))
     sh.h('</div>')
     sh.source()
-    sh.ft(".kk", 0.02, 0.3, "opacity:0;y:12", "opacity:1;y:0", "power3.out")
+    sh.ft(".kk", 0.0, 0.3, "opacity:.4;y:8", "opacity:1;y:0", "power3.out")
     sh.ft(".bw", 0, sh.dur, "scale:1;x:0", "scale:1.1;x:-40", "none")
 
 
@@ -157,6 +159,7 @@ def dots(sh):
     n = int(a["n"])
     d, g = 74, 36
     top, rows = 290, (7, n - 7)
+    sh.h('<div class="abs dw" style="left:0;top:0;width:1920px;height:1080px;transform-origin:50% 45%">')
     sh.h('<div class="c num nm" style="top:70px;font-size:150px"><span class="nv">0</span></div>')
     k = 0
     for r, cnt_ in enumerate(rows):
@@ -165,12 +168,18 @@ def dots(sh):
             sh.h('<i class="dot p%d" style="left:%dpx;top:%dpx;width:%dpx;height:%dpx"></i>' % (k, x0 + c * (d + g), top + r * (d + g), d, d))
             k += 1
     sh.h('<div class="c kick kk" style="top:%dpx">%s</div>' % (top + 2 * (d + g) + 6, esc(a.get("label", ""))))
+    sh.h('</div>')
     sh.source()
     ts = sh.vt(n, lo=0.1)
     ts = [min(0.1 + i * min(0.07, (sh.dur - 0.5) / n), sh.dur - 0.3) for i in range(n)] if len(sh.sp) < 2 else ts
     for i in range(n):
         sh.ft(".p%d" % i, ts[i], 0.22, "opacity:0;scale:.2", "opacity:1;scale:1", "back.out(2)")
     sh.cnt(".nv", 0, n, 0.1, min(0.9, sh.dur * 0.6), "i", "none")
+    sh.ft(".dw", 0, sh.dur, "scale:1", "scale:1.07", "none")   # continuous slow push
+    for i in range(n):   # a soft pulse travels across the dots after they land
+        t0 = min(ts[i] + 0.3 + 0.04 * i, max(sh.dur - 0.5, 0.1))
+        sh.ft(".p%d" % i, t0, 0.2, "scale:1", "scale:1.16", "sine.inOut")
+        sh.ft(".p%d" % i, t0 + 0.2, 0.2, "scale:1.16", "scale:1", "sine.inOut")
     sh.ft(".kk", 0.05, 0.3, "opacity:0;y:10", "opacity:1;y:0", "power3.out")
 
 

@@ -14,7 +14,7 @@ Every shot is a named recipe (see `STYLE.md`). No shot is a held still: each car
 | S007 | 9.38 to 10.23 | 0.8 | 2 | footage |  |  | A |
 | S008 | 10.23 to 11.65 | 1.4 | 2 | photo |  | P01 | built |
 | S009 | 11.65 to 13.04 | 1.4 | 2 | photo |  | P02 | and |
-| S010 | 13.04 to 14.87 | 1.8 | 2 | footage |  |  | It |
+| S010 | 13.04 to 14.87 | 1.8 | 2 | photo |  | P25 | It |
 | S011 | 14.87 to 16.21 | 1.3 | 2 | footage |  |  | So |
 | S012 | 16.21 to 16.94 | 0.7 | 2 | photo |  | P14 | the |
 | S013 | 16.94 to 18.55 | 1.6 | 2 | swap |  |  | and |
@@ -31,7 +31,7 @@ Every shot is a named recipe (see `STYLE.md`). No shot is a held still: each car
 | S024 | 35.37 to 36.73 | 1.4 | 4 | doc |  |  | About |
 | S025 | 36.73 to 38.56 | 1.8 | 4 | footage |  |  | in |
 | S026 | 38.56 to 40.65 | 2.1 | 4 | stat | INSTAGRAM USERS / 30  |  | Instagram |
-| S027 | 40.65 to 41.38 | 0.7 | 4 | photo |  | P07 | Until |
+| S027 | 40.65 to 41.38 | 0.7 | 4 | photo |  | P11 | Until |
 | S028 | 41.38 to 43.43 | 2.0 | 4 | photo |  | P09 | nearly |
 | S029 | 43.43 to 45.37 | 1.9 | 4 | stat | EARLIER FACEBOOK DEALS / 100  |  | was |
 | S030 | 45.37 to 46.70 | 1.3 | 5 | photo |  | P04 | Mark |

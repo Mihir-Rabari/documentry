@@ -19,7 +19,7 @@ VO: [lead 0.1s][S dots|n:13|label:EMPLOYEES AT THE SALE]*Thirteen* people. [S st
 
 ## Beat 2: Origin
 
-VO: [lead 0.1s][S footage|clip:V03|ss:1]It started as an app called Burbn. [S footage|clip:V13|ss:2]A check-in app, [S photo|img:P01|dir:in|fx:50|fy:35|name:Kevin Systrom|role:Co-founder]built by Kevin Systrom [S photo|img:P02|dir:in|fx:50|fy:35|name:Mike Krieger|role:Co-founder]and Mike Krieger. [S footage|clip:V06|ss:0]It looked too close to Foursquare. [S footage|clip:V04|ss:3]So they kept one thing, [S photo|img:P14|dir:r]the photos, [S swap|bg:P13|a:BURBN|b:INSTAGRAM]and renamed it *Instagram*. [S footage|clip:V11|ss:4]They had raised just [S stat|bg:V12|num:500000|prefix:$|kicker:SEED MONEY, MARCH 2010|src:Source: Wikipedia, citing TechCrunch|fmt:c]five hundred thousand dollars. [pause 0.1s]
+VO: [lead 0.1s][S footage|clip:V03|ss:1]It started as an app called Burbn. [S footage|clip:V13|ss:2]A check-in app, [S photo|img:P01|dir:in|fx:50|fy:35|name:Kevin Systrom|role:Co-founder]built by Kevin Systrom [S photo|img:P02|dir:in|fx:50|fy:35|name:Mike Krieger|role:Co-founder]and Mike Krieger. [S photo|img:P25|dir:in|fx:50|fy:45]It looked too close to Foursquare. [S footage|clip:V04|ss:3]So they kept one thing, [S photo|img:P14|dir:r]the photos, [S swap|bg:P13|a:BURBN|b:INSTAGRAM]and renamed it *Instagram*. [S footage|clip:V11|ss:4]They had raised just [S stat|bg:V12|num:500000|prefix:$|kicker:SEED MONEY, MARCH 2010|src:Source: Wikipedia, citing TechCrunch|fmt:c]five hundred thousand dollars. [pause 0.1s]
 
 ## Beat 3: Rise
 
@@ -27,7 +27,7 @@ VO: [lead 0.1s][S date|bg:V14|day:6|month:OCTOBER|year:2010|kicker:IT LAUNCHED]I
 
 ## Beat 4: The deal
 
-VO: [lead 0.1s][S footage|clip:V05|ss:2]Days before the deal, [S bars|series:FEB 2011:20|APR 2012:500|THE DEAL:1000|label:VALUATION, $ MILLIONS|src:Source: TechCrunch]investors valued it at five hundred million. [S stat|bg:P08|num:2|suffix:X|kicker:IN A FEW DAYS|fmt:i]Then Facebook paid *double*. [S doc|bg:P11|head:Facebook buys Instagram for $1 billion|hi:$1 billion|tag:APRIL 9, 2012|src:Recreated headline, our own type]About a billion dollars, [S footage|clip:V12|ss:5]in cash and Facebook shares. [S stat|bg:V15|num:30|suffix: MILLION|kicker:INSTAGRAM USERS|fmt:i]Instagram had thirty million users. [S photo|img:P07|dir:out]Until then, [S photo|img:P09|dir:l|fx:45]nearly every Facebook acquisition [S stat|bg:P06|num:100|prefix:UNDER $|suffix:M|kicker:EARLIER FACEBOOK DEALS|src:Per the New York Times|fmt:i]was under a hundred million. [pause 0.1s]
+VO: [lead 0.1s][S footage|clip:V05|ss:2]Days before the deal, [S bars|series:FEB 2011:20|APR 2012:500|THE DEAL:1000|label:VALUATION, $ MILLIONS|src:Source: TechCrunch]investors valued it at five hundred million. [S stat|bg:P08|num:2|suffix:X|kicker:IN A FEW DAYS|fmt:i]Then Facebook paid *double*. [S doc|bg:P07|head:Facebook buys Instagram for $1 billion|hi:$1 billion|tag:APRIL 9, 2012|src:Recreated headline, our own type]About a billion dollars, [S footage|clip:V12|ss:5]in cash and Facebook shares. [S stat|bg:V15|num:30|suffix: MILLION|kicker:INSTAGRAM USERS|fmt:i]Instagram had thirty million users. [S photo|img:P11|dir:out]Until then, [S photo|img:P09|dir:l|fx:45]nearly every Facebook acquisition [S stat|bg:P06|num:100|prefix:UNDER $|suffix:M|kicker:EARLIER FACEBOOK DEALS|src:Per the New York Times|fmt:i]was under a hundred million. [pause 0.1s]
 
 ## Beat 5: The promise
 

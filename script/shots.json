@@ -138,10 +138,12 @@
    "id": "S010",
    "beat": 2,
    "t0": 13.04,
-   "recipe": "footage",
+   "recipe": "photo",
    "args": {
-    "clip": "V06",
-    "ss": "0"
+    "img": "P25",
+    "dir": "in",
+    "fx": "50",
+    "fy": "45"
    },
    "word": "It",
    "t1": 14.87,
@@ -341,7 +343,7 @@
    "t0": 35.37,
    "recipe": "doc",
    "args": {
-    "bg": "P11",
+    "bg": "P07",
     "head": "Facebook buys Instagram for $1 billion",
     "hi": "$1 billion",
     "tag": "APRIL 9, 2012",
@@ -386,7 +388,7 @@
    "t0": 40.65,
    "recipe": "photo",
    "args": {
-    "img": "P07",
+    "img": "P11",
     "dir": "out"
    },
    "word": "Until",
