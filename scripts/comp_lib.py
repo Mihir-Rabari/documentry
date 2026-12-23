@@ -171,7 +171,27 @@ class Scene:
         """Always-on documentary captions: sentence case, at most 3 words and 22 characters per card (one line),
         bottom-third safe area, one brass keyword (the narration's *emphasis*, only on cards of 2+ words),
         gentle rise and fade synced to the words. Shifted up while a lower third is on screen."""
-        ws = [w for w in WORDS if self.t0 - 0.001 <= w["start"] < self.t1 - 0.001]
+        ws = [dict(w) for w in WORDS]
+        # Words the aligner could not time (matched false, under 0.1 s long) are stretched over the span of the
+        # matched word that follows them, split by letter count, so cards never overlap (e.g. "one hundred ninety-four").
+        i = 0
+        while i < len(ws):
+            if not ws[i].get("matched", True) and ws[i]["end"] - ws[i]["start"] < 0.1:
+                j = i
+                while j < len(ws) and not ws[j].get("matched", True) and ws[j]["end"] - ws[j]["start"] < 0.1:
+                    j += 1
+                if j < len(ws):
+                    grp = ws[i:j + 1]
+                    a, b = grp[0]["start"], grp[-1]["end"]
+                    tot = float(sum(len(g["text"]) for g in grp))
+                    t = a
+                    for g in grp:
+                        g["start"], t = t, t + (b - a) * len(g["text"]) / tot
+                        g["end"] = t
+                i = j + 1
+            else:
+                i += 1
+        ws = [w for w in ws if self.t0 - 0.001 <= w["start"] < self.t1 - 0.001]
         lt_win = [(s["t0"], s["t1"]) for s in SHOTS if s["args"].get("name")]
         chunks, cur = [], []
 

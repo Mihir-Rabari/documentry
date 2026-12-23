@@ -1,51 +1,45 @@
-# REVIEW: render and QA
+# REVIEW: render and QA (v2)
 
-Deliverable: `renders/remy-reel.mp4` (git-ignored; rebuild with the README commands).
+Deliverables (git-ignored): `renders/remy-reel-v2.mp4`, `renders/thumbnail.jpg`.
+
+## Shot count
+54 shots, equal to `len(script/shots.json["shots"])`. README states the same number. Median shot 1.6 s, longest 3.56 s.
 
 ## Measured results
 
 | Property | Value |
 |---|---|
-| Duration | 91.655 s (video 2,748 frames at 30 fps) |
-| Video | H.264 High, yuv420p, 1920x1080, 30 fps, crf 27 |
-| Audio | AAC LC 256 kb/s, 48 kHz stereo |
-| Loudness (ebur128 on the mp4) | -14.1 LUFS integrated, peak -2.2 dBFS |
-| Size | 13,224,596 bytes |
-| md5 | `534ac09190179732d81d83849470ebd1` |
-| Black frames (blackdetect, d=0.1 s) | 0 |
+| Duration | 91.655 s |
+| Video | H.264, yuv420p, 1920x1080, 30 fps, crf 27 |
+| Audio | AAC 256 kb/s, 48 kHz stereo |
+| Loudness (ebur128 on the mp4) | -14.1 LUFS integrated, LRA 1.4 LU, peak -2.3 dBFS (master.wav: -14.0 LUFS) |
+| Size | 18,453,359 bytes |
+| md5 | `eff1a17cf04178525732db0193b15ef1` |
+| Thumbnail | `renders/thumbnail.jpg` 1280x720, real banknote footage frame, title in the film palette; viewed |
+| `hyperframes lint` | 0 errors, 1 warning (duplicate img discovery on b05a, harmless) |
+| `hyperframes check` | passes |
+| `verify_media.py` | 21 videos, 30 photos, 0 problems (license pages re-fetched) |
+| Motion metric (0.5 s step) | lowest single step difference 0.54, median 6.84; no 2 s window below 1.0 |
 
-Rendered with `scripts/render_segments.sh k k` for k = 0 to 3 (segments of 30, 30, 30 and 1.7 s, 6 to 25 s each), joined with `ffmpeg -f concat -c copy` into `renders/raw.mp4`, then `scripts/finalize.sh` (re-encode at crf 27 and mux `master.wav` through the limiter).
+Rendered with `scripts/render_segments.sh 0 3` (30, 30, 30 and 1.7 s), joined with `ffmpeg -f concat -c copy`, then `scripts/finalize.sh`.
 
-Spot checks (v2 render): I viewed 30 frames as contact sheets, at 12, 20, 25, 30, 31, 42, 44, 50.2 to 59.5 (about every second, covering the rewritten beat 6), 61, 62, 62.5, 63.5, 65 to 71.5 (the old 62 s and 70 s trouble spots, every 1.5 s or less), 73, 80 and 90 s. Every frame has a full card and a caption. The earlier "near-empty card at 62 s" and "lone 5 at 70 s" were count-up and entrance frames: in v2 the same areas show the $194M card, the SHARES FOR THE STAFF slam, STOCK VALUED and ON CLOSING DAY, all fully drawn. The one frame without a caption (65.0 s) falls in a 0.43 s pause between narrated words (words.json: "for" ends 64.71, "Instagram's" starts 65.14), so it is not a caption fault. Stat cards seen mid-count ($200,614, $98M, $11 BILLION) are the number animation, not a missing card. The motion metric (0.5 s step, 0 to 91 s) reports a minimum frame difference of 1.36 (threshold 1.0), so no 2 s window is static.
-
-Audio check: nobody has listened to the film (no audio device here). Instead I ran Whisper small.en over the final mp4's audio. It recovered the narration word for word in beats 1, 4, 5 and 6, including "But the price moved. Part of the billion was Facebook stock. So its value floated. When the deal closed, Facebook's annual report counted $521 million. Separately, $194 million in unvested shares for Instagram staff counted as pay." That shows the voice is intelligible and in sync with the cards in those beats; it does not judge taste, music balance by ear or the 49 s duck. Voice sits 7.9 to 14.5 dB above the music per beat (`assets/audio/mix/qa.json`).
-
-## Deviation from the acceptance criteria
-
-The feature file asked for 1080x1920 at about -15 LUFS. The reference analysis showed every reference is 16:9, so the film is 1920x1080, and the target was set to -14 LUFS to match the references (-14.1 measured). See `analysis/STYLE_ANALYSIS.md`.
-
-## Style analysis summary
-
-11 Instagram posts were downloaded with yt-dlp (outside the repo) and measured with ffprobe, scene detection and ebur128. Findings: all are 16:9 (about 1920x1080); length 28 to 130 s, most 40 to 76 s; median shot 0.3 to 1.4 s; loudness about -14.1 LUFS; lowercase, one to three word captions with key-word highlight; stat and headline cards; a hook with a number in the first 2 s; a brand end plate. Common genre: short documentary-style tech and startup stories. The reel follows this: 60 shots, median about 1.3 s, word captions, stat cards and an end plate. No reference footage, audio or assets are reused.
-
-## Topic assumption and how to swap it
-
-No topic was given. I assumed "Instagram sold to Facebook for about $1 billion with 13 employees (9 April 2012)" because it matches the references' tech-founder genre. To swap: replace `script/SCRIPT.md` and `script/FACTS.md`, update `script/CREDITS.md`, then run the rebuild commands in `README.md`.
+## What I looked at
+- Contact sheets of the final mp4, one frame every 2 s (46 frames), plus close-ups of the caption strip at 60 to 62 s and 68.6 to 71 s.
+- Found and fixed one defect: at 61.4 s the aligner could not time "one hundred" (about 0.03 s long), so that card overlapped "ninety-four million in" and garbled for a moment. `scripts/comp_lib.py` now stretches untimed words over the following matched word; the whole film was re-rendered and the 60 to 64 s strip viewed again, now clean ("one hundred" then "ninety-four million in").
+- blackdetect (d=0.1 s) reports 3 spans: 0.03 to 0.47 s (fade-in from ink), 28.13 to 28.50 s (the 13-dots card) and 31.07 to 32.13 s (the bar chart card while its bars draw in). These are dark ink-colored cards with graphics, not dropouts; the 1 s span shows only an axis and caption for its first half, which is weak.
+- Speech-to-text (whisper.cpp small.en through `hyperframes transcribe`) on the final audio recovered the full narration (223 words), including the 521 million and 194 million lines. It misheard the names "Systrom" and "Remy". This checks intelligibility only.
 
 ## Known gaps
-
-- Only 4 of the 11 reference contact sheets were viewed (DgU51NNIBcL, Dgks-ZTIi4_, DfjvaKBRf1z, DgjQ0LCogNR). The other 7 were measured and their captions read, not viewed. Their audio was not transcribed. DhDtnooTyWW has no yt-dlp metadata (caption came from oEmbed).
-- 16:9 was chosen from the measurements. If the user wants a vertical 9:16 cut, the composition needs a layout pass; it is not a resize.
-- "13 employees" rests on a Business Insider headline; the body is paywalled, so the count is secondary sourcing.
+- No human has listened to the film (no audio device); taste of music balance and voice is unjudged.
+- 17 of 21 video clips are upscaled from 720p sources and look softer than the 1080p ones.
+- No footage or photo of the 2012 announcement exists under an allowed license; the film uses stand-in b-roll, portraits and graphic cards for it.
+- "13 employees" rests on secondary sourcing (a Business Insider headline; body paywalled).
 - The closing date is ambiguous (10-K says August 2012, Wikipedia says 6 September 2012), so the film says only "when the deal closed".
-- I found no Binance-era leftovers in the repo (grep for "binance" outside assets and renders returned nothing).
-- Partial frame review (30 of 2,748 frames) and no human listening pass; the speech-to-text check above replaces it only for intelligibility. The mix QA PNGs (`levels.png`, `spectrogram.png`) are generated by `mix.py`, git-ignored, and cover levels only.
-- No thumbnail was made (optional); `scripts/make_thumbnail.sh` is available.
+- Speed ramps were not implemented; clips play at constant speed.
+- Motion metric: the lowest single step diff is 0.54 (below the 1.0 threshold), although no 2 s window falls below 1.0. Static spots are the dots card and the chart card at 28 to 33 s.
+- The bar chart card at 31 to 32 s starts nearly empty.
+- Several photos are Wikimedia CC BY or CC BY-SA; credits are in `CREDITS.md` and `script/DESCRIPTION.md`, to be pasted into the video description.
+- 16:9 only; a vertical cut would need a layout pass.
 
-## Changes after the first review
-
-- Beat 6 now says why the price moved (part of the billion was Facebook stock, valued at closing) and calls the $194M separate unvested shares counted as pay, so the cards no longer read as $715M. FACTS.md has the 10-K basis ("share-based compensation expense").
-- "Every Facebook acquisition" is now "nearly every", with the card attributed to the New York Times. The NYT line is not a primary list, so it stays secondary.
-- Scripts honor `AIDOC_REF` (and `AIDOC_PY`, `HF_HOME`, `MPLCONFIGDIR`). `verify_sources.py` takes the SEC User-Agent contact from `SEC_CONTACT` instead of a placeholder. The two mix PNGs are untracked and ignored.
-- Removed the stray C11 reference from `verify_sources.py`. The `n:38` shot id in SCRIPT.md is left as is: ids only need to be unique, and the output is unaffected.
-- Not re-run after these edits: `verify_sources.py` (it needs a real SEC contact; the 10-K phrase "share-based compensation expense" was confirmed by fetching the filing by hand).
+## Topic assumption
+No topic was given. Instagram's sale to Facebook was assumed because it fits the reference genre. To swap, see README.
