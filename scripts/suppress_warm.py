@@ -12,22 +12,24 @@ from common import ROOT
 MEDIA = ROOT / "assets" / "media"
 DONE = MEDIA / ".warm_done"
 STRENGTH = 0.85
+WIDE = {"P20"}  # sunset skyline: orange (hue 12..30) has no skin in frame, so suppress it too
 
 
-def weight(h):
+def weight(h, lo=26):
     # smooth window: 0 below 26 deg, 1 from 36 to 66 deg, 0 above 82 deg
-    up = np.clip((h - 26) / 10, 0, 1)
+    up = np.clip((h - lo) / 10, 0, 1)
     dn = np.clip((82 - h) / 16, 0, 1)
     return up * dn
 
 
-def fix(rgb):
+def fix(rgb, lo=26):
     x = rgb.astype(np.float32) / 255
     r, g, b = x[..., 0], x[..., 1], x[..., 2]
     mx, mn = x.max(-1), x.min(-1)
     d = np.maximum(mx - mn, 1e-6)
     h = np.where(mx == r, ((g - b) / d) % 6, np.where(mx == g, (b - r) / d + 2, (r - g) / d + 4)) * 60
-    w = weight(h)[..., None] * STRENGTH
+    h = np.where(h > 330, h - 360, h)  # reds just below 0 deg count as the low edge of the window
+    w = weight(h, lo)[..., None] * STRENGTH
     y = (0.2126 * r + 0.7152 * g + 0.0722 * b)[..., None]
     out = x * (1 - w) + y * w
     # slight blue lean on what is left of the gold so it reads as cool neutral, not grey-yellow
@@ -36,9 +38,9 @@ def fix(rgb):
     return (np.clip(out, 0, 1) * 255 + 0.5).astype(np.uint8)
 
 
-def photo(p):
+def photo(p, lo=26):
     im = Image.open(p).convert("RGB")
-    Image.fromarray(fix(np.asarray(im))).save(p, quality=95)
+    Image.fromarray(fix(np.asarray(im), lo)).save(p, quality=95)
 
 
 def video(p):
@@ -68,7 +70,7 @@ def main(ids):
             print("skip", i)
             continue
         p = MEDIA / (i + (".mp4" if i.startswith("V") else ".jpg"))
-        (video if i.startswith("V") else photo)(p)
+        photo(p, -20) if i in WIDE else (video if i.startswith("V") else photo)(p)
         done.add(i)
         DONE.write_text("\n".join(sorted(done)))
         print("suppressed", i)
