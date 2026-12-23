@@ -9,8 +9,9 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PY = os.environ.get("AIDOC_PY", "/projects/sandbox/_ref/venv/bin/python")
-env = dict(os.environ, HF_HOME=os.environ.get("HF_HOME", "/projects/sandbox/_ref/hf"), MPLCONFIGDIR="/projects/sandbox/_ref/mpl")
+REF = os.environ.get("AIDOC_REF", "/projects/sandbox/_ref")
+PY = os.environ.get("AIDOC_PY", REF + "/venv/bin/python")
+env = dict(os.environ, HF_HOME=os.environ.get("HF_HOME", REF + "/hf"), MPLCONFIGDIR=os.environ.get("MPLCONFIGDIR", REF + "/mpl"))
 steps = []
 steps.append(["make_vo.py"])
 steps += [["shots.py"], ["make_music.py"], ["make_sfx.py"], ["mix.py"], ["write_manifest_audio.py"]]

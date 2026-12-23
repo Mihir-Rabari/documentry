@@ -3,7 +3,8 @@
 # usage: scripts/render_segments.sh FROM_INDEX TO_INDEX [quality]; segment k covers [30k, min(30k+30, film end))
 set -e
 cd "$(dirname "$0")/.."
-export PATH=/projects/sandbox/_ref/bin:$PATH HF_HOME=/projects/sandbox/_ref/hf
+AIDOC_REF=${AIDOC_REF:-/projects/sandbox/_ref}
+export PATH=$AIDOC_REF/bin:$PATH HF_HOME=${HF_HOME:-$AIDOC_REF/hf}
 mkdir -p renders/seg
 Q=${3:-looks}
 for k in $(seq $1 $2); do

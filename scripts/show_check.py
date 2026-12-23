@@ -1,5 +1,5 @@
 import json,sys
-t=open('/projects/sandbox/_ref/check.json').read()
+t=open(__import__('os').environ.get('AIDOC_REF','/projects/sandbox/_ref')+'/check.json').read()
 d,_=json.JSONDecoder().raw_decode(t[t.index('\n{'):].strip())
 for sec in ('layout','contrast','craft'):
     for f in d[sec]['findings']:

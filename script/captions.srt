@@ -11,11 +11,11 @@ One billion dollars.
 That is what Facebook paid for Instagram, on April ninth, twenty twelve.
 
 4
-00:00:07,370 --> 00:00:09,500
+00:00:07,370 --> 00:00:09,460
 It started as an app called Burbn.
 
 5
-00:00:09,500 --> 00:00:13,120
+00:00:09,460 --> 00:00:13,120
 A check-in app, built by Kevin Systrom and Mike Krieger.
 
 6
@@ -51,73 +51,77 @@ And the whole company was still thirteen people.
 Days before the deal, investors valued it at five hundred million.
 
 14
-00:00:33,940 --> 00:00:35,560
+00:00:33,940 --> 00:00:35,450
 Then Facebook paid double.
 
 15
-00:00:35,560 --> 00:00:38,640
+00:00:35,450 --> 00:00:38,640
 About a billion dollars, in cash and Facebook shares.
 
 16
-00:00:38,640 --> 00:00:40,780
+00:00:38,640 --> 00:00:40,730
 Instagram had thirty million users.
 
 17
-00:00:40,780 --> 00:00:45,020
-Until then, every Facebook acquisition was under a hundred million.
+00:00:40,730 --> 00:00:45,360
+Until then, nearly every Facebook acquisition was under a hundred million.
 
 18
-00:00:45,020 --> 00:00:47,640
+00:00:45,360 --> 00:00:47,960
 Mark Zuckerberg wrote: we don't plan on doing
 
 19
-00:00:47,700 --> 00:00:49,440
+00:00:47,960 --> 00:00:49,930
 many more of these, if any at all.
 
 20
-00:00:49,440 --> 00:00:50,720
+00:00:49,930 --> 00:00:51,200
 But the price moved.
 
 21
-00:00:50,720 --> 00:00:56,660
-When the deal closed, Facebook's annual report counted five hundred twenty-one million
+00:00:51,200 --> 00:00:54,830
+Part of the billion was Facebook stock, so its value floated.
 
 22
-00:00:56,660 --> 00:01:01,060
-dollars, plus one hundred ninety-four million in shares for Instagram's staff.
+00:00:54,830 --> 00:01:01,400
+When the deal closed, Facebook's annual report counted five hundred twenty-one million dollars, Separately,
 
 23
-00:01:01,060 --> 00:01:03,540
-The stock part was valued on closing day.
+00:01:01,400 --> 00:01:07,640
+one hundred ninety-four million in unvested shares for Instagram's staff, counted as pay.
 
 24
-00:01:03,640 --> 00:01:07,840
-Two years later, Facebook bought WhatsApp for about sixteen billion dollars.
+00:01:07,700 --> 00:01:10,320
+The stock part was valued on closing day.
 
 25
-00:01:07,840 --> 00:01:10,080
-So much for not doing many more.
+00:01:10,320 --> 00:01:14,630
+Two years later, Facebook bought WhatsApp for about sixteen billion dollars.
 
 26
-00:01:10,080 --> 00:01:11,200
-And Instagram?
+00:01:14,630 --> 00:01:16,880
+So much for not doing many more.
 
 27
-00:01:11,200 --> 00:01:15,010
-By June twenty eighteen, it had one billion monthly users.
+00:01:16,880 --> 00:01:17,920
+And Instagram?
 
 28
-00:01:15,010 --> 00:01:16,910
-Thirteen people at the sale.
+00:01:17,920 --> 00:01:21,730
+By June twenty eighteen, it had one billion monthly users.
 
 29
-00:01:16,910 --> 00:01:18,661
-One billion users later.
+00:01:21,730 --> 00:01:23,630
+Thirteen people at the sale.
 
 30
-00:01:18,661 --> 00:01:20,730
-This is Remy Briefs.
+00:01:23,630 --> 00:01:25,200
+One billion users later.
 
 31
-00:01:20,730 --> 00:01:23,460
+00:01:25,200 --> 00:01:26,980
+This is Remy Briefs.
+
+32
+00:01:26,980 --> 00:01:28,200
 Follow for the next one.

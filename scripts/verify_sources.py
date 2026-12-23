@@ -4,7 +4,7 @@ Writes script/_research/verify/<n>.txt (git-ignored) and prints one line per sou
 usage: python3 scripts/verify_sources.py [--only KEY]
 sec.gov needs a contact User-Agent.
 Text comparison is case-insensitive, ignores punctuation differences in quotes and dashes, and collapses whitespace."""
-import html, re, subprocess, sys
+import html, os, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -13,7 +13,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 
 # key, claim ids, url, phrases that must appear
 SOURCES = [
-    ("fb_news", "C01 C02 C03 C10 C11", "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/",
+    ("fb_news", "C01 C02 C03 C10", "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/",
      ["approximately $1 billion", "cash and shares of facebook", "april 9, 2012", "first time we've ever acquired a product and company with so many users",
       "we don't plan on doing many more of these, if any at all"]),
     ("nyt", "C02 C06 C07", "https://archive.nytimes.com/dealbook.nytimes.com/2012/04/09/facebook-buys-instagram-for-1-billion/",
@@ -25,11 +25,12 @@ SOURCES = [
      ["burbn", "mike krieger", "too similar to", "photo-sharing", "$500,000", "1{{nbsp}}million registered users in two months", "10 million in a year",
       "$50 million", "october 6, 2010", "valued instagram at around $20 million"]),
     ("sec10k", "C09", "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
-     ["total purchase price of $521 million", "$300 million in cash", "$194 million", "fair value of our common stock on the closing date"]),
+     ["total purchase price of $521 million", "$300 million in cash", "$194 million", "share-based compensation expense", "fair value of our common stock on the closing date"]),
     ("whatsapp", "C17", "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/", ["february 19, 2014", "approximately $16 billion"]),
     ("tc_1b", "C18", "https://techcrunch.com/2018/06/20/instagram-1-billion-users/", ["1 billion monthly active users", "june 20, 2018"]),
 ]
-SEC_UA = "Remy Briefs research contact@example.com"
+# SEC requires a real contact in the User-Agent: export SEC_CONTACT="Your Name you@yourdomain.tld"
+SEC_UA = os.environ.get("SEC_CONTACT", "")
 
 
 def norm(s):
@@ -50,6 +51,8 @@ def fetch(url):
 
 
 def main():
+    if not SEC_UA:
+        sys.exit("set SEC_CONTACT to your name and email (SEC User-Agent policy) before running")
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
     OUT.mkdir(parents=True, exist_ok=True)
     bad = 0

@@ -29,9 +29,10 @@
 .cp{position:absolute;left:210px;top:850px;width:1500px;text-align:center;font-family:'Inter',sans-serif;font-weight:900;line-height:1.2;color:#fff;opacity:0;text-transform:lowercase;letter-spacing:-.01em;-webkit-text-stroke:14px #0B0B10;paint-order:stroke fill;white-space:nowrap}
 .cp .em{display:inline-block;background:#FFD21F;color:#101014;border-radius:.2em;padding:0 .2em .06em;margin:0 .05em;-webkit-text-stroke:0}
 </style>
-<div id="root" data-composition-id="b06c" data-width="1920" data-height="1080" data-start="0" data-duration="2.679">
-<div id="S046" class="clip shot t-paper" data-start="0" data-duration="1.4" data-track-index="0"><div data-layout-allow-occlusion class="dec dgrid"></div><div class="pw"><div class="ctr"><div class="ln"><span class="big sl0" style="font-size:189px;color:#101014">STOCK VALUED</span></div></div><i class="bar ub" style="left:800px;top:526px;width:320px;background:#2447F5"></i></div></div>
-<div id="S047" class="clip shot t-ink" data-start="1.4" data-duration="1.279" data-track-index="0"><div data-layout-allow-occlusion class="dec"><i class="rg r1"></i><i class="rg r2"></i></div><div class="pw"><div class="ctr"><div class="ln"><span class="big sl0" style="font-size:162px;color:#F5F2EA">ON CLOSING DAY</span></div></div><i class="bar ub" style="left:800px;top:513px;width:320px;background:#FFD21F"></i></div><div data-layout-allow-occlusion class="wipe"></div></div>
+<div id="root" data-composition-id="b06c" data-width="1920" data-height="1080" data-start="0" data-duration="7.18">
+<div id="S046" class="clip shot t-yellow" data-start="0" data-duration="0.88" data-track-index="0"><div data-layout-allow-occlusion class="dec"><i class="bl b1"></i><i class="bl b2"></i></div><div class="pw"><div class="ctr"><div class="ln"><span class="big sl0" style="font-size:227px;color:#101014">SEPARATELY</span></div><div class="ln"><span class="big sl1" style="font-size:227px;color:#2447F5">FROM THAT</span></div></div><i class="bar ub" style="left:800px;top:656px;width:320px;background:#2447F5"></i></div><div data-layout-allow-occlusion class="flash"></div><div data-layout-allow-occlusion class="wipe"></div></div>
+<div id="S047" class="clip shot t-blue" data-start="0.88" data-duration="1.6" data-track-index="0"><div data-layout-allow-occlusion class="dec"><i class="bl b1"></i><i class="bl b2"></i></div><div class="pw"><div class="abs big nm" style="left:0;top:200px;width:1920px;font-size:360px;color:#FFFFFF"><span>$</span><span class="nv">194</span><span>M</span></div><i class="bar hb" style="left:420px;top:567px;width:1080px;background:#FFD21F;height:22px"></i><div class="abs kk" style="left:0;top:80px;width:1920px;text-align:center"><span style="display:inline-block;font-weight:800;font-size:40px;letter-spacing:.14em;text-transform:uppercase;padding:10px 26px;border-radius:12px;background:#FFD21F;color:#101014">UNVESTED SHARES, PAY FOR STAYING</span></div></div><div data-layout-allow-occlusion class="wipe"></div></div>
+<div id="S048" class="clip shot t-yellow" data-start="2.48" data-duration="4.7" data-track-index="0"><div data-layout-allow-occlusion class="dec"><i class="bl b1"></i><i class="bl b2"></i></div><div class="pw"><div class="ctr"><div class="ln"><span class="big sl0" style="font-size:227px;color:#101014">SHARES FOR</span></div><div class="ln"><span class="big sl1" style="font-size:227px;color:#2447F5">THE STAFF</span></div></div><i class="bar ub" style="left:800px;top:656px;width:320px;background:#2447F5"></i></div><div data-layout-allow-occlusion class="flash"></div><div data-layout-allow-occlusion class="wipe"></div></div>
 </div>
 <script>
 
@@ -54,19 +55,34 @@ function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
 /* S046 */
-ft('#S046 .sl0',0,0.26,'y:207;rotate:3;opacity:0','y:0;rotate:0;opacity:1','power4.out','');
+ft('#S046 .sl0',0,0.34,'scale:.4;rotate:-6;opacity:0','scale:1;rotate:0;opacity:1','back.out(2.4)','');
+ft('#S046 .sl1',0.07,0.34,'scale:.4;rotate:-6;opacity:0','scale:1;rotate:0;opacity:1','back.out(2.4)','');
 ft('#S046 .ub',0.2,0.35,'scaleX:0','scaleX:1','power3.out','');
-ft('#S046 .sl0',0.77,0.25,'y:0','y:-6','sine.inOut','');
-ft('#S046 .dgrid',0,1.4,'x:0;y:0','x:-96;y:-48','none','');
-ft('#S046 .pw',0,1.4,'scale:1;rotate:0','scale:1.05;rotate:-0.4','sine.inOut','');
+ft('#S046 .sl1',0.484,0.25,'y:0','y:-6','sine.inOut','');
+ft('#S046 .b1',0,0.88,'x:0;y:0;scale:1','x:120;y:-60;scale:1.2','sine.inOut','');
+ft('#S046 .b2',0,0.88,'x:0;y:0;scale:1','x:-100;y:80;scale:.85','sine.inOut','');
+ft('#S046 .pw',0,0.88,'scale:1;rotate:0','scale:1.05;rotate:0.4','sine.inOut','');
+ft('#S046 .flash',0,0.14,'opacity:.9','opacity:0','power2.out','');
+ft('#S046 .wipe',0,0.24,'x:-2300','x:2300','power2.inOut','');
 /* S047 */
-ft('#S047 .sl0',1.4,0.26,'x:-1500;opacity:0','x:0;opacity:1','power4.out','');
-ft('#S047 .ub',1.6,0.35,'scaleX:0','scaleX:1','power3.out','');
-ft('#S047 .sl0',2.103,0.25,'y:0','y:-6','sine.inOut','');
-ft('#S047 .r1',1.4,1.279,'rotate:0;scale:1','rotate:40;scale:1.08','none','');
-ft('#S047 .r2',1.4,1.279,'rotate:0;scale:1','rotate:-60;scale:.92','none','');
-ft('#S047 .pw',1.4,1.279,'scale:1;rotate:0','scale:1.05;rotate:0.4','sine.inOut','');
-ft('#S047 .wipe',1.4,0.24,'x:-2300','x:2300','power2.inOut','');
+ft('#S047 .kk',1,0.26,'opacity:0;y:-24','opacity:1;y:0','back.out(2)','');
+ft('#S047 .nm',0.88,0.22,'scale:1.35;opacity:0','scale:1;opacity:1','power4.out','');
+cnt('#S047 .nv',0,194,0.93,0.7,'i','power2.out');
+ft('#S047 .hb',1.13,0.4,'scaleX:0','scaleX:1','power3.out','');
+ft('#S047 .b1',0.88,1.6,'x:0;y:0;scale:1','x:120;y:-60;scale:1.2','sine.inOut','');
+ft('#S047 .b2',0.88,1.6,'x:0;y:0;scale:1','x:-100;y:80;scale:.85','sine.inOut','');
+ft('#S047 .pw',0.88,1.6,'scale:1;rotate:0','scale:1.05;rotate:0.4','sine.inOut','');
+ft('#S047 .wipe',0.88,0.24,'x:-2300','x:2300','power2.inOut','');
+/* S048 */
+ft('#S048 .sl0',2.48,0.34,'scale:.4;rotate:-6;opacity:0','scale:1;rotate:0;opacity:1','back.out(2.4)','');
+ft('#S048 .sl1',2.55,0.34,'scale:.4;rotate:-6;opacity:0','scale:1;rotate:0;opacity:1','back.out(2.4)','');
+ft('#S048 .ub',2.68,0.35,'scaleX:0','scaleX:1','power3.out','');
+ft('#S048 .sl1',5.065,0.25,'y:0','y:-6','sine.inOut','');
+ft('#S048 .b1',2.48,4.7,'x:0;y:0;scale:1','x:120;y:-60;scale:1.2','sine.inOut','');
+ft('#S048 .b2',2.48,4.7,'x:0;y:0;scale:1','x:-100;y:80;scale:.85','sine.inOut','');
+ft('#S048 .pw',2.48,4.7,'scale:1;rotate:0','scale:1.05;rotate:0.4','sine.inOut','');
+ft('#S048 .flash',2.48,0.14,'opacity:.9','opacity:0','power2.out','');
+ft('#S048 .wipe',2.48,0.24,'x:-2300','x:2300','power2.inOut','');
 window.__timelines["b06c"]=tl;
 </script>
 </template>

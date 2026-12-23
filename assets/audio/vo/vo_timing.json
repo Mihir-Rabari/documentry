@@ -2,7 +2,7 @@
   "voice": "am_michael",
   "speed": 1.1,
   "gap_scale": 1.0,
-  "gain_db": 0.43,
+  "gain_db": 0.41,
   "beats": {
     "1": {
       "start": 0.1,
@@ -39,64 +39,64 @@
     },
     "4": {
       "start": 29.824,
-      "end": 44.86,
-      "dur": 15.036,
+      "end": 45.324,
+      "dur": 15.5,
       "window": [
         29.724,
-        44.86
+        45.324
       ],
-      "words": 39,
+      "words": 40,
       "fits": true
     },
     "5": {
-      "start": 45.01,
-      "end": 49.445,
+      "start": 45.474,
+      "end": 49.909,
       "dur": 4.435,
       "window": [
-        44.91,
-        49.445
+        45.374,
+        49.909
       ],
       "words": 16,
       "fits": true
     },
     "6": {
-      "start": 49.595,
-      "end": 63.609,
-      "dur": 14.014,
+      "start": 50.059,
+      "end": 70.336,
+      "dur": 20.277,
       "window": [
-        49.495,
-        63.609
+        49.959,
+        70.336
       ],
-      "words": 35,
+      "words": 50,
       "fits": true
     },
     "7": {
-      "start": 63.759,
-      "end": 78.511,
+      "start": 70.486,
+      "end": 85.238,
       "dur": 14.751,
       "window": [
-        63.659,
-        78.511
+        70.386,
+        85.238
       ],
       "words": 39,
       "fits": true
     },
     "8": {
-      "start": 78.661,
-      "end": 81.429,
+      "start": 85.388,
+      "end": 88.156,
       "dur": 2.769,
       "window": [
-        78.561,
-        81.429
+        85.288,
+        88.156
       ],
       "words": 9,
       "fits": true
     }
   },
-  "total_words": 222,
-  "speech_seconds": 80.28,
-  "words_per_second": 2.765,
-  "last_word_end": 81.43,
-  "narration_duration": 84.93,
-  "film_duration": 84.93
+  "total_words": 238,
+  "speech_seconds": 87.01,
+  "words_per_second": 2.735,
+  "last_word_end": 88.16,
+  "narration_duration": 91.66,
+  "film_duration": 91.66
 }

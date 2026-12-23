@@ -6,7 +6,7 @@
 # usage: scripts/finalize.sh [renders/raw.mp4]
 set -e
 cd "$(dirname "$0")/.."
-export PATH=/projects/sandbox/_ref/bin:$PATH
+export PATH=${AIDOC_REF:-/projects/sandbox/_ref}/bin:$PATH
 RAW=${1:-renders/raw.mp4}
 OUT=renders/remy-reel.mp4
 ffmpeg -v error -y -i "$RAW" -i assets/audio/mix/master.wav -map 0:v -map 1:a \

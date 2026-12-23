@@ -29,10 +29,10 @@
 .cp{position:absolute;left:210px;top:850px;width:1500px;text-align:center;font-family:'Inter',sans-serif;font-weight:900;line-height:1.2;color:#fff;opacity:0;text-transform:lowercase;letter-spacing:-.01em;-webkit-text-stroke:14px #0B0B10;paint-order:stroke fill;white-space:nowrap}
 .cp .em{display:inline-block;background:#FFD21F;color:#101014;border-radius:.2em;padding:0 .2em .06em;margin:0 .05em;-webkit-text-stroke:0}
 </style>
-<div id="root" data-composition-id="b07a" data-width="1920" data-height="1080" data-start="0" data-duration="4.101">
-<div id="S048" class="clip shot t-ink" data-start="0" data-duration="0.901" data-track-index="0"><div data-layout-allow-occlusion class="dec dgrid"></div><div class="pw"><div class="card dc" style="left:610px;top:80px;width:700px;height:640px;overflow:hidden"><div style="height:150px;background:#E5362B;color:#fff;font-weight:900;font-size:84px;letter-spacing:.12em;text-align:center;line-height:150px">FEBRUARY</div><div class="big" style="font-size:300px;line-height:1;margin-top:10px;color:#101014">19</div><div class="big" style="font-size:110px;line-height:1;margin-top:6px;color:#101014">2014</div></div></div><div data-layout-allow-occlusion class="flash"></div></div>
-<div id="S049" class="clip shot t-blue" data-start="0.901" data-duration="1.46" data-track-index="0"><div data-layout-allow-occlusion class="dec dstr"></div><div class="pw"><div class="ctr"><div class="ln"><span class="big sl0" style="font-size:284px;color:#FFFFFF">WHATSAPP</span></div></div><i class="bar ub" style="left:800px;top:573px;width:320px;background:#FFD21F"></i></div><div data-layout-allow-occlusion class="flash"></div></div>
-<div id="S050" class="clip shot t-yellow" data-start="2.361" data-duration="1.74" data-track-index="0"><div data-layout-allow-occlusion class="dec dstr"></div><div class="pw"><div class="abs big nm" style="left:0;top:264px;width:1920px;font-size:232px;color:#101014"><span>$</span><span class="nv">16</span><span> BILLION</span></div><i class="bar hb" style="left:210px;top:500px;width:1500px;background:#2447F5;height:14px"></i><div class="abs kk" style="left:0;top:80px;width:1920px;text-align:center"><span style="display:inline-block;font-weight:800;font-size:40px;letter-spacing:.14em;text-transform:uppercase;padding:10px 26px;border-radius:12px;background:#2447F5;color:#fff">ABOUT</span></div></div></div>
+<div id="root" data-composition-id="b07a" data-width="1920" data-height="1080" data-start="0" data-duration="4.164">
+<div id="S051" class="clip shot t-ink" data-start="0" data-duration="1.124" data-track-index="0"><div data-layout-allow-occlusion class="dec"><i class="bl b1"></i><i class="bl b2"></i></div><div class="pw"><div class="card dc" style="left:610px;top:80px;width:700px;height:640px;overflow:hidden"><div style="height:150px;background:#E5362B;color:#fff;font-weight:900;font-size:84px;letter-spacing:.12em;text-align:center;line-height:150px">FEBRUARY</div><div class="big" style="font-size:300px;line-height:1;margin-top:10px;color:#101014">19</div><div class="big" style="font-size:110px;line-height:1;margin-top:6px;color:#101014">2014</div></div></div><div data-layout-allow-occlusion class="flash"></div><div data-layout-allow-occlusion class="wipe"></div></div>
+<div id="S052" class="clip shot t-blue" data-start="1.124" data-duration="1.2" data-track-index="0"><div data-layout-allow-occlusion class="dec dstr"></div><div class="pw"><div class="ctr"><div class="ln"><span class="big sl0" style="font-size:284px;color:#FFFFFF">WHATSAPP</span></div></div><i class="bar ub" style="left:800px;top:573px;width:320px;background:#FFD21F"></i></div><div data-layout-allow-occlusion class="flash"></div></div>
+<div id="S053" class="clip shot t-yellow" data-start="2.324" data-duration="1.84" data-track-index="0"><div data-layout-allow-occlusion class="dec"><i class="rg r1"></i><i class="rg r2"></i></div><div class="pw"><div class="abs big nm" style="left:0;top:264px;width:1920px;font-size:232px;color:#101014"><span>$</span><span class="nv">16</span><span> BILLION</span></div><i class="bar hb" style="left:210px;top:500px;width:1500px;background:#2447F5;height:14px"></i><div class="abs kk" style="left:0;top:80px;width:1920px;text-align:center"><span style="display:inline-block;font-weight:800;font-size:40px;letter-spacing:.14em;text-transform:uppercase;padding:10px 26px;border-radius:12px;background:#2447F5;color:#fff">ABOUT</span></div></div><div data-layout-allow-occlusion class="wipe"></div></div>
 </div>
 <script>
 
@@ -54,26 +54,30 @@ const fm={i:v=>String(Math.round(v)),c:v=>Math.round(v).toLocaleString('en-US'),
 function cnt(sel,a,b,t,d,fmt,ease){const els=T(sel);const o={v:a};els.forEach(el=>{el.textContent=fm[fmt](a);});
   tl.fromTo(o,{v:a},{v:b,duration:d,ease:ease||'power2.out',immediateRender:false,onUpdate(){els.forEach(el=>{el.textContent=fm[fmt](o.v);});}},t);}
 
-/* S048 */
-ft('#S048 .dc',0,0.34,'scaleY:.05;rotate:-8;y:60;opacity:0','scaleY:1;rotate:0;y:0;opacity:1','back.out(1.8)','');
-ft('#S048 .dc',0.4,0.501,'rotate:0','rotate:2','sine.inOut','');
-ft('#S048 .dgrid',0,0.901,'x:0;y:0','x:-96;y:-48','none','');
-ft('#S048 .pw',0,0.901,'scale:1;rotate:0','scale:1.05;rotate:-0.4','sine.inOut','');
-ft('#S048 .flash',0,0.14,'opacity:.9','opacity:0','power2.out','');
-/* S049 */
-ft('#S049 .sl0',0.901,0.3,'scale:2.2;opacity:0','scale:1;opacity:1','expo.out','');
-ft('#S049 .ub',1.101,0.35,'scaleX:0','scaleX:1','power3.out','');
-ft('#S049 .sl0',1.704,0.25,'y:0','y:-6','sine.inOut','');
-ft('#S049 .dstr',0.901,1.46,'x:0','x:-160','none','');
-ft('#S049 .pw',0.901,1.46,'scale:1;rotate:0','scale:1.05;rotate:-0.4','sine.inOut','');
-ft('#S049 .flash',0.901,0.14,'opacity:.9','opacity:0','power2.out','');
-/* S050 */
-ft('#S050 .kk',2.481,0.26,'opacity:0;y:-24','opacity:1;y:0','back.out(2)','');
-ft('#S050 .nm',2.361,0.22,'scale:1.35;opacity:0','scale:1;opacity:1','power4.out','');
-cnt('#S050 .nv',0,16,2.411,0.7,'i','power2.out');
-ft('#S050 .hb',2.611,0.4,'scaleX:0','scaleX:1','power3.out','');
-ft('#S050 .dstr',2.361,1.74,'x:0','x:-160','none','');
-ft('#S050 .pw',2.361,1.74,'scale:1;rotate:0','scale:1.05;rotate:-0.4','sine.inOut','');
+/* S051 */
+ft('#S051 .dc',0,0.34,'scaleY:.05;rotate:-8;y:60;opacity:0','scaleY:1;rotate:0;y:0;opacity:1','back.out(1.8)','');
+ft('#S051 .dc',0.4,0.724,'rotate:0','rotate:2','sine.inOut','');
+ft('#S051 .b1',0,1.124,'x:0;y:0;scale:1','x:120;y:-60;scale:1.2','sine.inOut','');
+ft('#S051 .b2',0,1.124,'x:0;y:0;scale:1','x:-100;y:80;scale:.85','sine.inOut','');
+ft('#S051 .pw',0,1.124,'scale:1;rotate:0','scale:1.05;rotate:0.4','sine.inOut','');
+ft('#S051 .flash',0,0.14,'opacity:.9','opacity:0','power2.out','');
+ft('#S051 .wipe',0,0.24,'x:-2300','x:2300','power2.inOut','');
+/* S052 */
+ft('#S052 .sl0',1.124,0.3,'scale:2.2;opacity:0','scale:1;opacity:1','expo.out','');
+ft('#S052 .ub',1.324,0.35,'scaleX:0','scaleX:1','power3.out','');
+ft('#S052 .sl0',1.784,0.25,'y:0','y:-6','sine.inOut','');
+ft('#S052 .dstr',1.124,1.2,'x:0','x:-160','none','');
+ft('#S052 .pw',1.124,1.2,'scale:1;rotate:0','scale:1.05;rotate:-0.4','sine.inOut','');
+ft('#S052 .flash',1.124,0.14,'opacity:.9','opacity:0','power2.out','');
+/* S053 */
+ft('#S053 .kk',2.444,0.26,'opacity:0;y:-24','opacity:1;y:0','back.out(2)','');
+ft('#S053 .nm',2.324,0.22,'scale:1.35;opacity:0','scale:1;opacity:1','power4.out','');
+cnt('#S053 .nv',0,16,2.374,0.7,'i','power2.out');
+ft('#S053 .hb',2.574,0.4,'scaleX:0','scaleX:1','power3.out','');
+ft('#S053 .r1',2.324,1.84,'rotate:0;scale:1','rotate:40;scale:1.08','none','');
+ft('#S053 .r2',2.324,1.84,'rotate:0;scale:1','rotate:-60;scale:.92','none','');
+ft('#S053 .pw',2.324,1.84,'scale:1;rotate:0','scale:1.05;rotate:0.4','sine.inOut','');
+ft('#S053 .wipe',2.324,0.24,'x:-2300','x:2300','power2.inOut','');
 window.__timelines["b07a"]=tl;
 </script>
 </template>

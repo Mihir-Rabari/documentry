@@ -65,13 +65,13 @@
  {
   "text": "paid",
   "start": 3.75,
-  "end": 3.92,
+  "end": 4.0,
   "matched": true,
   "emph": false
  },
  {
   "text": "for",
-  "start": 3.92,
+  "start": 4.0,
   "end": 4.16,
   "matched": true,
   "emph": false
@@ -163,41 +163,41 @@
  {
   "text": "Burbn.",
   "start": 8.83,
-  "end": 9.5,
+  "end": 9.42,
   "matched": true,
   "emph": false
  },
  {
   "text": "A",
-  "start": 9.5,
-  "end": 9.57,
+  "start": 9.46,
+  "end": 9.49,
   "matched": true,
   "emph": false
  },
  {
   "text": "check-in",
-  "start": 9.57,
-  "end": 10.16,
+  "start": 9.49,
+  "end": 10.08,
   "matched": true,
   "emph": false
  },
  {
   "text": "app,",
-  "start": 10.16,
-  "end": 10.37,
+  "start": 10.08,
+  "end": 10.31,
   "matched": true,
   "emph": false
  },
  {
   "text": "built",
-  "start": 10.37,
-  "end": 10.63,
+  "start": 10.31,
+  "end": 10.62,
   "matched": true,
   "emph": false
  },
  {
   "text": "by",
-  "start": 10.63,
+  "start": 10.62,
   "end": 10.92,
   "matched": true,
   "emph": false
@@ -205,34 +205,34 @@
  {
   "text": "Kevin",
   "start": 10.92,
-  "end": 11.27,
+  "end": 11.22,
   "matched": true,
   "emph": false
  },
  {
   "text": "Systrom",
-  "start": 11.27,
-  "end": 11.78,
+  "start": 11.22,
+  "end": 11.66,
   "matched": true,
   "emph": false
  },
  {
   "text": "and",
-  "start": 11.78,
-  "end": 12.0,
+  "start": 11.73,
+  "end": 11.95,
   "matched": true,
   "emph": false
  },
  {
   "text": "Mike",
-  "start": 12.0,
-  "end": 12.3,
+  "start": 11.95,
+  "end": 12.24,
   "matched": true,
   "emph": false
  },
  {
   "text": "Krieger.",
-  "start": 12.3,
+  "start": 12.24,
   "end": 13.04,
   "matched": true,
   "emph": false
@@ -667,90 +667,90 @@
  {
   "text": "Then",
   "start": 33.94,
-  "end": 34.05,
+  "end": 34.03,
   "matched": true,
   "emph": false
  },
  {
   "text": "Facebook",
-  "start": 34.05,
+  "start": 34.03,
   "end": 34.57,
   "matched": true,
   "emph": false
  },
  {
   "text": "paid",
-  "start": 34.63,
-  "end": 34.8,
+  "start": 34.57,
+  "end": 34.79,
   "matched": true,
   "emph": false
  },
  {
   "text": "double.",
   "start": 35.06,
-  "end": 35.56,
+  "end": 35.45,
   "matched": true,
   "emph": true
  },
  {
   "text": "About",
-  "start": 35.56,
-  "end": 35.92,
+  "start": 35.45,
+  "end": 35.79,
   "matched": true,
   "emph": false
  },
  {
   "text": "a",
-  "start": 35.92,
-  "end": 36.2,
+  "start": 35.79,
+  "end": 35.85,
   "matched": true,
   "emph": false
  },
  {
   "text": "billion",
-  "start": 36.2,
-  "end": 36.7,
+  "start": 35.85,
+  "end": 36.22,
   "matched": true,
   "emph": false
  },
  {
   "text": "dollars,",
-  "start": 36.7,
-  "end": 36.75,
-  "matched": false,
+  "start": 36.52,
+  "end": 36.81,
+  "matched": true,
   "emph": false
  },
  {
   "text": "in",
-  "start": 36.7,
-  "end": 36.84,
+  "start": 36.81,
+  "end": 36.93,
   "matched": true,
   "emph": false
  },
  {
   "text": "cash",
-  "start": 36.84,
-  "end": 37.13,
+  "start": 37.09,
+  "end": 37.21,
   "matched": true,
   "emph": false
  },
  {
   "text": "and",
-  "start": 37.13,
-  "end": 37.34,
+  "start": 37.21,
+  "end": 37.41,
   "matched": true,
   "emph": false
  },
  {
   "text": "Facebook",
-  "start": 37.34,
-  "end": 37.92,
+  "start": 37.41,
+  "end": 37.94,
   "matched": true,
   "emph": false
  },
  {
   "text": "shares.",
-  "start": 37.92,
+  "start": 37.99,
   "end": 38.62,
   "matched": true,
   "emph": false
@@ -771,785 +771,897 @@
  },
  {
   "text": "thirty",
-  "start": 39.43,
-  "end": 39.79,
+  "start": 39.44,
+  "end": 39.76,
   "matched": true,
   "emph": false
  },
  {
   "text": "million",
-  "start": 40.12,
-  "end": 40.24,
+  "start": 39.94,
+  "end": 40.22,
   "matched": true,
   "emph": false
  },
  {
   "text": "users.",
-  "start": 40.42,
-  "end": 40.78,
+  "start": 40.22,
+  "end": 40.73,
   "matched": true,
   "emph": false
  },
  {
   "text": "Until",
-  "start": 40.78,
-  "end": 41.12,
+  "start": 40.73,
+  "end": 41.07,
   "matched": true,
   "emph": false
  },
  {
   "text": "then,",
-  "start": 41.12,
-  "end": 41.52,
+  "start": 41.07,
+  "end": 41.46,
   "matched": true,
   "emph": false
  },
  {
-  "text": "every",
-  "start": 41.54,
+  "text": "nearly",
+  "start": 41.46,
   "end": 41.86,
   "matched": true,
   "emph": false
  },
  {
-  "text": "Facebook",
+  "text": "every",
   "start": 41.86,
-  "end": 42.4,
+  "end": 42.19,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Facebook",
+  "start": 42.19,
+  "end": 42.72,
   "matched": true,
   "emph": false
  },
  {
   "text": "acquisition",
-  "start": 42.4,
-  "end": 43.15,
+  "start": 42.72,
+  "end": 43.41,
   "matched": true,
   "emph": false
  },
  {
   "text": "was",
-  "start": 43.15,
-  "end": 43.35,
+  "start": 43.51,
+  "end": 43.65,
   "matched": true,
   "emph": false
  },
  {
   "text": "under",
-  "start": 43.35,
-  "end": 43.69,
+  "start": 43.65,
+  "end": 43.94,
   "matched": true,
   "emph": false
  },
  {
   "text": "a",
-  "start": 43.69,
-  "end": 43.74,
+  "start": 43.94,
+  "end": 43.99,
   "matched": false,
   "emph": false
  },
  {
   "text": "hundred",
-  "start": 43.69,
-  "end": 44.36,
+  "start": 43.99,
+  "end": 44.58,
   "matched": true,
   "emph": false
  },
  {
   "text": "million.",
-  "start": 44.36,
-  "end": 45.02,
+  "start": 44.64,
+  "end": 45.36,
   "matched": true,
   "emph": false
  },
  {
   "text": "Mark",
-  "start": 45.02,
-  "end": 45.14,
+  "start": 45.36,
+  "end": 45.76,
   "matched": true,
   "emph": false
  },
  {
   "text": "Zuckerberg",
-  "start": 45.43,
-  "end": 45.98,
+  "start": 45.76,
+  "end": 46.32,
   "matched": true,
   "emph": false
  },
  {
   "text": "wrote:",
-  "start": 45.98,
-  "end": 46.4,
+  "start": 46.5,
+  "end": 46.78,
   "matched": true,
   "emph": false
  },
  {
   "text": "we",
-  "start": 46.4,
-  "end": 46.58,
+  "start": 46.78,
+  "end": 46.91,
   "matched": true,
   "emph": false
  },
  {
   "text": "don't",
-  "start": 46.58,
-  "end": 46.83,
+  "start": 46.91,
+  "end": 47.24,
   "matched": true,
   "emph": false
  },
  {
   "text": "plan",
-  "start": 46.83,
-  "end": 47.07,
+  "start": 47.24,
+  "end": 47.36,
   "matched": true,
   "emph": false
  },
  {
   "text": "on",
-  "start": 47.08,
-  "end": 47.2,
+  "start": 47.62,
+  "end": 47.63,
   "matched": true,
   "emph": false
  },
  {
   "text": "doing",
-  "start": 47.2,
-  "end": 47.44,
+  "start": 47.63,
+  "end": 47.96,
   "matched": true,
   "emph": false
  },
  {
   "text": "many",
-  "start": 47.7,
-  "end": 47.76,
+  "start": 47.96,
+  "end": 48.22,
   "matched": true,
   "emph": false
  },
  {
   "text": "more",
-  "start": 47.76,
-  "end": 48.01,
+  "start": 48.22,
+  "end": 48.48,
   "matched": true,
   "emph": false
  },
  {
   "text": "of",
-  "start": 48.01,
-  "end": 48.13,
+  "start": 48.48,
+  "end": 48.57,
   "matched": true,
   "emph": false
  },
  {
   "text": "these,",
-  "start": 48.13,
-  "end": 48.56,
+  "start": 48.6,
+  "end": 49.07,
   "matched": true,
   "emph": false
  },
  {
   "text": "if",
-  "start": 48.56,
-  "end": 48.65,
+  "start": 49.08,
+  "end": 49.2,
   "matched": true,
   "emph": true
  },
  {
   "text": "any",
-  "start": 48.68,
-  "end": 48.87,
+  "start": 49.2,
+  "end": 49.4,
   "matched": true,
   "emph": true
  },
  {
   "text": "at",
-  "start": 48.87,
-  "end": 49.15,
+  "start": 49.4,
+  "end": 49.49,
   "matched": true,
   "emph": true
  },
  {
   "text": "all.",
-  "start": 49.15,
-  "end": 49.44,
+  "start": 49.65,
+  "end": 49.93,
   "matched": true,
   "emph": true
  },
  {
   "text": "But",
-  "start": 49.44,
-  "end": 49.57,
+  "start": 49.93,
+  "end": 50.13,
   "matched": true,
   "emph": true
  },
  {
   "text": "the",
-  "start": 49.72,
-  "end": 49.84,
+  "start": 50.13,
+  "end": 50.33,
   "matched": true,
   "emph": false
  },
  {
   "text": "price",
-  "start": 49.84,
-  "end": 50.16,
+  "start": 50.33,
+  "end": 50.66,
   "matched": true,
   "emph": false
  },
  {
   "text": "moved.",
-  "start": 50.16,
-  "end": 50.72,
+  "start": 50.66,
+  "end": 51.2,
   "matched": true,
   "emph": false
  },
  {
-  "text": "When",
-  "start": 50.72,
-  "end": 50.96,
+  "text": "Part",
+  "start": 51.2,
+  "end": 51.51,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "of",
+  "start": 51.51,
+  "end": 51.6,
   "matched": true,
   "emph": false
  },
  {
   "text": "the",
-  "start": 50.96,
-  "end": 51.04,
+  "start": 51.6,
+  "end": 51.64,
   "matched": true,
   "emph": false
  },
  {
-  "text": "deal",
-  "start": 51.04,
-  "end": 51.28,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "closed,",
-  "start": 51.59,
-  "end": 52.24,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "Facebook's",
-  "start": 52.42,
-  "end": 53.16,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "annual",
-  "start": 53.16,
-  "end": 53.72,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "report",
-  "start": 53.72,
-  "end": 54.28,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "counted",
-  "start": 54.28,
-  "end": 54.7,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "five",
-  "start": 54.7,
-  "end": 54.85,
-  "matched": false,
-  "emph": false
- },
- {
-  "text": "hundred",
-  "start": 54.85,
-  "end": 55.0,
-  "matched": false,
-  "emph": false
- },
- {
-  "text": "twenty-one",
-  "start": 55.0,
-  "end": 55.86,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "million",
-  "start": 55.86,
-  "end": 56.66,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "dollars,",
-  "start": 56.66,
-  "end": 56.71,
-  "matched": false,
-  "emph": false
- },
- {
-  "text": "plus",
-  "start": 56.7,
-  "end": 57.06,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "one",
-  "start": 57.06,
-  "end": 57.085,
-  "matched": false,
-  "emph": false
- },
- {
-  "text": "hundred",
-  "start": 57.085,
-  "end": 57.11,
-  "matched": false,
-  "emph": false
- },
- {
-  "text": "ninety-four",
-  "start": 57.085,
-  "end": 57.99,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "million",
-  "start": 57.99,
-  "end": 58.63,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "in",
-  "start": 58.68,
-  "end": 58.82,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "shares",
-  "start": 58.82,
-  "end": 59.19,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "for",
-  "start": 59.61,
-  "end": 59.68,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "Instagram's",
-  "start": 59.68,
-  "end": 60.32,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "staff.",
-  "start": 60.32,
-  "end": 60.88,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "The",
-  "start": 61.06,
-  "end": 61.1,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "stock",
-  "start": 61.1,
-  "end": 61.47,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "part",
-  "start": 61.47,
-  "end": 61.76,
+  "text": "billion",
+  "start": 51.86,
+  "end": 52.17,
   "matched": true,
   "emph": false
  },
  {
   "text": "was",
-  "start": 61.76,
-  "end": 61.92,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "valued",
-  "start": 62.18,
-  "end": 62.44,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "on",
-  "start": 62.46,
-  "end": 62.59,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "closing",
-  "start": 62.59,
-  "end": 63.09,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "day.",
-  "start": 63.11,
-  "end": 63.34,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "Two",
-  "start": 63.64,
-  "end": 63.8,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "years",
-  "start": 63.8,
-  "end": 64.05,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "later,",
-  "start": 64.19,
-  "end": 64.64,
+  "start": 52.17,
+  "end": 52.38,
   "matched": true,
   "emph": false
  },
  {
   "text": "Facebook",
-  "start": 64.64,
-  "end": 65.06,
+  "start": 52.38,
+  "end": 52.71,
   "matched": true,
   "emph": false
  },
  {
-  "text": "bought",
-  "start": 65.11,
-  "end": 65.44,
+  "text": "stock,",
+  "start": 52.98,
+  "end": 53.43,
   "matched": true,
   "emph": false
  },
  {
-  "text": "WhatsApp",
-  "start": 65.44,
-  "end": 65.76,
+  "text": "so",
+  "start": 53.43,
+  "end": 53.57,
   "matched": true,
   "emph": false
  },
  {
-  "text": "for",
-  "start": 66.1,
-  "end": 66.15,
+  "text": "its",
+  "start": 53.57,
+  "end": 53.78,
   "matched": true,
   "emph": false
  },
  {
-  "text": "about",
-  "start": 66.15,
-  "end": 66.52,
+  "text": "value",
+  "start": 53.78,
+  "end": 54.13,
   "matched": true,
   "emph": false
  },
  {
-  "text": "sixteen",
-  "start": 66.55,
-  "end": 66.95,
-  "matched": true,
-  "emph": true
- },
- {
-  "text": "billion",
-  "start": 67.22,
-  "end": 67.83,
+  "text": "floated.",
+  "start": 54.13,
+  "end": 54.83,
   "matched": true,
   "emph": false
  },
  {
-  "text": "dollars.",
-  "start": 67.83,
-  "end": 67.88,
+  "text": "When",
+  "start": 54.83,
+  "end": 55.11,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "the",
+  "start": 55.11,
+  "end": 55.32,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "deal",
+  "start": 55.32,
+  "end": 55.6,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "closed,",
+  "start": 55.6,
+  "end": 56.16,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Facebook's",
+  "start": 56.16,
+  "end": 56.86,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "annual",
+  "start": 56.87,
+  "end": 57.28,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "report",
+  "start": 57.28,
+  "end": 57.71,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "counted",
+  "start": 57.94,
+  "end": 58.42,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "five",
+  "start": 58.42,
+  "end": 58.445,
   "matched": false,
   "emph": false
  },
  {
-  "text": "So",
-  "start": 67.84,
-  "end": 67.99,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "much",
-  "start": 67.99,
-  "end": 68.3,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "for",
-  "start": 68.3,
-  "end": 68.39,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "not",
-  "start": 68.68,
-  "end": 68.76,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "doing",
-  "start": 68.76,
-  "end": 69.09,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "many",
-  "start": 69.15,
-  "end": 69.42,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "more.",
-  "start": 69.49,
-  "end": 70.08,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "And",
-  "start": 70.08,
-  "end": 70.32,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "Instagram?",
-  "start": 70.32,
-  "end": 71.2,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "By",
-  "start": 71.2,
-  "end": 71.41,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "June",
-  "start": 71.41,
-  "end": 71.84,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "twenty",
-  "start": 71.84,
-  "end": 71.89,
+  "text": "hundred",
+  "start": 58.445,
+  "end": 58.47,
   "matched": false,
   "emph": false
  },
  {
-  "text": "eighteen,",
-  "start": 71.84,
-  "end": 72.8,
+  "text": "twenty-one",
+  "start": 58.445,
+  "end": 59.35,
   "matched": true,
   "emph": false
  },
  {
-  "text": "it",
-  "start": 72.8,
-  "end": 72.98,
+  "text": "million",
+  "start": 59.35,
+  "end": 60.23,
   "matched": true,
   "emph": false
  },
  {
-  "text": "had",
-  "start": 72.98,
-  "end": 73.15,
+  "text": "dollars,",
+  "start": 60.23,
+  "end": 60.52,
+  "matched": false,
+  "emph": false
+ },
+ {
+  "text": "Separately,",
+  "start": 60.52,
+  "end": 61.4,
   "matched": true,
   "emph": false
  },
  {
   "text": "one",
-  "start": 73.17,
-  "end": 73.39,
+  "start": 61.4,
+  "end": 61.425,
+  "matched": false,
+  "emph": false
+ },
+ {
+  "text": "hundred",
+  "start": 61.425,
+  "end": 61.45,
+  "matched": false,
+  "emph": false
+ },
+ {
+  "text": "ninety-four",
+  "start": 61.425,
+  "end": 62.34,
   "matched": true,
   "emph": false
  },
  {
-  "text": "billion",
-  "start": 73.39,
-  "end": 73.8,
-  "matched": true,
-  "emph": true
- },
- {
-  "text": "monthly",
-  "start": 74.1,
-  "end": 74.43,
+  "text": "million",
+  "start": 62.34,
+  "end": 63.0,
   "matched": true,
   "emph": false
  },
  {
-  "text": "users.",
-  "start": 74.43,
-  "end": 75.01,
+  "text": "in",
+  "start": 63.0,
+  "end": 63.19,
   "matched": true,
   "emph": false
  },
  {
-  "text": "Thirteen",
-  "start": 75.01,
-  "end": 75.27,
+  "text": "unvested",
+  "start": 63.19,
+  "end": 63.79,
   "matched": true,
   "emph": false
  },
  {
-  "text": "people",
-  "start": 75.56,
-  "end": 75.92,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "at",
-  "start": 75.92,
-  "end": 75.97,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "the",
-  "start": 76.12,
-  "end": 76.29,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "sale.",
-  "start": 76.29,
-  "end": 76.88,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "One",
-  "start": 76.91,
-  "end": 77.08,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "billion",
-  "start": 77.08,
-  "end": 77.55,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "users",
-  "start": 77.55,
-  "end": 77.68,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "later.",
-  "start": 77.99,
-  "end": 78.47,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "This",
-  "start": 78.66,
-  "end": 78.93,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "is",
-  "start": 78.93,
-  "end": 79.15,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "Remy",
-  "start": 79.15,
-  "end": 79.52,
-  "matched": true,
-  "emph": true
- },
- {
-  "text": "Briefs.",
-  "start": 79.78,
-  "end": 80.71,
-  "matched": true,
-  "emph": false
- },
- {
-  "text": "Follow",
-  "start": 80.73,
-  "end": 81.41,
+  "text": "shares",
+  "start": 64.12,
+  "end": 64.47,
   "matched": true,
   "emph": false
  },
  {
   "text": "for",
-  "start": 81.41,
-  "end": 81.65,
+  "start": 64.51,
+  "end": 64.71,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Instagram's",
+  "start": 65.14,
+  "end": 65.8,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "staff,",
+  "start": 65.8,
+  "end": 66.39,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "counted",
+  "start": 66.58,
+  "end": 66.93,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "as",
+  "start": 66.93,
+  "end": 67.06,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "pay.",
+  "start": 67.07,
+  "end": 67.44,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "The",
+  "start": 67.7,
+  "end": 67.77,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "stock",
+  "start": 67.77,
+  "end": 68.15,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "part",
+  "start": 68.15,
+  "end": 68.45,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "was",
+  "start": 68.45,
+  "end": 68.63,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "valued",
+  "start": 68.68,
+  "end": 68.86,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "on",
+  "start": 69.16,
+  "end": 69.29,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "closing",
+  "start": 69.29,
+  "end": 69.82,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "day.",
+  "start": 69.82,
+  "end": 70.32,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Two",
+  "start": 70.32,
+  "end": 70.54,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "years",
+  "start": 70.54,
+  "end": 70.91,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "later,",
+  "start": 70.91,
+  "end": 71.42,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Facebook",
+  "start": 71.59,
+  "end": 71.89,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "bought",
+  "start": 71.96,
+  "end": 72.16,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "WhatsApp",
+  "start": 72.34,
+  "end": 72.76,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "for",
+  "start": 72.79,
+  "end": 72.97,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "about",
+  "start": 73.03,
+  "end": 73.2,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "sixteen",
+  "start": 73.45,
+  "end": 73.91,
+  "matched": true,
+  "emph": true
+ },
+ {
+  "text": "billion",
+  "start": 73.91,
+  "end": 74.63,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "dollars.",
+  "start": 74.63,
+  "end": 74.68,
+  "matched": false,
+  "emph": false
+ },
+ {
+  "text": "So",
+  "start": 74.63,
+  "end": 74.92,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "much",
+  "start": 74.92,
+  "end": 75.13,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "for",
+  "start": 75.13,
+  "end": 75.33,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "not",
+  "start": 75.49,
+  "end": 75.59,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "doing",
+  "start": 75.59,
+  "end": 75.97,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "many",
+  "start": 75.97,
+  "end": 76.25,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "more.",
+  "start": 76.27,
+  "end": 76.88,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "And",
+  "start": 76.88,
+  "end": 77.04,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Instagram?",
+  "start": 77.35,
+  "end": 77.92,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "By",
+  "start": 77.92,
+  "end": 78.13,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "June",
+  "start": 78.13,
+  "end": 78.56,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "twenty",
+  "start": 78.56,
+  "end": 78.61,
+  "matched": false,
+  "emph": false
+ },
+ {
+  "text": "eighteen,",
+  "start": 78.56,
+  "end": 79.52,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "it",
+  "start": 79.52,
+  "end": 79.7,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "had",
+  "start": 79.7,
+  "end": 79.87,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "one",
+  "start": 79.89,
+  "end": 80.11,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "billion",
+  "start": 80.11,
+  "end": 80.52,
+  "matched": true,
+  "emph": true
+ },
+ {
+  "text": "monthly",
+  "start": 80.82,
+  "end": 81.15,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "users.",
+  "start": 81.15,
+  "end": 81.73,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Thirteen",
+  "start": 81.73,
+  "end": 81.99,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "people",
+  "start": 82.28,
+  "end": 82.64,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "at",
+  "start": 82.64,
+  "end": 82.69,
   "matched": true,
   "emph": false
  },
  {
   "text": "the",
-  "start": 81.79,
-  "end": 82.09,
+  "start": 82.84,
+  "end": 83.01,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "sale.",
+  "start": 83.01,
+  "end": 83.6,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "One",
+  "start": 83.63,
+  "end": 83.84,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "billion",
+  "start": 83.84,
+  "end": 84.34,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "users",
+  "start": 84.39,
+  "end": 84.8,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "later.",
+  "start": 84.8,
+  "end": 85.19,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "This",
+  "start": 85.2,
+  "end": 85.52,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "is",
+  "start": 85.52,
+  "end": 85.55,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Remy",
+  "start": 85.88,
+  "end": 86.08,
+  "matched": true,
+  "emph": true
+ },
+ {
+  "text": "Briefs.",
+  "start": 86.08,
+  "end": 86.8,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "Follow",
+  "start": 86.98,
+  "end": 87.15,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "for",
+  "start": 87.17,
+  "end": 87.35,
+  "matched": true,
+  "emph": false
+ },
+ {
+  "text": "the",
+  "start": 87.35,
+  "end": 87.53,
   "matched": true,
   "emph": false
  },
  {
   "text": "next",
-  "start": 82.09,
-  "end": 82.53,
+  "start": 87.53,
+  "end": 87.77,
   "matched": true,
   "emph": false
  },
  {
   "text": "one.",
-  "start": 82.54,
-  "end": 83.26,
+  "start": 87.77,
+  "end": 88.0,
   "matched": true,
   "emph": false
  }
